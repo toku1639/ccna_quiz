@@ -220,7 +220,8 @@
       "selectCount": 1,
       "explanation": "正解: C\n\n蛉P286showstandbybriefコマンドは、HSRPの要約情報を表示します。\n【showstandbybriefコマンドの出力例】RT1#showstandbybrief[ÉöiEJPindicatesconfiguredtopreempt.Standby172.16.1.253-1lnterfaceGrpPriPStateActive101圓PActive101①②③④⑤①設定したインターフェイス②HSRPクループ③プライオリティ④プリエンプト設定の有無⑤ステータス⑥アクテイプルータのアドレス(自身の場合は(al)⑦スタンバイルータのIPアドレス⑧仮想IPアドレス出力から、RTIのFインターフェイスにHSRPグループ10が設定され、仮想IPアドレスは172.161.200です。\nまた、フライオリティはアフォルト(100)のままであり、プリエンプトは有効になっています。\nRTIはアクテイプルータとして動作していることか確認できます。\nRTIのHSRP設定は次のとおりです。\nVirtualIP172.16.1.2圓showinterfacesは、ポートことの受信フレームの統計情報とレイヤ1とレイヤ2の状態を表示するコマンドです(A)。\nshowhs「pは、不正なコマンドです(B)。\nshowrunning-configは、設定情報を表示するためのコマンド(D)、showcdpneighborは、CDPの隣接デバイス情報を要約表示するコマンドです(E)O29/296﻿2行目「5ねteisActive」から、RTIはアクテイプであり、対向のRT2はスタンバイルータであることがわかります(A)O4行目「VirtLIPIIPョdd爬55is192168亠250」から、HSRPクループ1の仮想ルータのIPアドレスは192コ681250です(D)O5行目「ActiveⅥ員u引MACaddressis0000.0(07“01」はHSRPグ丿し-フ1の仮想MA(アドレスを示しています。\nアクテイプル-タであるRTIが送信するHeの送信元は仮想ルータのMACアドレスになりますが、RT2(スタンバイルータ)のHe恥は自身のMA(アドレスが送信元になります(E)O9行目「Preemptionenabled」はRTI自身がstandby1p「eemptコマンドによりフリエンプトが有効であることを示しますが、対向のRT2で有効かどうかは不明です(c)o12行目「prio「ity110(configured110)」はRTIがstandby1prionty110コマンドにより、プライオリティを110に変更していることを示しています(F)O13行目新氈klnterfaceFastEthernet1stateLJpdecrement10」はstandby1改fastethernet1コマンド(decreme",
       "image": "images/figures/ch07_q13.png",
-      "imageNote": null
+      "imageNote": null,
+      "explanationImage": "images/figures/ch07_q13_ans.png"
     },
     {
       "id": 14,
@@ -273,7 +274,8 @@
       "selectCount": 3,
       "explanation": "正解: B、D、F\n\nB、D、F・P288出力はRTIのHSRPグルーフ1の情報を表示しています。\n【showstandbyコマンドの出力例】RT1#shOWstandby@El1FastEthernet0-Group1StateiSActive←RTIがアクテイプ25statechanges,laststatechange00:01』33VirtualIPaddressis192.168.1.馮0←仮想ルータPアドレス4ActivevirtualMACaddressis圓00.0C07.01←仮想ルータのMA(アドレス5LocalvirtualMACaddressis00圓.0C07.ac01()ldefault)6Hellotime3sec,holdtime10sec78Nexthellosentin1.552secsPreemptionenabled←プリエンプトが有効9Activerouteris10Cd1Standbyrouteris192.168.1.253.priority100(expiresin9.%0sec)PrioritL410(configured110)←プライオリティを110に設定12インターフェイスTrackinterfaceFastEthernetlstateUdecrement10←トラッキングを13設定Groupnameis\"hsrp-Fa0-l\"(default)14299298﻿",
       "image": "images/figures/ch07_q16.png",
-      "imageNote": null
+      "imageNote": null,
+      "explanationImage": "images/figures/ch07_q16_ans.png"
     },
     {
       "id": 17,
@@ -341,7 +343,8 @@
       "selectCount": 3,
       "explanation": "正解:A、D、FStateBackup（E誤）。\n仮想IP10.1.10.254（C誤）。\n仮想MAC0000.5e00.0101（D）。\nPriority100はデフォルト（A）。\nAdvertisement1秒もデフォルト（B誤）。\nPreemptionenabled（F）。",
       "image": "images/figures/ch07_q20.png",
-      "imageNote": null
+      "imageNote": null,
+      "explanationImage": "images/figures/ch07_q20_ans.png"
     }
   ]
 }

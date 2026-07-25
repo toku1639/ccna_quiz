@@ -159,7 +159,8 @@
       "selectCount": 3,
       "explanation": "正解: B、D、C\n\n①B②D③CP463ウェイハンドシェイクでは、SYN(Synchronize)とACK(Acknowledgment)の2つの制御ビットを使用して、TCPセグメントを3回やり取りします。\nSYNおよひACKビットに1をセットすると、それぞれ次のような意味を持ちます。\n・SYN・・・・・コネクションの確立を要求する・A(K・・・・・・確認応答であることを示す【3ウェイハンドシェイク】ホストA(送信者)",
       "imageNote": "ホストAとホストB間の3パケット",
-      "image": "images/figures/ch02_q07.png"
+      "image": "images/figures/ch02_q07.png",
+      "explanationImage": "images/figures/ch02_q07_ans.png"
     },
     {
       "id": 8,
@@ -517,7 +518,8 @@
       "selectCount": 1,
       "explanation": "正解: D\n\n設問の条件に合う選択肢を整理します。\n【正解の要点】\n・(D) DHCPリレーエージェント\n【ほかの選択肢】\n・(A) アクセスコントロールリスト → 設問の条件・用語定義と一致しないため不正解。\n・(B) DHCPクライアント → 設問の条件・用語定義と一致しないため不正解。\n・(C) DHCPサーバ → 設問の条件・用語定義と一致しないため不正解。\n・(E) 何も設定する必要がない → 設問の条件・用語定義と一致しないため不正解。",
       "imageNote": "Client LAN→Router Fa0/Fa1→DHCP Server",
-      "image": "images/figures/ch02_q26.png"
+      "image": "images/figures/ch02_q26.png",
+      "explanationImage": "images/figures/ch02_q26_ans.png"
     },
     {
       "id": 27,
@@ -1088,7 +1090,8 @@
       "selectCount": 1,
       "explanation": "正解:DostCの192.168.87.10/21はR2Fa0/0の有効範囲(172.17.88.1-95.254)外。\nIPを修正する必要あり。",
       "imageNote": "R1 Fa0/0 172.17.102.254/21、HostA/C、R2 Fa0/0 172.17.90.254/21",
-      "image": "images/figures/ch02_q53.png"
+      "image": "images/figures/ch02_q53.png",
+      "explanationImage": "images/figures/ch02_q53_ans.png"
     },
     {
       "id": 54,
@@ -1106,7 +1109,8 @@
       "selectCount": 1,
       "explanation": "正解:A/22(255.255.252.0)の有効範囲172.31.120.1-123.254内。\nGWは同一LANのルータFa0/0側。",
       "imageNote": "172.31.122.6/22 LAN、R1 Fa0/0、S0/0 200.100.1.3/28",
-      "image": "images/figures/ch02_q54.png"
+      "image": "images/figures/ch02_q54.png",
+      "explanationImage": "images/figures/ch02_q54_ans.png"
     },
     {
       "id": 55,

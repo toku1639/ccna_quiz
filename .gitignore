@@ -5,7 +5,12 @@ book_images/
 _tmp_*
 _probe_*
 images/_preview/
+images/_preview_*/
 images/_work/
+scripts/_audit*
+scripts/_preview*
+scripts/_probe*
+scripts/_verify*
 
 # Python
 __pycache__/

@@ -176,7 +176,8 @@
       "selectCount": 1,
       "explanation": "正解: A\n\n・P270showetherchanneläマンドは、Etheてhannの設定状況を表示します。\n【showetherchannelコマンドの出力例】SW1#showetherchannel司Channel-grouplisting.GrOup:1←チャネルグループの番号Groupstate:L2物レイヤ2ボートPorts:2Maxports16←チャネルグループに繆加しているポート数Port-channels.1MaxPort-channels=16Protocol:LACP物動作しているプロトコルEtherChanneIの設定では、複数の物理ボートで速度や二重モードなどの設定を揃える必要があります。\nshowinterfacesコマンドの出力7行目を比較すると、Fa0/1は「100Mb/5」、Fa0/2は「10Mb/5」と表示されており、2つの物理ポートの速度が異なっていることが確認できます。\nそのため、Fa0/2の状態は「FastEthernetO/2isup,linep「0t0(0ⅱ5down」(2行目)と表示されるように、データリンク層レベルでタウンしています。\n以上から、選択肢Aが正解です。\n接続しているケーフルに問題がある場合、ポートは物理層レベルでダウンします(E)Oshowlnte「fesコマンドの出力7行目に「FulI-dupIex」と表示され、ニ重モードの設定はFa0/1とFa0/2で一致しています(B)Oチャネルグルーフ番号は、対向の機器と一致させる必要はありません(c)。\nポートチャネルインターフェイスにIPアドレスを割り当てるのは、レイヤ3Ethe「Channの場合です。\n今回は「Groupstate=L2」からわかるようにレイヤ2EtherChanneIt8ので、IPアドレスを割り当てる必要はありません(D)O-1NumberOfchannel—groupsNumberofaggregators:GroupPort-channe1ProtocolPortsGi1/1(P)Gi1/2(P)P01(SU)LACP5フラグはレイヤ2ホ-トとして動作しているプロトコル動作していることを意味するDSWIの出力は、論理ポートはレイヤ2ボートとして動作していることを示しています。\nしたがって、noswなhpo代コマントは設定されていないと判断できます(A、E)Oまた、「P「0t0[0凵は「LACP」となっているので、モードはactiveまたはpassⅳeが設定されていると判断できます(c、D)。\nレイヤ2ポートとして動作し、なおかっプロトコルにいCPを使用するコマンドは、選択肢Bになります。\n279278﻿",
       "image": "images/figures/ch06_q10.png",
-      "imageNote": null
+      "imageNote": null,
+      "explanationImage": "images/figures/ch06_q10_ans.png"
     },
     {
       "id": 11,
@@ -211,7 +212,8 @@
       "selectCount": 1,
       "explanation": "正解: A\n\nP272showlacpneighborコマンドは、対向スイッチのしACPの状態を表示します。\n【showlacpneighborコマンドの出力例】Switch#showlacpneighbor司日叫s.S-DeviceisrequestingSlowLACPDUsF-DeviceisrequestingFastLACPDUs-DeviceActivePartnerinfornation.Channel9r0叩1neighborsDeviceiSinPassivemodeフラグ「P」の説明Port1/0/9LACPportFlagsPrioritySP32768DevIDaabb.ccdd.3612aabb.ccdd.363417SOper0X1PortNumber0xBPortState0x3D1/0/11SP32768対向スイッチのモード第プ圍レイヤ3冗長化■HSRP・VRRP出力の一番下の行の「Fにgs」列には、対向スイッチのモードが表示されます。\n「P」はpassⅳeモードを意味するため、対向スイッチのモードはpassiveCあることがわかります(A)Oshowlacpneighbo「コマンドは対向スイッチのモードを表示-P・~・•Passive-A••・・・・Active",
       "image": "images/figures/ch06_q12.png",
-      "imageNote": null
+      "imageNote": null,
+      "explanationImage": "images/figures/ch06_q12_ans.png"
     }
   ]
 }

@@ -418,7 +418,8 @@
       "selectCount": 3,
       "explanation": "正解: B、C、F\n\nB、C、FP315出力はRTIのルーティングテープしを表示しています。\n【ルーティングテーブル】RT1#showipでoute巨司Codes:L-lo(ョし〔ーcote山Sーstatic,R-R′M-「obil巳B-BGP-EIGRP,EX-EIGRPexternal,0-OSPF,-OSPFinterareaⅥ-OSPFNSSAexternaltypeN2-OSPFNSSAexternaltype2EI-OSPFexternaltype1.E2-OSPFexternaltype2-IS-IS,suーIS-ISs盟Ⅲ訂y′LI-IS-ISlevel-l,L2-IS-ISleリeト2-IS-ISinterarea,・-candidatedefault,0-per-userstaticroute-ODR,P-periodicdownloadedstaticroute,H-NHRP,ー-LISP-replicatedroute,%-nexth叩overrideGateway0flastresortisnotset←①②1.16.0.0た6・svariablysubnetted,4subnets,2:nasks←③事17乙16.1.0/24isdirectlyconnected,FastEthernet1←④17乙16.1.1/32isdirectlyconnected,FastEthernet1←⑤172.16.3.0/24isdirectlyconnected,FastEthernet0172.16.3.1/32isdirectlyconnected,FastEthernet01?2.17』.0/16isvariablysubnetted.3subnets,~:nasks172.1先1.0/24isdirectlyconnected,Loopback01717.1.1/32isdirectlyconnected,Loopback0172.17.2薊々4に10/引via17と16.1.2′00:圓:3FastEthernet1←①⑧⑨19168.1.0/24に/引ⅵョ172.16.1.2①テフォルトルート(ラストリゾートゲートウェイ)の情報「not52t」はテフォルトル-トか存在しないことを表している。\nテフォルトル-トが存在する場合にはネクストホップアドレスか表示される②ルートの情報源(種類)を示すコードルート情報をどのようにして取得したかを示す情報源をコードで表している。\n直接接続ルートの場合はに」、ローカルルートは「凵、スタティックルートは「5」、OSPFは「0」が表示される③サフネット情報1〃.1600/16は、2種類のマスク長で4つのサプネット情報を学習していることを示している④直接接続ネットワークインターフェイスに直接接続されているネットワークの情報⑤ローカ",
       "image": "images/figures/ch08_q24.png",
-      "imageNote": null
+      "imageNote": null,
+      "explanationImage": "images/figures/ch08_q24_ans.png"
     },
     {
       "id": 25,

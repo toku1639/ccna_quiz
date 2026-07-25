@@ -20,89 +20,191 @@
     "source": "manual"
   },
   "10-11": {
-    "image": "book_images/201.png",
+    "image": "images/figures/ch10_q11.png",
     "page": "201",
-    "source": "ocr"
+    "source": "crop",
+    "box": [
+      650,
+      155,
+      1210,
+      290
+    ]
   },
   "10-14": {
-    "image": "book_images/202.png",
+    "image": "images/figures/ch10_q14.png",
     "page": "202",
-    "source": "ocr"
+    "source": "crop",
+    "box": [
+      640,
+      185,
+      1200,
+      355
+    ]
   },
   "10-16": {
-    "image": "book_images/201.png",
-    "page": "201",
-    "source": "ocr"
+    "image": "images/figures/ch10_q16.png",
+    "page": "202",
+    "source": "crop",
+    "box": [
+      1415,
+      145,
+      1990,
+      365
+    ]
   },
   "10-17": {
-    "image": "book_images/203.png",
+    "image": "images/figures/ch10_q17.png",
     "page": "203",
-    "source": "ocr"
+    "source": "crop",
+    "box": [
+      535,
+      200,
+      1205,
+      695
+    ]
   },
   "10-18": {
-    "image": "book_images/201.png",
-    "page": "201",
-    "source": "ocr"
+    "image": "images/figures/ch10_q18.png",
+    "page": "203",
+    "source": "crop",
+    "box": [
+      1420,
+      35,
+      1995,
+      335
+    ]
   },
   "10-21": {
-    "image": "book_images/204.png",
+    "image": "images/figures/ch10_q21.png",
     "page": "204",
-    "source": "ocr"
+    "source": "crop",
+    "box": [
+      1410,
+      155,
+      1990,
+      330
+    ]
   },
   "12-15": {
-    "image": "book_images/233.png",
+    "image": "images/figures/ch12_q15.png",
     "page": "233",
-    "source": "ocr"
+    "source": "crop",
+    "box": [
+      1365,
+      120,
+      1980,
+      235
+    ]
   },
   "12-19": {
-    "image": "book_images/234.png",
+    "image": "images/figures/ch12_q19.png",
     "page": "234",
-    "source": "manual"
+    "source": "crop",
+    "box": [
+      1340,
+      410,
+      1980,
+      525
+    ]
   },
   "12-2": {
-    "image": "book_images/231.png",
+    "image": "images/figures/ch12_q02.png",
     "page": "231",
-    "source": "manual"
+    "source": "crop",
+    "box": [
+      545,
+      355,
+      1065,
+      575
+    ]
   },
   "12-20": {
-    "image": "book_images/234.png",
+    "image": "images/figures/ch12_q20.png",
     "page": "234",
-    "source": "manual"
+    "source": "crop",
+    "box": [
+      1340,
+      780,
+      1980,
+      905
+    ]
   },
   "12-27": {
-    "image": "book_images/236.png",
+    "image": "images/figures/ch12_q27.png",
     "page": "236",
-    "source": "ocr"
+    "source": "crop",
+    "box": [
+      560,
+      300,
+      1185,
+      565
+    ]
   },
   "12-38": {
-    "image": "book_images/238.png",
+    "image": "images/figures/ch12_q38.png",
     "page": "238",
-    "source": "manual"
+    "source": "crop",
+    "box": [
+      635,
+      185,
+      1195,
+      400
+    ]
   },
   "14-3": {
-    "image": "book_images/273.png",
-    "page": "273",
-    "source": "manual"
+    "image": "images/figures/ch14_q03.png",
+    "page": "271",
+    "source": "crop",
+    "box": [
+      620,
+      800,
+      1205,
+      1065
+    ]
   },
   "14-4": {
-    "image": "book_images/271.png",
+    "image": "images/figures/ch14_q04.png",
     "page": "271",
-    "source": "ocr"
+    "source": "crop",
+    "box": [
+      1340,
+      110,
+      1985,
+      310
+    ]
   },
   "14-41": {
-    "image": "book_images/277.png",
+    "image": "images/figures/ch14_q41.png",
     "page": "277",
-    "source": "ocr"
+    "source": "crop",
+    "box": [
+      620,
+      480,
+      1150,
+      705
+    ]
   },
   "14-5": {
-    "image": "book_images/273.png",
-    "page": "273",
-    "source": "manual"
+    "image": "images/figures/ch14_q05.png",
+    "page": "271",
+    "source": "crop",
+    "box": [
+      1365,
+      545,
+      1985,
+      860
+    ]
   },
   "14-7": {
-    "image": "book_images/277.png",
-    "page": "277",
-    "source": "ocr"
+    "image": "images/figures/ch14_q07.png",
+    "page": "272",
+    "source": "crop",
+    "box": [
+      540,
+      465,
+      1175,
+      760
+    ]
   },
   "2-14": {
     "image": "book_images/020.png",
@@ -178,37 +280,49 @@
     "cropped": "images/figures/ch05_q09.png",
     "image": "book_images/107.png",
     "page": "107",
-    "source": "manual-crop"
+    "source": "manual-crop",
+    "explanationImage": "images/figures/ch05_q09_ans.png",
+    "answer_page": "116"
   },
   "6-10": {
     "cropped": "images/figures/ch06_q10.png",
     "image": "book_images/130.png",
     "page": "130",
-    "source": "manual-crop"
+    "source": "manual-crop",
+    "explanationImage": "images/figures/ch06_q10_ans.png",
+    "answer_page": "134"
   },
   "6-12": {
     "cropped": "images/figures/ch06_q12.png",
     "image": "book_images/131.png",
     "page": "131",
-    "source": "manual-crop"
+    "source": "manual-crop",
+    "explanationImage": "images/figures/ch06_q12_ans.png",
+    "answer_page": "135"
   },
   "7-13": {
     "cropped": "images/figures/ch07_q13.png",
     "image": "book_images/138.png",
     "page": "138",
-    "source": "manual-crop"
+    "source": "manual-crop",
+    "explanationImage": "images/figures/ch07_q13_ans.png",
+    "answer_page": "143"
   },
   "7-16": {
     "cropped": "images/figures/ch07_q16.png",
     "image": "book_images/139.png",
     "page": "139",
-    "source": "manual-crop"
+    "source": "manual-crop",
+    "explanationImage": "images/figures/ch07_q16_ans.png",
+    "answer_page": "144"
   },
   "7-20": {
     "cropped": "images/figures/ch07_q20.png",
     "image": "book_images/139.png",
     "page": "139",
-    "source": "manual-crop"
+    "source": "manual-crop",
+    "explanationImage": "images/figures/ch07_q20_ans.png",
+    "answer_page": "145"
   },
   "7-5": {
     "cropped": "images/figures/ch07_q05.png",
@@ -220,7 +334,9 @@
     "cropped": "images/figures/ch08_q24.png",
     "image": "book_images/152.png",
     "page": "152",
-    "source": "manual-crop"
+    "source": "manual-crop",
+    "explanationImage": "images/figures/ch08_q24_ans.png",
+    "answer_page": "164"
   },
   "9-11": {
     "cropped": "images/figures/ch09_q11.png",
@@ -313,5 +429,13 @@
     "image": "book_images/180.png",
     "page": "180",
     "source": "manual-crop"
+  },
+  "5-10": {
+    "cropped": "images/figures/ch05_q10.png",
+    "image": "book_images/107.png",
+    "page": "107",
+    "source": "manual-crop",
+    "explanationImage": "images/figures/ch05_q10_ans.png",
+    "answer_page": "117"
   }
 }
