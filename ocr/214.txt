@@ -1,0 +1,43 @@
+﻿22.
+438
+P419
+た め に 、 オ プ シ ョ ン と し て リ ス ト の 番 号 や 名 前 を 入 力 し て 特 定 の ACL の み を
+し ま す 。 作 成 し た ACL の 数 が 多 い 場 合 に は 、 確 認 し た い 情 報 だ け を 表 示 す る
+作 成 し た す べ て の ACL を 確 認 す る に は 、 show a ( ( ess - ⅱ 5 コ マ ン ド を 使 用
+ま す 。
+ACL の 設 定 を 完 了 し た あ と は 、 そ の ス テ ー ト メ ン ト を 確 認 す る 必 要 が あ り
+表 示 す る こ と も で き ま す 。
+曲 ow access-lists
+曲 OW ip access-lists く acl-number>
+曲 OW ip access-lists
+そ の 他 の 選 択 肢 は 不 正 な コ マ ン ド で す 。
+【 shOW a ( ( e55- ⅱ 5t5 コ マ ン ド の 出 力 例 】
+・ ・ す べ て の ACL を 表 示 (A)
+・ ・ 特 定 の ACL の み 表 示 ( 0
+・ ・ す べ て の lPv4 の ACL を 表 示
+R1#show access-listsl@:i@l
+Standard IP access list
+10 permit 224.4.4.3
+Standard IP access list 2 ← 番 号 付 き 標 準 A は 「 2 」
+20 deny 10.1.1.2
+10 deny 10.1.1.1
+30 permit 10.1.0.0 ,
+Standard IP access list Sales-filter ← 名 前 付 き 標 準 A ( L 「 5 ョ - 刊 t 」
+wildcard bits 0 . 0. 255. 255
+に 452 matches)
+1 ← 番 号 付 き 標 準 A ( L 「 1 」
+シ ー ケ ン ス 番 号 00S123 よ り 自 動 的 に 付 与 さ れ る )
+30 permit tcp 10.1.1.0 0.0.0.255 any eq
+20 permit tcp 10.1.1.0 0 』 . 0.255 any eq ftp
+10 permit tcp 10.1.1 』 0 』 . 0.255 any eq ftp-data
+Extended IP access 1 ist 100 ← 番 号 け き 拡 張 A は 「 100 」
+20 permit any
+10 deny 172.16.1.0. wildcard bits 0 』 . 0.255
+第 圍
+宀 士
+v6 の 夫 衣
+■ Ⅲ v6 の 概 要
+■ Ⅲ v6 ア ド レ ス
+pv6 の 主 要 プ ロ ト コ ル
+・ 旧 v6 ア ド レ ス の 設 定 と 検 証
+■ Ⅲ v6 ル ー テ ィ ン グ

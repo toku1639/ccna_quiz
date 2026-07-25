@@ -1,0 +1,89 @@
+﻿ネ イ テ ィ ブ = VLANIO
+FaO/1
+ネ イ テ ィ ブ = VLANI 00
+28.
+P173
+→ 、 FaO/1
+同 じ VLAN に 所 属 す る ホ ス ト が 通 信 で き な い 場 合 、 ト ラ ン ク ボ ー ト に お い て 次
+の 3 つ の 項 目 が 対 向 ス イ ッ チ と - 致 し て い る か を 確 認 し ま す 。
+① ト ラ ン ク プ ロ ト コ ル
+② ネ イ テ ィ ブ VLAN
+③ allowed VLAN
+【 show interfaces switchport コ マ ン ド の 出 力 例 】
+SWI h0 interfaces switchportl_ÉéÉJ
+S 隴 h interfaces switchporté
+』 e : 0 / 1
+物 : 0 ノ 1
+Switchport: ab d
+Switchport: Enabled
+Ad111inistrative Mode: trunk
+Administrative Mode: trunk
+Operational MOde: trunk
+叩 計 icnal MOde: trunk
+AdIninistrative Trunking Encapsulation: dOtlq
+Administrative Trunking Encapsulation: dOtlq
+Op 訂 atiO コ に 埠 9 跖 050 疆 tion : dOtlq ・ ①
+Op atiO 〔 lrunking Encapsulation: dOtlq 物 ①
+Negotiation Of lrunking: On
+Negotiation Of rrunking: 0n
+Access MOde VLAN: 1 ( d 社 3 猷 t )
+Access M0de 1 に ef 己 u 旧
+Trunking Native MOde VLAN: 100 (lnactive) ← ②
+Trunking Native MOde : 10 (lnactive) ← ②
+く Output 01itted>
+く Output cnitted>
+Voice VLAN: none
+Voice VLAN: none
+Operationel private-vlan: none
+叩 e 新 び on 訂 private-vlan: none
+Trunking VLANS Enabled: 10-100
+Trunking VLANS Enabled: 20-100 ← ③
+← ③
+Pruning VLAKS Enabled: 1-10
+Pruning VLANS Enabled: ト 1 1
+く output omitted>
+く output omitted>
+VLANI 00
+VLAN 100
+タ グ な し
+匚 コ
+第 4 章
+ホ ス ト B
+ホ ス ト A
+く LAN と く LAN 間 ル ー テ ィ ン グ ( 解 答 )
+VTP フ ル ー 二 ン グ と は 、 不 必 要 な VLAN ト ラ フ ィ ッ ク の 転 送 を 防 ぐ 機 能 で す 。
+こ の 出 力 か ら は 、 VTP プ ル ー 二 ン グ が 有 効 に な っ て い る か ど う か は 判 断 で き
+ま せ ん 。 有 効 に な っ て い て も 、 「 pruning VLANs Enabled: 1 -1001 」 の 表 小 か ら
+VTP プ ル ー ニ ン グ に よ る 制 限 は な い と 判 断 で き ま す (A)O
+訓 owed VLAN は 一 致 し て い ま せ ん が 、 ホ ス ト A と ホ ス ト B は VLANIOO に 所 属
+し て い る の で 、 両 方 の ス イ ッ チ で VLANIOO が 許 可 さ れ て い れ ば 通 信 は 可 能 で
+す (B)O
+ト ラ ン ク プ ロ ト コ ル に つ い て は 、 IEEE 802. IQ で 一 致 し て い ま す (D)O
+両 方 の ス イ ッ チ の 出 力 で 「 Negotiation of Trunking: On 」 と な っ て い る た め 、
+DTP は 動 作 し て い ま す 。 ま た 、 設 問 で は 固 定 で unk の 設 定 を し て い る の で 、
+DTP が 動 作 し て い る か ど う か は ト ラ ブ ル と 関 係 あ り ま せ ん (E)O
+29.
+蛉 P 1 74
+5W1 の Fa0 / 8 ポ ー ト は 、 show interfaces fastethernet 0 / 8 switchpo 「 t コ マ ン ド の
+出 力 4 行 目 「 operational Mode: static a ( ( e55 」 か ら 、 ア ク セ ス ポ ー ト と し て 動
+作 し て い る こ と が 確 認 で き ま す 。
+同 じ コ マ ン ド の 出 力 3 行 目 「 Administ 「 ative Mode: static a 〔 [ e55 」 と show
+「 unmng-config interfacefastethernetO/8 コ マ ン ド は 明 示 的 に ア ク セ ス に 設 定 し
+て い る こ と を 示 し て い ま す 。 以 上 か ら 、 ト ラ ン ク が 形 成 さ れ な い の は 、 ス イ ツ
+チ ホ ー ト を ア ク セ ス モ ー ド に 設 定 し て い る こ と が 原 因 と 考 え ら れ ま す ( 0 。
+cata ツ st ス イ ッ チ に は 、 デ フ ォ ル ト で 5 つ の VLAN ( 1 、 1 圓 2 -1005 ) が 存 在 し
+ま す 。 ト ラ ン ク を 設 定 す る の に 、 VLAN を 新 規 作 成 す る 必 要 は あ り ま せ ん ( A ) 。
+レ イ ヤ 2 の ス イ ッ チ ボ - ト に 対 し て 甲 ア ド レ ス を 割 り 当 て る こ と は で き ま せ
+ん (B)O
+show 「 unning ィ onf コ マ ン ド の Fa0 / 8 イ ン タ ー フ ェ イ ス に shutdown が 含 ま れ
+て い な い た め 、 ポ ー ト は 有 効 ()o shutdown) に な っ て い ま す (D) 。 出 力 5 行
+目 の [AdministrativeTrunking Encapsulation: dotlq 」 は 、 ト ラ ン ク フ ロ ト コ 丿 レ
+の カ プ セ ル 化 タ イ プ 加 EEE 802. IQ (dotlq) で あ る こ と を 示 し て い ま す (E)O
+設 問 の 図 を 見 る と 、 ホ ス ト A と ホ ス ト B は 同 じ VLANI 圓 に 所 属 し て い ま す 。
+5W1 の ネ イ テ ィ ブ VLAN は VLANI 圓 で 、 SW2 の ネ イ テ ィ ブ VLAN は VLANIO と
+な っ て い ま す 。 し た が っ て 、 ホ ス ト A か ら の フ レ ー ム を 、 5W1 は タ グ を 付 加
+せ ず に 送 信 し ま す 。 受 信 し た SW2 は VLANIO の フ レ ー ム と し て 処 理 す る の で 、
+VLANIO の ボー ト だ け に 転 送 し 、 ホ ス ト B に は 転 送 し ま せ ん 。 ホ ス ト A と ホ ス
+ト B が 通 信 で き な い の は 、 ネ イ テ ィ ブ VLAN の 不 一 致 が 原 因 で す ( 0 。
+20 /
+206

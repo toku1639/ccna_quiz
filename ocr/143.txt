@@ -1,0 +1,83 @@
+﻿【 RTI の HSRP 設 定 】
+RTI ( config)#interface fastethernet 0 司
+RT1(config-if)#standby 10 ip 172.16.1.200 朝
+RT1(config-if)#standby 10 preempt(<ééö
+し た が っ て 、 選 択 肢 ( か 正 解 で す 。
+A は フ リ エ ン プ ト の 設 定 で グ ル - プ 番 号 10 が 不 足 し て い ま す 。 B と D は プ リ エ
+ン プ ト 設 定 の コ マ ン ド が 不 足 し て い ま す 。 E の standby 10 lo ( a は 不 正 な コ マ
+ン ド で す 。
+12.
+P285
+HSRP で は ア ク テ ィ ブ ル ー タ の 安 定 性 を 重 視 す る た め 、 い っ た ん ア ク テ イ プ
+ル ー タ が 選 出 さ れ る と 、 現 在 の ア ク テ イ プ ル ー タ よ り 上 位 の ル ー タ が 起 動 し
+て も ア ク テ イ プ し - タ の 権 利 を 渡 し ま せ ん 。 し た が っ て 、 ア ク テ ィ ブ ル - タ
+が シ ャ ッ ト タ ウ ン し 、 ス タ ン バ イ ル - タ が ア ク テ イ プ ル - タ に 昇 格 し た あ と
+は 、 元 の ア ク テ イ プ ル ー タ か 起 動 し ( も ア ク テ ィ ブ ル ー タ に は 復 帰 し ま せ ん 。
+再 起 動 後 で も 確 実 に ア ク テ イ プ ル ー タ に 復 帰 さ せ た い 場 合 は 、 プ リ エ ン プ ト
+機 能 を 設 定 す る 必 要 が あ り ま す (B)O デ フ ォ ル ト で は 、 HSRP の プ リ エ ン プ ト
+機 能 は 無 効 に な っ て い ま す 。
+選 択 肢 A は プ ラ イ オ リ テ ィ を 設 定 す る コ マ ン ド で す 。 c は HSRP の バ ー ジ ョ ン を
+指 定 す る コ マ ン ド 、 D は HSRP の タ イ マ ー 値 を 指 定 す る コ マ ン ド で す ( 設 問 で は 、
+HeIlo タ イ マ ー を 1 秒 、 H 。 タ イ マ ー を 3 秒 に 指 定 ) 。 E は 、 HSRP を 有 効 に し て
+仮 想 ア ド レ ス を 指 定 す る コ マ ン ド で す 。
+第 7 章
+14.
+・ P287
+レ イ ヤ 3 冗 長 化 ( 解 答 )
+プ ラ イ オ リ テ ィ 値 、 お よ び ア ク テ ィ ブ / ス タ ン バ イ の 状 態 を 確 認 す る に は 、
+show standby コ マ ン ド を 使 用 し ま す ( 0 。
+【 showstandby コ マ ン ド の 出 力 例 】
+RT1#shOW stanby@@l
+FastEthernetO/3
+Group 1
+State iS Active ← R い が ア ク テ イ プ
+6 state changes, last state change 03 : 35 : 16
+Virtual IP address is 10.1. 1.254 ← 仮 想 ル ー タ の P ア ド レ ス
+Active virtual ト 鳳 C address is 0000. 0C07. ACOI
+會 仮 想 ル ー タ の MAC ア ト レ ス
+Local virtual MAC address is 0000. 0C07. ACOI ()l default)
+Hello time 3 sec, hOld time 10 sec
+會 H 酣 0 タ イ マ ー 値 、 Ho 旧 タ イ マ ー
+Next hello sent in 0 . 031 secs
+Preemption enabled ← プ リ エ ン プ ト が 有 効
+Active router is local
+Standb router is 10. 1 . 1. 2 ← ス タ ン バ イ ル ー タ の p ア ド レ ス
+priority 100 (default 100 ) ← プ ラ イ オ リ テ ィ は 100
+Group name is hsrp-Fa0/3-l (default)
+13.
+蛉 P286
+showstandby brief コ マ ン ド は 、 HSRP の 要 約 情 報 を 表 示 し ま す 。
+【 show standby brief コ マ ン ド の 出 力 例 】
+RT1#show standby brief[ÉöiEJ
+P indicates configured to preempt.
+Standby
+172.16.1.253
+-1
+lnterface Grp
+Pri P State Active
+10
+1 圓 P Active 10 1
+①
+②
+③ ④ ⑤
+① 設 定 し た イ ン タ ー フ ェ イ ス
+② HSRP ク ル ー プ
+③ プ ラ イ オ リ テ ィ
+④ プ リ エ ン プ ト 設 定 の 有 無
+⑤ ス テ ー タ ス
+⑥ ア ク テ イ プ ル ー タ の ア ド レ ス ( 自 身 の 場 合 は ( al)
+⑦ ス タ ン バ イ ル ー タ の 旧 ア ド レ ス
+⑧ 仮 想 甲 ア ド レ ス
+出 力 か ら 、 RTI の F イ ン タ ー フ ェ イ ス に HSRP グ ル ー プ 10 が 設 定 さ れ 、 仮 想
+甲 ア ド レ ス は 172.161.200 で す 。 ま た 、 フ ラ イ オ リ テ ィ は ア フ ォ ル ト ( 100 )
+の ま ま で あ り 、 プ リ エ ン プ ト は 有 効 に な っ て い ま す 。 RTI は ア ク テ イ プ ル ー
+タ と し て 動 作 し て い る こ と か 確 認 で き ま す 。
+RTI の HSRP 設 定 は 次 の と お り で す 。
+Virtual IP
+172.16.1.2 圓
+show interfaces は 、 ポ ー ト こ と の 受 信 フ レ ー ム の 統 計 情 報 と レ イ ヤ 1 と レ イ ヤ
+2 の 状 態 を 表 示 す る コ マ ン ド で す ( A ) 。 showhs 「 p は 、 不 正 な コ マ ン ド で す ( B ) 。
+show running-config は 、 設 定 情 報 を 表 示 す る た め の コ マ ン ド (D) 、 show cdp
+neighbor は 、 CDP の 隣 接 デ バ イ ス 情 報 を 要 約 表 示 す る コ マ ン ド で す (E)O
+29 /
+296

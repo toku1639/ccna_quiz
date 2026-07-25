@@ -1,0 +1,59 @@
+﻿27.
+26.
+・ P 1 72
+ホ ス ト A と ホ ス ト D は 同 じ VLANI に 所 属 し て い ま す 。 プ ロ ー ド キ ャ ス ト ド メ イ
+ン 内 の 通 信 で あ る た め 、 デ フ ォ ル ト ゲ ー ト ウ ェ イ 0 し 一 タ ) は 必 要 あ り ま せ ん 。
+SWI と SW2 の 出 力 結 果 か ら 、 SWI の ネ イ テ イ プ VLAN は 「 1 」 、 5W2 の ネ イ テ ィ
+第 4 章
+-5VLAN は 「 2 」 に な っ て い ま す 。 こ の 場 合 、 ホ ス ト A が ホ ス ト D の MAC ア ド レ
+ス を 取 得 す る た め に 送 信 し た ARP リ ク エ ス ト は 、 SWI の ト ラ ン ク ポ - ト Fa0 / 8
+か ら VLANI フ レ ー ム と し て タ グ な し で フ ラ ッ テ ィ ン グ さ れ ま す 。
+SW2 は ト ラ ン ク ポ ー ト Fa0 / 8 で タ グ な し フ レ ー ム を 受 信 す る と 、 v い N2 フ レ ー
+ム と し て F ョ 0 / 2 か ら フ ラ ッ テ ィ ン ク し ま す 。 つ ま り 、 ホ ス ト A の ARP リ ク エ ス
+ト が ホ ス ト D へ 届 か な い た め 、 宛 先 MAC ア ド レ ス を 取 得 す る こ と が で き ま せ
+ん 。 こ れ は 、 ト ラ ン ク の 両 端 で ネ イ テ イ プ VLAN が - 致 し て い な い こ と が 原 因
+で す (A)O
+こ の 例 の よ う に ト ラ ン ク モ - ド が desi 「 ab 厄 と auto の 組 み 合 わ せ の 場 合 、 ト ラ
+ン ク と し て 動 作 し ま す (c)o
+Enc 叩 su 信 tion 部 分 は SWI と SW2 の 両 方 で 「 802. lq 」 に な っ て い る た め カ プ セ
+ル 化 タ イ プ は 一 致 し て い ま す (B)O
+各 ス イ ッ チ の 3 段 落 目 の 出 力 か ら 、 VLAN2 が ア ク テ イ プ で は な い こ と が わ か
+り ま す 。 こ の 場 合 、 VLAN2 に 所 属 す る ホ ス ト B と ホ ス ト C 間 の 通 信 は で き ま せ
+ん 。 た だ し 、 ホ ス ト A と ホ ス ト D は VLANI に 所 属 し て い る た め 、 VLAN2 が ア ク
+テ ィ ブ か ど う か は 設 問 と は 無 関 係 で す (E)O
+VLANI の P サ プ ネ ッ ト は レ 27 」 の フ レ フ ィ ッ ク ス 長 に な っ て い ま す 。 こ の 場 合 、
+第 4 オ ク テ ッ ト は 「 32 」 ご と に ネ ッ ト ワ ー ク ア ド レ ス ( サ プ ネ ッ ト ア ド レ ス )
+が 繰 り 上 が り ま す 。 各 ホ ス ト の 第 4 オ ク テ ッ ト か ら 、 同 じ ネ ッ ト ワ ー ク ア ド
+レ ス 192.168 亠 32 / 27 の ホ ス ト ア ド レ ス が 割 り 当 て ら れ て い る こ と が わ か り ま
+す (D) 。
+HostA 192 コ 68 1 33
+HostD 192 コ 5 & 1 61
+P171
+設 問 の ス イ ッ チ は 、 show running-config の 出 力 か ら 、 次 の よ う に 設 定 さ れ て
+い る こ と が わ か り ま す 。
+【 show running-config コ マ ン ド の 出 力 例 】
+Switch#show running-config@öE
+く output omitted>
+interface FastEthernet0 / 1
+switchport access vlan 11
+switchport trunk native vlan 10 ← ネ イ テ イ プ VLAN は VLANIO
+switchport trunk allowed vlan 10 ー 1 圓
+switchport trunk encapsulation dOtlq
+switch ort mode trunk ← ト ラ ン ク ボ ー ト と し て 動 作
+出 力 で は switchpo access vlan 11 が 設 定 さ れ て い ま す が 、 最 後 に sv ⅵ に hpo 「 t
+mode れ nk が 設 定 さ れ て い る の で 、 Fa0/1 は ト ラ ン ク ボ ー ト で 動 作 し て い ま す 。
+ま た ネ イ テ ィ ブ VLAN は VLANIO に 設 定 さ れ て い る こ と か ら 、 0 / 1 ボ ー ト で タ
+グ な し フ レ ー ム を 受 信 し た 場 合 、 VLANIO の フ レ ー ム と し て 処 理 し ま す (B)O
+-1
+く LAN と く LAN 間 ル ー テ ィ ン グ ( 解 答 )
+ト ラ ン ク ボ ー ト 関 連 の 設 定 コ マ ン ド を 覚 え て お き ま し よ う 。
+・ ネ イ テ ィ ブ VLAN の 変 更
+switchport trunk native vlan く vlan-id>
+・ allowed VLAN の 設 定
+switchport trunk allowed ⅵ 聞 く vlan- id>
+試 験 対 策
+00100001 00100000 ( 32 )
+00111101 00100000 ( 32 )
+ホ ス ト 部
+205
+204

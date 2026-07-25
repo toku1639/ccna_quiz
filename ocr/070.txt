@@ -1,0 +1,66 @@
+﻿・ se 「 i 引 0 / 0 is up,line p 「 0t0 ( 0 ⅱ 5 up ( ① )
+物 理 層 も デ ー タ リ ン ク 層 も 正 常 に 動 作 し て い ま す 。 こ の 場 合 、 デ ー タ リ ン
+ク 層 ( レ イ ヤ 2 ) レ ベ ル の 通 信 が 可 能 な 状 態 を 意 味 し ま す (D)O
+・ Se 「 i 0 / 0 is up,line p 「 0t0 ( 引 is down ( ② )
+物 理 に は 動 作 し て い ま す が 、 テ ー タ リ ン ク 層 に 問 題 が あ り ま す 。 こ の 場 合 、
+次 の よ う な 原 因 が 考 え ら れ ま す 。
+・ キ ー プ ア ラ イ プ が な い (H)
+・ ク ロ ッ ク レ ー ト が 設 定 さ れ て い な い (F)
+・ カ プ セ ル 化 タ イ プ が - 致 し て い な い ( フ レ ー ミ ン グ ミ ス ) (E)
+・ SerialO/O is administratively down. line p 「 0t0 ( 0 ⅱ 5 down ( 〔 3 ) )
+shutdown コ マ ン ド に よ っ て 、 イ ン タ ー フ ェ イ ス が 管 理 的 に 無 効 に な っ て
+い ま す (B) 。
+・ Se 「 i 引 0 / 0 is down. line protocolis down ( ④ )
+物 理 層 が 正 常 に 動 作 し て い ま せ ん 。 こ の 場 合 、 次 の よ う な 原 因 が 考 え ら れ
+ま す 。
+接 続 先 機 器 の 電 源 が 入 っ て い な い
+・ ケ - プ ル が 接 続 さ れ て い な い 。 ま た は 、 ケ - プ し が 正 し く な い (G)
+・ 対 向 の テ パ イ ス 側 で イ ン タ - フ ェ イ ス が 管 理 的 に 無 効 (shutdown) に な っ
+て い る ( 0
+こ の 出 力 は 、 レ イ ヤ 2 レ ベ ル ま で の 状 態 を 示 し て い ま す 。 し た が っ て 、 イ ン
+タ ー フ ェ イ ス の 状 態 が 「 Seria10/0 is up. line protocol is up 」 で あ っ て も 、 レ イ
+ヤ 3 で 通 信 が 成 功 す る か は 不 明 で す 。 png は レ イ ヤ 3 の CMP メ ッ セ ー ジ を 利 用
+し て い る た め 、 選 択 肢 A は い す れ に も 該 当 し ま せ ん 。
+31.
+P 122
+イ ン タ ー フ ェ イ ス の ス テ ー タ ス ( 状 態 ) が 「 administratively down. line
+p 「 0t 0 に s down 」 の 場 合 、 shutdown コ マ ン ド に よ っ て 管 理 的 に 無 効 に 構 成
+さ れ て い ま す (D) ( 解 答 30 を 参 照 ) 。
+選 択 肢 B や c の と き は 「 叩 Ⅱ ine protoco ISd 。 wn 」 に な り ま す 。 E の と き は 「 d 。 wn.
+line p 「 0t00d lsdown 」 に な り ま す 。
+シ リ ア ル イ ン タ ー フ ェ イ ス の カ フ セ ル 化 タ イ フ は テ フ ォ ル ト で HDLC に な っ て
+い ま す (A)O
+第 3 章
+0S8 デ バ イ ス の 導 入 ( 解 答 )
+32.
+A 、 D
+P122
+イ ン タ ー フ ェ イ ス に 設 定 し た 丨 p ア ド レ ス と サ プ ネ ッ ト マ ス ク を 確 認 す る に は 、
+show running-config コ マ ン ト (A) や 、 how p 「 0t0 ( 0 コ マ ン ド (D)
+を 使 用 し ま す 。
+【 show running-config コ マ ン ド の 出 力 例 】
+RT1#shOW running-config[$éé]
+Building conf iguration.
+Current configuration : 13 31 bytes
+! Last configuration change at 08 : 34 : 41 UTC Mon Sep 8 2014
+version 15 . 1
+く output omitted>
+interface FastEthernet0
+192.168.1.62 255.255.255.224 判 P ア ド レ ス と
+サ プ ネ ッ ト マ ス ク
+speed autO
+full -duplex
+interface FastEthernet1
+no ip address
+shutdown
+duplex autO
+speed autO
+イ ン タ ー フ ェ イ ス の 4 つ の 状 態 を し つ か り 理 解 し て お き ま し よ う 。
+試 験 対 策
+く output omitted>
+・ イ ン タ ー フ ェ イ ス の 状 態 は 、 物 理 層 と テ - タ リ ン ク 層 の 状 態 を 示 し
+て い る
+試 験 対 策
+・ ル ー タ イ ン タ ー フ ェ イ ス の デ フ ォ ル ト は [Administratively down.
+down
+1 5 0

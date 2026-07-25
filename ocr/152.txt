@@ -1,0 +1,76 @@
+﻿ロ 4. 次 の 出 力 を 参 照 し て 、 説 明 が 正 し い も の を 選 択 し て く だ さ い 。 ( 3 つ 選 択 )
+ロ
+ル ー テ ィ ン グ プ ロ ト コ ル と メ ト リ ッ ク の 組 み 合 わ せ が 正 し い も の は 次 の
+ど れ で す か 。
+ホ ッ プ カ ウ ン ト 、 OSPF ・ 帯 域 幅 、
+日 GRP: コ ス ト
+A.
+RIP .
+. 遅 延
+RIP . コ ス ト 、 OSPF : 帯 域 幅 、 EIGRP
+B.
+ホ ッ プ カ ウ ン ト 、 OSPF ・ コ ス ト 、 EIGRP ・ 帯 域 幅 と 遅 延
+C.
+RIP .
+R 甲 : 帯 域 幅 、 OSPF: コ ス ト 、 EIGRP: ホ ッ プ カ ウ ン ト
+D.
+コ ス ト 、 OSPF : ホ ッ プ カ ウ ン ト 、 EIGRP : 帯 域 幅 と 遅 延
+E.
+RIP .
+P337
+RT1#sh07 ip route
+Codes: L - local, C - connected, S - static, R - RIP, M - mobile. B - BGP
+D - EIGRP. EX - EIGRP external, 0 - OSPF. IA - OSPF inter area
+NI - OSPF NSSA external type 1 , N2 - OSPF NSSA external type 2
+EI - OSPF external type 乢 E2 - OSPF external type 2
+- IS-IS. su ー IS-IS sumary, LI ー IS-IS level ー 1. L2 ー IS-IS level-2
+la - IS-IS inter area,
+candidate default,
+per-user StatIC route
+0 - OD P ー periodic downloaded 5 朝 tic route, H - NHRP, 1- - LISP
+repl icated route, % - next hop override
+Gateway 0 土 last resort
+IS set
+172.16 』 』 / 16 is variably subnetted. 4 subnets, 2 masks
+172 コ 6.1.0 / 24 is directly connected.
+FastEthernet1
+172.16.1.1 / 32 is directly connected,
+FastEthernet1
+172.163.0 / 24 is directly connected.
+FastEthernet0
+172.16.3.1 / 32 is directly connected.
+FastEthernet0
+172.17 』 . 0 / 16 is variably subnetted, 3 subnets, 2 masks
+1 ? 2.17.1.0 / 24 is directly connected. Loopback0
+172.17.1.1 / 32 is directly connected.
+Loopback0
+172.17. 0 々 4 ロ 10 / 引 via 1 . 16.1.2. 圓 : 圓 : 35. FastEthernet1
+192 コ 58.1 』 / 24 [ 1 / 0 ] ⅵ 己 172.16 コ . 2
+A.
+RTI で は 3 つ の 物 理 イ ン タ ー フ ェ イ ス が ア ク テ ィ ブ で あ る
+B.
+RTI で は 少 な く と も 1 つ の ル ー テ ィ ン グ プ ロ ト コ ル が 動 作 し て い る
+ip route 192.168.1.0 255.255.255.0 172.16.1.2 コ マ ン ド を 設 定
+C.
+し て い る
+D.
+ネ ッ ト ワ ー ク 172.17.2.0 / 24 の メ ト リ ッ ク 値 は 110 で あ る
+E.
+宛 先 Ⅲ ア ド レ ス が 1 〃 .16.2.10 の バ ケ ッ ト を 受 信 し た 場 合 、 そ の
+バ ケ ッ ト を 172.16.1.2 へ 転 送 す る
+E
+宛 先 Ⅲ ア ド レ ス が 172.16.4.3 の バ ケ ッ ト を 受 信 し た 場 合 、 そ の
+バ ケ ッ ト を 破 棄 す る
+・ P338
+第 8 章
+ロ
+以 下 は ル ー テ ィ ン グ テ ー プ ル に 学 習 さ れ た エ ン ト リ の 一 部 を 表 示 し て い
+ま す 。 メ ト リ ッ ク 値 を 示 し て い る の は ど の 部 分 で す か 。
+172.16.4.0 / 24 い 10 / 幻 via 172.16.3. 引 圓 : 19 : 25.
+FastEthemet1
+(C) (D)
+ル ー テ ィ ン グ の 基 礎 ( 問 題 )
+。 15
+・ P337
+31 5
+3 1 4

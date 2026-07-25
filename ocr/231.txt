@@ -1,0 +1,90 @@
+﻿ロ
+( is ( 0 ル ー タ に DHCP サ ー バ の 設 定 を す る 際 、 ル ー タ を デ フ ォ ル ト ゲ ー
+ト ウ ェ イ と し て 指 定 し 、 DH ( P ク ラ イ ア ン ト に ア ド バ タ イ ス す る た め の
+コ マ ン ド は 次 の ど れ で す か 。
+( config-if)#default-gateway く ip-address>
+A.
+( config)*default-router く ip-address>
+B.
+C.
+(dhcp-config) #default-router く ip-address>
+( config-dhcp) #default-gateway く ip-address>
+D.
+( config) # ip default-gateway く ip-address>
+E.
+ロ
+1 .
+DH ( P に よ っ て 実 現 で き る の は 次 の ど れ で す か 。 ( 2 つ 選 択 )
+A.
+DH ( P サ ー バ か ら ホ ス ト へ 旧 ア ド レ ス を 割 り 当 て る
+B.
+プ ー ル か 引 P ア ド レ ス の 割 り 当 て と 更 新 を 行 う
+DHCP サ ー バ を 使 用 し て ネ ッ ト ワ ー ク の パ フ ォ ー マ ン ス を 監 視
+C.
+す る
+D.
+レ イ ヤ 3 デ バ イ ス の 管 理 を 容 易 に す る
+第 12 章
+イ ン タ ー ネ ッ ト 接 続 と WAN ( 問 題 )
+蛉 P488 ー
+P491
+ロ
+図 を 参 照 し 、 ① ~ ④ に 該 当 す る DH ( P メ ッ セ ー ジ を 選 択 し て く た さ い 。
+DHCP ク ラ イ ア ン ト
+DHCP サ ー バ
+ロ
+5
+ip helper-address コ マ ン ド の 説 日 月 と し て 正 し い も の は 次 の ど れ で す か 。
+A.
+DHCP メ ッ セ ー ジ を DHCP サ ー バ へ 中 継 す る
+Ⅲ ア ド レ ス の 競 合 を 検 出 す る
+B.
+C.
+名 前 解 決 を 行 う た め の DNS サ ー バ を 設 定 す る
+DH ( P サ ー バ が 検 出 で き な い と き 、 指 定 し た ア ド レ ス へ へ ル バ ー
+D.
+メ ッ セ ー ジ を 送 信 す る
+① ② ③ ④
+・ P492
+ロ
+6.
+NAT の 説 明 と し て 正 し い も の を 選 択 し て く だ さ い 。 ( 2 つ 選 択 )
+A.
+内 部 ユ ー ザ が イ ン タ ー ネ ッ ト に ア ク セ ス す る た め に 複 数 の グ
+ロ ー バ ル ア ド レ ス を 1 つ の プ ラ イ ベ ー ト ア ド レ ス に 変 換 す る
+Ⅲ ア ド レ ス を 節 約 す る こ と が で き る
+圧
+Ⅲ ア ド レ ス の 変 換 方 法 は ダ イ ナ ミ ッ ク NAT と 呼 ば れ る 方 法 の み
+C.
+で あ る
+D.
+プ ロ - ド キ ャ ス ト ド メ イ ン を 分 割 す る こ と が で き る
+E.
+内 部 ネ ッ ト ワ - ク の Ⅲ ア ド レ ス を 隠 蔽 す る こ と が で き る
+A.
+DHCP OFFER
+圧
+DHCPREQUEST
+DHCP DISCOVER
+C.
+D.
+DHCPACK
+蛉 P489
+ロ
+0 “ 0 ル - タ の イ ン タ - ネ ッ ト 接 続 用 イ ン タ - フ ェ イ ス に 対 し て 、 ア
+ド レ ス を DH ( P に よ っ て 動 的 に 割 り 当 て る た め の コ マ ン ド は 次 の ど れ で
+す か 。
+・ P493
+A.
+( config- (f) #ip address dhcp
+( config- (f)#ip dhcp address
+圧
+( config- (f)#ip address dynamic
+C.
+( config- (f) #ip dhcp address enable
+D.
+(config-if)#ip dhcp
+E.
+・ P490
+4 / 3
+472

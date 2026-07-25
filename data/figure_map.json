@@ -1,0 +1,317 @@
+{
+  "1-14": {
+    "image": "book_images/004.png",
+    "page": "004",
+    "source": "manual"
+  },
+  "1-26": {
+    "image": "book_images/006.png",
+    "page": "006",
+    "source": "manual"
+  },
+  "1-27": {
+    "image": "book_images/006.png",
+    "page": "006",
+    "source": "manual"
+  },
+  "1-29": {
+    "image": "book_images/007.png",
+    "page": "007",
+    "source": "manual"
+  },
+  "10-11": {
+    "image": "book_images/201.png",
+    "page": "201",
+    "source": "ocr"
+  },
+  "10-14": {
+    "image": "book_images/202.png",
+    "page": "202",
+    "source": "ocr"
+  },
+  "10-16": {
+    "image": "book_images/201.png",
+    "page": "201",
+    "source": "ocr"
+  },
+  "10-17": {
+    "image": "book_images/203.png",
+    "page": "203",
+    "source": "ocr"
+  },
+  "10-18": {
+    "image": "book_images/201.png",
+    "page": "201",
+    "source": "ocr"
+  },
+  "10-21": {
+    "image": "book_images/204.png",
+    "page": "204",
+    "source": "ocr"
+  },
+  "12-15": {
+    "image": "book_images/233.png",
+    "page": "233",
+    "source": "ocr"
+  },
+  "12-19": {
+    "image": "book_images/234.png",
+    "page": "234",
+    "source": "manual"
+  },
+  "12-2": {
+    "image": "book_images/231.png",
+    "page": "231",
+    "source": "manual"
+  },
+  "12-20": {
+    "image": "book_images/234.png",
+    "page": "234",
+    "source": "manual"
+  },
+  "12-27": {
+    "image": "book_images/236.png",
+    "page": "236",
+    "source": "ocr"
+  },
+  "12-38": {
+    "image": "book_images/238.png",
+    "page": "238",
+    "source": "manual"
+  },
+  "14-3": {
+    "image": "book_images/273.png",
+    "page": "273",
+    "source": "manual"
+  },
+  "14-4": {
+    "image": "book_images/271.png",
+    "page": "271",
+    "source": "ocr"
+  },
+  "14-41": {
+    "image": "book_images/277.png",
+    "page": "277",
+    "source": "ocr"
+  },
+  "14-5": {
+    "image": "book_images/273.png",
+    "page": "273",
+    "source": "manual"
+  },
+  "14-7": {
+    "image": "book_images/277.png",
+    "page": "277",
+    "source": "ocr"
+  },
+  "2-14": {
+    "image": "book_images/020.png",
+    "page": "020",
+    "source": "manual"
+  },
+  "2-26": {
+    "image": "book_images/023.png",
+    "page": "023",
+    "source": "manual"
+  },
+  "2-53": {
+    "image": "book_images/019.png",
+    "page": "019",
+    "source": "ocr"
+  },
+  "2-54": {
+    "image": "book_images/026.png",
+    "page": "026",
+    "source": "ocr"
+  },
+  "2-7": {
+    "image": "book_images/018.png",
+    "page": "018",
+    "source": "manual"
+  },
+  "3-11": {
+    "image": "book_images/053.png",
+    "page": "053",
+    "source": "manual"
+  },
+  "3-19": {
+    "image": "book_images/053.png",
+    "page": "053",
+    "source": "ocr"
+  },
+  "3-36": {
+    "image": "book_images/057.png",
+    "page": "057",
+    "source": "manual"
+  },
+  "3-39": {
+    "image": "book_images/053.png",
+    "page": "053",
+    "source": "ocr"
+  },
+  "3-43": {
+    "image": "book_images/059.png",
+    "page": "059",
+    "source": "manual"
+  },
+  "3-44": {
+    "image": "book_images/059.png",
+    "page": "059",
+    "source": "manual"
+  },
+  "3-8": {
+    "image": "book_images/052.png",
+    "page": "052",
+    "source": "manual"
+  },
+  "4-32": {
+    "image": "book_images/084.png",
+    "page": "084",
+    "source": "manual"
+  },
+  "4-35": {
+    "image": "book_images/085.png",
+    "page": "085",
+    "source": "manual"
+  },
+  "5-9": {
+    "cropped": "images/figures/ch05_q09.png",
+    "image": "book_images/107.png",
+    "page": "107",
+    "source": "manual-crop"
+  },
+  "6-10": {
+    "cropped": "images/figures/ch06_q10.png",
+    "image": "book_images/130.png",
+    "page": "130",
+    "source": "manual-crop"
+  },
+  "6-12": {
+    "cropped": "images/figures/ch06_q12.png",
+    "image": "book_images/131.png",
+    "page": "131",
+    "source": "manual-crop"
+  },
+  "7-13": {
+    "cropped": "images/figures/ch07_q13.png",
+    "image": "book_images/138.png",
+    "page": "138",
+    "source": "manual-crop"
+  },
+  "7-16": {
+    "cropped": "images/figures/ch07_q16.png",
+    "image": "book_images/139.png",
+    "page": "139",
+    "source": "manual-crop"
+  },
+  "7-20": {
+    "cropped": "images/figures/ch07_q20.png",
+    "image": "book_images/139.png",
+    "page": "139",
+    "source": "manual-crop"
+  },
+  "7-5": {
+    "cropped": "images/figures/ch07_q05.png",
+    "image": "book_images/136.png",
+    "page": "136",
+    "source": "manual-crop"
+  },
+  "8-24": {
+    "cropped": "images/figures/ch08_q24.png",
+    "image": "book_images/152.png",
+    "page": "152",
+    "source": "manual-crop"
+  },
+  "9-11": {
+    "cropped": "images/figures/ch09_q11.png",
+    "image": "book_images/171.png",
+    "page": "171",
+    "source": "manual-crop"
+  },
+  "9-12": {
+    "cropped": "images/figures/ch09_q12.png",
+    "image": "book_images/172.png",
+    "page": "172",
+    "source": "manual-crop"
+  },
+  "9-14": {
+    "cropped": "images/figures/ch09_q14.png",
+    "explanationImage": "images/figures/ch09_q14_ans.png",
+    "image": "book_images/172.png",
+    "page": "172",
+    "source": "manual-crop"
+  },
+  "9-15": {
+    "cropped": "images/figures/ch09_q15.png",
+    "image": "book_images/172.png",
+    "page": "172",
+    "source": "manual-crop"
+  },
+  "9-16": {
+    "cropped": "images/figures/ch09_q16.png",
+    "image": "book_images/173.png",
+    "page": "173",
+    "source": "manual-crop"
+  },
+  "9-23": {
+    "cropped": "images/figures/ch09_q23.png",
+    "explanationImage": "images/figures/ch09_q23_ans.png",
+    "image": "book_images/174.png",
+    "page": "174",
+    "source": "manual-crop"
+  },
+  "9-24": {
+    "cropped": "images/figures/ch09_q24.png",
+    "image": "book_images/175.png",
+    "page": "175",
+    "source": "manual-crop"
+  },
+  "9-25": {
+    "cropped": "images/figures/ch09_q25.png",
+    "image": "book_images/175.png",
+    "page": "175",
+    "source": "manual-crop"
+  },
+  "9-29": {
+    "cropped": "images/figures/ch09_q29.png",
+    "image": "book_images/176.png",
+    "page": "176",
+    "source": "manual-crop"
+  },
+  "9-32": {
+    "cropped": "images/figures/ch09_q32.png",
+    "image": "book_images/177.png",
+    "page": "177",
+    "source": "manual-crop"
+  },
+  "9-34": {
+    "cropped": "images/figures/ch09_q34.png",
+    "image": "book_images/178.png",
+    "page": "178",
+    "source": "manual-crop"
+  },
+  "9-35": {
+    "cropped": "images/figures/ch09_q35.png",
+    "image": "book_images/179.png",
+    "page": "179",
+    "source": "manual-crop"
+  },
+  "9-38": {
+    "cropped": "images/figures/ch09_q38.png",
+    "image": "book_images/180.png",
+    "page": "180",
+    "source": "manual-crop"
+  },
+  "9-4": {
+    "cropped": "images/figures/ch09_q04.png",
+    "image": "book_images/170.png",
+    "page": "170",
+    "source": "manual-crop"
+  },
+  "9-41": {
+    "cropped": "images/figures/ch09_q41.png",
+    "image": "book_images/180.png",
+    "page": "180",
+    "source": "manual-crop"
+  }
+}

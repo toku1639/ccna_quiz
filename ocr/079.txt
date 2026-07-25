@@ -1,0 +1,135 @@
+﻿ロ
+DTP に 関 す る 説 明 と し て 正 し い も の は 次 の ど れ で す か 。 ( 2 つ 選 択 )
+A.
+DTP フ レ ー ム は ト ラ ン ク リ ン ク に お い て 、 ネ イ テ イ プ VLAN で 送
+信 さ れ る
+B.
+隣 接 す る 0 “ 。 デ バ イ ス の 情 報 を 収 集 す る こ と が で き る
+ス イ ッ チ に 設 定 し た V い N 情 報 を 伝 搬 し 同 期 す る
+D.
+接 続 先 の ス イ ッ チ ボ ー ト と ネ ゴ シ ェ ー シ ョ ン し 、 ア ク セ ス ポ ー
+ト ま た は ト ラ ン ク ポ ー ト に 決 定 す る
+デ フ ォ ル ト で desi 「 ab モ ー ド を 使 用 し て い る
+E.
+A.
+ShOW interfaces trunk
+ShOW ip interface brief
+B.
+ShOW switchport
+C.
+show
+interfaces VIan
+D.
+ShOW interfaces switchport
+E.
+・ P200
+く LAN と く N 間 ル ー テ ィ ン グ ( 問 題 )
+ロ 21. 次 の 出 力 を 参 照 し 、 説 明 が 正 し い も の を 選 択 し て く だ さ い 。 ( 3 つ 選 択 )
+VLAN
+Name
+Status
+PortS
+Fa0 / 2. Fa0 / 4. Fa0 / 6. F 訒 / 7
+default
+active
+F 訒 / 8. Gi0/1
+F 訓 / 1
+P198
+ロ
+2 台 の ス イ ッ チ 間 を ト ラ ン ク で 接 続 で き る 組 み 合 わ せ は 次 の ど れ で す
+か 。 ( 4 つ 選 択 )
+A.
+access&access
+autO と autO
+B.
+autO と trunk
+C.
+desirable と auto
+D.
+desirable と desirable
+E.
+access と desirable
+F.
+trunk と trunk
+G.
+Sales
+れ AN0 圓 3
+10
+VLANOOIO
+20
+VLAN0020
+1002
+fddi-default
+10 旧
+token-ring-default
+1 4
+fddinet-default
+1 圓 5
+trnet-default
+active
+active
+active
+己 ( tl
+act/unsup
+act/unsup
+act/unsup
+act ん nsup
+F 訓 / 3
+SAID
+MTU Parent RingNo BridgeNO Stp
+BrdgMode Trans1 Trans2
+VLAN Type
+1 圓 圓 1 15 圓
+enet
+1 圓 圓 2 1500
+enet
+enet
+1 圓 圓 3 15 圓
+10
+1 圓 010 15 圓
+enet
+20
+1 圓 020 15 圓
+enet
+1 2 fddi
+1D1 圓 2 15 圓
+1 圓 3 tr
+101 圓 3 15 圓
+<output omitted>
+P198
+ロ
+ス イ ッ チ ボ ー ト で DTP に よ る ネ ゴ シ ェ ー シ ョ ン を 無 効 に で き る の は 、 次
+の ど れ で す か 。
+A.
+ス イ ッ チ ボ - ト を des ⅳ ab 厄 モ - ド に 設 定 す る
+B.
+VTP ド メ イ ン を 設 定 す る
+C.
+ス イ ッ チ ボ - ト を ト ラ ン ク に 設 定 す る
+D.
+ス イ ッ チ ボ - ト を ア ク セ ス に 設 定 す る
+STP を 無 効 に す る
+E.
+srb
+A.
+VLAN1002 ~ 1005 は 削 除 し た り 名 前 を 変 更 し た り で き な い
+FaO / 5 は ト ラ ン ク ボ ー ト と し て 動 作 し て い る
+B.
+FaO / 3 ボ ー ト に は VLANIO か 関 連 付 け ら れ て い る
+C.
+showvlan b 「 ief コ マ ン ド の 出 力 で あ る
+D.
+VLAN20 に は デ フ ォ ル ト の 名 前 が 設 定 さ れ て い る
+E.
+E
+P 。 「 ts 部 分 に は ア ク セ ス ポ ー ト と ト ラ ン ク ポ ー ト が 表 示 さ れ る
+VLANI は 削 除 お よ び 名 前 の 変 更 を す る こ と が で き る
+G.
+P202
+P200
+ロ
+20.
+朝 ta ツ st ス イ ッ チ に お い て 、 イ ン タ ー フ ェ イ ス の ト ラ ン ク 設 定 を 確 認 す
+る コ マ ン ド は 次 の ど れ で す か 。 ( 2 つ 選 択 )
+169
+1 6 8

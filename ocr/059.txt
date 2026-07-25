@@ -1,0 +1,112 @@
+﻿ロ 44. 次 の Window の 出 力 を 参 照 し 、 ① ~ ⑤ に 当 て は ま る も の を 記 述 し て く だ
+さ い 。
+ロ
+イ ン タ ー フ ェ イ ス に 「 connected to BranchA 」 と い う 説 明 文 を 設 定 す
+る と き 、 使 用 す る コ マ ン ド は 次 の ど れ で す か 。
+A. (config) #interface banner 弁
+connected tO BranchA
+( config)#description connected tO BranchA
+( config- (f) #description connected tO BranchA
+( config)#connected to BranchA
+( config- (f) #banner connected tO BranchA
+第 3 章
+C: %Users%Administrator>route print
+イ ン タ ー フ ェ イ ス 一 覧
+. 31 9d 23 0d 虧 83
+. PCIe GBE Family Controller
+.. Software Loopback lnterface 1
+IPv4 ル ー ト テ ー プ レ
+ア ク テ イ プ ル ー ト :
+ネ ッ ト ワ ー ク 宛 先
+ネ ッ ト マ ス ク
+0.0 』 . 0
+1 . 0 』 』
+2 5 5 . 0 』 . 0
+127.0 』 . 1
+255. 255.255.255
+127.255.255.255
+255 55.255.255
+192.168 』
+255.255.255.0
+192 コ 68 』 . 3
+255.255.255.255
+192.168.0.255
+255.255.255.255
+224.0 』 . 0
+240. に 0.0
+224 』 』 』
+240 』 』 . 0
+255.255.255.255
+255. 255.255.255
+255.255.255.255
+255255.255.255
+固 ト ト :
+058 テ パ イ ス の 導 入 ( 問 題 )
+P159
+ゲ ー ト ウ ェ イ
+イ ン タ ー フ ェ イ ス メ ト リ ッ ク
+192.168. 工 1 19 乙 16
+25
+リ ン ク 上
+127 』 .
+331
+リ ン ク 上
+127 』 .
+リ ン ク 上
+127 』 .
+331
+リ ン ク 上
+192.15 &
+281
+リ ン ク 上
+192.158.
+281
+リ ン ク 上
+192.158 』
+281
+リ ン ク 上
+127.0.
+331
+リ ン ク 上
+192.168.
+リ ン ク 上
+127 』 .
+331
+リ ン ク 上
+192.168.
+281
+ロ
+次 の Linux の 出 力 を 参 照 し 、 ① ~ ⑤ に 当 て は ま る も の を 記 述 し て く だ さ い 。
+~ ] # ip route
+default via 192.168.1 圓 . 1 dev ens9 proto static
+192.168.100.0 / 24 dev ens9 proto kernel scope link src 192.168.1 圓 .111
+-l#ip addr show eth0
+eth0:mtu 1500 qdisc pfifo_fast state UP qlen 1000
+link/ether 09 : 00 : 26 : 38 : 8f : 84 brd ff:ff:ff:ff.ff:ff
+inet 192.168.100.111 / 24 brd 192.168.100.255 scope global dynamic eth0
+valid lft 3023sec preferred lft 3023SeC
+inet6 fe80: : 訓 0 : 27ff : fe38 : 8f84 / 64 sc 叩 e link
+valid_lft forever preferred lft forever
+①
+デ フ ォ ル ト ゲ ー ト ウ ェ イ
+②
+ホ ス ト Ⅲ ア ド レ ス
+③
+サ ブ ネ ッ ト マ ス ク
+④
+N に の MA ( ア ド レ ス
+⑤
+N に の べ ン ダ - コ - ド
+①
+デ フ ォ ル ト ゲ ー ト ウ ェ イ
+②
+ホ ス ト 甲 ア ド レ ス
+③
+サ プ ネ ッ ト マ ス ク
+④
+NIC の MAC ア ド レ ス
+⑤
+N に の べ ン ダ - コ - ド
+・ P159
+1 29
+1 2 8

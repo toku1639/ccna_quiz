@@ -1,0 +1,116 @@
+﻿ロ
+37.
+( is ( 0 ル ー タ で ネ ッ ト ワ ー ク の 接 続 ト ラ ブ ル を 確 認 す る た め に 使 用 で き
+る コ マ ン ド は 次 の ど れ で す か 。 ( 3 つ 選 択 )
+ShOW terminal
+D.
+P1ng
+ShOW interfaces
+B.
+E.
+tracert
+show ip route
+ipconfig
+C.
+E
+ロ
+図 の よ う な ネ ッ ト ワ ー ク を 構 成 し た と こ ろ 、 RTI と RT2 間 で 通 信 が で き
+ま せ ん 。 以 下 の 出 力 を 参 照 し 、 こ の 問 題 の 原 因 を 調 べ る た め に 実 行 し た
+コ マ ン ド と 、 こ の 問 題 を 解 決 す る た め に 必 要 な コ マ ン ド を 選 択 し て く だ
+さ い 。 ( 2 つ 選 択 )
+第 3 章
+SO / 0 / 0
+SO / 1 / 0
+058 テ パ イ ス の 導 入 ( 問 題 )
+RT
+RT2
+FaO/1
+RTI
+ロ 38
+図 の よ う な 構 成 に お い て 、 ネ ッ ト ワ ー ク 192.168.1.0 / 24 上 の ホ ス ト は
+192.168.2.0 / 24 の ホ ス ト と 通 信 す る こ と か で き ま せ ん 。 出 力 を 参 照 し 、
+原 因 と 考 え ら れ る も の を 選 択 し て く た さ い 。 ( 2 つ 選 択 )
+SO / 0 / 0
+192168 コ 2.4 / 30
+SO / 0 / 0
+RT2
+FaO/O
+RT2#
+lnterface
+0K? Method Status
+Protocol
+IP-Address
+FastEthernetO/O unassigned
+YES unset
+administratively
+down down
+FastEthernet0/1 172.16.1.2
+YES manual
+LIP
+Seri ョ 10 / 0 / 0
+192.168.1.2
+YES unset
+administratively dOwn d0
+Ser1 0 / 1 / 0
+192.168.2.2
+YES unset
+FaO/O
+192.1682.0 / 24
+192168 」 ℃ / 24
+A.
+show interfaces status コ マ ン ド を 実 行 し た
+show interfaces summa 「 y コ マ ン ド を 実 行 し た
+圧
+show ip interfacebrief コ マ ン ド を 実 行 し た
+C.
+SerialO/O / 0 イ ン タ ー フ ェ イ ス で shutd 。 wn コ マ ン ド を 実 行 す る 必
+D.
+要 か あ る
+Seri 引 0 / 0 / 0 イ ン タ ー フ ェ イ ス で no shutdown コ マ ン ド を 実 行 す
+る 必 要 が あ る
+Seri 引 0 / 0 / 0 イ ン タ ー フ ェ イ ス の カ プ セ ル 化 タ イ プ を 変 更 す る 必
+要 が あ る
+seri 0 / 0 / 0 イ ン タ ー フ ェ イ ス の p ア ド レ ス を 変 更 す る 必 要 が あ る
+seri 引 0 / 0 / 0 イ ン タ ー フ ェ イ ス の ケ ー ブ ル を 交 換 す る 必 要 が あ る
+H.
+・ P155
+RTI お h0 ip lnterface brief
+lnterface
+IP-Address
+OK? Meth0d Status
+Protocol
+FastEthernet0/0 192.168.1.1
+YES manual
+FastEthernet0/1 unassigned
+YES unset
+administratively down down
+Seri ョ 10 / 0 / 0
+192.168.12. 5
+YES manual
+down
+Seria10/1/0 unassigned
+YES unset
+administratively 面 Ⅷ d0
+A.
+RT2 の SO / 0 / 0 イ ン タ ー フ ェ イ ス 上 で 設 定 さ れ て い る カ プ セ ル 化 タ
+イ プ は 、 RTI の SO / 0 / 0 に 設 定 さ れ て い る カ プ セ ル 化 タ イ プ と 一 致
+し て い な い
+RTI の SO / 0 / 0 イ ン タ - フ ェ イ ス が ( SU / DSU か ら ク ロ ッ ク 信 号 を 受
+信 し て い な い
+RTI の 50 / O / 0 イ ン タ ー フ ェ イ ス 上 で 設 定 さ れ て い る 甲 ア ド レ ス が
+正 し い サ ブ ネ ッ ト に な い
+RTI の so / 0 / 0 イ ン タ ー フ ェ イ ス に 接 続 さ れ て い る ケ ー プ し か 壊 れ
+て い る
+E.
+RTI の 50 / 0 / 0 イ ン タ ー フ ェ イ ス が 管 理 上 ダ ウ ン し て い る
+RTI の SO / 0 / 0 イ ン タ ー フ ェ イ ス に 設 定 し て い る サ プ ネ ッ ト マ ス ク
+E
+が 正 し く な い
+PI 56
+E.
+F.
+B.
+C.
+D.
+1 2 5
+124

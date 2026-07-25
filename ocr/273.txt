@@ -1,0 +1,109 @@
+﻿ロ 15
+あ る ル ー タ へ Telnet 接 続 し た 管 理 者 が 、 デ バ ッ グ を 実 行 し て メ ッ セ ー ジ
+を モ ニ タ リ ン グ す る た め に 必 要 な コ マ ン ド は 次 の ど れ で す か 。
+A.
+#nonitor debug
+#terminal debug enable
+#debug terminal
+#service monitor
+B.
+#terminal monitor
+C.
+ロ
+リ モ ー ト ル ー タ か ら VTY ( 仮 想 端 末 ) に ロ グ イ ン を 開 始 す る た め に 使 用
+す る IOS コ マ ン ド は 次 の ど れ で す か 。
+A.
+Router#vty
+Router#telnet
+B.
+Router#ping
+C.
+Router (config) #line vty 0 4
+D.
+Router (config-line ) login
+E.
+D.
+E.
+第 14 章
+・ P574
+ネ ッ ト ワ ー ク デ バ イ ス の 管 理 ( 問 題 )
+P573
+ロ 16
+sy 虱 。 9 メ ッ セ ー ジ の デ フ ォ ル ト の フ ァ シ リ テ ィ は 次 の ど れ で す か 。
+A.
+lo ( 訒 4
+( 7
+D.
+lOcal 5
+loca18
+B.
+E.
+loca16
+C.
+ロ
+リ モ ー ト デ バ イ ス 上 で Telnet セ ッ シ ョ ン を 中 断 す る 方 法 は 次 の ど れ で
+す か 。
+A.
+exit コ マ ン ド
+ー 亜 ] + [ ] + ⑥ キ ー を 押 し た あ と に 、 凶 キ ー を 押 す
+c.
+回 可 + 区 キ ー を 押 す
+匡 司 十 [ 可 ] 十 同 キ ー を 押 し た あ と に 、 図 キ ー を 押 す
+D.
+E.
+回 ロ 十 国 〕 十 区 キ ー を 押 し た あ と に 、 ⑥ キ ー を 押 す
+・ P575
+ロ 17.
+次 の Sy 引 og メ ッ セ ー ジ の severity を 重 要 度 の 高 い 順 に 並 べ て く だ さ い 。
+Warnings
+A.
+D.
+B.
+Debugging
+E.
+Critical
+C.
+E
+Emergency
+E 「 「 0 僑
+lnformational
+・ P573
+ロ
+RTI に コ ン ソ ー ル 接 続 し て い る 管 理 者 が 、 次 の 出 力 の よ う に 192.168.
+12.2 へ Te 旧 et 接 続 し て RT2 ヘ リ モ ー ト ロ グ イ ン し ま し た 。 さ ら に 、 匡 回
+十 司 十 同 キ ー を 押 し て か ら 区 キ ー を 押 す 操 作 で Telnet セ ッ シ ョ ン を 中
+断 し て RTI の EXE ( モ ー ド へ 戻 っ て き ま し た 。 こ の と き 、
+ー キ ー を 押 す
+と 、 ど の プ ロ ン プ ト か 表 示 さ れ ま す か 。
+RT1#telnet 192.168.12.2 匡 を ]
+Trying 192.158.12.2 ... Open
+P575
+ロ 18
+次 の コ マ ン ド を 実 行 し た と き 、 送 信 さ れ な い ト ラ ッ プ を 選 択 し て く だ
+さ い 。
+Router ( config ) #logging trap 4
+Access
+A.
+Emergency
+Notifications
+圧
+C.
+A 厄
+D.
+E.
+Warnings
+Password:
+RTZ>
+RTI#
+P576
+RT2#
+RT2>
+A.
+RTI#
+圧
+RTI>
+C.
+D.
+蛉 P574
+55 /
+556

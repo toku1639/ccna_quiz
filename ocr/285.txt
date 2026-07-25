@@ -1,0 +1,80 @@
+﻿① 送 信 元 ( コ ビ - 元 ) の フ ァ イ ル 名 を 入 力 。 show 朝 sh : コ マ ン ド で 確 認 し た 旧 5 イ メ ー ジ の フ ァ
+イ ル 名 を 入 力
+※ 以 前 の 情 報 が 反 映 さ れ て [ ] 内 に フ ァ イ ル 名 が 目 動 表 示 さ れ る と き は 、 何 も 入 力 せ ず に 匠 司
+を 押 す
+② TF サ ー バ の 丨 p ア ド レ ス ま た は ホ ス ト 名 ( 名 前 解 決 し て い る 場 合 ) を 入 力
+③ 宛 先 ( コ ピ ー 先 ) の フ ァ イ ル 名 を 入 力 。 デ フ ォ ル ト で は 、 送 信 元 で 指 定 し た フ ァ イ ル 名 に な る 。
+[ ] 内 の フ ァ イ ル 名 で よ け れ は 、 何 も 入 力 せ ず に 匡 司 を 押 す 。 宛 先 フ ァ イ ル 名 を 変 更 す る 場 合 は 、
+フ ァ イ ル 名 を 入 力 し て か ら 巨 を 押 す
+24.
+・ P560
+ル ー タ の フ ラ ッ シ ュ メ モ リ に あ る 95 イ メ ー ジ を 、 ネ ッ ト ワ ー ク 上 の 外 部 サ ー
+バ へ バ ッ ク ア ッ プ す る に は copy コ マ ン ド を 実 行 し ま す 。 こ の と き 、 コ ピ ー 元
+の フ ァ イ ル 名 、 リ モ ー ト ホ ス ト の 甲 ア ド レ ス 、 コ ピ ー 先 の フ ァ イ ル 名 を 入 力
+す る よ う に 求 め ら れ ま す 。 コ ピ ー 時 に 表 示 さ れ る 感 嘆 符 ① は 、 コ ピ - フ ロ
+セ ス が 実 行 中 で あ る こ と を 意 味 し て い ま す 。 そ れ そ れ の 感 嘆 符 は 、 10 個 の パ
+ケ ッ ト が 正 常 に 転 送 さ れ た こ と を 示 し て い ま す 。
+第 フ ラ ッ シ ュ メ モ リ の フ ァ イ ル を TFTPサーバへ コ ピ ー (mode ・ # )
+#copy flash: tftp: ・ ・ ・ ・ (A)
+00S イ メ ー ジ の バ ッ ク ア ッ プ 】
+フ ラ ッ シ ュ メ モ リ
+IOS
+第 14 章
+ネ ッ ト ワ ー ク デ バ イ ス の 管 理 ( 解 答 )
+25. B
+P560
+コ ン フ ィ ギ ュ レ ー シ ョ ン フ ァ イ ル を TFTPな ど の 外 部 サ ー バ に バ ッ ク ア ッ プ し
+て お く と 、 機 器 に ト ラ ブ ル が 発 生 し た 場 合 や 、 変 更 し た 設 定 を 元 の 状 態 に 戻
+し た い と き な ど に 便 利 で す 。
+ル ー タ ( ま た は ス イ ッ チ ) の 現 在 の コ ン フ ィ ギ ュ レ - シ ョ ン (running-config)
+を T 日 p サ - バ へ コ ピ - す る 場 合 は 、 copy running-config tftp: コ マ ン ド
+を 使 用 し ま す (B)O
+copy コ マ ン ド を 実 行 す る と 、 サ ー バ の 甲 ア ド レ ス と 宛 先 フ ァ イ ル 名 の
+入 力 を 求 め る メ ッ セ ー ジ が 表 示 さ れ ま す 。 デ フ ォ ル ト の フ ァ イ ル 名 は
+「 <hostname>-confg 」 で す 。 別 の フ ァ イ ル 名 で 保 存 す る と き は 、 フ ァ イ ル 名
+を 入 力 し て 匡 キ ー を 押 し ま す 。 フ ァ イ ル は テ キ ス ト 形 式 で 保 存 さ れ る た め 、
+メ モ 張 な ど の エ デ イ タ で 開 い て 内 容 を 確 認 で き ま す 。
+(copy running-config tftp: コ マ ン ド の 例 】
+RT1åping 172.16.1.100 匡 亟 〕 ← 朴 サ - バ と の 接 続 性 を 確 認 す る た め に pi を 実 行
+Type escape sequence tO abort.
+Sending 5. 100-byte ICMP EchOS tO 172.16.1.100. timeout is 2 seconds.
+Success rate is 1 圓 percent ( 5 / 5 ), round-trip min/avg/max - 1 / 1 / 4 :ns
+RTl\copy running-config tftp: 亘 司 ← 現 在 の 設 定 を TFTPサーバへコ ビ ー
+Address or name Of remote host [ に 172.16.1.100 : 亠 ← TFTPサーバのpア ド レ ス を 指 定
+Destination filename [ rtl - conf 引 ? 匡 を 司 ← 保 存 時 の フ ァ イ ル 名 は デ フ ォ ル ト の ま ま で 実 行
+物 「 ! 」 は バ ケ ッ ト か 正 常 に 転 送 さ れ た こ と を 示 し て い る
+コ ビ ー が 完 了 し 、 フ ァ イ ル
+1244 bytes copied in 0.488 secs ( 2549 bytes/sec) ← サ イ ズ と コ ピ ー に 要 し た
+時 間 わ 俵 小 さ れ る
+TFTP Server
+copy fiash: tftp:
+【 ℃ s イ メ - ジ の バ ッ ク ア ッ プ 例 】
+RT1#ping 172.16.1.100
+← 幵 サ ー バ と の 接 続 性 を 確 認
+type escape sequence t0 己 bor し
+Sending 5 第 100-byte ICMP Echos t0 172.16.1.100 ′ timeout is
+2 seconds :
+! ! ! ! ! ← ping が 成 功 し 、 接 続 性 が 確 認 で き た
+Success rate is 1 圓 percent ( 5 / 5 ), round-trip min/avg/max
+: 1 / 1 / 4 rns
+RT1#show flash: 匡 を ]
+・ IOS の フ ァ イ ル 名 を 確 認
+--date/time--
+--length-
+- path
+29515415 Jan 28 2015 09 : 38 : 06 , 圓 : 圓 c181x-advipservicesk9-mz.151-4. M5. bin
+會 フ ァ イ ル サ イ ズ ( 約 30M 日 )
+會 イ メ ー ジ フ ァ イ ル 名
+1D4419328 bytes available ( 四 5198 朧 bytes used)
+RT1#copy flash: tftp: 匡 亟 ー
+← フ ラ ッ シ ュ メ モ リ か ら 一 FTPサーバへのコ ビ ー を 実 行
+Source filenalne 日 ? c181x-advipservicesk9-mz.151-4. M5. bin@iEI ← ①
+Address or name 0f remote h0St [ ] ? 172.16.1.100 巨 司 ← の
+Destination filenane lc181x-advipservicesk9-nz.15 ト 4. M5. bin] ? 匡 】 ← ③
+Ⅱ 凵 ロ Ⅱ Ⅱ
+! ! ! ← コ ビ ー 実 行 中 を 示 し て い る
+172.16 亠 100
+RT1å
+RTI#
+5 8 1
+5 8 0

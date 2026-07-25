@@ -1,0 +1,91 @@
+﻿【 show ip ospf interface コ マ ン ド の 出 力 例 】
+RouterYshow ip ospf interface 匡 連 ー
+GigabitEthernet1/O is up. line protocol is 叩
+lnternet Address 10.10.1 工 1 / 2 も Area Attached ⅵ 己 Network Statement
+Process ID 1 , Router ID 1.1.1. 乢 Network lype 日 R0 CAS 乢 Cost: 1
+ネ ッ ト ワ ー ク タ イ プ は 「 プ ロ ー ド キ ャ ス ト 」 會
+Top010gy-MTID
+COSt
+Disabled
+Shutdown
+Top010gy Name
+Base
+Transmit Delay is 1 sec,
+State DR, Priority 1
+Designated Router (ID) 2. 乙 2.2. lnterface address 1 工 10.120.
+く cutput onitted>
+出 力 の 2 行 目 に は 対 象 の イ ン タ ー フ ェ イ ス の 甲 ア ド レ ス が 表 示 さ れ て い ま す
+が 、 設 問 の 出 力 は 6 行 目 か ら の 表 示 な の CIP ア ド レ ス が 表 示 さ れ て い ま せ
+ん 。 し か し 、 DR や BDR の 丨 P ア ド レ ス か ら 、 イ ン タ ー フ ェ イ ス の ア ド レ ス は
+10 , 10 コ x が 設 定 さ れ て い る と 推 察 で き ま す (D)O
+ま た 、 出 力 の 3 行 目 に は ネ ッ ト ワ - ク タ イ プ が 表 示 さ れ て い ま す が 、 設 問 の
+出 力 に は 表 示 さ れ て い ま せ ん 。 し か し 、 こ の イ ン タ - フ ェ イ ス が 接 読 し て い
+る ネ ッ ト ワ ー ク に は DR 、 BDR が 存 在 し て い る こ と か ら 、 ネ ッ ト ワ ー ク タ イ フ
+は D BDR の 選 出 を 行 う プ ロ ー ド キ ャ ス ト か NBMA で あ る と 推 察 で き ま す (A)O
+な お 、 OSPF で は ネ イ バ ー と の 関 係 を 次 の よ う に 定 義 し 、 2 つ を 明 確 に 区 別 し て
+い ま す 。
+・ ネ イ バ ー 関 係
+・ 卍 e Ⅱ 。 を 交 換 す る 関 係
+ア ジ ャ セ ン シ ー 関 係
+・ ・ LSDB が 同 期 し て い る 関 係
+DROTHER の ル ー タ は 、 DR と BDR に 対 し て ネ イ バ - 関 係 で あ り 、 同 時 に ア シ ャ
+セ ン シ ー 関 係 で も あ り ま す 。 DROTHER 同 士 は 、 ネ イ バ ー 関 係 だ け の 状 態 に な
+り ま す 。
+29.
+・ P363
+設 問 の 出 力 は 、 show ip ospf interface コ マ ン ド を 使 用 し た も の で す 。 show ip
+ospf inte 「 f “ e コ マ ン ド を 使 用 す る と 、 OSPF イ ン タ ー フ ェ イ ス に 関 す る 情 報 を
+表 示 で き ま す 。
+【 show ip ospf interface コ マ ン ド の 出 力 例 】
+Router#sh0K ip OS interface€l
+GigabitEthernet0/0 is up, line protocol is 叩
+lnternet Address 10. 間 亠 1 / 26. Area 0. Attached via Network Statement
+奮 ア ド レ ス
+Process ID 1. Router ID 1 亠 1.1. Network Type BROADCAST. COSt: 1
+會 ネ ッ ト ワ ー ク タ イ プ
+4
+Trans11it Delay is 1 sec, State DROTKER, Priority 1
+5
+6
+Desi nated Router (ID) 1 圧 10.1 圓 .3 lnterface address 10.1 圧 1.3
+會 DR の ル ー 釧 0 と ア ト レ ス
+Backu Desi nated router (ID) 10 圧 100 lnterface address 10.10 ユ 2
+會 BDR の ル ー タ と P ア ド レ ス ( E )
+Timer intervals configured. Hellg 間 . Dead 40. Wait 鬮 . Retransnit 5
+8
+oob-resync timeout 40
+會 H 0 メ D d イ ン タ ー バ ル ⑨
+9
+Hello due in 00 : 00 : 04
+10
+Supports Link-local Signaling (LLS)
+Cisco NSF helper s 叩 port enabled
+13
+IETF NSF helper support enabled
+lndex 1 月 . 員 00d queue le 朝 0
+Next 0X0 ( ル 0X0 ①
+15
+Last f100d scan length is 1, naximum is 1
+16
+ー ー 00d tillle 0 sec. Ⅱ 旧 Xi 田 L 田 iS 4
+17
+Neighbor Count is 引 Adjacent neighbor count is 2
+18
+會 ネ 引 ← 関 係 の ル ー タ が 3 つ 0 ア ジ ャ セ ン シ ー 関 係 の ル ー タ が 2 つ
+(Designated Router)
+Adjacent with neighbor 10.1 圧 1 圓 . 3
+ア ジ ャ セ ン シ ー 関 係
+Adjacent with neighbor 10.1 圧 100.1 (Back 叩 Designated Router)
+の ル ー タ の ル ー ダ D
+S 叩 press he110 for 0 neighbor(s)
+第 9 章
+OSPF ( 解 答 )
+show ip ospf 猷 e 相 ( e で 以 下 の 情 報 を 確 認 で き ま す 。
+ネ ッ ト ワ ー ク タ イ プ
+試 験 対 策
+・ H 訓 0 / De 記 イ ン タ ー バ ル
+・ ル ー タ 旧
+19
+21
+393
+392

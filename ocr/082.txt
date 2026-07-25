@@ -1,0 +1,74 @@
+﻿ロ
+2 台 の ス イ ッ チ に VLAN が 設 定 さ れ て い ま す 。 こ の 設 定 に 関 す る 説 明 と
+し て 正 し い も の を 選 択 し て く た さ い 。
+、 宀 ・ 、 FaO/1
+ロ
+2 台 の ( ata ツ st ス イ ッ チ 間 を 適 切 な ケ ー プ ル で 接 続 し て い ま す 。 SWI の
+FaO / 8 ボ ー ト は に EE 802. IQ 準 拠 の ト ラ ン ク と し て 使 用 す る 必 要 が あ り
+ま す 。 次 の 出 力 を 参 照 し 、 ト ラ ン ク が 形 成 さ れ な い 原 因 と 考 え ら れ る も
+の を 選 択 し て く だ さ い 。
+SW1#shOW running-config interface fastethernet 0 / 8
+Building configuration.
+Current configuration : 57 bytes
+interface FastEthernet0/8
+switchport mode access
+end
+SW1#show interfaces fastethernet 0 / 8 switchport
+Name: Fa0/8
+Switchport : Enab1ed
+Administrative Mode: static access
+0perational MOde: static access
+Administrative Trunking Encapsulation: dOtlq
+Operational Trunking Encapsulation : native
+Negotiation 0f Trunking: 0ff
+Access MOde VLAN: 1 (default)
+Trunking Native M0de VLAN: 1 ( default)
+Voice VLAN. none
+Administrative host—association: none
+Administrative private-vlan mapping: none
+Administrative private-vlan trunk nat ive VLAN : none
+Administrative private-vlan trunk encapsulation: dOt1q
+Administrative private-vlan trunk normal VLANS : none
+Administrative private-vlan trunk private VLANS : none
+Operational private-vlan : none
+Trunking VLANS Enabled : ALL
+Pruning VLANS Enabled: 2-1001
+Capture MOde Disabled
+Capture VLANS Allowed: ALL
+Protected: false
+Appliance trust : none
+A.
+VLAN が ま だ 作 成 さ れ て い な い
+圧
+ポ ー ト ロ P ア ド レ ス が 設 定 さ れ て い な い
+C.
+ポ ー ト が ア ク セ ス モ ー ド に 設 定 さ れ て い る
+D.
+ボ ー ト に no shutdown コ マ ン ド を 設 定 し て い な い
+E.
+正 し い カ プ セ ル 化 タ イ プ か 設 定 さ れ て い な い
+第 4 章
+SW1(config) #interface 朝 0 / 1
+SWl(config-if)*switchport trunk encapsulation dOtlq
+SW1(config-if)*sxitchport mode trunk
+SWl(config-if) switchport trunk native vlan 10
+く LAN と く N 間 ル ー テ ィ ン グ ( 問 題 )
+SK2 (config)#interface faO/l
+SK2(config-if)åswitchport trunk encapsulation d0tlq
+SK2(config-if)åswitchport 『 0d2 trunk
+SK2(config-if)switchport trunk native vlan 1
+A.
+ボ ー ト は ア ク セ ス ポ ー ト と し て 動 作 す る
+ト ラ ン ク ボ ー ト は 作 ら れ ず 、 ボ ー ト は e disab 厄 d 状 態 に な る
+B.
+ト ラ ン ク ボ ー ト は 作 ら れ ず 、 VLANIO お よ び VLANIOO の ト ラ
+C.
+フ ィ ッ ク は V い NI の ト ラ フ ィ ッ ク と し て 扱 わ れ る
+ト ラ ン ク ポ ー ト は 作 ら れ 、 v い N10 お よ び v い N100 の ト ラ フ ィ ッ
+ク は 正 し く 転 送 さ れ る
+ト ラ ン ク ポ ー ト は 作 ら れ る が 、 VLANIO お よ び VLANIOO の ト ラ
+フ ィ ッ ク は 正 し く 転 送 さ れ な い
+P208
+D.
+E.
+蛉 P207

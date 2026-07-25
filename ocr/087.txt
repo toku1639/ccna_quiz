@@ -1,0 +1,93 @@
+﻿ロ 43
+( is ( 0 Ⅲ Phone が p ( か ら の デ ー タ を 受 信 し た 場 合 、 ど の よ う な 処 理 を
+行 い ま す か 。 正 し い も の を 選 択 し て く だ さ い 。
+A.
+タ グ な し フ レ ー ム で 送 信 す る
+ド ロ ッ プ す る
+B.
+Voi ( eVLAN に 割 り 当 て ら れ た タ グ を 付 加 し て 送 信 す る
+C.
+VLANI の タ ク を 付 加 し て 送 信 す る
+D.
+VLAN99 の タ グ を 付 加 し て 送 信 す る
+E.
+ロ . 次 の 出 力 を 参 照 し 、 説 明 が 正 し い も の を 選 択 し て く だ さ い 。 ( 4 つ 選 択 )
+VTP Version
+configuration Revision
+l•laxlmum VLANS su 叩 orted locally : 255
+Number 0f existing VLANS
+VTP 0perating Mode
+: Transparent
+VTP Domain Name
+: ICND2
+VTP Prun1ng Mode
+: Disabled
+VTP V? M0de
+: Disabled
+VTP Traps Generation
+: Disabled
+MD5 digest
+: 0xC8 0x9D 0X18 0X65 0xE0 0X32 0X62 0x0C
+Configuration last modified by 172.16.1.1 at 0 - 0- 圓 圓 : 圓 : 圓
+第 4 章
+く LAN と く N 間 ル ー テ ィ ン グ ( 問 題 )
+P219
+ロ 44
+ス イ ッ チ の FaO / 2 の ボ ー ト に 0 “ 0 Phone を 接 続 し 、 ( is ( 0 Ⅲ Phone
+に P ( を 接 続 し ま し た 。 ス イ ッ チ の 設 定 を 参 照 し 、 説 明 と し て 正 し い も
+の を 選 択 し て く だ さ い 。
+A.
+ほ か の ス イ ッ チ か ら VTP ア ド バ タ イ ズ メ ン ト を 受 信 す る と 、 コ
+ン フ ィ ギ ュ レ - シ ョ ン リ ビ ジ ョ ン が 1 増 加 す る
+B.
+こ の ス イ ッ チ は VLAN を 作 成 、 変 更 、 削 除 す る こ と が で き る
+ほ か の ス イ ッ チ か ら 送 信 さ れ た VTP ア ド バ タ イ ズ メ ン ト を 転 送
+C.
+す る
+showvtp コ マ ン ド の 出 力 で あ る
+D.
+E.
+VTP バ ー ジ ョ ン は 2 で 動 作 し て い る
+ほ か の ス イ ッ チ か ら VTP ア ド バ タ イ ズ メ ン ト を 受 信 し て も 、
+F.
+VLAN デ ー タ ベ ー ス へ は 保 存 し な い
+G.
+こ の ス イ ッ チ は 自 分 の VLAN テ ー タ ベ ー ス を ほ か の ス イ ッ チ へ 送
+信 し な い
+蛉 P217
+Switch*show running-config
+く output omitted>
+interface FastEthernet0 / 2
+switchport mode access
+switchport voice vlan 50
+A.
+PC&IP Phone は V5N50 の タ グ を 付 加 し て フ レ ー ム を 送 信 す る
+B.
+PC も Phone も タ ク な し フ レ ー ム を 送 信 す る
+PC は タ グ な し フ レ ー ム を 送 信 し 、 Phone は VLAN50 の タ グ を
+C.
+付 加 し た フ レ ー ム を 送 信 す る
+PC 用 の VLAN が 設 定 さ れ て い な い の で 、 PC は フ レ ー ム の 送 信 が
+で き ず 、 Ⅲ Phone の み D\VLAN 50 の タ ク を 付 加 し た フ レ ー ム を 送
+信 す る
+PC は VLANI の タ グ を 付 加 し た フ レ ー ム を 送 信 し 、 Ⅲ Phone は
+V い N50 の タ グ を 付 加 し た フ レ - ム を 送 信 す る
+・ P220
+D.
+ロ
+42.
+音 声 V い N の 実 装 の 説 明 と し て 正 し い も の を 選 択 し て く だ さ い 。
+A.
+デ - タ VLAN と 音 声 VLAN の ト ラ フ ィ ッ ク を 識 別 す る た め に ス
+イ ッ チ ボ - ト を ト ラ ン ク に 設 定 す る 必 要 が あ る
+switchport access ⅵ an コ マ ン ド を 使 用 し て 、 ア ク セ ス ポ ー ト に
+圧
+音 声 VLAN を 割 り 当 て る
+ス イ ッ チ ボ ー ト 上 で ( DP を 無 効 に し て お く 必 要 が あ る
+swit ( hpo 「 tvoi ( e ⅵ an コ マ ン ド を 使 用 し て 、 ト ラ ン ク ポ ー ト に 音
+D.
+声 VLAN を 割 り 当 て る
+1 つ の ア ク セ ス ポ ー ト 上 ロ PPh 。 ne と P ( を 接 続 す る
+E.
+E.
+・ P21

@@ -1,0 +1,73 @@
+﻿4.
+① C ② D ③ G ④ E ⑤ A
+・ P305
+ル ー テ ィ ン グ テ ー ブ ル に 登 録 さ れ た ル ー ト 情 報 に は 、 ル ー ト の 情 報 源 を 示 す
+コ ー ド が 付 加 さ れ て い ま す 。 各 コ ー ド の 内 容 は 、 ル ー テ ィ ン グ テ ー ブ ル の 最
+初 に 表 示 さ れ ま す 。
+【 show ip 「 。 ute コ マ ン ド の 出 力 例 】
+Router#sh0W ip route@€l
+C0des: し - し C - connected, S - static, R - RIP, M - mobile, B - BGP
+D - EIGRP. EX - EIGRP external, 0 - OSPF, IA - OSPF inter area
+- OSPF NSSA external type 1. - OSPF NSSA external type 2
+NI
+EI - 0S 外 external type 1. 朧 - OSPF external type 2
+- 爲 ヨ S, su 一 IS-IS suæary, LI - IS-IS level-l, - IS-IS ve ト 2
+la - IS-IS inter area, 4 - candidate default, U - per-user static route
+- 00R. P - periodic downloaded static route. H - NHRP 1 - LISP
+- replicated route, % ー next hop override
+第 8 章
+ル ー テ ィ ン グ の 基 礎
+解 答
+1 .
+A 、 B
+・ P304
+ル ー テ ィ ン グ と は 、 バ ケ ッ ト を 宛 先 ホ ス ト に 届 け る た め に 最 適 ル ー ト を 選 択
+し て 転 送 す る プ ロ セ ス の こ と で す (A)O ル ー タ は 、 バ ケ ッ ト を 受 信 す る と レ
+イ ヤ 3 ヘ ッ ダ に あ る 宛 P ア ド レ ス を 確 認 し (E) 、 ル ー テ ィ ン グ テ ー プ ル を 参
+照 し て ル ー テ ィ ン グ を 実 行 し ま す (B)O ル ー テ ィ ン グ は ネ ッ ト ワ ー ク 層 ( レ
+イ ヤ 3 ) の 役 割 の ひ と つ で す 。
+信 頼 住 の あ る 通 信 を 保 証 す る の は ト ラ ン ス ポ - ト 層 の 役 割 で す (D)O MAC ア
+ド レ ス は レ イ ヤ 2 ア ド レ ス で す 。 MAC ア ド レ ス テ ー プ ル を 使 っ て 出 力 ポ ー ト
+を 決 定 す る の は レ イ ヤ 2 デ バ イ ス で あ る ス イ ッ チ の 機 能 で あ り 、 ル ー テ ィ ン
+グ で は あ り ま せ ん (C)O
+第 8 章
+ル ー テ ィ ン グ の 基 礎 ( 解 答 )
+Gateway 0f last resort is nct set
+172.16 』 』 / 16 is variably subnetted, 4 subnets, 2 masks
+1 ? 2.16.1.0 / 24 is directly connected. FastEthernetC
+1 ? 乙 16.1.1 た 2 is directly connected, FastEthernet0
+1 ? 2.16.2. 24 is directly connected, FastEthernet1
+1 ? 2.16.2.1 / 32 is directly connected. FastEthernet1
+ル ー ト 情 報 の 情 報 源 ( 種 類 ) を 示 す コ ー ド
+OSPF は 0 ( ① = 0 、 RIP は R ( ② = D ) 、 EIGRP は D ( ③ = G ) 、 ス タ テ ィ ッ ク ル ー
+ト は 5 ( ④ = E ) 、 直 接 接 続 ル ー ト は c ( ⑤ (A) で 示 さ れ ま す 。
+・ ル ー タ は 宛 先 IP ア ド レ ス と ル 一 丁 イ ン グ テ
+ー プ し を 参 照 し て バ ケ ッ
+ト を 転 送 す る
+試 験 対 策
+2.
+A 、 E
+・ P304
+ル ー タ は バ ケ ッ ト を 受 信 す る と 、 宛 先 ア ド レ ス を 基 に ル ー テ ィ ン グ テ ー プ
+ル を 参 照 し 、 バ ケ ッ ト の 中 継 先 で あ る ネ ク ス ト ホ ッ プ の ア ド レ ス と 出 力 イ ン
+タ ー フ ェ イ ス を 決 定 し ま す (A)O そ し て 、 そ の 出 力 イ ン タ ー フ ェ イ ス か ら バ
+ケ ッ ト を ス イ ッ チ ン グ ( 転 送 ) し ま す (E)O
+そ れ 以 外 の 選 択 肢 の 動 作 は 行 い ま せ ん 。
+・ P305
+ル ー テ ィ ン ク テ ー プ し に 含 ま れ る ネ ク ス ト ホ ッ プ は 、 バ ケ ッ ト を 宛 先 へ 転 送 す
+る た め 次 に バ ケ ッ ト を 中 継 す る リ モ ー ト ( 隣 接 ) ル ー タ の P ア ド レ ス で す ( 印 。
+【 ネ ク ス ト ホ ッ プ 】 ( ル ー テ ィ ン グ テ ー ブ ル に 登 録 さ れ た ス タ テ ィ ッ ク ル ー ト の 例 )
+S 10.1.1 0 / 24 い / 0 ] via 10.2.2.1
+ネ ク ス ト ホ ッ プ
+「 via 」 は 「 ~ 経 由 で 」 と い う 意 味 を 持 ち ま す 。 こ の 例 で は 、 ロ ー カ ル ル ー タ
+か ら 宛 先 ネ ッ ト ワ ー ク ~ ヾ ケ ッ ト 転 送 す る の に 、 10 フ 21 の P ア ド レ ス を 持 つ
+リ モ ー ト ル ー タ を 経 由 し ま す 。
+P304
+ル - テ ィ ン グ テ - ブ ル を 表 示 す る に は 、 ユ - ザ EXEC モ ー ド ま た は 特 権 EXE (
+モ - ド で show ip route コ マ ン ド を 使 用 し ま す (E)O
+そ の 他 の 選 択 肢 は す べ て 不 正 な コ マ ン ド で す 。
+・ ル ー テ ィ ン グ テ ー ブ ル の 表 示
+ShOW ip route
+試 験 対 策
+3 2 5
+324

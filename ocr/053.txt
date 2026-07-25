@@ -1,0 +1,121 @@
+﻿ロ
+朝 t yst ス イ ッ チ に 設 定 し た デ フ ォ ル ト ゲ ー ト ウ ェ イ を 確 認 す る こ と が
+で き る コ マ ン ド は 次 の ど れ で す か 。
+A.
+ow running-config
+B.
+OW vtp status
+C.
+show interfaces vlan 1
+D.
+show ip default-gateway
+E.
+show
+interfaces summary
+A.
+FaO / 1 は ア ク セ ス ポ ー ト と し て 動 作 し て い る
+FaO / 2 は ト ラ ン ク ボ ー ト と し て 動 作 し て い る
+B.
+FaO / 2 で は コ リ ジ ョ ン が 発 生 し な い
+C.
+FaO / 5 に は ケ ー プ ル が 接 続 さ れ て い な い
+D.
+FaO / 1 は ネ ゴ シ ェ ー シ ョ ン に よ っ て 全 ニ 重 / 100MbP5 で 動 作
+E.
+す る
+FaO / 6 に は shutdown が 設 定 さ れ て い る
+FaO / 4 に は リ ピ ー タ ハ ブ か 接 続 さ れ て い る
+FaO/3 に は duplex コ マ ン ド か 設 定 さ れ て い な い
+第 3 章
+058 テ パ イ ス の 導 入 ( 問 題 )
+P142
+P144
+ロ 1
+フ レ ー ム チ ェ ッ ク シ ー ケ ン ス (FCS) で エ ラ ー が 検 出 さ れ た 場 合 、 レ イ
+ヤ 2 ス イ ッ チ の イ ン タ ー フ ェ イ ス の ど の カ ウ ン タ が 増 加 し ま す か 。 ( 2 つ
+選 択 )
+B.
+DLY
+C.
+runts
+ロ
+20
+MA ( ア ド レ ス テ ー プ ル の 説 明 と し て 正 し い も の は 次 の と れ で す か 。
+( 4 つ 選 択 )
+A.
+ス イ ッ チ を 再 起 動 す る と 動 的 に 学 習 し た エ ン ト リ は 消 去 さ れ る
+B.
+MAC ア ド レ ス 、 ボ - ト 番 号 、 学 習 タ イ プ 、 VLAN 番 号 が 格 納 さ
+れ て い る
+showadd 「 ess - tab 厄 コ マ ン ド で 確 認 す る こ と が で き る
+C.
+D.
+デ フ ォ ル ト の エ ー ジ ン グ タ イ ム は 50 秒 で あ る
+E.
+MAC ア ド レ ス 「 FFFF.FFFF.FFFF 」 は ス イ ッ チ 内 部 で 使 用 す る た め
+に あ ら か じ め 登 録 さ れ て い る
+1 つ の ス イ ッ チ ボ ー ト に 対 し て 複 数 の MAC ア ド レ ス を 登 録 す る
+E
+こ と が で き る
+G.
+登 録 で き る 最 大 サ イ ス を 超 え た 場 合 、 新 し い 宛 先 ア ド レ ス の フ
+レ ー ム は フ ラ ッ デ ィ ン グ さ れ る
+D.
+E.
+lnput 「 ro 僑
+CRC
+・ PI 43
+ロ 19. 次 の 出 力 を 参 照 し 、 説 明 が 正 し い も の を 選 択 し て く だ さ い 。 ( 4 つ 選 択 )
+SW1#show interfaces status
+Port
+Status
+Vlan
+D 叩 lex
+Speed
+Type
+0 / 1
+10/100BaseTX
+a-ful
+& -1 圓
+connected
+0 / 2
+10/100BaseTX
+connected
+trunk
+a-full
+1 圓
+Fa0/3
+10/100BaseTX
+connected
+full
+1 圓
+物 0 / 4
+10/100BaseTX
+a-ful
+a -100
+connected
+島 0 / 5
+10/100BaseTX
+disabled
+autO
+autO
+0 / 6
+10/100BaseTX
+notconnect
+醴 tO
+autO
+0 / 7
+10/100BaseTX
+notconnect
+autO
+autO
+島 0 / 8
+10/100BaseTX
+notconnect
+autO
+autO
+Gi0/1
+notconnect
+autO
+autO
+10 / 1 圓 / 1 圓 囲 ョ seTX

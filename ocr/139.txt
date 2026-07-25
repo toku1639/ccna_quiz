@@ -1,0 +1,106 @@
+﻿ロ 18
+VRRP の 説 明 と し て 正 し い も の は 次 の ど れ で す か 。
+A.
+グ ル ー プ の 中 か ら マ ス タ ー ル ー タ を 1 台 選 出 し 、 残 り の ル ー タ
+す べ て が バ ッ ク ア ッ プ ル - タ と し て 動 作 す る
+B.
+プ ラ イ オ リ テ ィ の デ フ ォ ル ト 値 は 200 で あ る
+C.
+す べ て の ル ー タ が ア ド バ タ イ ズ メ ン ト メ ッ セ ー ジ を 送 信 す る
+D.
+ア ド バ タ イ ズ メ ン ト メ ッ セ ー ジ の 送 信 間 隔 は 、 デ フ ォ ル ト で 3
+秒 で あ る
+E.
+デ フ ォ ル ト で は プ リ エ ン プ ト 機 能 が 無 効 で あ る
+ロ
+RTI と RT2 に 対 し て 同 一 グ ル ー プ の HSRP を 設 定 し て い ま す 。 次 の 出 力 を
+参 照 し 、 説 明 が 適 切 な も の を 選 択 し て く だ さ い 。 ( 3 つ 選 択 )
+RT1#shOW standby
+FastEthernet0 - Group 1
+State is Active
+5 state changes. last state change 圓 : 01 : 03
+Virtual IP address is 192.168. 1.250
+Active virtual MÅC address is 圓 圓 . 0 団 7. 己 団 1
+Loca1 virtual MAC address is 0 圓 0 』 C07 C01 ()l default)
+Hello tirne 3 sec, hold time 10 sec
+Next he110 sent in 1.552 secs
+Preenption enabled
+Active router is 10C
+(expires
+sec )
+Standby router is 19 乙 168.1.253 , priority 1 圓
+in 9 . % 0
+Priority 110 (configured 11 の
+Track interface FastEthernet1 state Up decrement 10
+Group natlle is ・ hsrp-Fa0-l" (default)
+P300
+第 7 章
+ロ 19
+VRRP の 仮 想 MAC ア ド レ ス は 次 の ど れ で す か 。
+A.
+0000.0 ( 07. a ( 01
+0000.0 ( 07 b01
+B.
+C.
+0000.5e00.0101
+レ イ ヤ 3 冗 長 化 ( 問 題 )
+000 住 5ea (. 0101
+0000.5 ( 07. a ( 01
+D.
+E.
+に
+・ P300
+A.
+RT2 は HSRP グ ル ー プ 1 の ア ク テ ィ ブ ル ー タ で あ る
+B.
+RTI に は standby 1 track fastethe 「 net 1 コ マ ン ド を 設 定 し て い る
+C.
+RT2 に は standby 1 preempt コ マ ン ド を 設 定 し て い る
+HSRP グ ル ー プ 1 の 仮 想 旧 ア ド レ ス は 192 コ 68.1.250 で あ る
+D.
+RTI お よ び RT2 が 送 信 す る HSRP Hello の 送 信 元 MAC ア ド レ ス は
+E.
+0000.0 ( 07. a ( 01 で あ る
+RTI に は standby 1 priority 110 コ マ ン ド を 設 定 し て い る
+ロ 2 。
+次 の 出 力 を 参 照 し 、 説 明 が 正 し い も の を 選 択 し て く だ さ い 。 ( 3 つ 選 択 )
+RT1#show vrrp
+FastEthernet0/ 1 ー Gro 叩 1
+State is Backup
+Virtual IP address is 10. 1. 10. 254
+Virtual MAC address is 0000. 5e00. 0101
+Advertisement intewal is 1. 000 sec
+Preemption enabled
+Priority is 100
+Master Router is 10 . 1.10. 引 priority is 100
+Master Advertisement interval is 1. 000 sec
+Master Down interval is 3.609 sec (expires in 3.477 sec)
+F.
+蛉 P298
+ロ
+17.
+HSRPv2 の 新 機 能 と し て 適 切 な も の は 次 の ど れ で す か 。
+A.
+イ ン タ ー フ ェ イ ス ト ラ ッ キ ン グ
+B.
+プ リ エ ン プ ト
+C.
+仮 想 MA ( ア ド レ ス
+255 を 超 え る グ ル ー プ 番 号
+D.
+A.
+プ ラ イ オ リ テ ィ は デ フ ォ ル ト の ま ま で あ る
+B.
+ア ド バ タ イ ズ メ ン ト メ ッ セ - ジ の 送 信 間 隔 は 、 デ フ ォ ル ト か ら
+変 更 さ れ て い る
+C.
+仮 想 Ⅲ ア ド レ ス は 10 亠 103 で あ る
+D.
+仮 想 MAC ア ド レ ス は 000 住 5e00.0101 で あ る
+E.
+こ の ル ー タ が マ ス タ ー ル ー タ で あ る
+F.
+プ リ エ ン プ ト 機 能 は 有 効 で あ る
+・ P299
+289
+2 8 8

@@ -1,0 +1,116 @@
+﻿【 show interfaces switchport コ マ ン ド の 出 力 例 】
+SW1#show interfaces fastethernet 0 / 3 switchport(€ééi)
+Name. Fa0/3
+Switchport : Enabled
+Administrative MOde: dynamic desirable
+Operational MOde: static access
+Administrative Trunking Encapsulation : dOt1q
+Operational Trunking Encapsulation. native
+Negotiation Of Trunking: On
+Access MOde VLAN: 5 (VLAN0005) ← 関 連 付 け ら れ て い る VLAN と v い N 名
+Trunking Native MOde VLAN : 1 ( default)
+く output omitted>
+P 1 66
+ト ラ ン ク ボ ー ト は 、 1 本 の 物 理 リ ン ク 上 で 複 数 の v し AN ト ラ フ ィ ッ ク を 伝 送 す る
+た め の 技 術 で す ( 6 ) 。 同 じ VLAN が 複 数 の ス イ ッ チ に ま た が っ て 構 成 さ れ る
+ケ ー ス で 使 用 す る こ と で 、 ス イ ッ チ 間 の 接 続 リ ン ク 数 を 減 ら す こ と が で き る
+た め 、 通 常 は 複 数 の 同 じ VLAN を 持 っ ス イ ッ チ 間 を 接 続 す る リ ン ク は ト ラ ン ク
+ポ - ト で 接 続 し ま す (F)g
+た と え ば 次 の 図 の よ う に 、 2 台 の ス イ ッ チ 間 で 2 つ の VLAN ユ - ザ ト ラ フ ィ ッ ク
+を 転 送 す る 必 要 が あ る 場 合 、 ア ク セ ス ポ ー ト で は ス イ ッ チ 間 を 接 続 す る リ ン
+ク 数 は VLAN と 同 じ 数 だ け 必 要 に な り ま す が 、 ト ラ ン ク ボ ー ト で は た っ た 1 本
+の 接 続 だ け で 済 み ま す 。
+【 ス イ ッ チ 間 を ア ク セ ス リ ン ク で 接 続 し た 場 合 】
+VLANI
+ア ク セ ス リ ン ク
+第 4 章
+く LAN と く LAN 間 ル ー テ ィ ン グ ( 解 答 )
+【 show running-config コ マ ン ド の 出 力 例 】
+SW1#show running-config interface f / 3 匡 を ヨ
+Building configuration
+Current configuration : 59 bytes
+interface FastEthernet0/3
+switchport access vlan 5 ← 関 連 付 け ら れ て い る V い N
+end
+VLANI
+ロ
+FaO/l F / 1 1 [ : : こ ] Fa0/11 FaO / 1
+FaO/ SWI
+FaO / 12 [ : : : コ F / 12
+FaO/2
+ア ク セ ス リ ン ク
+ス イ ッ チ 間 の 接 続 リ ン ク 数 : 2
+VLAN2
+【 ス イ ッ チ 問 を ト ラ ン ク リ ン ク で 接 続 し た 場 合 】
+VLAN 旧 : 10
+VLANIO
+↓
+VLAN2
+【 show interfaces status コ マ ン ド の 出 力 例 】
+SW1#sh0w interfaces status
+・ 関 連 付 け ら れ て い る VLAN
+Status
+Speed Type
+Vlan
+Duplex
+a -100 10 / 1 圓 B 懿 elX
+connected
+a-full
+a 00 10 / 1 圓 se
+connected
+a-full
+a -100 10/10CBaseTX
+connected
+a-full
+autO 10 / 1 圓 B 懿 e
+notconnect
+autO
+autO 10 / 1 圓 B 懿 e
+notconnect
+己 u に 0
+auto 10 / 1 圓 Base
+notconnect
+autO
+autO 10/10CBaseTK
+notconnect
+autO
+autO 10 / 1 圓 B 懿 e
+notconnect
+醴 に 0
+aut0 10 / 1 圓 / 1000BaseTX
+notconnect
+tO
+show sta 「 t 叩 イ 。 nfig で は 、 現 在 の V [ AN 割 り 当 て 状 況 を 確 認 す る こ と は で き ま
+せ ん (B)O
+VIÄNI 0
+手 つ ロ
+Na:ne
+Port
+Fa0/1
+新 0 / 2
+新 0 / 3
+Fa0/4
+島 0 / 5
+新 0 / 6
+Fa0/7
+島 0 / 8
+Gi0/1
+FaO/1
+FaO/2 SWI
+SW
+FaO / 12
+FaO/2
+ト ラ ン ク リ ン ク
+FaO / 12
+VLAN20
+VLAN20
+VLAN ー 0 : 20
+ス イ ッ チ 間 の 接 続 リ ン ク 数 : 1
+1 本 の リ ン ク 上 で 伝 送 さ れ る フ レ ー ム は 、 タ グ と 呼 は れ る VLAN 識 別 情 報 に よ っ
+て 区 別 さ れ ま す 。 ス イ ッ チ は ト ラ ン ク ポ ー ト か ら フ レ ー ム を 転 送 す る 際 に タ
+グ を 付 加 し 、 対 向 ス イ ッ チ で は フ レ ー ム に 付 加 さ れ た タ ク を 基 に フ レ ー ム の
+転 送 先 を 決 定 し ま す 。 該 当 す る ボ ー ト か ら フ レ ー ム を 転 送 す る 際 に は タ グ は
+取 り 除 か れ ま す 。 こ の よ う に し て 、 IEEE 802 」 Q で は タ ク を 使 用 し て VLAN を
+識 別 し ま す (D)O
+1 9 3
+192

@@ -1,0 +1,52 @@
+﻿ロ
+REST A 円 で サ ポ ー ト す る エ ン コ ー ド 方 式 は 次 の ど れ で す か 。 ( 2 つ 選 択 )
+A. SGML
+YAML
+B.
+」 SON
+XML
+C.
+EBCDIC
+ロ
+」 SON の デ ー タ 記 述 形 式 と し て 正 し い も の は 次 の ど れ で す か 。
+D.
+E.
+response を {
+taskid": { } :
+"url":"string
+version ・ : ・ string
+P631
+第 15 章
+ロ
+31.
+RestA 円 で 利 用 で き る メ ソ ッ ド は 次 の ど れ で す か 。 ( 2 つ 選 択 )
+A. GET
+PUT
+B.
+PUSH
+ERASE
+C.
+PU LL
+仮 想 化 と イ ン テ リ ジ ェ ン ト ネ ッ ト ワ ー ク ( 問 題 )
+B.
+D.
+E.
+response を {
+"taskid": {},
+url"_"string
+P632
+version ・ 一 ・ string
+C.
+response を {
+"taskid を { },
+"url"
+'string
+version ・ : 'string
+D.
+response を {
+"taskid を { },
+"string
+version'. ・ String
+P631
+60 /
+606

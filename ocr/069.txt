@@ -1,0 +1,79 @@
+﻿29.
+27.
+P 121
+P120
+ル ー タ の イ ン タ ー フ ェ イ ス は 、 DHCP ク ラ イ ア ン ト に 設 定 す る こ と が 可 能 で す 。
+イ ン タ ー ネ ッ ト に 接 続 す る ル ー タ の イ ン タ ー フ ェ イ ス に 対 し て 、 DHCP ク ラ イ
+ア ン ト の 設 定 を 割 り 当 て る と 、 ISP か ら グ ロ ー バ ル Ⅳ ア ド レ ス が 配 市 さ れ る よ
+う に な り ま す 。 ル ー タ の イ ン タ - フ ェ イ ス を DHCP ク ラ イ ア ン ト に す る に は 、
+ip address dh ( p コ マ ン ド を 使 用 し ま す 。
+【 ip add ress dh ( p の 使 用 例 】
+Router ( config) # interface fastethernet 0 / 0 巨 三
+Router ( config-if)#ip address dhcp ト 。 新 ・
+こ の 例 の 場 合 、 show ip lnte 虚 ( 0 b 「 に f の 出 力 は 次 の よ う に な り ま す 。
+【 shOW ipinterface b 「 ief の 出 力 例 】
+Router#sh0w 地 interface ↓ ⅱ ef 匡
+lnterface
+IP-Address
+OK?
+Method Status
+FastEthernet0/0 10 コ . l. 11
+YES
+DHCP
+DH ( p サ ー バ か ら 會
+會 Method は DHCP
+割 り 当 て ら れ た Ⅲ ア ド レ ス
+SerialC/0
+YES
+administratively dOwn dOwn
+unassigned
+unset
+0 “ 0 ル ー タ の イ ー サ ネ ッ ト イ ン タ ー フ ェ イ ス は 、 工 場 出 荷 時 で 以 下 の よ う な
+設 定 に な っ て い ま す 。
+【 show running-config の 出 力 ( 工 場 出 荷 時 ) 】
+く output omitted>
+interface FaStEthernet0/0
+no ip address
+shutdown
+duplex autO
+speed autO
+第 3 章
+0S8 デ バ イ ス の 導 入 ( 解 答 )
+初 期 設 定 で は 、 ル ー タ の イ ン タ - フ ェ イ ス に | P ア ド レ ス の 設 定 は あ り ま せ ん
+( 0 。 イ ン タ ー フ ェ イ ス の 状 態 も 、 shutd 。 wn コ マ ン ド が 適 用 さ れ て い ま す ( B ) 。
+ス ピ ー ド お よ び デ ュ プ レ ッ ク ス (d 叩 lex) は 「 auto 」 に 設 定 さ れ て い ま す (A 、
+Protocol
+28.
+・ P120
+ル ー タ の イ ン タ - フ ェ イ ス に 対 す 箚 P ア ド レ ス の 設 定 に は 、 次 の コ マ ン ド を
+使 用 し ま す 。
+ー 構 イ ン タ
+ー フ ェ イ ス の 設 定 モ ー ド へ 移 行
+( config ) #interface く interface-id>
+物 Ⅲ ア ド レ ス の 設 定
+(config-if)#ip address く ip-address> く subnet-mask>
+選 択 肢 は す べ て 適 切 に Fa0 イ ン タ ー フ ェ イ ス コ ン フ ィ ギ ュ レ ー シ ョ ン モ ー ド
+へ 移 行 し て い ま す ( イ ン タ ー フ ェ イ ス 名 と ポ ー ト 番 号 の 間 の ス ペ ー ス は 省 略
+が 可 能 ) 。 選 択 肢 B 、 c 、 D は 旧 ア ド レ ス 設 定 の 構 文 が 間 違 っ て い ま す 。
+フ レ フ ィ ッ ク ス 長 「 / 2 刀 に 該 当 す る サ ブ ネ ッ ト マ ス ク は 255 フ 55255224
+で す (A 、 E) 。 な お 、 イ ン タ ー フ ェ イ ス を 無 効 化 し て い る 場 合 は 、 no
+shutdown コ マ ン ド で 有 効 化 す る 必 要 が あ り ま す 。
+30.
+① D ② E 、 F 、 H ③ B ④ C 、 G
+P121
+show interfaces コ マ ン ド や show ip interface b ⅱ ef コ マ ン ド で は 、 イ ン
+タ ー フ ェ イ ス の 状 態 を 確 認 す る こ と が で き ま す 。 show inte 「 faces コ マ ン ド で
+は 、 カ ン マ (. ) を 挟 ん で 左 側 に イ ン タ ー フ ェ イ ス の 物 理 層 レ ベ ル の 状 態 が 表
+示 さ れ ま す 。 こ れ が シ リ ア ル イ ン タ ー フ ェ イ ス の 場 合 、 対 向 の 機 器 か ら キ ャ
+リ ア 検 知 信 号 を 受 信 し て い る か ど う か を 示 し ま す 。
+一 方 、 カ ン マ の 右 側 は テ ー タ リ ン ク 層 レ ベ ル の 状 態 を 表 し て い ま す 。 こ こ で
+は 、 キ - プ ア ラ イ プ が 受 信 さ れ て い る か ど う か を 示 し て い ま す 。
+【 イ ン タ ー フ ェ イ ス の 状 態 の 例 】
+R1#show interfaces seria10/0 匠
+Seria10/0 is up. line protocol is 叩
+こ れ ら 2 つ の 情 報 の 組 み 合 わ せ に は 、 次 の 4 種 類 が あ り ま す 。
+や ア ド レ ス の 設 定
+( config-if ) #ip address く ip- address> く subnet-mask>
+試 験 対 策
+1 4 9
+14 8

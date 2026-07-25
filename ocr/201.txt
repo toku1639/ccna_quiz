@@ -1,0 +1,86 @@
+﻿ロ 12
+サ プ ネ ッ ト 172.16.11.96 / 27 上 の 、 最 初 と 最 後 の ア ド レ ス を 除 く ホ ス ト
+か ら の バ ケ ッ ト を 拒 否 す る た め の 標 準 ア ク セ ス リ ス ト 10 を 次 の 順 番 で
+設 定 し 、 FaO イ ン タ ー フ ェ イ ス に イ ン バ ウ ン ド で 適 用 し ま し た 。 し か し 、
+要 件 を 満 た す 結 果 で フ ィ ル タ リ ン グ さ れ ま せ ん 。 ア ク セ ス リ ス ト の ス
+テ ー ト メ ン ト を ど の よ う な 順 番 に 並 び 替 え る 必 要 が あ り ま す か 。
+ACLI 0
+① permt any
+② deny 172.16.11.96 0.0.0.31
+③ permit 172.16.11.97 0 』 . 0.0
+④ permit 172.16.11.126 0.0 』 . 0
+A.
+③ → ④ → ② → ①
+B.
+④ → ② → ① → ③
+c.
+① → ③ → ④ → ②
+D.
+② → ① → ④ → ③
+ロ
+図 の よ う な ネ ッ ト ワ ー ク に お い て 、 サ ブ ネ ッ ト 172.16.30.0 / 24 上 の ホ
+ス ト か ら の バ ケ ッ ト の み SO / 0 イ ン タ ー フ ェ イ ス か ら 転 送 で き な い よ う
+に す る た め の 設 定 を 選 択 し て く だ さ い 。
+SO / 0
+FaO/O
+FaO/1
+17216100 / 24
+日 2
+1 72.16 30 ℃ / 24
+1721620 を 0 / 24
+A.
+R1(config)#access-list 99 deny 172.16.30.0 0.
+0.0.255
+R1(config)#access-list 99 permit 0 』
+. 0.0 255. 255.255.255
+RI (config) #interface seria10/0
+RI (config- (f) #ip access-group 99 in
+RI ( config) #access-list 1 permit 172
+16.30. 0 0.0 0 . 255
+R1(config)#access-list 1 deny any
+RI ( config)#interface seria10/0
+RI ( config-if) # ゆ access-group 1 out
+B.
+第 10 章
+一 P 《 4 ア ク セ ス リ ス ト ( 問 題 )
+・ P428
+ロ 13
+番 号 付 き 拡 張 甲 ア ク セ ス リ ス ト の ス テ ー ト メ ン ト を 作 成 す る と き 、 指 定
+す る 条 件 の 順 番 が 正 し い も の を 選 択 し て く だ さ い 。
+A.
+送 信 元 甲 ア ド レ ス → 宛 先 甲 ア ド レ ス → プ ロ ト コ ル → 送 信 元 ポ ー
+ト → 宛 先 ポ ー ト
+B.
+送 信 元 甲 ア ド レ ス → 送 信 元 ポ ー ト → 宛 先 Ⅲ ア ド レ ス → 宛 先 ポ ー
+ト → プ ロ ト コ ル
+c.
+プ ロ ト コ ル → 送 信 元 Ⅲ ア ド レ ス → 送 信 元 ボ ー ト → 宛 先 Ⅲ ア ド レ
+ス → 宛 先 ボ ー ト
+D.
+宛 先 Ⅲ ア ド レ ス → 宛 先 ボ ー ト → 送 信 元 Ⅲ ア ド レ ス → 送 信 元 ボ ー
+ト → プ ロ ト コ ル
+E.
+プ ロ ト コ ル → 宛 先 Ⅲ ア ド レ ス → 送 信 元 Ⅲ ア ド レ ス → 宛 先 ボ - ト
+→ 送 信 元 ボ - ト
+・ P429
+R1(config)#access-list 10 deny 172.16.30.0 0.0.255.255
+R1(config)#access-list 10 permit 0.0.0 』 255.255.255.255
+RI (config)å interface fastethernet0/0
+RI (config- (f)#ip access-gro 叩 10 in
+C.
+R1(config)#access-list 99 deny 172.16.
+30 』 0 』 』 . 255
+RI ( config) #access-list 99 permit any
+RI ( config) #interface seria10 加
+RI ( config-if) #ip access-group 99 out
+R1(config)#access-list 1 deny 172.16.30.0
+0.0.0. 2 55
+R1(config)#access-list 1 permit 172.16.20.
+0 0.0. 0.255
+RI ( config) #interface fastethernet0/0
+RI ( config-if) # ゆ access-gro 叩 1 in
+D.
+E.
+P427
+41 3
+412

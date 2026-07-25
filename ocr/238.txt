@@ -1,0 +1,78 @@
+﻿ロ
+図 の よ う な ネ ッ ト ワ ー ク に お い て 、 GRE ト ン ネ ル を 構 成 す る 必 要 が あ り
+ま す 。 RTI お よ び RT2 は ダ イ ナ ミ ッ ク ル ー テ ィ ン グ を 行 う た め 、 OSPF の
+設 定 を 次 の と お り 完 了 し て い ま す 。 ま た 、 イ ン タ - ネ ッ ト へ 向 か う デ フ ォ
+ル ト ル ー ト を ス タ テ ィ ッ ク で 設 定 し て い ま す 。
+17216. れ 1 / 24
+1 コ . れ 1 / 24
+FaO/O
+FaO/1
+T 聞 n 引 0
+1 7216d1 / 24
+( config) # interface tunnel 0
+(config-if)#ip address 172.16.0.2 255.
+255.255. 0
+( config-if ) #tunnel source F 己 0 / 1
+(config-if)#tunnel destinatlon 172.16.0.1
+( config-if) #tunnel mode gre ip
+D.
+第 12 章
+イ ン タ ー ネ ッ ト 接 続 と WAN ( 問 題 )
+172162.1 / 24
+FaO/O
+2222 / 24
+FaO/1
+イ ン タ ー ネ ッ ト
+GRE ト ン 不 ル
+( config)* interface tunnel 0
+(config-if)#ip address 172.16.0.2 255.255.255.0
+(config-if)#tunnel source 2.2.2.2
+(config-if)#tunnel destination 1.1.1.1
+E.
+Tu 肥 ℃
+1721602 ノ 24
+P516
+(config)#router ospf 1
+(config-router)#network 172.16.0.0 0.0.255.255 area 0
+ロ
+GRE ト ン ネ ル イ ン タ ー フ ェ イ ス の 状 態 か up / down と な る 理 由 と し て 考
+え ら れ る の は 次 の と れ で す か 。 ( 3 つ 選 択 )
+A.
+ISP が プ ロ ッ ク し て い る
+ト ン ネ ル イ ン タ ー フ ェ イ ス で 指 定 し た イ ン タ - フ ェ イ ス が ダ ウ
+B.
+ン し て い る
+C.
+A ( L に よ っ て 出 力 ト ラ フ ィ ッ ク を プ ロ ッ ク し て い る
+ト ン ネ ル イ ン タ ー フ ェ イ ス の Ⅲ ア ド レ ス が 間 違 っ て い る
+D.
+ト ン ネ ル の 宛 先 Ⅲ ア ド レ ス へ の ル ー ト が ト ン ネ ル を 経 由 し て
+E.
+い る
+ト ン ネ ル の 宛 先 ア ド レ ス へ の ル ー ト が ル ー テ ィ ン グ テ ー プ ル
+に 存 在 し な い
+P518
+こ の と き 、 RT2 の ト ン ネ ル イ ン タ ー フ ェ イ ス の 設 定 と し て 正 し い も の
+を 選 択 し て く だ さ い 。
+A.
+( config) #interface tunnel 0
+(config-if)#ip address 172.16.0.2 255.255.255.0
+(config-if)#tunnel source 172.16.0.2
+(config-if)#tunnel destination 172.16.0.1
+(config- (f)#tunnel mode gre
+( config) #interface tunnel 0
+(config-if)#ip address 172.16.0.2 255
+. 2 55. 255. 0
+(config-if)#tunnel source 1.1.1.1
+(config-if)#tunnel destination 2.2.2.2
+( config) #interface tunnel 0
+(config-if)#lp address 172.16.0.2 255.255.
+255. 0
+(config-if)#tunnel source 2.2.2.2
+(config-if)#tunnel destination 1.1.1.1
+( config- (f)#tunnel mode gre multipoint
+E
+圧
+C.
+4 8 /
+486

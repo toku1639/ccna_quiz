@@ -1,0 +1,111 @@
+﻿ロ
+( is ( 0 ル ー タ を NTP サ ー バ と し て 動 作 さ せ る コ マ ン ド は 次 の ど れ で す か 。
+A.
+ntp server
+B.
+ntp peer
+ntp master
+D.
+ntp authenticate
+ntp primary
+E.
+ロ
+24. 95 イ メ ー ジ を 外 部 サ ー バ へ バ ッ ク ア ッ プ す る 際 に 使 用 す る コ マ ン ド は
+次 の ど れ で す か 。
+A.
+*copy flash: tftp:
+*copy running-config nvram:
+B.
+#copy running-config flash.
+C.
+#copy flash: nvram ・
+D.
+#copy nvram: tftp:
+E.
+第 14 章
+ネ ッ ト ワ ー ク デ バ イ ス の 管 理 ( 問 題 )
+P583
+P580
+ロ 29
+show ntp 5 ね tus コ マ ン ド の 出 力 で 表 示 さ れ る 情 報 に は 何 が あ り ま す
+か 。 正 し い も の を 選 択 し て く た さ い 。 ( 2 つ 選 択 )
+A.
+時 刻 を 同 期 し て い る NTP サ ー バ の p ア ド レ ス
+B.
+設 定 さ れ て い る NTP サ ー バ
+C.
+時 刻 が 同 期 さ れ て い る か
+NTP ピ ア の バ ー ジ ョ ン
+D.
+NTP ピ ア が 静 的 に 構 成 さ れ て い る か
+E.
+ロ
+M に あ る 現 在 の コ ン フ ィ ギ ュ レ ー シ ョ ン を 外 部 サ ー バ へ バ ッ ク ア ッ
+プ す る 際 に 使 用 す る コ マ ン ド は 次 の ど れ で す か 。
+A.
+#copy flash: host:
+#copy running-config tftp.
+B.
+*copy startup-config tftp.
+C.
+*copy running-config nvram:
+D.
+*copy running-config start 叩 -config
+E.
+P584
+・ P581
+ロ 3 。
+NTP ク ラ イ ア ン ト と し て 動 作 し て い る デ バ イ ス で 、 NTP サ ー バ を 信 頼 で
+き る デ バ イ ス と し て 構 成 す る に は ど の よ う な 設 定 が 必 要 で す か 。 適 切 な
+設 定 を 選 択 し て く だ さ い 。 ( 2 つ 選 択 )
+A.
+NTP 認 証 を 有 効 に す る
+NTP サ ー バ で プ ラ イ ベ ー ト キ ー を 作 成 す る
+B.
+C.
+NTP サ ー バ ØIP ア ド レ ス を 指 定 す る
+D.
+タ イ ム ゾ ー ン を 確 認 す る
+NTP の バ ー ジ ョ ン を 確 認 す る
+E.
+ロ
+ネ ッ ト ワ ー ク デ バ イ ス の 時 刻 同 期 を 行 う た め に 利 用 さ れ る プ ロ ト コ ル は
+次 の ど れ で す か 。
+A.
+SSH
+圧
+SNMP
+C.
+NTP
+E.
+STP
+蛉 P582
+・ P584
+ロ
+0 “ 0 ル - タ を NTP ク ラ イ ア ン ト に 設 定 す る コ マ ン ド は 次 の ど れ で す か 。
+A.
+(config) tp master
+(config )#ntp server く ip-address>
+圧
+(config)#ntp client
+C.
+( config )#ntp service enable
+D.
+( config) #ntp mode client
+E.
+ロ 31
+SNMP の 構 成 要 素 は 次 の ど れ で す か 。 ( 3 つ 選 択 )
+A.
+M 旧
+SNMP マ ネ ー ジ ャ
+B.
+Syslog サ ー ノ (
+C.
+D.
+PID
+SNMP 工 ー ジ ェ ン ト
+E.
+・ P58
+・ P586
+561
+560

@@ -1,0 +1,71 @@
+﻿ロ
+あ る ス イ ッ チ は RSTP を 有 効 に し て い ま す 。 FaO / 1 ボ ー ト に 次 の コ マ ン ド
+を 設 定 し た と き 、 show spanning - t 「 ee コ マ ン ド で 出 力 さ れ る ホ ー ト の
+Type に は 何 が 表 示 さ れ ま す か 。
+( config-if ) #spanning-tree portfast
+ロ
+( ata ツ 、 t ス イ ッ チ で RSTP を 有 効 に す る コ マ ン ド は 次 の ど れ で す か 。
+A.
+( config )#spanning-tree mode pvst
+(config) #spanning-tree mode rstp
+B.
+(config)#spanning-tree mode rapid-stp
+C.
+(config)#spanning-tree mode rapid-pvst
+D.
+P259
+ロ 2
+次 の 出 力 を 参 照 し 、 説 明 が 正 し い も の を 選 択 し て く だ さ い 。 ( 2 つ 選 択 )
+Switch#sh0t'I spanning-tree
+VLAN0001
+Spanning tree enabled protocol rstp
+Root ID
+Priority
+3 69
+Address
+0 圓 9. 7C21. 5286
+Cost
+19
+1 (FastEthernetO/1)
+Port
+HellO Time 2 sec Max Age 20 sec Forward Delay
+15 sec
+A.
+こ の ス イ ッ チ の STP の モ ー ド は PVST + で あ る
+B.
+こ の ス イ ッ チ の STP の モ ー ド は RPVST + で あ る
+C.
+こ の ス イ ッ チ の ル ー ト ボ ー ト は FaO / 1 で あ る
+D.
+こ の ス イ ッ チ の 指 定 ポ ー ト は FaO / 1 で あ る
+E.
+こ の ス イ ッ チ は ル - ト プ リ ッ ジ で あ る
+第 5 章
+A.
+portfast
+B.
+Peer(STP)
+C.
+rstp
+Edge
+E.
+STP(E 題 )
+-1
+P260
+ロ 31
+RSTP の 工 ッ ジ ボ ー ト で BPDU を 受 信 し た と き の 動 作 と し て 、 正 し い も の
+は 次 の ど れ で す か 。
+A.
+ル ー フ を 防 ぐ た め に ポ ー ト は err-disabled 状 態 に な る
+B.
+工 ッ ジ ボ ー ト を 解 除 し 、 RSTP の 標 準 ポ ー ト に な る
+BPDU の 送 信 を 開 始 す る
+C.
+D.
+受 信 し た BPDU を 破 棄 す る
+ル ー フ を 防 ぐ た め に デ ィ ス カ ー デ ィ ン グ 状 態 に な る
+E.
+P261
+・ P260
+233
+2 3 2

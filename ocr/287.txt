@@ -1,0 +1,62 @@
+﻿・ NTP ク ラ イ ア ン ト の NTP 認 証 の 設 定
+NTP 認 証 の 有 効 化
+(config)#ntp authenticate
+認 証 キ ー の 作 成
+(config) 切 authentication-key く number> md5 く string>
+認 証 キ ー の 指 定
+(config) *ntp trusted-key く number>
+認 証 キ ー を NTP サ ー バ に 割 り 当 て る
+(config) #ntp server く ip address> key く number>
+【 NTP 認 証 の 設 定 例 】
+NTP サ ーノヾ
+10. れ 1 コ 00
+29.
+A 、 C
+・ P561
+shOW ntp status コ マ ン ド を 使 用 す る と 、 C 0 デ バ イ ス に お け る NTP の 動 作
+状 況 を 確 認 で き ま す 。 具 体 的 に は 、 同 期 し て い る Ⅵ P サ ー バ の P ア ド レ ス や 、
+時 刻 デ ー タ の 同 期 の 状 況 な ど が 確 認 で き ま す (A 、 0 。
+【 show ntp status コ マ ン ド の 出 力 例 】
+Router#sh0W ntp status@é(_l
+ClOCk is stratum 5. reference is 10.4.2.454
+會 ー p サ ー バ と 同 期
+會 Ⅱ p サ ー バ の ア ド レ ス
+nominal freq is 250.0000 Hz, actual freq is 250.5 臼 0 Hz, precision is み キ 18
+reference time is D3696 計 7E3019A9 ( 02 : 12 : 07.492 UTC Fri May 25 2012 )
+clock offset is 417.2868 msec, root delay is 2.85 msec
+root dispersion is 673.42 msec, peer dispersion is 261.80 msec
+そ の 他 の 選 択 肢 の 情 報 は 取 得 で き ま せ ん 。
+第 14 章
+ネ ッ ト ワ ー ク デ バ イ ス の 管 理 ( 解 答 )
+NTP ク ラ イ ア ン ト
+30.
+A 、 C
+P561
+時 刻 同 期 フ ロ ト コ ル の NTP は 、 Ⅵ P サ ー バ の 認 証 機 能 を サ ポ - ト し て い ま す 。
+こ れ に よ り 、 NTP ク ラ イ ア ン ト は 、 接 続 す る NTP サ - バ が 信 頼 で き る 正 規 の サ
+ハ か ど う か を 確 認 で き ま す 。
+認 証 機 能 を 設 定 す る に は 、 NTP サ ー バ と NTP ク ラ イ ア ン ト の 両 方 で NTP 認 証 機
+能 を 有 効 に し 、 認 証 用 の キ ー を 作 成 し ま す (A)O NTP ク ラ イ ア ン ト 側 で は 、
+NTP サ ーバ の P ア ド レ ス を 指 定 し 、 認 証 用 の キ ー を 割 り 当 て ま す ( 0 。
+NTP 認 証 ( サ ー バ / ク ラ イ ア ン ト ) で 使 用 さ れ る 設 定 コ マ ン ド は 次 の と お り
+で す 。
+・ NTP サ - バ の NTP 認 証 の 設 定
+物 NTP 認 証 の 有 効 化
+(config)#ntp authenticate
+物 認 証 キ ー の 作 成
+( config) #ntp authentication-key く number> md5 く string>
+物 認 証 キ ー の 指 定
+( config) #ntp trusted-key く number>
+0 黼 g ド n い authenticate
+(conig)#ntpauthenticate
+on 「 g ド ntp a 』 he 曲 ⅸ ト k 1 md5 cisco
+(config)#ntpauthentlcation-keyl 加 5ciSCO
+(confg)# ntp trusted•key 1
+(conig)#ntptrusted ・ keyl
+( con 瓸 ) # ntp Ⅳ e 「 10 亠 1 」 00key1
+NTP 認 証 の 設 定 で は 、 NTP サ ー バ に よ る 秘 密 鍵 ( プ ラ イ ベ ー ト キ ー ) の 生 成 や
+タ イ ム ゾ ー ン の 確 認 な ど は 必 要 あ り ま せ ん (B 、 D)O
+現 在 使 用 さ れ て い る 主 な Ⅵ p は バ ー ジ ョ ン 3 と バ ー ジ ン 4 で す が 、 ど ち ら も
+NTP 認 証 を サ ポ ー ト す る た め 、 バ ー ジ ン の 確 認 は 必 要 あ り ま せ ん (E) 。
+5 8 5
+584

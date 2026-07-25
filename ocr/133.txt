@@ -1,0 +1,63 @@
+﻿P269
+ー ド
+・ PAgP モ
+ー ド
+・ LACP モ
+。 desirable 、 autO
+・ actlve 、 passlve
+レ イ ヤ 3 の EtherChanneI を 形 成 す る に は 、 次 の 手 順 で 設 定 し ま す 。
+① 論 理 ポ - ト の 作 成
+② 論 理 ホ - ト を レ イ ヤ 3 ( ル - テ ッ ド ボ - ト ) に 変 更
+③ 論 理 ホ ー ト ロ P ア ド レ ス を 設 定
+④ 物 理 ボ ー ト を レ イ ヤ 3 ( ル - テ ッ ド ボ ー ト ) に 変 更
+⑤ 物 理 ホ ー ト に チ ャ ネ ル グ ル ー プ を 設 定
+論 理 ボ ー ト の 作 成
+(config) #interface port-channel く group-number>
+(config-if)#
+論 理 ボ ー ト を レ イ ヤ 3 ( ル ー テ ッ ド ボ ー ト ) に 変 更
+(config- (f) 0 switchport
+論 理 ボ ー ト ロ P ア ド レ ス を 設 定
+(config- (f) #ip address く ip-address> く subnet-mask>
+物 理 ポ ー ト を レ イ ヤ 3 ( ル ー テ ッ ド ボ ー ト ) に 変 更
+(config- if-range) #no switchport
+※ e 朝 ce 「 ange コ マ ン ド で 複 数 の 物 理 ポ ー ト の モ ー ド へ 移 行
+物 理 ボ - ト に チ ャ ネ ル グ ル - プ を 設 定
+(config- if-range) *channel-group く group-number> mode { on
+ー desirable ー auto ー active ー passive }
+EtherCha nnelC は グ ル ー フ 化 さ れ た 複 数 の 物 理 的 な ポ ー ト を チ ャ ネ ル グ ル ー
+プ と い い 、 チ ャ ネ ル グ ル ー プ で 扱 う 1 つ の 論 理 ボ ー ト を ボ ー ト チ ャ ネ ル ( ま
+た は ボ ー ト チ ャ ネ ル イ ン タ ー フ ェ イ ス ) と い い ま す 。
+ア ド レ ス は 論 理 ポ ー ト に 設 定 す る 必 要 が あ る た め 、 選 択 肢 B の ポ ー ト チ ャ ネ
+ル 1 イ ン タ ー フ ェ イ ス が 正 解 で す 。
+試 験 対 策
+蛉 P267
+ネ ゴ シ ェ ー ト せ ず に 固 定 で Ethe て hannel を 設 定 す る 場 合 、
+channel-group
+modeon コ マ ン ド を 使 用 し ま す 。
+物 ス タ テ ィ ッ ク な EtherChannel の 設 定
+(config-if-range) hanne ト 鱈 0 叩 く ch 日 nne ト 鱈 0 叩 - n be の node on
+第 6 章
+EtherChannel ( 解 笨 [I)
+ス タ テ ィ ッ ク に Ethe て hann を 設 定 す る 場 合 、 両 側 の 機 器 で channe ト g 「 oup
+m 。 de 。 n コ マ ン ド を 使 用 す る 必 要 が あ り ま す 。
+そ の 他 の 選 択 肢 は 不 正 な コ マ ン ド で す 。
+蛉 P268
+動 的 な Ethe 「 Channel の 設 定 で は 、 プ ロ ト コ ル に よ っ て 設 定 時 の モ ー ド が 異 な
+り ま す ( 解 答 5 を 参 照 ) 。
+PAgp と LACP に 互 換 性 は な く 、 Ethe 「 Chann の 両 端 で 同 じ プ ロ ト コ ル を 使 用
+す る 必 要 が あ り ま す 。 チ ャ ネ ル グ ル ー プ の 番 号 は 、 ス イ ッ チ 上 で ロ ー カ ル
+に ポ ー ト チ ャ ネ ル を 識 別 す る 番 号 な の で 、 接 続 の 対 向 機 器 と 揃 え る 必 要 は
+あ り ま せ ん 。
+DSWI で は channel-group 2 mode a い 0 コ マ ン ド を 設 定 し て い ま す 。 こ れ は
+PAgP モ ー ド で あ る た め 、 対 向 で LA ( P モ ー ド の act ⅳ e や pass Ⅳ e は 使 用 で き ま せ
+ん (B 、 D)O
+a 猷 。 モ ー ド は ネ ゴ シ ェ ー シ ョ ン に 消 極 的 な た め 、 対 向 で は desi 「 ab モ ー ド を
+使 用 す る 必 要 が あ り ま す ( 0 。 auto モ ー ド と auto モ ー ド で は ポ ー ト チ ャ ネ ル
+が 形 成 で き な い た め 、 注 意 が 必 要 で す (A) 。
+ダ イ ナ ミ ッ ク な EtherChanneI の 設 定
+( config-if-range) #channel-group く channel-group-number>
+mode く mode>
+・ 両 端 で a し to 、 両 端 で p ョ ssive の 場 合 、 ボ ー ト チ ャ ネ ル が 形 成 で き な い
+試 験 対 策
+27 /
+276

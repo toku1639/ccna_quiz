@@ -1,0 +1,76 @@
+﻿DTP は 、 対 向 ス イ ッ チ と ネ ゴ シ ェ - シ ョ ン す る こ と で 、 ト ラ ン ク ボ - ト か ア
+ク セ ス ポ ー ト か を 決 定 す る プ ロ ト コ ル で す ( 解 答 17 を 参 照 ) 。 FaO / 1 と F 記 / 2 は
+固 定 で ア ク セ ス ホ ー ト に 設 定 さ れ て い る の で 、 DTP は 動 作 し て い ま せ ん (A)O
+FaO / 1 と Fa0 〃 は 、 「 sWtchport mode accessJ に よ り ア ク セ ス ポ ー ト に 設 定 さ れ
+て い ま す 。 ア ク セ ス ポ ー ト に allowed vlan ( 解 答 22 を 参 照 ) を 設 定 す る こ と は
+で き ま せ ん (B)a
+ホ ス ト A と ホ ス ト B に DNS サ - バ の 設 定 が さ れ て い な い こ と は 、 今 回 の ト ラ ブ
+ル の 原 因 で は あ り ま せ ん ( 0 。
+Fa0 / 1 と Fa0 / 2 は ホ ス ト が 接 続 す る ポ ー ト な の で 、 ア ク セ ス ポ - ト の 設 定 を 行
+い ま す (D)O
+8.
+B 、 F 、 G
+蛉 P164
+VLAN2 を 作 成 し て Fa0 / 1 イ ン タ ー フ ェ イ ス に 割 り 当 て る に は 、 次 の コ マ ン ド を
+使 用 し ま す 。
+Switch ( config) #vlan 2
+Switch ( config-vlan) #exit
+Switch ( config)#interface fastehternet 0 / 1
+Switch ( config-if) *switchport access vl 聞 2
+interface vlan 2 コ マ ン ド で は 、 VLAN2 用 の 管 理 イ ン タ ー フ ェ イ ス ( 5 Ⅵ ) を 作
+成 し ま す (A)O switchport m 。 de 託 ( e55 コ マ ン ド は 明 示 的 に ア ク セ ス ポ ー ト に
+設 定 す る た め に 使 用 し ま す (E)O 選 択 肢 c と D は 不 正 な コ マ ン ド で す 。
+・ P164
+第 4 章
+く LAN と く LAN 間 ル ー テ ィ ン グ ( 解 答 )
+10.
+A 、 D 、 F 、 G
+P165
+ス イ ッ チ ホ ー ト に 割 り 当 て ら れ て い る VLAN は 、 次 の コ マ ン ド で 確 認 で き ま
+す 。
+・ show vlan ( 6 )
+・ show interfaces switchport (D)
+・ show running-config (A)
+・ ShOw interfaces status (F)
+【 sh 。 w ⅵ an コ マ ン ド の 出 力 例 】
+SW1#sh0W v n 匡 ー
+同 じ サ ブ ネ ッ ト の p ア ド レ ス が 割 り 当 て ら れ て い て も 、 VLAN が 異 な れ は 通 信
+す る こ と は で き ま せ ん 。 こ れ は 、 VLAN が 異 な る と ARP 要 求 が 届 か な い た め で
+す 。 た と え ば ホ ス ト A が ホ ス ト B と 通 信 す る 場 合 、 ホ ス ト A は ホ ス ト B の 甲 ア ド
+レ ス を 基 に 通 信 相 手 が 同 じ ネ ッ ト ワ - ク に 属 し て い る と 判 断 し ま す 。 そ の 後 、
+ホ ス ト B の P ア ド レ ス を タ - ゲ ッ ト 甲 ア ド レ ス と し て ARP 要 求 を 送 信 し ま す 。
+出 力 か ら ホ ス ト A は VLANIO 、 ホ ス ト B は VLAN20 に 設 定 さ れ て い る こ と が わ か
+り ま す 。 5W1 は 、 ホ ス ト A か ら の ARP 要 求 を VLANIO の ポ ー ト で 受 信 す る の で 、
+Ⅵ ANIO ま た は ト ラ ン ク ポ ー ト に だ け フ ラ ッ テ ィ ン ク を 行 い ま す 。 5W1 は 、 ホ
+ス ト A か ら の APR 要 求 を VLAN20 の ポ ー ト に は 転 送 し な い の で 、 ホ ス ト B は 受 信
+す る こ と が で き ま せ ん 。 ホ ス ト A は 、 ホ ス ト B の MAC ア ド レ ス を 調 べ る こ と が
+で き な い た め 、 ホ ス ト B と の 通 信 は 成 功 し ま せ ん (E)O
+Status
+Ports
+0 / 1 , 0 / 2. 0 / も ド 訓 / 5
+actlve
+Fa0/6, 0 / 7. Fa0/8, Gi0/1
+Fa0/3
+active
+に lve
+V い N と 関 連 付 け ら れ て い る ボ ー ト
+active
+act/uns 叩
+act/unsup
+VLAN Name
+default
+VLAN0005
+10
+VLANOOIO
+20
+VLÅN0020
+1002 fddi-default
+10 旧 token-ring-default
+<Output OL1itted>
+VLANIO
+SWI
+FaO/1
+ロ
+ホ ス ト 日
+ホ ス ト A
+190

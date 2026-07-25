@@ -1,0 +1,81 @@
+﻿ロ
+Catalyst ス イ ッ チ で VLAN を 作 成 で き る 設 定 は 次 の ど れ で す か 。
+( 2 つ 選 択 )
+ロ
+サ プ イ ン タ ー フ ェ イ ス を 利 用 し た VLAN 間 ル ー テ ィ ン グ の 代 わ り に 使 用
+さ れ る テ パ イ ス は 次 の ど れ で す か 。
+A.
+プ リ ッ ジ
+B.
+レ イ ヤ 3 ス イ ッ チ
+C.
+レ イ ヤ 2 ス イ ッ チ
+D.
+リ ビ ー タ
+E.
+( config) *vtp :node client
+( config) *vtp :node desirable
+( config) *vtp mode transparent
+( config)*vtp InOde management
+( config) *vtp lnode server
+第 4 章
+く LAN と く N 間 ル ー テ ィ ン グ ( 問 題 )
+P216
+P213
+ロ 4 。
+図 の よ う な ス イ ッ チ ド ネ ッ ト ワ ー ク に お い て 、 VTP を 使 用 し て 8 個 の
+VLAN 情 報 を 保 持 し て い ま す 。 ホ ス ト A が サ ー バ x と 通 信 す る た め に ARP
+リ ク エ ス ト を 送 信 し ま し た 。 こ の フ レ ー ム を 5W4 と 5W5 へ 転 送 し な い
+よ う に す る に は 、 と の よ う な 機 能 を 使 用 す れ ば よ い で す か 。
+VlÄN3
+ロ
+レ イ ヤ 3 ス イ ッ チ が ス イ ッ チ ボ ー ト に 割 り 当 て ら れ て い る VLAN ト ラ
+フ ィ ッ ク の ル ー テ ィ ン グ を 行 う と き 使 用 さ れ る イ ン タ ー フ ェ イ ス は 次 の
+と れ で す か 。
+A.
+Se 「 i 引
+Loopback
+C.
+PortChannel
+D.
+Trunk
+E.
+VLAN4
+国 回
+VLAN3
+サ - バ X
+P214
+ト ラ ン ク
+SW
+SW
+ト ラ ン ク
+VLAN2
+ロ
+2 台 以 上 の ス イ ッ チ 間 で VLAN 情 報 を 共 有 す る プ ロ ト コ ル は 次 の ど れ で
+す か
+SWI
+ト ラ ン ク
+ト ラ ン ク
+C Ⅶ
+0 0 リ ( し
+SW
+SW
+VLAN2
+サ - バ Y
+VLAN3
+STP
+VLAN4
+・ P214
+A.
+VTP ト ラ ン ス ペ ア レ ン ト
+B.
+ボ ー ト セ キ ュ リ テ ィ
+C.
+VTP プ ル ー ニ ン グ
+D.
+CDP
+E.
+ARP リ ク エ ス ト は プ ロ ー ド キ ャ ス ト で あ る た め 、 転 送 を 防 ぐ こ
+と は で き な い
+P216
+183

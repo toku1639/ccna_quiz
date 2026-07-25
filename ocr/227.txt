@@ -1,0 +1,67 @@
+﻿24.
+23.
+・ P447
+甲 v6 イ ン タ ー フ ェ イ ス の 状 態 や 統 計 情 報 を 置 認 す る に は 、 show ipv6
+interfa ( e コ マ ン ド を 使 用 し ま す ( 0 。 特 定 の イ ン タ ー フ ェ イ ス の 情 報 だ け
+を 表 示 し た い 場 合 は 、 末 尾 に イ ン タ ー フ ェ イ ス 名 を 指 定 し ま す 。
+show interfaces コ マ ン ド (A) お よ び show ip interface コ マ ン ド (B) は 、 lPv4
+の イ ン タ ー フ ェ イ ス に 関 す る 情 報 を 表 示 し ま す 。 選 択 肢 D 、 E は 不 正 な コ マ ン
+ド で す 。
+【 show ipv6 interface コ マ ン ド の 出 力 例 ( EIJ ト 64 使 用 の 場 合 ) 】
+R1#shOw ipv6 interface fa0/0
+FastEthernetO/O is 叩 . 1 ine protocol is 叩
+IPv6 is enabled. link-local address is FE80: :21F:CAFF:FE7A:D970
+NO Virtual link-local address ()s ) .
+奮 リ ン ク ロ ー カ ル ア ド レ ス
+Global unicast address(es).
+: 1 : : / 64 [EUI]
+2001 : 410 : 0 : 1 : 21F : CAFF : FE7A : D970. subnet is 2001.410 : 0
+JOined group address ( (s) :
+EU ト 64 イ ン タ - フ ェ イ ス を 使 用 し た グ ロ - バ ル ユ ニ キ ャ ス ト
+02 : : 1
+FF02: : 2
+FF02: : 1 : FF7A : D970
+MTU is 1500 bytes
+ICMP error messages limited to one every 100 Ⅱ は lliseconds
+ICMP redirects are enabled
+ICMP unreachables are sent
+ND DAD is enabled, number Of DAD attempts: 1
+ND reachable time is 30000 milliseconds
+ND advertised reachable time is 0 mi lliseconds
+ND advertised retransmit interval is 0 mill iseconds
+router are sent every 200 seconds
+ND router advertisements 1 ive for 1800 seconds
+ND
+advertised default router preference iS MediLlItl
+HOStS use stateless autoconfig for addresses.
+P447
+ル ー タ の イ ン タ ー フ ェ イ ス に Ⅳ v6 ア ド レ ス を 割 り 当 て る に は 、 次 の 2 つ の 方 法
+が 利 用 で き ま す 。
+・ 手 動 設 定
+・ ス テ - ト レ ス ア ド レ ス 自 動 設 定 (SLAAC)
+そ れ ぞ れ の 設 定 例 は 次 の と お り で す 。
+【 手 動 設 定 の 例 】
+(config-if)#ipv6 address 2001 : 10 : 10 : . 1 / 64
+【 SLAA ( の 設 定 例 】
+( config-if ) #ipv6 address autoconfig
+SLAAC を 有 効 に し た ル ー タ は 、 ほ か の ル ー タ か ら 通 知 さ れ た 日 A ( ル ー タ 広 告 )
+メ ッ セ ー ジ を 受 信 す る と 、 RA で 指 定 さ れ た プ レ フ ィ ッ ク ス を イ ン タ ー フ ェ イ
+ス に 割 り 当 て ま す 。 後 半 64 ビ ッ ト の イ ン タ ー フ ェ イ ス は 、 EU ト 64 に よ り 自
+動 生 成 さ れ ま す 。 し た が っ て 、 選 択 肢 A が 正 解 で す 。
+【 SLAA ロ こ よ る ア ド レ ス 自 動 設 定 】
+イ ン タ - フ ェ イ ス D .
+十 プ レ フ ィ ッ ク ス .
+自 動 生 成
+2001 : 10 : 10 ツ 64
+第 い 章
+一 p く 6 の 実 装 ( 解 答 )
+R2
+GiO/O
+GiO ′ ℃
+pv6add 「 eSS2001 : 10 : 10 : : 1 / 64
+手 動 で p ア ド レ ス を 割 り 当 て ら れ た
+ル ー タ は 日 A を 送 信
+ipv6 address autoconfig
+L_
+465
+464

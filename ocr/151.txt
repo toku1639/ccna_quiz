@@ -1,0 +1,93 @@
+﻿ロ
+あ る 企 業 の RTI で は 、 ル ー テ ィ ン グ プ ロ ト コ ル が 動 作 し て い て 、
+172.16.10.0 / 24 ル ー ト を 学 習 し て い ま す 。 こ の 企 業 で は 、 今 後 新 た に
+RT2 へ の リ ン ク を 追 加 し 、 そ の リ ン ク で OSPF を 動 か し 、 RT2 か ら OSPF
+で 172.16.10.0 / 24 ル ー ト を 受 け 取 る 予 定 で す 。 RTI で OSPF を 動 か し た
+場 合 、 172.16.10.0 / 24 の ル ー ト は ど の よ う に な り ま す か 。 RTI の 現 在 の
+設 定 と ル ー テ ィ ン グ テ ー プ ル を 参 照 し 、 正 し い も の を 選 択 し て く だ さ い 。
+RT3 か ら EBGP で サ イ ト A の 172.16.15.0 / 25 の ル ー ト を 受 け 取 る 予 定 に し
+て い ま す 。 こ の 場 合 、 RTI は 172.16.15.0 / 25 宛 の ト ラ フ ィ ッ ク を ど の よ
+う に 処 理 し ま す か 。 正 し い も の を 選 択 し て く だ さ い 。
+日 TI
+Gi1/O
+G ロ / 1
+10.1 .1 .1 / 24
+1
+101 .12 / 24
+192168.1.1 / 24
+1721 6.12.0 / 30
+172.1 6.100 / 30
+1721 巳 10 ℃ / 24
+日 T2
+EBGP
+第 8 章
+RT2
+1 721 6.1 5.0 / 25
+サ イ ト A
+日 T3
+RT1#shOW ip route
+く output omitted>
+10.1.1 』 々 4 is directly connected, FastEthernet0/0
+C
+10 』 . 3.0 / 24 is directly connected. FastEthernet0/2
+C
+172.10.1.0 々 4 円 0 / 28416 ] via 10.1.1.1. 01 : 26 : 29. FastEthernet0/0
+D
+172.16.10.0 / 24 0 / 2841 引 via 10.1.1.1. 01 : 25 : 39. FastEthernet0/0
+D
+192.168.1.0 / 24 is directly connected. FastEthernet0/1
+C
+ル ー テ ィ ン グ の 基 礎 ( 問 題 )
+IP-VPN 網
+く RTI の 現 在 の ル ー テ ィ ン グ テ ー プ ル >
+RT1#sh0K ip route
+<output omitted>
+Gateway 0f last resort is 172.16.1 工 1 t0 network 0 』 . 0 』
+0 』 . 0 』 / 0 に 加 ] via 1 ? 2.16.10.1
+172 コ 5 』 . 0 / 16 is variably subnetted, 8 subnets, 5 masks
+17 乙 16.10 』 / 30 is directly connected. GigabitEthernet1/0
+172.16.10.2 / 32 is directly connected. GigabitEthernet1/0
+172.16.11 』 / 30 [ 110 / 幻 via 172 コ 6.10.1 , 圓 : 30 : 47. GigabitEthernet1/0
+172.16.12 』 / 30 is directly connected, GigabitEthernet1/1
+172.16.12.1 / 32 is directly connected. GigabitEthernet1/1
+172.16.15 』 / 25 [ 110 / 幻 via 172.1 氤 10 コ . 圓 : 28 : 18. GigabitEthernet1/0
+172.16.15.128 / 27 は 10 / 幻 via 172.16.10.1. 圓 : 28 : 18. CigabitEthernet1/0
+172.16.15.160 / 28 は 10 / 2 ] via 172.16.10.1 を 圓 : 2 ? : 03. GigabitEthernet1/0
+172.16.15.176 / 28 ロ 10 / 幻 via 172.1 ま 10.1. 圓 : 26 : 24. GigabitEthernet1/0
+17 16.15.192 / 29 ロ 10 / 幻 via 172.16.10 コ . 圓 : 24 : 57. GigabitEthernet1/0
+RT1#shOW running-config
+く output omitted>
+router eigrp 1
+network 10. 1. 1 . 2 0.0.0. 0
+network 192. 168. 1. 1 0 . 0. 0.0
+0 し ャ も - い 、 0 し ー ^ し - Ⅱ ・ ^ し CZ
+A.
+日 GRP で 学 習 し た ル ー ト が ル ー テ ィ ン グ テ ー ブ ル に 登 録 さ れ 、
+OSPF で 学 習 し た ル ー ト は 登 録 さ れ な い
+B.
+OSPF で 学 習 し た ル - ト が ル - テ ィ ン グ テ ー プ ル に 登 録 さ れ 、
+日 GRP で 学 習 し た ル - ト は 登 録 さ れ な い
+C.
+OSPF で 学 習 し た ル - ト と 日 GRP で 学 習 し た ル - ト の 両 方 が ル -
+テ ィ ン グ テ - プ ル に 登 録 さ れ 、 負 荷 分 散 す る
+OSPF で 学 習 し た ル ー ト と 日 GRP で 学 習 し た ル ー ト の 両 方 が ル ー
+D.
+テ ィ ン グ テ ー プ ル か ら 削 除 さ れ る
+P335
+A.
+Gi1 / 0 と Gi1 / 1 の イ ン タ ー フ ェ イ ス で 負 荷 分 散 す る
+B.
+今 ま で と 同 様 に OSPF ル ー ト を 使 用 す る
+C.
+新 し く 追 加 し た EBG 円 し 一 ト を 使 用 す る
+D.
+送 信 と 受 信 で ル ー ト が 異 な る 非 対 称 ル ー テ ィ ン グ を 行 う
+E.
+デ フ ォ ル ト ル ー ト を 使 用 す る
+ロ
+あ る 企 業 の RTI で は 、 サ イ ト A に あ る 172.16.15.0 / 25 の ル ー ト を RT2 か
+ら OSPF で 学 習 し て い ま す 。 出 力 は 、 RTI の 現 在 の ル ー テ ィ ン グ テ ー ブ
+ル を 示 し て い ま す 。 今 後 、 Ⅲ - VPN 網 内 の RT3 と 接 続 し て EBGP を 動 か し 、
+P336
+31 3
+3 1 2

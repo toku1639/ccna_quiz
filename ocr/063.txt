@@ -1,0 +1,62 @@
+﻿10.
+B 、 C 、 D
+PI 1 3
+拡 張 ping で は 、 ℃ MP バ ケ ッ ト の 送 信 元 Ⅲ ア ド レ ス を ル ー タ 上 の 任 意 の 甲 ア ド
+レ ス に 変 更 し た り 、 バ ケ ッ ト 数 や サ イ ズ 、 タ イ ム ア ウ ト 時 間 な ど を 変 更 し た
+り す る こ と が で き る た め 、 よ り 高 度 な 検 証 を 行 う こ と が で き ま す 。
+拡 張 ping コ マ ン ド を 実 行 す る に は 、 特 権 EXE ( モ ー ド で ping と 入 力 し て そ の ま
+ま 匡 司 キ - を 押 し ま す ① ア ド レ ス の 指 定 な し ) 。
+拡 張 ping で 指 定 可 能 な 主 な 項 目 は 次 の と お り で す 。
+・ プ ロ ト コ ル ( レ イ ヤ 3 プ ロ ト コ ル )
+・ タ ー ゲ ッ ト 旧 ア ド レ ス ( ( MP バ ケ ッ ト の 宛 先 ア ド レ ス ) (B)
+・ リ ピ ー ト カ ウ ン ト ( バ ケ ッ ト 数 ) ( 0
+・ デ - タ グ ラ ム サ イ ズ (D)
+・ タ イ ム ア ウ ト 時 間
+・ 送 信 元 ア ド レ ス ( イ ン タ - フ ェ イ ス 名 で 指 定 可 能 )
+拡 張 ping を 実 行 す る 際 に 、 TCP や UDP な ど の ト ラ ン ス ホ ー ト 層 プ ロ ト コ ル を 指
+定 す る こ と は で き ま せ ん (A)O ま た 、 二 重 モ ー ド の 指 定 も で き ま せ ん (E)O
+【 拡 張 ping の 例 】
+RT1#ping 匡 ー ← 拡 張 pi 的 を 刻 ラ
+Protocol [ip] 匡 室 ー ← 確 認 し て 匡 ] を 押 す
+Target IP address: 172.16.2.100 匡 を う ← 宛 先 ア ド レ ス を 指 定 し 匡 延 う を 押 す
+Repeat 聞 t [ 引 : 匡 亟 〕 ← バ ケ ッ ト 数
+Datagram size 圓 ] : ← デ ー タ グ ラ ム サ イ ズ
+Timeout in seconds [ 引 : 互 司
+← タ イ ム ア ウ ト 時 間
+Extended conmands 朝 ] : yesE) ← 「 y 」 を 入 力
+Source address or interface: fastethernet0 匡 ヨ ← 送 信 元 ア ド レ ス を
+Type 矼 service 刪 :
+Set DF bit in IP header? [no l: 司
+Validate reply data? [nol : 亘 司
+Data pattern 10KABCD ] : 巨 至
+Loose, Strict, Record. Timestarnp. verbose [none] :
+sweep range 0f sizes [ n レ 區 司
+Type esc 叩 e sequence tO abort.
+Sending 10. 100-byte ー 0 犯 Echos t0 172.16.2.1 圓 .
+iS 2 seconds.
+Packet sent with a source address 0f 17 16.1 コ
+← 送 信 元 の ア ド レ ス
+← ping が 5 彑 成 功
+Success rate is 1 圓 percent ( 10 / 10L round-trip min/avg/max = 1 / 1 / 4 ms
+RTI#
+第 3 章
+0S8 デ バ イ ス の 導 入 ( 解 答 )
+FaO に 変 更
+Server
+1721 622
+日 T2
+FaO
+172.16122
+17216.12.1
+F20 RTI
+Fa1
+172.16. れ 1
+・ 拡 張 ping は 特 権 EXEC モ ー ド で の み 実 行 で き る
+試 験 対 策
+172.1 6.2100
+送 信 元 IP : 172.16 土 イ ← F 日 1 か ら F 日 0 に 変 更
+宛 先 旧 : 172 」 6 。 2100
+拡 張 ping で 指 定 可 能 な 項 目 ( フ ィ ー ル ド ) を 覚 え て お き ま し よ う 。
+試 験 対 策
+1 3 /
+136

@@ -1,0 +1,135 @@
+﻿ロ 4. 次 の 出 力 を 表 示 す る た め の コ マ ン ド を 選 択 し て く だ さ い 。
+ロ
+( DP の 説 明 と し て 正 し い も の は 次 の ど れ で す か 。 ( 3 つ 選 択 )
+A.
+( DP を 使 用 す る と ケ ー プ リ ン グ ミ ス に よ る ト ラ ブ ル を 解 決 で き る
+に EE で 規 定 さ れ た 標 準 プ ロ ト コ ル で あ る
+B.
+C.
+ネ ッ ト ワ ー ク 層 で 動 作 す る プ ロ ト コ ル で あ る
+D.
+プ ロ ー ド キ ャ ス ト ド メ イ ン 内 に あ る シ ス コ デ バ イ ス の 情 報 を 収
+集 で き る
+E.
+テ ー タ リ ン ク 層 で 動 作 す る た め 、 ネ ッ ト ワ ー ク 層 の ア ド レ ス 情
+報 を 収 集 で き な い
+直 接 接 続 さ れ て い な い シ ス コ デ バ イ ス の 情 報 を 検 出 で き る
+G.
+直 接 接 続 さ れ た 隣 接 す る シ ス コ デ バ イ ス の 情 報 を 収 集 で き る
+H.
+シ ス コ 独 自 の プ ロ ト コ ル で あ る
+蛉 P567
+T - Trans Bridge. B - So 肛 ce Route Bridge
+Capab11ity COdes: R - Router,
+- Switch,
+H - HOSt, I - IGMP. r - Repeater
+第 14 章
+Holdtme Capabil ity Platfor111
+Port ID
+ド 2 加
+159
+725
+Fas 0 / 0
+135
+KS - C2950-
+Loca1 lntrfce
+Fas 0 加
+Fas 0 / 1
+Device ID
+Switch01
+ネ ッ ト ワ ー ク デ バ イ ス の 管 理 ( 問 題 )
+A.
+show ip route
+B.
+show mac-address-table
+ShOW ip interface
+C.
+ShOW cdp neighbors
+D.
+ShOW interfaces
+E.
+ロ
+( DP の 動 作 の 説 明 と し て 正 し い も の を 選 択 し て く だ さ い 。
+A.
+( DP は デ フ ォ ル ト で 有 効 化 さ れ て い る
+30 秒 間 隔 で 定 期 的 に CDP メ ッ セ ー ジ を 送 信 し て い る
+B.
+( DP メ ッ セ ー ジ は プ ロ ー ド キ ャ ス ト で 定 期 的 に 送 信 さ れ る
+C.
+( DP メ ッ セ ー ジ は イ ー サ ネ ッ ト イ ン タ ー フ ェ イ ス の み サ ポ ー ト
+D.
+し て い る
+( DP は グ ロ ー バ ル で 有 効 化 さ れ 、 特 定 イ ン タ ー フ ェ イ ス 上 で の
+み 無 効 化 で き な い
+吟 P567
+P568
+ロ
+5.
+次 の 図 と 出 力 を 参 照 し 、 ① ~ ④ に 当 て は ま る も の を 選 択 し て く だ さ い 。
+Switch2
+R 興 に rl
+FaO ′ 1
+( ① )
+SWitchI
+R e
+( ② )
+S 1 ノ 0
+C 謝 引 2950
+0 281 1
+Catalvst 2960
+E.
+( ③ )#show cdp neighbors
+Capabil ity COdes: R - R0ute1'.
+T - Trans Bridge, B - Source Route Bridge
+S - Switch,
+H - H0st,
+I - IGMP, r - Repeater
+Local lntrfce
+Capability Platform Port ID
+Holdtme
+Fas 0 加
+WS - C2950-1 Fas 0 / 12
+1 引
+S I
+Ser 1 / 0
+170
+17 団
+ロ
+図 を 参 照 し 、 RT2 で ( DP を 利 用 し て 検 出 で き る デ バ イ ス を 挙 げ て く だ
+さ い 。
+C 謝 a ツ 靆 2960
+Cisco 1 812
+Cisco 281 1
+Device ID
+SwitchZ
+Router1
+C 謝 a 靆 2940
+SW
+0802811
+RT
+日 T2
+日 TI
+51 / 0
+SI / 1
+Router1
+Router2
+5 Ⅷ 忙 h2
+A.
+05 ( 0 2811
+05 ( 0 1760
+B.
+C.
+Catalyst 2954
+D.
+FaO/O
+E.
+FaO / 12
+HUBI
+SW3
+Catalyst 2960
+P569
+Cata yst 2940
+Cata 厚 ま 2940
+・ P568
+553
+552

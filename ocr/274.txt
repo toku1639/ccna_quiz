@@ -1,0 +1,98 @@
+﻿ロ
+( i “ 0 デ バ イ ス の シ ス テ ム ク ロ ッ ク を 表 示 す る コ マ ン ド は 次 の ど れ で
+す か 。
+A.
+show clock
+ShOW system ClOCk
+B.
+show system time
+C.
+ShOW ClOCk system
+D.
+ロ
+19.
+172.16.1.254 の Sy 虱 og サ ー / ( へ seve 「 ity4 ( 下 び ) Sy 引 og メ ッ セ
+ー ジ を 送
+信 す る た め の 正 し い 設 定 を 選 択 し て く だ さ い 。
+A.
+(config)#syslog server 172.16.1.254
+(config) #logging trap 4
+(config)#logging server 172.16.1.254
+圧
+( config) #logging trap 0 4
+(config)#logging 172.16.1.254
+( config) #logging trap 4
+(config)#logging trap 4 172.16.1.254
+(config)#syslog server 172.16.1.254
+( config) れ ogging trap 0 4
+第 14 章
+ネ ッ ト ワ ー ク デ バ イ ス の 管 理 ( 問 題 )
+C.
+P578
+D.
+E.
+ロ 23
+( i “ 。 ル ー タ に 内 蔵 さ れ て い る メ モ リ と そ れ に 関 連 す る 用 語 を す べ て 、
+① ~ ④ に 分 類 し て く た さ い 。
+① ル ー タ か 起 動 す る た め に 必 要 な プ ロ グ ラ ム が 格 納 さ れ て い る
+② ル ー タ が 稼 働 中 、 動 作 す る た め に 必 要 な 多 く の 情 報 を 格 納 し て い る
+③ 電 源 を オ フ に し て も 内 容 が 消 え な い メ モ リ で 、 ル ー タ の 起 動 時 に
+使 用 さ れ る 設 定 を 格 納 し て お く
+④ 読 み 書 き 可 能 な メ モ リ で 、 ル ー タ の 電 源 を オ フ に し て も 内 容 は 消
+え な い
+蛉 P576
+ロ
+次 の コ マ ン ド を 設 定 し た 場 合 、 ど の よ う な イ ベ ン ト が 通 知 さ れ ま す か 。
+正 し い も の を 選 択 し て く だ さ い 。
+(config)#logging 10.1.1.10
+( config logging trap notifications
+-1
+A.
+running-config
+B.
+ブ ー ト ス ト ラ ッ プ
+ROM モ ニ タ
+C.
+D.
+ROM
+E.
+RAM
+E
+startup-config
+05 ( 0 ℃ s ソ フ ト ウ ェ ア イ メ ー ジ
+G.
+H.
+コ ン フ ィ ギ ュ レ ー シ ョ ン レ ジ ス タ
+ル ー テ ィ ン グ テ ー ブ ル
+NVRAM
+K.
+FLASH
+L
+POST
+A.
+ネ ッ ト ワ ー ク デ バ イ ス の 再 起 動
+圧
+5Y5b9 サ ー バ へ の ロ ク 送 信 の 開 始
+debug コ マ ン ド 実 行 時 の メ ッ セ ー ジ
+C.
+ル ー ト フ ラ ッ ピ ン ク の 発 生
+D.
+蛉 P577
+ロ
+デ バ ッ グ メ ッ セ ー ジ の タ イ ム ス タ ン プ を 設 定 す る た め の コ マ ン ド は 次 の
+21.
+ど れ で す か 。
+A.
+( config)#service debug timestamps
+(config) #enable debug timestamps
+圧
+(config )#service timestamps debug
+C.
+( config)#debug timestamps enable
+D.
+( config)#debug service timestamps
+E.
+・ P579
+吟 P577
+559
+5 5 8

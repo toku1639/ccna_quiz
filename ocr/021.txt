@@ -1,0 +1,73 @@
+﻿ロ
+ホ ス ト B は ホ ス ト A に デ ー タ を 送 信 し て い ま す 。 こ の と き 、 Router2 か
+ら Route 「 1 へ 転 送 さ れ る ト ラ フ ィ ッ ク の レ イ ヤ 2 お よ び レ イ ヤ 3 ヘ ッ ダ に
+含 ま れ る ① ~ ④ の ア ド レ ス を 選 択 し て く だ さ い 。
+SwitCh3
+ロ
+図 の よ う な ネ ッ ト ワ ー ク に お い て 、 ホ ス ト A か 設 定 情 報 を 取 得 す る た
+め に DHCP D ( OVER メ ッ セ ー ジ を 送 信 し ま し た 。 ホ ス ト A か ら の DHCP
+メ ッ セ ー ジ を DH ( P サ ー バ に 送 信 す る た め に 、 ル - タ に 必 要 な 設 定 は 次
+の ど れ で す か 。
+第 2 章
+TCP/IP( 問 題 )
+ROuter2
+ROu 1
+Router
+DHCP DISCOVER
+FaO
+FaO
+DHCP Server
+DHCP Cli lt
+SwitCh2
+SwitCh1
+A.
+ア ク セ ス コ ン ト ロ ー ル リ ス ト
+DHCP ク ラ イ ア ン ト
+B.
+DHCP サ ー バ
+C.
+DH ( P リ レ ー エ ー ジ ェ ン ト
+D.
+E.
+何 も 設 定 す る 必 要 が な い
+① Destination MAC
+③ Destination 旧
+② Source MAC
+④ Source IP
+L2 ヘ ッ ダ
+L3 ヘ ッ ダ
+・ P80
+A.
+Route 「 1 の FaO の MA ( ア ド レ ス
+G.
+Sw1tch3 の MAC ア ド レ ス
+B.
+Route 「 1 の Fa1 の MA ( ア ド レ ス
+H.
+ホ ス ト B の MAC ア ド レ ス
+C.
+Route 「 1 の Fa1 の 甲 ア ド レ ス
+ホ ス ト B の ア ド レ ス
+D.
+Router2 の FaO の MAC ア ド レ ス
+ホ ス ト A の MAC ア ド レ ス
+Router2 の Fa1 の MAC ア ド レ ス
+K.
+ホ ス ト A の ア ド レ ス
+E.
+Route 「 2 の Fa1 の ア ド レ ス
+E
+ロ
+H ( p サ ー バ の 説 明 と し て 正 し い も の を 選 択 し て く だ さ い 。 ( 3 つ 選 択 )
+A.
+ク ラ イ ア ン ト に 配 布 す る た め の T ( P ハ P の 設 定 情 報 を 保 持 す る
+B.
+ユ ー ザ 名 と バ ス ワ ー ド の マ ッ ピ ン ク 情 報 を 保 持 す る
+URL を ア ド レ ス に 解 決 す る
+C.
+D.
+ク ラ イ ア ン ト の Ⅲ ア ド レ ス を 配 布 す る
+デ フ ォ ル ト ゲ ー ト ウ ェ イ を 通 知 す る
+Web ペ ー ジ を 提 供 す る
+吟 P81
+52

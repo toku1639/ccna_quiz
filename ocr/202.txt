@@ -1,0 +1,86 @@
+﻿ロ 16
+図 の よ う な ネ ッ ト ワ ー ク に お い て 、 サ ー バ 17231.5.5 / 27 へ の ping を 拒
+否 し 、 そ れ 以 外 の ア ク セ ス を 許 可 す る た め の ア ク セ ス リ ス ト を 選 択 し て
+く だ さ い 。
+ロ
+図 の よ う な ネ ッ ト ワ ー ク に お い て 、 内 部 ネ ッ ト ワ ー ク か ら イ ン タ ー ネ ッ
+ト へ の 通 信 は Web プ ラ ウ サ を 使 用 し た Web ア ク セ ス の み 許 可 し 、 そ れ
+以 外 の す べ て の バ ケ ッ ト を フ ィ ル タ リ ン グ し た い 。 要 件 を 満 た す ア ク セ
+ス リ ス ト の 設 定 を 選 択 し て く だ さ い 。 ( 2 つ 選 択 )
+1723 れ 50 / 27
+FaO
+19216 巳 100 お 4 / 28
+F20 / 0
+SO / 0
+イ ン タ ー ネ ッ ト
+FaO/1
+19216 巳 100 お 0 / 28
+172355 / 27 17231.510 / 27
+access-list 1 圓 permit tcp 192.168 1 圓 . 64 0 0 』 . 15 any eq 80
+A.
+B.
+A.
+access-list 100 deny icmp any host 172.31.5.5
+access-list 100 permit ip any any
+interface fastethernet 1
+ip access-group 100 in
+access-list 1 圓 permit tcp 192.168 1 圓 . 64 0 0 』 31 0 』 』 . 0
+255. 凸 5.255.255 eq 80
+第 10 章
+一 P 《 4 ア ク セ ス リ ス ト ( 問 題 )
+C.
+interface seria10/0
+access-gro 叩 1 圓 in
+access-list 100 deny icmp any host 172.31.5.5
+access-list 100 permit ip any any
+interface fastethernet 1
+ip access-gro 叩 1 圓 out
+B.
+access-list 1 圓 permit udp 192.168.1 圓 .64 0.0.
+0 ・ 31 any eq 80
+access-list 1 圓 permit udp 192.16 圧 1 圓 .64 圧 0.
+0 ・ 31
+any eq 80
+access-list 1 圓 permit udp 192.168.1 圓 .80 0.0.
+0 ・ 31
+any eq 80
+F.
+interface serialO/O
+ゆ access-group 1 圓 out
+D.
+access-list 100 deny tcp any host 172.31.5.5
+access-list 100 permit ip any any
+interface fastethernet 1
+ip access-group 100 in
+C.
+E.
+access-list 100 deny icmp host 172.31.5.5 any
+access-list 100 permit ip any any
+interface fastethernet 1
+ip access-group 100 in
+D.
+P431
+ロ 1
+172.16.0.0 / 24 と 172.16.1. Ⅳ 24 の サ ブ ネ ッ ト か ら サ ー バ 172.16.24.100 へ
+の T net 接 続 の み を 拒 否 す る た め に 、 以 下 の ア ク セ ス リ ス ト を 作 成 し ま
+し た 。 追 加 す べ き ス テ - ト メ ン ト は 次 の ど れ で す か 。
+access-list 100 deny tcp 1 . 16.0.0 0.0.1.255 host 172.1524.100 eq 23
+A.
+access-list 1 圓 permit tcp any any
+access-list 1 圓 deny tcp 17 と 16 亠 0 0.0.0.255 host 172.16.24.100 eq 23
+圧
+access-list 101 permit ip any any
+C.
+access-list 1 圓 deny tcp 17 と 16 亠 0 0.0.0.255 host 172.16.24.100 eq 20
+D.
+access-list 1 圓 permit ip any any
+E.
+P432
+access-list 100 deny icmp hOSt 172.31.5.5 any
+access-list 100 permit ip any any
+interface fastethernet 0
+ip access-group 1 圓 out
+E.
+P432
+41 5
+414

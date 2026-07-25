@@ -1,0 +1,86 @@
+﻿ロ 13
+( i “ 0 ル ー タ が 次 の よ う に 設 定 さ れ て い る と き 、 特 権 モ ー ド ( イ ネ ー ブ ル )
+に 移 行 す る た め の バ ス ワ ー ド は 次 の ど れ で す か 。
+Router ( config) #aaa new-model
+Router (config) # ヨ 己 ヨ authentication login default local
+Router ( config ) れ ine vty 0 4
+Router(config-line)#login authentication default
+Router (config- line ) #exit
+Router( config ) #userna:ne ciscO password a 面 in123
+Router ( config ) #enable password ccna123
+Router(config)#enable secret test1234!
+ロ
+る ル ー タ に 対 し て SSH で リ モ ー ト ア ク セ ス す る 必 要 が あ り ま す 。 次 の
+要 件 を 満 た す 、 適 切 な SSH の 設 定 を 選 択 し て く だ さ い 。
+ホ ス ト 名 : RTI
+ド メ イ ン 名 ・ example.com
+SSH バ - ジ ョ ン : 2
+SSH 接 続 の み 許 可 す る
+認 証 方 式 . ロ ー カ ル 認 証 ( ユ ー ザ 名 : test 、 バ ス ワ ー ド . cisco)
+A.
+Router ( config) #hostname RTI
+RT1(config)#ip domain-name example. co:u
+RTI ( config) #crypto key generate rsa
+RT1(config)#ip ssh version 2
+RT1(config)#username test password cisco
+RT1(config)#line vty 0 4
+RT1(config-line)#login local
+B.
+Router ( config) #hostname RTI
+RT1(config)#ip domain-name example.com
+RTI (config) #crypto key generate rsa
+RT1(config)#ip ssh version 2
+RTI (config ) #username test secret CiSCO
+RT1(config)#line vty 0 4
+RTI (config- line )#transport input telnet ssh
+RT1(config-line)#login 10C 訂
+C.
+Router ( config) #hostname RTI
+RT1(config)#ip domain-name example.com
+RT1(config)#cryptO key generate rsa
+RT1(config)#ip ssh version 2
+RT1(config)#username test password ciSCO
+RT1(config)#11ne vty 0 4
+RTI (config- line ) #transport lnput ssh
+RT1(config-line)#login
+D.
+Router(config)#hostname RTI
+RT1(config)#ip domain-name example. C0111
+RT1(config)#crypt0 key generate rsa
+RT1(config)#ip ssh version 2
+RT1(config)#username test password cisco
+RT1(config)#line vty 0 4
+RTI ( config- line )#transport input ssh
+RT1(config-line)#login local
+一 1
+第 16 章
+ネ ッ ト ワ ー ク テ パ イ ス の セ キ ュ リ テ ィ 機 能 ( 問 題 )
+A.
+admin123
+ccnal 23
+B.
+testl 234 !
+C.
+バ ス ワ ー ド は 必 要 な い
+D.
+・ P657
+ロ 14
+ル ー タ に Telnet 接 続 し た と き 、 特 権 レ ベ ル 15 で ロ グ イ ン で き る よ う に す
+る た め の コ マ ン ド は 次 の ど れ で す か 。
+A.
+( config) れ ine vty 0 4
+( config- line) #privilege 15
+( config) #enable secret level 15
+B.
+(config)#line vty 0 4
+( config- line) #enable level 15
+D.
+(config)#line vty 0 4
+( config- line) #privilege level 15
+( config) #line vty 0 4
+( config- line) #exec privilege 15
+E.
+・ P658
+641
+640
+P656

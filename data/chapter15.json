@@ -1,0 +1,524 @@
+{
+  "chapter": 15,
+  "title": "仮想化とインテリジェントネットワーク",
+  "topics": [
+    "サーバ仮想化とハイパーバイザ",
+    "クラウドコンピューティング",
+    "SDN",
+    "Cisco DNA Center / ACI",
+    "QoS",
+    "ネットワーク自動化とAPI"
+  ],
+  "questions": [
+    {
+      "id": 1,
+      "question": "仮想サーバの説明として適切なものは次のどれですか。",
+      "choices": {
+        "A": "仮想サーバはハイパーバイザとは別のスイッチに接続している場合に最も効率よく動作する",
+        "B": "各ハイパーバイザは単一の仮想サーバと単一の仮想スイッチのみをサポートする",
+        "C": "ハイパーバイザは物理リソースを管理し、仮想サーバに仮想メモリ、仮想CPU、仮想ストレージを提供する",
+        "D": "各仮想サーバが物理リソースを直接管理する"
+      },
+      "answer": [
+        "C"
+      ],
+      "selectCount": 1,
+      "explanation": "正解: C\n\nサーバ仮想化とは、1台の物理マシン上に複数の論理サーバ（仮想マシン＝VM）を構成・運用する技術です。物理サーバ増加に伴う導入・運用コストや設置スペース・電力の増大を抑え、既存VMのコピーで展開を迅速化できます。VMを制御・管理するソフトウェアがハイパーバイザです。ベアメタル型（Type1）は物理資源を直接管理（例: ESXi、Hyper-V）、ホスト型（Type2）はホストOS上のアプリとして動作し効率は劣ります（例: VirtualBox）。ハイパーバイザは仮想スイッチ機能も持ち、VMのvNICと物理NICを接続してネットワークへ出します。",
+      "explanationImage": "images/figures/ch15_q01_ans.png"
+    },
+    {
+      "id": 2,
+      "question": "ハイパーバイザ上で構成した仮想マシンへのIPアドレスとMACアドレスの割り当てに関する説明として正しいものを選択してください。",
+      "choices": {
+        "A": "仮想マシンごとにそれぞれ固有のIPアドレスとMACアドレスを割り当てる",
+        "B": "仮想マシンにはそれぞれ固有のIPアドレスを割り当てるが、MACアドレスは複数の仮想マシンで共有のMACアドレスを割り当てる",
+        "C": "仮想マシンにはそれぞれ固有のMACアドレスを割り当てるが、IPアドレスは複数の仮想マシンで共有のIPアドレスを割り当てる",
+        "D": "ハイパーバイザのIPアドレスとMACアドレスを仮想マシンで使用する"
+      },
+      "answer": [
+        "A"
+      ],
+      "selectCount": 1,
+      "explanation": "正解: A\n\n仮想マシンのvNICには物理サーバと同様に一意のIPアドレスとMACアドレスが割り当てられます。IPはDHCPまたは静的設定、MACは静的指定や自動生成が可能です。ハイパーバイザ内の仮想スイッチがvNICと物理NICを接続し、外部の物理スイッチへ通じます。VMやハイパーバイザがそれぞれ別々の物理スイッチに直接ぶら下がる、という説明は不適切です。",
+      "explanationImage": "images/figures/ch15_q02_ans.png"
+    },
+    {
+      "id": 3,
+      "question": "クラウドコンピューティングの特徴として適切でないものは次のどれですか。",
+      "choices": {
+        "A": "サービスが計測可能",
+        "B": "オンデマンド・セルフサービス",
+        "C": "幅広いネットワークアクセス",
+        "D": "リソースの専有",
+        "E": "スピーディな拡張性"
+      },
+      "answer": [
+        "D"
+      ],
+      "selectCount": 1,
+      "explanation": "正解: D\n\nクラウドコンピューティングの基本特性（NIST）は次の5つです。オンデマンドセルフサービス、幅広いネットワークアクセス、リソースの共用（プール）、スピーディな拡張性（迅速な弾性）、サービスが計測可能であること。リソースが利用者に専有されない（共用される）点が重要で、専有を前提とする説明は不適切です。"
+    },
+    {
+      "id": 4,
+      "question": "ソフトウェアをサービスとして提供するクラウドのサービスモデルは次のどれですか。",
+      "choices": {
+        "A": "PaaS",
+        "B": "SaaS",
+        "C": "IaaS",
+        "D": "HaaS"
+      },
+      "answer": [
+        "B"
+      ],
+      "selectCount": 1,
+      "explanation": "正解: B\n\nSaaS（Software as a Service）は、提供者側の環境で動作するアプリケーション機能をインターネット経由で利用するクラウドサービスモデルです。利用者はソフトを開発・購入・自前運用するのではなく、利用量に応じてサービスとして受け取ります。"
+    },
+    {
+      "id": 5,
+      "question": "プラットフォームをサービスとして提供するクラウドのサービスモデルは次のどれですか。",
+      "choices": {
+        "A": "IaaS",
+        "B": "HaaS",
+        "C": "PaaS",
+        "D": "SaaS"
+      },
+      "answer": [
+        "C"
+      ],
+      "selectCount": 1,
+      "explanation": "正解: C\n\nPaaS（Platform as a Service）は、アプリの開発・実行に必要なハードウェアとOSなどの基盤を提供します。利用者は必要な実行環境やDBなどを選び、オンプレミス基盤の調達・保守コストを抑えつつ開発できます。"
+    },
+    {
+      "id": 6,
+      "question": "IaaSの説明として正しいものは次のどれですか。",
+      "choices": {
+        "A": "ハードウェア機能だけが提供されるため、PaaSに比べると自由度は低い",
+        "B": "ユーザが自由にシステムを構築することはできない",
+        "C": "ハードウェアのみが提供され、OSをインストールして提供されることはない",
+        "D": "インフラをサービスとして提供するクラウドのサービスモデルである"
+      },
+      "answer": [
+        "D"
+      ],
+      "selectCount": 1,
+      "explanation": "正解: D\n\nIaaS（Infrastructure as a Service）はサーバ・ストレージ・ネットワークなどのインフラをサービスとして提供します。利用者は独自にOSやミドルウェアを導入できます。PaaSより自由度が高く、その分管理範囲も広がります。HaaS（Hardware as a Service）と呼ばれることもあります。まとめ: SaaS＝アプリ機能、PaaS＝実行／開発基盤、IaaS＝サーバやネットワーク基盤。"
+    },
+    {
+      "id": 7,
+      "question": "企業でクラウドサービスを検討しています。この企業では仮想マシンに独自のオペレーティングシステムをインストールする必要があります。どのクラウドサービスを利用したらいいですか。適切なサービスを選択してください。",
+      "choices": {
+        "A": "Software as a Service",
+        "B": "Network as a Service",
+        "C": "Infrastructure as a Service",
+        "D": "Platform as a Service"
+      },
+      "answer": [
+        "C"
+      ],
+      "selectCount": 1,
+      "explanation": "正解: C\n\n独自OSを導入して使えるのは主にIaaSです。SaaSやPaaSではOSは提供側が用意し、利用者が個別に入れることは通常できません。NaaSはネットワーク機能をクラウドで提供するモデルです。"
+    },
+    {
+      "id": 8,
+      "question": "コントロールプレーンとデータプレーンを分離し、ソフトウェアで柔軟に定義できるアーキテクチャを何といいますか。",
+      "choices": {
+        "A": "SDN",
+        "B": "API",
+        "C": "RSVP",
+        "D": "CEF",
+        "E": "NFV"
+      },
+      "answer": [
+        "A"
+      ],
+      "selectCount": 1,
+      "explanation": "正解: A\n\n従来のネットワーク機器は、転送に必要な情報を計算しテーブルを管理するコントロールプレーンと、そのテーブルに基づきパケットを転送するデータプレーンを持ちます。SDN（Software-Defined Networking）は両者を分離し、ソフトウェアで集中制御することで柔軟でスケーラブルなネットワークを実現します。"
+    },
+    {
+      "id": 9,
+      "question": "SDNアーキテクチャの階層として正しいものは次のどれですか。（3つ選択）",
+      "choices": {
+        "A": "アプリケーション層",
+        "B": "ディストリビューション層",
+        "C": "コントロール層",
+        "D": "ネットワーク層",
+        "E": "インフラストラクチャ層",
+        "F": "データフロー層"
+      },
+      "answer": [
+        "A",
+        "C",
+        "E"
+      ],
+      "selectCount": 3,
+      "explanation": "正解: A、C、E\n\nSDNの3層アーキテクチャは、アプリケーション層（各種アプリがAPI経由で指示）（A）、コントロール層（SDNコントローラが転送制御・インフラ管理）（C）、インフラストラクチャ層（実転送を行う物理／仮想デバイス）（E）です。"
+    },
+    {
+      "id": 10,
+      "question": "サウスバウンドAPIとノースバウンドAPIの説明として正しいものは次のどれですか。（2つ選択）",
+      "choices": {
+        "A": "サウスバウンドAPIはプログラミングによってネットワークを制御できる",
+        "B": "ノースバウンドAPIはプログラミングによってネットワークを制御できる",
+        "C": "サウスバウンドAPIはサービス抽象化レイヤを使用する",
+        "D": "ノースバウンドAPIはサービス抽象化レイヤを使用する",
+        "E": "サウスバウンドAPIもノースバウンドAPIもプログラミングによってネットワークを制御できる",
+        "F": "サウスバウンドAPIもノースバウンドAPIもサービス抽象化レイヤを使用する"
+      },
+      "answer": [
+        "B",
+        "C"
+      ],
+      "selectCount": 2,
+      "explanation": "正解: B、C\n\nSDNでは層間接続にサウスバウンドAPIとノースバウンドAPIを使います。サウスバウンドAPIはインフラ層とコントロール層の間（OpenFlow、NETCONF、OpFlex、onePK、従来のTelnet／SSH／SNMPなども関連）、ノースバウンドAPIはコントロール層とアプリケーション層の間（RESTなど）です。",
+      "explanationImage": "images/figures/ch15_q10_ans.png"
+    },
+    {
+      "id": 11,
+      "question": "SDNの説明として正しいものは次のどれですか。",
+      "choices": {
+        "A": "onePKはシスコ独自のノースバウンドAPIである",
+        "B": "ノースバウンドAPIはコントローラとネットワーク機器間の通信に使用される",
+        "C": "サウスバウンドAPIはコントローラとネットワーク機器間の通信に使用される",
+        "D": "コントロールプレーンはパケットやフレームの転送を行う",
+        "E": "OpenFlowはシスコ独自のサウスバウンドAPIである"
+      },
+      "answer": [
+        "C"
+      ],
+      "selectCount": 1,
+      "explanation": "正解: C\n\nSDNはコントロールプレーンとデータプレーンを分離し、ソフトウェアでネットワークを集中管理するアーキテクチャです。サウスバウンドAPIはコントローラとネットワーク機器（データプレーン）間、ノースバウンドAPIはコントローラとアプリケーション間のインタフェースです。OpenFlowはONF標準のサウスバウンド、onePKはシスコ独自のサウスバウンドAPIです。"
+    },
+    {
+      "id": 12,
+      "question": "コントローラベースで運用されるネットワークの特徴として適切なものは次のどれですか。（2つ選択）",
+      "choices": {
+        "A": "管理者はCLI経由でのみ設定変更を行える",
+        "B": "コントロールプレーンを中央に配置する",
+        "C": "コントロールプレーンが分散しているため、各デバイスが独自に転送を行える",
+        "D": "アーキテクチャ層間の通信にノースバウンドAPIまたはサウスバウンドAPIを使用する"
+      },
+      "answer": [
+        "B",
+        "D"
+      ],
+      "selectCount": 2,
+      "explanation": "正解: B、D\n\n従来は管理者が機器を1台ずつ設定しますが、SDNではコントローラへ設定すればサウスバウンドAPI経由で機器へ反映でき、集中管理が可能です（B、D）。コントロール／データプレーン分離とノースバウンド／サウスバウンドAPIが鍵です。",
+      "explanationImage": "images/figures/ch15_q12_ans.png"
+    },
+    {
+      "id": 13,
+      "question": "サウスバウンドAPIとして適切なものは次のどれですか。（2つ選択）",
+      "choices": {
+        "A": "OpenFlow",
+        "B": "Thrift",
+        "C": "COBOL",
+        "D": "CORBA",
+        "E": "NETCONF"
+      },
+      "answer": [
+        "A",
+        "E"
+      ],
+      "selectCount": 2,
+      "explanation": "正解: A、E\n\nコントロール層とインフラ層をつなぐサウスバウンドAPIの代表として OpenFlow（A）と NETCONF（E）があります。Thrift、COBOL、CORBAはここでのサウスバウンド標準としては不適切です。"
+    },
+    {
+      "id": 14,
+      "question": "コントローラベースのネットワーク構成において、エッジデバイスにアクセスできるAPIは次のどれですか。",
+      "choices": {
+        "A": "overlay",
+        "B": "underlay",
+        "C": "southbound API",
+        "D": "northbound API"
+      },
+      "answer": [
+        "C"
+      ],
+      "selectCount": 1,
+      "explanation": "正解: C\n\nエッジデバイスはデータプレーン側で実トラフィックを転送する機器です。オーバーレイネットワークは論理的な仮想ネットワーク（VPNが典型例）、アンダーレイはその土台となる物理／基盤ネットワークを指します。"
+    },
+    {
+      "id": 15,
+      "question": "統合管理システムとして機能するCiscoのSDNソリューションは次のどれですか。",
+      "choices": {
+        "A": "Cisco ACI",
+        "B": "Cisco APIC",
+        "C": "Cisco IWAN",
+        "D": "Cisco ACL",
+        "E": "Cisco OpenDaylight"
+      },
+      "answer": [
+        "A"
+      ],
+      "selectCount": 1,
+      "explanation": "正解: A\n\nCisco ACIはデータセンター向けSDNソリューションで、コントローラは Cisco APIC です。Cisco IWANはWAN向け、OpenDaylightはオープンソースのSDNコントローラです。"
+    },
+    {
+      "id": 16,
+      "question": "スパイン／リーフ構成のネットワークで追加のアクセスポートが必要になった場合、どのようにしてネットワークを拡張しますか。",
+      "choices": {
+        "A": "スパインスイッチ同士を接続する",
+        "B": "リーフスイッチ同士を接続する",
+        "C": "スパインスイッチを増設する",
+        "D": "リーフスイッチを増設する",
+        "E": "APICを増設する"
+      },
+      "answer": [
+        "D"
+      ],
+      "selectCount": 1,
+      "explanation": "正解: D\n\nCisco ACIのスパイン／リーフ構成では、APICがコントローラ、スパインがバックボーン、リーフがサーバ接続を担います。リーフは全スパインへ接続し、リーフ同士・スパイン同士は通常接続しません。リーフ間通信は最大2ホップです。ポート増設はリーフ追加、スイッチング容量増はスパイン追加です。新規リーフは全スパインへ接続する必要があります（D）。",
+      "explanationImage": "images/figures/ch15_q16_ans.png"
+    },
+    {
+      "id": 17,
+      "question": "FIBとAdjacencyテーブルを構築して高速なパケット転送を行う機能は次のどれですか。",
+      "choices": {
+        "A": "プロセススイッチング",
+        "B": "カットスルー",
+        "C": "フラグメントフリー",
+        "D": "ファストスイッチング",
+        "E": "Cisco Express Forwarding"
+      },
+      "answer": [
+        "E"
+      ],
+      "selectCount": 1,
+      "explanation": "正解: E\n\nCEF（Cisco Express Forwarding）はハードウェアベースの高速パケット転送方式で、プロセス／ファーストスイッチングよりCPU負荷が低いです。ルーティングテーブルに基づくFIBと、ARPに基づく隣接テーブルを使います（E）。カットスルーやフラグメントフリーはスイッチのフレーム転送方式です。"
+    },
+    {
+      "id": 18,
+      "question": "Cisco DNA Centerと従来のネットワーク管理アプリケーションの違いとして正しいものは次のどれですか。",
+      "choices": {
+        "A": "モジュラー設計である",
+        "B": "グリーンフィールドのみをサポートする",
+        "C": "クラスタモードでの高可用性をサポートしない",
+        "D": "ポリシーベースの抽象化により複数デバイスを一括制御できる"
+      },
+      "answer": [
+        "D"
+      ],
+      "selectCount": 1,
+      "explanation": "正解: D\n\nCisco DNA Centerは企業向けの次世代管理基盤で、SDNコントローラ機能に分析・監視を統合します。ポリシーに基づく設定運用の自動化、リアルタイムデータによる可視化とAssurance（保証）が特徴です。運用中デバイスの検出登録やクラスタによる高可用性も可能です。"
+    },
+    {
+      "id": 19,
+      "question": "Cisco DNA Centerが提供する機能として適切なものは次のどれですか。",
+      "choices": {
+        "A": "キャンパスネットワーク機器の設定・運用の自動化",
+        "B": "WAN回線の統合",
+        "C": "コントロールプレーンの分散化",
+        "D": "データプレーンとコントロールプレーンの統合"
+      },
+      "answer": [
+        "A"
+      ],
+      "selectCount": 1,
+      "explanation": "正解: A\n\nDNA CenterはエンタープライズSDNコントローラとして、拠点機器の一括設定や PnP（Plug and Play）による自動展開を支援し、管理者負荷を下げます（A）。データプレーンは各機器に分散したままです。"
+    },
+    {
+      "id": 20,
+      "question": "音声トラフィックに対する適切なQoS要件を選択してください。（3つ選択）",
+      "choices": {
+        "A": "遅延150ms以下",
+        "B": "遅延30ms以下",
+        "C": "ジッター150ms以下",
+        "D": "ジッター30ms以下",
+        "E": "パケット損失3%以下",
+        "F": "パケット損失1%以下"
+      },
+      "answer": [
+        "A",
+        "D",
+        "F"
+      ],
+      "selectCount": 3,
+      "explanation": "正解: A、D、F\n\nQoSは特定トラフィックを優先し安定した通信品質を保つ技術群です。音声は遅延・ジッター・損失に敏感で、一般に遅延150ms以下、ジッター30ms以下、損失1%以下、帯域30〜128kbps程度が目安です（A、D、F）。UDPでリアルタイム性が求められます。"
+    },
+    {
+      "id": 21,
+      "question": "アプリケーションフローごとに帯域幅を予約するQoSモデルは次のどれですか。",
+      "choices": {
+        "A": "IntServ",
+        "B": "DiffServ",
+        "C": "Best-effort",
+        "D": "FIFO",
+        "E": "FlowServ"
+      },
+      "answer": [
+        "A"
+      ],
+      "selectCount": 1,
+      "explanation": "正解: A\n\nQoS適用モデルには IntServ（RSVPでフロー単位に帯域予約）、DiffServ（マーキングに基づき各機器でクラス別に処理・スケーラブル）、Best Effort（優先制御なし・到着順）があります。FlowServというモデルは一般的ではありません。"
+    },
+    {
+      "id": 22,
+      "question": "QoSメカニズムの説明として正しいものは次のどれですか。（2つ選択）",
+      "choices": {
+        "A": "レイヤ2マーキングはToSを使用する",
+        "B": "レイヤ2マーキングはCoSを使用する",
+        "C": "レイヤ3でのマーキングは不可能である",
+        "D": "IP PrecedenceはDSCPより細かいトラフィック分類・マーキングが可能である",
+        "E": "ToSにはIP PrecedenceとDSCPのマーキング方式がある"
+      },
+      "answer": [
+        "B",
+        "E"
+      ],
+      "selectCount": 2,
+      "explanation": "正解: B、E\n\n分類とマーキングでは、分類したパケットに優先度を書き込みます。レイヤ2ではIEEE 802.1Qタグ内の3ビットPCPにCoS（0〜7）を設定します（B、E）。レイヤ3ではIPv4のToSを用い、IP Precedence（上位3ビット）やDSCP（上位6ビット）でマーキングします。",
+      "explanationImage": "images/figures/ch15_q22_ans.png"
+    },
+    {
+      "id": 23,
+      "question": "CatalystスイッチのデフォルトのQoS動作の説明として正しいものは次のどれですか。",
+      "choices": {
+        "A": "パケットはスイッチ内で階層的に処理される",
+        "B": "デフォルトでポートはuntrust状態である",
+        "C": "タグ付きパケット受信時にタグを除去する",
+        "D": "VoIPトラフィックをDSCP値46で転送する",
+        "E": "VoIPトラフィックをタグなしで転送する"
+      },
+      "answer": [
+        "B"
+      ],
+      "selectCount": 1,
+      "explanation": "正解: B\n\nCatalystスイッチのQoSデフォルト動作では、すべてのポートがuntrust（信頼しない）状態です。受信フレーム／パケットの既存マーキングを信頼せずデフォルト値0で上書きするため、VoIPトラフィックも含め分類・優先制御は行われません。"
+    },
+    {
+      "id": 24,
+      "question": "WRED（Weighted Random Early Detection）の動作の説明として正しいものは次のどれですか。（2つ選択）",
+      "choices": {
+        "A": "高優先度パケットを破棄する前に低優先度パケットを破棄する",
+        "B": "パケットフローを細粒度で識別する",
+        "C": "プロトコル単位で検出する",
+        "D": "キューが一杯になる前に破棄して輻輳を緩和する",
+        "E": "高優先度パケットの配送を保証する"
+      },
+      "answer": [
+        "A",
+        "D"
+      ],
+      "selectCount": 2,
+      "explanation": "正解: A、D\n\nQoSメカニズムには分類／マーキング、ポリシング／シェーピング、輻輳管理（キューイングとスケジューリング）、輻輳回避があります。WREDは優先度に応じてキュー満杯前に低優先を落とす輻輳回避です（A、D）。デフォルトのテールドロップは満杯後に破棄し、TCP再送で混雑が悪化し得ます。",
+      "explanationImage": "images/figures/ch15_q24_ans.png"
+    },
+    {
+      "id": 25,
+      "question": "Voice over WLAN構成において、GUIから設定できるQoSオプションは次のどれですか。",
+      "choices": {
+        "A": "Platinum",
+        "B": "Bronze",
+        "C": "Silver",
+        "D": "Gold"
+      },
+      "answer": [
+        "A"
+      ],
+      "selectCount": 1,
+      "explanation": "正解: A\n\n無線LAN上のVoIPはVoice over WLANと呼ばれ、スムーズな転送にはQoS設定が必要です。WLCではSSIDごとにQoS（例: Platinum＝voice）を設定できます（A）。"
+    },
+    {
+      "id": 26,
+      "question": "ネットワークを自動化するメリットとして適切なものを選択してください。（2つ選択）",
+      "choices": {
+        "A": "運用コストの削減",
+        "B": "機器設置スペースの削減",
+        "C": "信頼性を伴う迅速な設定変更",
+        "D": "ネットワーク障害発生の削減",
+        "E": "ネットワークセキュリティの強化"
+      },
+      "answer": [
+        "A",
+        "C"
+      ],
+      "selectCount": 2,
+      "explanation": "正解: A、C\n\nネットワーク自動化の利点として、デバイス構成の自動化（ポリシー／テンプレートで設定ミス低減）（C）と、デバイスOSなどソフトウェア管理の自動化（A）があります。ハードウェア設置面積や物理故障そのもの、セキュリティ強度そのものを直接変えるものではありません。"
+    },
+    {
+      "id": 27,
+      "question": "主な構成管理ツールとして正しいものを選択してください。（2つ選択）",
+      "choices": {
+        "A": "Ansible",
+        "B": "Puppet",
+        "C": "SNMP",
+        "D": "NETCONF",
+        "E": "JSON"
+      },
+      "answer": [
+        "A",
+        "B"
+      ],
+      "selectCount": 2,
+      "explanation": "正解: A、B\n\n構成管理ツールの例として Ansible（A）、Puppet（B）、Chef などがあります。AnsibleはPlaybookを用いSSH等で設定を適用します。SNMPは監視、NETCONFは設定／取得プロトコル、JSONはデータ形式であり構成管理ツールではありません。",
+      "explanationImage": "images/figures/ch15_q27_ans.png"
+    },
+    {
+      "id": 28,
+      "question": "JSONの説明として適切なものを選択してください。",
+      "choices": {
+        "A": "XMLより複雑である",
+        "B": "定義済みタグを使用する",
+        "C": "データは括弧（）で囲む",
+        "D": "配列を含む構造化データの記述に使用される"
+      },
+      "answer": [
+        "D"
+      ],
+      "selectCount": 1,
+      "explanation": "正解: D\n\nJSONはテキストベースのデータ形式で、XMLやCSVなどと並びます。階層的で比較的読みやすいのが特徴です。規則として、データを{ }で囲む、\"key\": value 形式、ペアをカンマ区切り、文字列は二重引用符、数値はそのまま、配列は[ ]で囲みます。",
+      "explanationImage": "images/figures/ch15_q28_ans.png"
+    },
+    {
+      "id": 29,
+      "question": "JSONのデータ記述形式として正しいものは次のどれですか。",
+      "choices": {
+        "A": "{\n  \"response\": {\n    \"taskid\": [];\n    \"url\": \"string\"\n  };\n  \"version\": \"string\"\n}",
+        "B": "{\n  \"response\": {\n    \"taskid\": {},\n    \"url\" _ \"string\"\n  },\n  \"version\" _ \"string\"\n}",
+        "C": "{\n  \"response\": {\n    \"taskid\": {},\n    \"url\": \"string\"\n  },\n  \"version\": \"string\"\n}",
+        "D": "{\n  \"response\", {\n    \"taskid\", {},\n    \"url\", \"string\"\n  },\n  \"version\", \"string\"\n}"
+      },
+      "answer": [
+        "C"
+      ],
+      "selectCount": 1,
+      "explanation": "正解: C\n\nJSONの文法（データを{ }で囲む、\"key\": value、カンマ区切り、配列は[ ]など）に従った記述が正解です。必要な箇所のカンマ欠落や、キーと値の間のコロン欠落がある選択肢は不正解になります。"
+    },
+    {
+      "id": 30,
+      "question": "REST APIでサポートするエンコード方式は次のどれですか。（2つ選択）",
+      "choices": {
+        "A": "SGML",
+        "B": "JSON",
+        "C": "EBCDIC",
+        "D": "YAML",
+        "E": "XML"
+      },
+      "answer": [
+        "B",
+        "E"
+      ],
+      "selectCount": 2,
+      "explanation": "正解: B、E\n\nRESTはHTTP/HTTPSのURL経由で機器の設定や情報取得を行う仕組みで、JSONやXMLを扱えます（B、E）。Catalyst 9000、ASR 1000、DNA Centerなどが対応例です。SGMLは文書マークアップ、EBCDICは文字コード、YAMLは別のデータ形式です。",
+      "explanationImage": "images/figures/ch15_q30_ans.png"
+    },
+    {
+      "id": 31,
+      "question": "REST APIで利用できるメソッドは次のどれですか。（2つ選択）",
+      "choices": {
+        "A": "GET",
+        "B": "PUSH",
+        "C": "PULL",
+        "D": "PUT",
+        "E": "ERASE"
+      },
+      "answer": [
+        "A",
+        "D"
+      ],
+      "selectCount": 2,
+      "explanation": "正解: A、D\n\nREST APIはHTTPリクエスト／レスポンスで通信し、メソッドでサーバ側処理を指定します。GETは情報取得（A）、PUTは設定変更／置換（D）、POSTは送信／作成、DELETEは削除です。CRUD（Create/Read/Update/Delete）に対応付けると POST/GET/PUT/DELETE となります。",
+      "explanationImage": "images/figures/ch15_q31_ans.png"
+    }
+  ]
+}

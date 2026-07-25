@@ -1,0 +1,86 @@
+﻿ロ
+次 の 図 と ス イ ッ チ の 出 力 を 参 照 し 、 Catalyst 2960 ス イ ッ チ に 接 続 さ れ
+た ホ ス ト A と ホ ス ト B 間 の 通 信 を 可 能 に す る た め に 必 要 な 設 定 を 選 択 し
+て く だ さ い 。 ( 2 つ 選 択 )
+A.
+Router (config) #interface fastethernet 0 / 0
+Router (config-if) #no shutdown
+Router (config-if)#interface fastethernet 0 / 0.1
+Router (config-subif) #encapsulation dotlq 10
+Router(config-sub1f)#ip address 192.168.10.1 255.255.255 』
+Router (config-subif) #interface fastethernet 0 / 0.2
+Router (config-subif) #encapsulation dotlq 20
+Router(config-subif)#ip address 192.168.20.1 255.255.255 』
+Switch (config) #interface range fastethernet 0 / 2
+Switch (config- if-range) #switchport mode access
+第 4 章
+F20 / 0
+く LAN と く N 間 ル ー テ ィ ン グ ( 問 題 )
+FaO/1
+B.
+FaO/3
+FaO/2
+く ホ ス ト 日 >
+ー p ア ド レ ス : 192.168.20.3 / 24
+Default Gateway : 19216 圧 20.1
+く ホ ス ト A >
+ア ド レ ス : 192.168.1 し 3 / 24
+De 信 朝 tGateway : 19216 圧 10.1
+Router (config) #router ospf 1
+Router (config-router) #network 192.168.10.0
+Router (config-router) #network 192.168.20.0
+Router (config) #interface fastethernet 0 / 0
+Router (config-if)#no shutdown
+Router (config-if)#interface fastethernet 0 / 0.10
+Router (config-subif) #encapsulation dotlq
+Router(config-subif)#ip address 192.168.10.1 255.255.255.0
+Router (config-subif) #interface fastethernet 0 / 0.20
+Router (config-subif) fencapsulation dotlq
+Router(config-subif)fip address 192.168.20.1 255.255.255 』
+Switch (config) #interface fastethernet 0 / 1
+Switch (config- (f) #switchport mode trunk
+Switch (config) #ip default-gateway 192.168.1.1
+Switch (config) #interface vlan 1
+Switch(config-if)#1p address 192.168.1.3 255.255.255.0
+Switch (config-if)#no shutdown
+C.
+ホ ス ト A
+ホ ス ト B
+Switch\show vlan brief
+D.
+Ports
+ド 訒 / 4.
+ド 訒 / 5.
+ド 訒 / 6
+ド 訒 / 1.
+ド 訓 / 7 を ド 訓 / 8 , Gi0/1
+F 訓 / 2
+ド 訓 / 3
+Status
+actlve
+VLAN
+Name
+default
+10
+れ 0010
+VLAN0020
+1 圓 0
+VLANIOOO
+1 圓 2
+fddi-default
+10 旧
+token-ring-defau t
+1 圓 4
+fddinet-default
+1 圓 5
+trnet-default
+active
+actlve
+actlve
+act/unsup
+act/unsup
+act/unsup
+act/unsup
+E.
+F.
+・ P210

@@ -1,0 +1,36 @@
+﻿44.
+C 、 D 、 F
+OSPFv3 の 基 本 設 定 は 、 次 の 手 順 で 行 い ま す 。
+① OSPFv37 ロ セ ス の 起 動
+② ル - ダ D の 設 定
+③ イ ン タ ー フ ェ イ ス で OSPFv3 の 有 効 化
+蛉 P372
+構 文 '
+OSPFv3 プ ロ セ ス の 起 動
+( config ) 弁 ipv6 router ospf く process- id>
+イ ン タ ー フ ェ イ ス で OSPFv3 の 有 効 化
+( config-rtr) #router-id く router- id>
+ル ー ダ D の 設 定
+( config-rtr) を
+( config-if) ipv6 ospf く process- id> area く area-id>
+05C 。 ル ー タ で 丨 Pv6 ル ー テ ィ ン グ プ ロ ト コ ル を 実 装 す る 場 合 、 グ ロ ー バ ル コ
+ン フ ィ ギ ュ レ ー シ ョ ン モ ー ド で ipv6 uni ( ast - routing コ マ ン ド を 使 用 し て
+lPv6 ル ー テ ィ ン グ 機 能 を 有 効 化 し て お く 必 要 が あ り ま す 。
+ル ー タ の イ ン タ ー フ ェ イ ス に 甲 v4 ア ド レ ス が 割 り 当 て ら れ て い る 場 合 は 、
+OSPFv2 と 同 じ 規 則 で ル ー ダ D が 選 択 さ れ る た め 、 router-id コ マ ン ド は 設 定 し
+な く て も 構 い ま せ ん 。
+OSPFv3 で は network コ マ ン ド は 使 用 で き ま せ ん (B)O 選 択 肢 A と E は 不 正 な コ
+マ ン ド で す 。
+v4 ア ク セ ス リ ス ト
+劃 Pv4 ア ク セ ス リ ス ト の 概 要
+■ 番 号 付 き 標 準 A ( L
+■ 番 号 付 き 拡 張 A ( L
+■ 名 前 付 き A ( L
+ー ACL の 検 証
+試 験 対 策
+406
+OSPFv3 の 基 本 設 定 コ マ ン ド を 覚 え て お き ま し よ う 。
+・ OSPFv3 の 設 定 前 に 、 ipv6 unicast-routing コ マ ン ド を 実 行 す る こ と
+・ ′ 4 ア ド レ ス が 設 定 済 み の 場 合 、 router-id コ マ ン ド は オ フ シ ョ ン
+・ OSPFv3 イ ン タ - フ ェ イ ス 上 で 有 効 化 (network コ マ ン ド は 使 用 で き
+な い )

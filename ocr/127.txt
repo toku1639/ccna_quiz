@@ -1,0 +1,41 @@
+﻿DSW2 ー ASWI の セ グ メ ン ト で は ル - ト バ ス コ ス ト が 同 じ た め 、 ブ リ ッ ジ D
+を 比 較 し ま す 。 DSW2 の ブ リ ッ ジ フ ラ イ オ リ テ ィ の 方 が ASWI よ り 小 さ い た め 、
+DSW2 の G02 が 指 定 ボ ー ト に な り ま す 。
+ASWI ー ASW2 間 の 2 つ の セ グ メ ン ト で は 、 ASWI の 方 が 小 さ い ル ー ト パ ス コ ス
+ト を 持 っ た め 、 ASWI の Fa0 / 1 と Fa0 / 2 が 指 定 ボ - ト に な り ま す 。
+最 終 的 に 、 ル - ト ボ - ト と 指 定 ボ ー ト の ど ち ら に も 選 択 さ れ な い ASWI の
+60 ′ 2 と ASW2 の FaO / 5 が 代 替 ポ ー ト ( テ ィ ス カ ー テ ィ ン グ 状 態 ) に な り ま
+DSWI D デ ィ ス ト リ ビ ュ ー シ ョ ン RP DSW2
+す (D)O
+【 RSTP の ボ一 ト ロ ー ル 】
+Priority : 4096
+MAC Address : 001 d ℃ b89.121 2
+GiO/l
+GiO/2
+Altn
+GiO/1 GiO/
+ASWI-
+FaO/2
+FaO/ 1
+0
+Priority : 32768
+MACAddress : 001d. Oac3 1212
+Priority : 8192
+MAC Address : 001 d ℃ b893434
+GiO/1
+GiO/2
+Priorlty : 32768
+MAC Address : 001 d. 0aC33434
+ア ク セ ス 層
+Altn
+FaO/6
+FaO/7
+ASW2
+0
+第 ⑥ 圍
+・ EtherChannel の ト ラ ブ 丿 レ シ ュ ー テ ィ ン グ
+・ EtherChanneI の 設 定 と 検 証
+■ EtherChannel の 概 要
+EtherChanneI
+RP : ル ー ト ボ - ト 、 DP : 指 定 ポ ー ト 、 A n : 代 替 ポ - ト
+264

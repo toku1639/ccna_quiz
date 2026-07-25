@@ -1,0 +1,89 @@
+﻿出 力 ④ の status 「 t 「 unking 」 か ら 、 ス イ ッ チ ボ - ト が ト ラ ン ク と し て 動 作 し て
+い る こ と を 確 認 で き ま す 。
+【 show interfaces switchport コ マ ン ド の 出 力 例 】
+Switch#show interfaces faO/1 switchport 朝
+Name : Fa0/ 1
+Switchport : Enabled ← ス イ ッ チ ボ ー ト と し て 動 作 し て い る
+Administrative MOde. trunk ← 設 定 し た モ ー ド
+Operational MOde : trunk ← 実 際 の 動 作 モ ー ド
+Administrative Trunking Encapsulation : dOtlq
+Operational Trunking EncaPSulation: dOtlq
+Negotiation Of Trunking : On ← DTP は 有 効 化
+Access MOde VLAN: 10 (VLANOOIO) ← ア ク セ ス ポ ー ト と し て 動 作 し た と き の VLANID
+Trunking Native MOde VLAN: 1 (default ) ← ネ イ テ イ プ v い N の 情 報
+Voice VLAN. none
+← 音 声 V い N の 設 定 は な し
+Administrative private—vlan host—association: none
+Administrative private-vlan mapping: none
+Administrative private-vlan trunk native VLAN. none
+Administrative private-vlan trunk encapsulation. dOtlq
+Administrative private-vlan trunk normal VLANS : none
+Administrative private—vlan trunk private VLANS : none
+OperationaI private¯vlan. none
+Trunking VLANs Enabled: ALL ← ト ラ ン ク で 許 可 し て い る v [ AN ( デ フ ォ ル ト は A )
+Pruning VLANS Enabled: 2 -1001
+Capture MOde Disabled
+Capture VLANs Allowed : ALL
+Protected : false
+Appliance trust: none
+出 力 の 4 行 目 ( コ マ ン ド を 入 力 し た 行 は 除 く ) の 「 OperationaI Mode: trunk 」
+か ら 、 ス イ ッ チ ボ ー ト が ト ラ ン ク と し て 動 作 し て い る こ と を 確 認 で き ま す 。
+show 甲 i nterface brief (B) は イ ン タ ー フ ェ イ ス の 要 約 情 報 を 、 show
+lnterfacesvlan (D) は 指 定 し た VLAN の 理 イ ン タ ー フ ェ イ ス (SVI) を 表 示 し
+ま す 。 い す れ も ト ラ ン ク 設 定 を 確 認 す る こ と は で き ま せ ん 。
+選 択 肢 C は 不 正 な コ マ ン ド で す 。
+19.
+P168
+ス イ ッ チ ボ ー ト の 設 定 モ ー ド が dynamic desirable ま た は dynamic auto の 場 合 、
+DTP を 無 効 に す る こ と は で き ま せ ん (A)O あ ら か じ め “ ( ess ま た は な unk に 設
+定 し て お く 必 要 が あ り ま す 。 switchport mode access コ マ ン ド を 使 用 し て 明 示
+的 な ア ク セ ス ホ ー ト に 設 定 す る と 、 DTP は 自 動 的 に 無 効 に な り ま す (c 、 D)O
+ま た 、 次 の コ マ ン ド を 使 用 す る こ と で DTP を 無 効 化 す る こ と も で き ま す 。
+第 DTP の 無 効 化
+( config-if) #switchport nonegotiate
+※ 再 び DTP を 有 効 に す る に は 、 no switchport nonegotiate コ マ ン ド を 実 行 す る
+DTP を 無 効 に す る こ と と 、 VTP ド メ イ ン や STP の 設 定 は 無 関 係 で す (B 、 E) 。
+第 4 章
+く LAN と く LAN 間 ル ー テ ィ ン グ ( 解 答 )
+20.
+A 、 E
+・ P168
+show interfacestrunk (A) お よ び showinterfacesswitchport (E) コ マ ン ド で は 、
+次 の 出 力 が 示 す よ う に イ ン タ ー フ ェ イ ス の ト ラ ン ク 設 定 を 確 認 す る こ と が で
+き ま す 。
+【 show interfaces trunk コ マ ン ド の 出 力 例 】
+Switch#show interfaces fastethernet 0 / 1 trunk[@@
+MOde
+Encapsulation StatuS
+802. 1
+trunking
+②
+Vlans allowed on trunk ← ⑥
+ト 4094
+Vlans allowed and active in management domain
+← ⑦
+1.1 20 卩 0
+Native vlan
+Port
+F 訒 / 1
+Port
+F 訓 / 1
+Port
+F 訓 / 1
+Vlans in spanning tree forwarding state and not pruned ← ⑧
+1 コ 0 30
+① Po 員 : ト ラ ン ク ポ ー ト と し て 動 作 し て い る ポ ー ト 名
+② Mode : 設 定 し て い る ス イ ッ チ ボ ー ト の モ ー ド ( 固 定 の trunk の 場 合 「 on 」 、 a ( ( 255 の 場
+③ En ( 叩 5 し 扉 ion : ト ラ ン ク プ ロ ト コ ル の タ イ プ ( DTP に よ っ て 動 的 に 選 択 さ れ た 場 合
+「 午 802 」 q 」 と 表 示 さ れ る )
+④ t め : 現 在 の ト ラ ン ク 状 況 ( 非 ト ラ ン ク の 場 合 は 「 not-trunking 」 と 表 示 さ れ る )
+⑤ Nativevlan - ネ イ テ ィ フ VLAN
+⑥
+ト ラ ン ク で 許 可 さ れ て い る VLAN ( デ フ ォ ル ト で は す べ て の VLAN を 許 可 )
+⑦ ⑥ で 示 さ れ た V し AN の う ち 、 ア ク テ イ プ な VLAN
+⑧ ⑦ で 示 さ れ た VLAN の う ち 、 STP の フ ォ ワ ー デ ィ ン グ 状 態 で VTP プ ル ー 二 ン グ ( 解 答 40
+を 参 照 ) さ れ て い な い VLAN
+Port
+ド 訒 / 1
+201
+200

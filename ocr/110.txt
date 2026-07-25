@@ -1,0 +1,102 @@
+﻿ロ
+PortFast を 有 効 化 し て い る ス イ ッ チ ボ ー ト で BPDU を 受 信 し た と き 、 そ
+の ボ ー ト を 無 効 化 す る 機 能 は 次 の ど れ で す か 。
+A.
+ル ー ト ガ ー ド
+BPDU カ ー ド
+B.
+BPDU フ ィ ル タ リ ン グ
+C.
+UplinkFast
+D.
+BackboneFast
+E.
+ロ
+21.
+Po ′ tFast を 設 定 し た ス イ ッ チ は ど の よ う に 動 作 し ま す か 。 正 し い も の を
+選 択 し て く だ さ い 。
+A.
+STP の ポ- ト が コ ン バ - ジ ェ ン ス す る ま で の 待 機 時 間 を 短 縮 さ
+せ る
+BPDU を 受 信 す る と ボ ー ト を 無 効 に す る
+B.
+リ ス ニ ン グ 状 態 か ら フ ォ ワ ー デ ィ ン グ 状 態 へ 即 時 に 移 行 す る
+C.
+D.
+障 害 発 生 時 の バ ス の 切 り 替 え 時 間 を 短 縮 さ せ る
+BPDU の 送 信 間 隔 を 短 縮 さ せ る
+E.
+第 5 章
+P257
+STP(E 題 )
+P256
+ロ
+ス イ ッ チ 間 の ボ ー ト で P 。 rtFast を 有 効 に し た 場 合 、 ど の よ う な 事 態 に な
+り ま す か 。 適 切 な も の を 選 択 し て く だ さ い 。
+A.
+ル ー プ の 検 出 に 失 敗 す る
+B.
+ス イ ッ チ 間 の ボ - ト は e 舮 disab に d 状 態 に な る
+C.
+ス イ ッ チ 間 の ポ ー ト で BPDU の 送 受 信 が 停 止 さ れ る
+D.
+VTP に よ る VLAN 構 成 情 報 が 通 知 さ れ る よ う に な る
+ル ー ト ボ ー ト か ダ ウ ン し た 際 の STP の 再 計 算 時 間 か 短 縮 さ れ る
+E.
+蛉 P256
+ロ
+25.
+( a ね ⅳ st ス イ ッ チ の す べ て の ア ク セ ス ポ - ト で PortFast を 有 効 化 す る コ
+マ ン ド は 次 の ど れ で す か 。
+( config-if) #spanning-tree portfast enable
+( config-if) #spanning-tree portfast
+( config) *spanning-tree portfast default
+( config) #spanning-tree portfast access
+( config-if)#spanning-tree portfast mode access
+< CO ( O Lu
+P258
+ロ 26
+BPDU ガ
+ー ド を 有 効 化 す る コ マ ン ド は 次 の ど れ で す か 。 ( 2 つ 選 択 )
+( config) *spanning-tree portfast bpduguard default
+A.
+( config-if) #spanning-tree bpduguard enable
+B.
+( config) *spanning-tree bpduguard default
+C.
+( config-if) #spanning-tree bpduguard
+D.
+( config-if)#spanning-tree portfast bpduguard
+E.
+ロ
+23.
+ト ラ ン ク ポ ー ト で po 「 tFast を 有 効 に す る た め の コ マ ン ド は 次 の ど れ で
+す か 。
+A.
+( config) #spanning-tree portfast default
+( config )#spanning-tree portfast enable trunk
+圧
+( config) #spanning-tree portfast bpduguard default
+C.
+(config- (f) #spanning-tree portfast trunk
+D.
+( config- (f)#spanning-tree trunk portfast
+E.
+P258
+ロ
+27.
+RSTP の 説 明 と し て 正 し い も の は 次 の ど れ で す か 。 ( 2 つ 選 択 )
+A.
+RSTP は 新 し い ボ ー ト の 役 割 を 定 義 し て い る
+RSTP は 新 し い ボ - ト の 状 態 を 定 義 し て い な い
+B.
+RSTP は PVST + と 連 動 し て 使 用 で き な い
+C.
+RSTP は 従 来 の IEEE 802.1 D STP と 互 換 性 が あ る
+D.
+RSTP は シ ス コ か 開 発 し た STP の 拡 張 機 能 で あ る
+E.
+P256
+P258
+231
+2 3 0

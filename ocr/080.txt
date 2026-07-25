@@ -1,0 +1,82 @@
+﻿ロ
+デ フ ォ ル ト の 状 態 で 動 作 し て い る ス イ ッ チ で 、 V [ ANI の フ レ ー ム に タ
+グ を 付 加 し た い と 考 え て い ま す 。 こ の と き 実 行 す る コ マ ン ド は 次 の ど れ
+で す か 。 ( 2 つ 選 択 )
+( config) *no native vlan 1
+A.
+( config-if) #switchport trunk native vlan 99
+B.
+( config-if) 0 native vlan 1
+C.
+( config-if) #switchport nonegotiate
+D.
+( config) # vl 聞 dotlq tag native
+E.
+ロ
+ト ラ ン ク リ ン ク 上 の 帯 域 幅 を 増 加 さ せ る た め 、 デ フ ォ ル ト V い N と
+22.
+VLANI 0 の フ レ ー ム の み 転 送 を 許 可 し た い 。 こ の と き 必 要 な 設 定 は 次 の
+ど れ で す か 。
+A.
+(config- (f) #switchport trunk vlan 1 は 0.1002-1005
+(config- (f)*switchport trunk allowed ⅵ 田 1 1.10.1 圓 2 -1005
+圧
+(config-if)#switchport allowed vlan 1 は 0.1002-1 圓 5
+C.
+(config- (f) Yswitchport native vlan 1 を 1 の 1002-1005
+D.
+(config- (f) #switchport trunk allowed vlan add 10
+E.
+第 4 章
+く LAN と く N 間 ル ー テ ィ ン グ ( 問 題 )
+P202
+P203
+ロ
+次 の よ う に 設 定 さ れ た ス イ ッ チ の ボ ー ト で 、 タ グ な し フ レ ー ム を 受 信 し
+た 場 合 、 ス イ ッ チ は ど の よ う に 処 理 し ま す か 。 正 し い も の を 選 択 し て く
+だ さ い 。
+ロ
+23.
+ト ラ ン ク ボ ー ト か ら VLANIOO を 削 除 す る た め の コ マ ン ド は 次 の ど れ で
+す か
+0 ( し O W
+( config- (f)#switchport trunk allowed vlan 100
+( config- (f)#switchport trunk allowed vlan add 100
+( config- (f)#switchport trunk allowed vlan remove 100
+(config- (f)#switchport trunk no vlan 100
+(config-if)#no vl 聞 100
+Switch#show running-config
+く Output omitted>
+interface FastEthernet0 / 1
+switchport access vlan 11
+switchport trunk native vlan 10
+switchport trunk allowed vl 聞 10 ー 100
+switchport trunk encapsulation dOtlq
+switchport mode trunk
+A.
+V [ ANI の フ レ ー ム と し て 処 理 す る
+VLANIO の フ レ ー ム と し て 処 理 す る
+B.
+VLANII の フ レ ー ム と し て 処 理 す る
+C.
+VLANIOO の フ レ ー ム と し て 処 理 す る
+D.
+E.
+破 棄 す る
+吟 P203
+ロ
+24
+VLAN99 を ネ イ テ イ プ VLAN に 変 更 す る た め の コ マ ン ド は 次 の ど れ で
+す か 。
+A.
+( config- (f) #switchport native vlan 99
+( config ) #trunk vlan 99 native
+圧
+( config- (f) #switchport trunk vlan 99 native
+C.
+( config- (f)#switchport trunk native vl 99
+D.
+(config)#native vlan 99
+E.
+・ P204
+・ P203

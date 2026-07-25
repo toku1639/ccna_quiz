@@ -1,0 +1,102 @@
+﻿ロ
+ア ク セ ス ポ ー ト の デ フ ォ ル ト の VLAN は 次 の ど れ で す か 。
+D.
+1024
+B.
+E.
+32768
+C.
+999
+FaO/2
+FaO/1
+匚 ]
+匚 」
+ホ ス ト B
+10 コ .1 .11 / 24
+ホ ス ト A
+10 コ .1 .10 / 24
+第 4 章
+P189
+く LAN と く N 間 ル ー テ ィ ン グ ( 問 題 )
+ロ
+7.
+初 期 化 さ れ た ( a ね ツ st ス イ ッ チ で 次 の コ マ ン ド を 実 行 す る と 、 ど う な り
+ま す か 。
+Switch ( config) # interface fastethernet 0 / 1
+Switch ( config-if)#switchport access vlan 10
+SW1#shOW running-config
+く Output omitted>
+interface FastEthernetO / 1
+switchport access vlan 10
+switchport mode access
+switchport nonegotiate
+interface FastEthernet0 / 2
+switchport access vl 聞 20
+switchport mode access
+switchport nonegotiate
+A.
+Fa0/1 と FaO / 2 の ポ ー ト で DTP か 動 作 し て い な い
+FaO/1 と FaO/2 で allowed ⅵ an の 設 定 が さ れ て い な い
+B.
+C.
+ホ ス ト A と ホ ス ト B に DNS サ ー ハ の 設 定 か さ れ て い な い
+FaO / 1 と FaO / 2 の ボ ー ト が ト ラ ン ク ポ ー ト に な っ て い な い
+D.
+E.
+ARP 要 求 が 届 か な い
+A.
+コ マ ン ド は 受 理 さ れ 、 V い N10 が ⅵ an. dat に 追 加 さ れ る
+B.
+ス イ ッ チ ボ ー ト を ア ク セ ス ポ ー ト に 設 定 し て い な い た め 、 コ マ
+ン ド は 拒 否 さ れ る
+VLAN 1 0 を 作 成 し て い な い た め 、 コ マ ン ド は 拒 否 さ れ る
+C.
+D.
+コ マ ン ド は 拒 否 さ れ 、 FaO / 1 の ポ ー ト LED が オ レ ン ジ に 点 灯 す る
+ⅵ an 記 at を 作 成 し て い な い こ と を 讐 告 す る メ ッ セ ー ジ が 表 示 さ
+E.
+れ る
+P189
+ロ
+8 ・
+( at 引 yst ス イ ッ チ に VLAN2 を 作 成 し 、 FaO / 1 イ ン タ ー フ ェ イ ス に 割 り 当
+て る た め の コ マ ン ド は 次 の ど れ で す か 。 ( 3 つ 選 択 )
+A.
+switch (conf (g) #interface vlan 2
+Switch (config)#interface fastethernet 0 / 1
+B.
+Switch (config-if )#switchport vl 聞 2
+C.
+Switch (config-if 溿 vl ョ n id 2
+D.
+Switch (conf ig-if )#switchport mode access
+E.
+Switch (config-if )#switchport access vlan 2
+Switch (config) # vl 聞 2
+G.
+ロ
+現 在 、 ス イ ッ チ の FaO / 3 に 割 り 当 て ら れ て い る VLAN を 確 認 で き る コ マ
+ン ド は 、 次 の ど れ で す か 。 ( 4 つ 選 択 )
+A.
+ShOW running-config
+ShOw startup-config
+B.
+ShOw vtp status
+C.
+ShOw interfaces fastethernet 0 / 3 switchport
+D.
+ShOw interfaces trunk
+E.
+show interfaces status
+E
+show vlan
+G.
+show ip interface brief
+H.
+P190
+ロ
+次 の 設 定 が さ れ て い る ス イ ッ チ に ホ ス ト A と ホ ス ト B を 接 続 し ま し た が 、
+ホ ス ト A と ホ ス ト B は 通 信 す る こ と が で き ま せ ん 。 通 信 で き な い 原 因 と
+し て 正 し い も の は 次 の ど れ で す か 。
+165
+164

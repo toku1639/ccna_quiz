@@ -1,0 +1,114 @@
+﻿ロ 18
+複 数 の 内 部 ロ ー カ ル ア ド レ ス を 、 外 部 ネ ッ ト ワ ー ク に 接 続 す る イ ン タ ー
+フ ェ イ ス の 1 つ の ア ド レ ス に 対 応 さ せ る に は 、 NAT の 設 定 に ど の オ プ シ ョ
+ン を 追 加 し ま す か 。
+A.
+statlC
+list
+B.
+C.
+ロ
+172.16.2.0 / 24 ネ ッ ト ワ ー ク 上 の す べ て の ホ ス ト が 、 ル ー タ の Se ⅱ 0 イ
+ン タ ー フ ェ イ ス の ア ド レ ス を 使 用 し て 同 時 に イ ン タ ー ネ ッ ト ヘ ア ク セ
+ス で き る よ う に す る た め の 設 定 は 次 の ど れ で す か 。
+第 12 章
+イ ン タ ー ネ ッ ト 接 続 と WAN ( 問 題 )
+ロ ロ ロ
+inside
+overload
+D.
+E.
+SO
+1922 コ 」 / 24
+イ ン タ - ネ ッ ト
+po 引
+172-16-20 / 24
+P501
+A.
+(config)yaccess-list 1 permit 17 乙 16.2.0 0 』 』 フ 55
+(config)Yip nat inside source list 1 interface serial 0
+( config) Yinterface ethernet 0
+(config-if) #ip nat inside
+(config-if) #interface serial 0
+(config-if) #ip nat outside
+(config)#access-list 1 deny 172.16.2.0 0.0.0.255
+(config) #ip nat inside source list 1 interface serial 0 ove 0 記
+(config) #interface ethernet 0
+(config-if)\ip nat inside
+(config-if)\interface serial 0
+(config-if)\ip 計 outside
+(config)Yaccess-list 1 permit 17 乙 16.2.0 0 』 』 . 255
+(config) 当 ゆ nat inside source 1 interface serial 0 overload
+(config) #interface ethernet 0
+(config-if) #ip nat inside
+(config-if) #interface serial 0
+(config-if)#ip nat outside
+(config)#access-list 1 permit 1 ? 2.16.2.0 0.0.0.255
+(config) #ip nat inside source list 1 interface serial 0 overload
+(config-if)hnterface serial 0
+(config-if)#ip nat outside
+ロ 19
+ネ ッ ト ワ ー ク 管 理 者 が 、 PAT の 設 定 後 に 次 の よ う な NAT テ ー プ ル の 出 力
+を 確 認 し ま し た 。 出 力 を 参 照 し て 、 外 部 ネ ッ ト ワ ー ク へ 送 信 す る バ ケ ッ
+ト の 送 信 元 ア ド レ ス を 選 択 し て く だ さ い 。
+Router#shOW ip nat translations
+Pro lnside global
+lnside local
+tcp 17 乙 18.1 圓 . 1 : 36825 10.4.4.4 : 36825
+tcp 1 〃 . 18.1 圓 . 1 : 4 団 10.4.4.5 : 46 囲 0
+0utside 910b 訌
+172.18.110. 1 : 80
+165.18.115. 1 : 80
+0utside local
+172.18.11 工 1 : 80
+155.18.115. 1 : 80
+B.
+172.1 & 1 10.1
+1 65.18.115.1
+D.
+E.
+A.
+172.18.100.1
+B.
+10.4.44
+C.
+10.4.4.5
+P502
+C.
+ロ
+ネ ッ ト ワ ー ク 管 理 者 が 、 PAT の 設 定 後 に 次 の よ う な NAT テ ー プ ル の 出 力
+を 確 認 し ま し た 。 出 力 を 参 照 し て 、 外 部 ネ ッ ト ワ ー ク か ら 内 部 ネ ッ ト ワ ー
+ク 宛 の バ ケ ッ ト の 宛 先 ア ド レ ス を 選 択 し て く だ さ い 。
+Routerfshow ip nat translations
+Pro lnside 0bal
+lnside local
+tcp 192.18.11L1 : 14555 10.1 コ コ 0 : 14555
+tcp 192.18.111.1 : 48846 10.1.1.11 : 48846
+0utside global
+20 圧 1 & 110.1 : 80
+211.10.2 圓 . 1 : 8 0
+0utside 10 に
+2 圓 コ & 110.1 : 80
+211.1 圧 2 圓 . 1 : 80
+D.
+20 住 1 & 1 10.1
+211.10.200.1
+D.
+E.
+A.
+1 92 コ & 1 1 1 . 1
+B.
+10.1.1.10
+C.
+10.1.1.11
+(config)iaccess-list 1 permit 1 ? 2.162.0 0.0 』 .255
+(config) iip nat inside source list 1 interface serial 0 overload
+(config)iinterface ethernet 0
+(config-if)\ip nat inside
+(config-if)\interface serial 0
+(config-if)\ip nat outside
+E.
+P503
+479
+478
+P500

@@ -1,0 +1,78 @@
+﻿① フ ロ ー レ コ ー ド の 作 成
+フ ロ ー レ コ ー ド を 作 成 し 、 key フ ィ ー ル ド お よ び nonkey フ ィ ー ル ド を 指 定 し
+ま す ( n 。 nkey フ ィ ー ル ド 値 を 変 更 し て も 新 規 フ ロ ー は 作 成 さ れ ま せ ん 。 パ
+ケ ッ ト 数 や バ イ ト 数 を n 。 nkey フ ィ ー ル ド に 指 定 で き ま す ) 。
+② フ ロ ー エ ク ス ポ ー タ の 設 定
+収 集 し た ト ラ フ ィ ッ ク 情 報 の 出 力 先 を 指 定 し ま す 。
+③ フ ロ ー モ ニ タ の 作 成
+フ ロ ー モ ニ タ を 作 成 し 、 レ コ ー ド と フ ロ ー エ ク ス ポ ー タ を 指 定 し ま す 。
+④ フ ロ ー モ ニ タ の 適 用
+イ ン タ ー フ ェ イ ス に 対 し て フ ロ ー モ ニ タ を 適 用 し ま す 。
+⑤ フ ロ ー サ ン プ ラ の 設 定 ( オ プ シ ョ ン )
+フ ロ ー サ ン プ ラ を 作 成 し て バ ケ ッ ト を 選 択 す る モ ー ド と レ - ト を 指 定 し 、
+イ ン タ ー フ ェ イ ス に 適 用 し ま す 。
+show ip 剌 OW expo 代 コ マ ン ド (A) で は 、 Net 日 OW 工 ク ス ポ ー ト が 正 し く 設 定
+さ れ て い る か を 認 で き ま す 。 そ の 他 の 選 択 肢 は 不 正 な コ マ ン ド で す 。
+【 showipflowexport コ マ ン ド の 出 力 例 】
+RT1#show ip flow export@@
+FIOW export v9 is enabled for main cache
+Export source and dest ination details
+VRF ID : Default
+Destination(1) 10 . 1.1.100 ( 9995 ) ・ フ ロ ー を 送 信 す る 宛 先 刎 p ア ド レ ス と ボ ー ト 番 号
+Version 9 flOw records
+21 flows exported in 12 udp datagrams
+0 flows failed due to
+lack of export packet
+export packets
+sent up tO process level
+were
+export packets
+dropped due t0 no fib
+were
+dropped due tO adj acency issues
+export packets
+were
+dropped due tO fragmentation failures
+export packets
+Wer e
+export packets
+dropped due tO encapsulation fixup 士 日 i lures
+were
+第 14 章
+ネ ッ ト ワ ー ク デ バ イ ス の 管 理 ( 解 答 )
+44.
+A 、 B
+43.
+・ P566
+・ P565
+Flexible NetFlow は 、 NetFIow バ ー ジ ョ ン 5 と 同 様 に ル ー タ を 経 由 す る ト ラ
+フ ィ ッ ク の 統 計 情 報 を 収 集 で き る C 。 IOS 機 能 の 1 つ で す 。
+引 e 刈 ble NetFIow で は 、 NetFlow バ ー ジ ョ ン 5 で 固 定 さ れ て い た 7 つ の ke / フ ィ ー
+ル ド を 拡 張 し 、 よ り 多 く の フ ィ ー ル ド か ら 自 由 に 選 択 し て フ ロ ー を 柔 軟 に 識
+別 す る こ と が で き ま す 。
+Flexible Ne 旧 ow は 、 次 の 4 つ の コ ン ボ ー ネ ン ト で 構 成 さ れ ま す 。
+・ フ ロ ー レ コ ー ド (FlowRecord)
+ⅸ ey フ ィ ー ル ド と nonkey フ ィ ー ル ド の 組 み 合 わ せ (B)
+フ ロ ー エ ク ス ポ ー タ (FIow Exporter)
+- キ ャ ッ シ ュ 内 の ト ラ フ ィ ッ ク 情 報 を NetFlow コ レ ク タ が 稼
+働 す る 外 部 サ ー バ に 工 ク ス ポ ー ト ( 出 力 ) す る (c)
+・ フ ロ - モ 二 タ (FIowMonitor)
+・ ト ラ フ ィ ッ ク の 収 集 を 実 行 す る た め に イ ン タ ー フ ェ イ ス に
+適 用 す る (A)
+・ フ ロ ー サ ン プ ラ (FlowSampIer)
+・ 分 析 対 象 の バ ケ ッ ト 数 を 制 限 し 、 Flexible NetFlow に よ る
+( PU 使 用 率 を 軽 減 す る た め に 使 用 さ れ る (D)
+Flexible NetFlow は 、 次 の 手 順 で 設 定 し ま す 。
+SLA ① service Level Agreement) は 、 測 定 用 の ハ ケ ッ ト を 定 期 的 に 生 成
+し て 特 定 の 甲 ア ド レ ス へ 送 信 し 、 ネ ッ ト ワ - ク の パ フ ォ ー マ ン ス を 監 視 お よ
+び 測 定 す 箚 OS 機 能 の ひ と つ で す 。 甲 SLA を 利 用 す る と 、 新 し い P サ ー ビ ス の
+導 入 が 容 易 に な り 、 ネ ッ ト ワ ー ク の 信 頼 性 が 向 上 し ま す 。
+SLA で は 、 次 の よ う な こ と が で き ま す 。
+・ エ ッ ジ ツ ー エ ッ ジ の ネ ッ ト ワ ー ク の ア ベ イ ラ ヒ リ テ ィ 監 視
+例 ) バ ケ ッ ト ロ ス の 統 計 情 報
+・ ネ ッ ト ワ ー ク パ フ ォ ー マ ン ス の 監 視 と 表 示 (B)
+例 ) ネ ッ ト ワ ー ク の 遅 延 と 応 答 時 間
+・ ネ ッ ト ワ ー ク 動 作 の ト ラ ブ ル シ ュ ー テ ィ ン ク
+例 ) 工 ン ド ッ ー エ ン ド の ネ ッ ト ワ ー ク 接 性 の 認 (A)
+5 9 5
+594

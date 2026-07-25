@@ -1,0 +1,95 @@
+﻿ロ
+ス イ ッ チ に 識 別 名 を 設 定 す る た め の コ マ ン ド は 次 の ど れ で す か 。
+( config) #host く n 訓 e 〉
+( config) #switch name く name>
+( config) 弁 1P host く name>
+( config) *switch く name>
+( config) #hostname く name>
+E.
+VTY/t ス ワ - ド の 設 定
+Ⅲ ア ド レ ス の 設 定
+F.
+MAC ア ド レ ス の 設 定
+・ P140
+第 3 章
+058 テ パ イ ス の 導 入 ( 問 題 )
+ロ 16
+図 の よ う な ネ ッ ト ワ ー ク で 、 ホ ス ト A か ら 5W2 へ の ping が 失 敗 し ま す 。
+こ の 問 題 を 解 決 す る た め 5W2 に 必 要 な 設 定 は 次 の ど れ で す か 。
+19216 & 1 .254 / 24
+192.168.2.254 / 24
+FaO
+FaO/1
+Fa1
+P138
+ロ 13
+ス イ ッ チ に ア ド レ ス を 割 り 当 て る 目 的 は 次 の ど れ で す か 。
+A.
+ロ ー カ ル ホ ス ト に デ フ ォ ル ト ケ ー ト ウ ェ イ ア ド レ ス を 提 供 す る
+B.
+同 じ N 上 の ホ ス ト が 相 互 に 通 信 で き る よ う に す る
+C.
+同 じ N 上 の ホ ス ト か ら の ARP 要 求 に 応 答 す る
+D.
+ス イ ッ チ に VLAN 機 能 を 実 装 す る
+E.
+ス イ ッ チ の リ モ ー ト 管 理 を 可 能 に す る
+SW
+SWI
+FaO/5
+[ コ
+ホ ス ト A
+・ PI 39
+A.
+SW2 ( config) 弁 interface fastethernet 0 / 1
+SW2(config-if)#ip address 192.168.2.250 255.255.255.0
+SW2(config-if)#ip default-gateway 192.168.1.254
+SW2 (config- (f) 新 0 shutdown
+SW2(config)#ip default-network 192.168.2.254
+SW2 ( config) interface vlan 1
+SW2(config-if)#ip address 192.168.2.250 255.255.255.0
+SW2 ( config- if ) #no shutdown
+SW2 ( config) # interface vlan 1
+SW2(config-if)#ip address 192.168.2.250 255.255.255.0
+SW2(config-if)#ip default-gateway 192.168.2.254
+SW2 (config- (f) 新 0 shutdown
+SW2(config)#ip default-gateway 192.168.2.254
+SW2 (config) #interface fastethernet 0 / 1
+SW2(config-if)#ip address 192.168.2.250 255.255.255.0
+SW2 (config- (f) 新 0 shutdown
+SW2(config)#ip default-gateway 192.168.2.254
+SW2 ( config) interface vlan 1
+SW2(config-if)#ip address 192.168.2.250 255.255.255.0
+SW2 ( config- (f) 新 0 shutdown
+ロ 14
+Catalyst 2960 ス イ ッ チ に 対 し て Ⅲ ア ド レ ス を 設 定 し ま す 。 ス イ ッ チ の
+ど こ に 甲 ア ド レ ス を 設 定 し ま す か 。
+A.
+ィ ー サ ネ ッ ト イ ン タ ー フ ェ イ ス
+B.
+コ ン ソ ー ル ポ ー ト
+C.
+V 科 ボ ー ト
+D.
+管 理 イ ン タ ー フ ェ イ ス
+E.
+AUXiK— ト
+B.
+C.
+P139
+D.
+ロ
+新 規 導 入 し た ( a ね ツ st ス イ ッ チ に 対 し て 、 ネ ッ ト ワ ー ク 管 理 者 は 異 な る
+ネ ッ ト ワ ー ク か ら T net 接 続 す る 必 要 が あ り ま す 。 ス イ ッ チ に 必 要 な 設
+定 は 次 の ど れ で す か 。 ( 3 つ 選 択 )
+A.
+コ ン ソ ー ル バ ス ワ ー ド の 設 定
+圧
+ポ ー ト セ キ ュ リ テ ィ の 設 定
+V N イ ン タ ー フ ェ イ ス の 作 成
+C.
+D.
+デ フ ォ ル ト ゲ ー ト ウ ェ イ の 設 定
+E.
+PI 41
+1 1 5

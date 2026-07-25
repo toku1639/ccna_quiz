@@ -1,0 +1,392 @@
+{
+  "chapter": 10,
+  "title": "IPv4アクセスリスト",
+  "topics": [
+    "IPv4アクセスリストの概要",
+    "番号付き標準ACL",
+    "番号付き拡張ACL",
+    "名前付きACL",
+    "ACLの検証"
+  ],
+  "questions": [
+    {
+      "id": 1,
+      "question": "アクセスリストの説明として正しいものを選択してください。（2つ選択）",
+      "choices": {
+        "A": "アクセスリストはトラフィックを条件によって分類することができる",
+        "B": "特定のパケットフローを識別し制御することができる条件リストである",
+        "C": "ネットワークの利用者が自由に作成することができる条件リストである",
+        "D": "ルータへのウイルス侵入を防止するための条件リストである",
+        "E": "ルータが発信するパケットをフィルタリングし、許可されたパケットのみ送信できる"
+      },
+      "answer": [
+        "A",
+        "B"
+      ],
+      "selectCount": 2,
+      "explanation": "正解: A、B\n\nA、B・P408アクセスリスト(ACL:AccessControlList)は、特定のバケットフロー(トラフィック)を識別し制御するための条件を記述したリストです(B)OACLを使用すると、ルータを通過するバケットのフィルタリングを行うことができます。\nルータ自身から発信されるバケットはフィルタリングの対象にはなりません(E)OACLはネットワ-ク管理者によって自由に作成できる条件リストであり、ネットワークの利用者が作成するわけではありません(c)oACLはトラフィックを分類することができる(A)ため、さまざまな用途で利用できますが、ACLによってウイルスの侵入を防止することはできません(D)。"
+    },
+    {
+      "id": 2,
+      "question": "標準アクセスリストが条件として設定できるのは次のどれですか。",
+      "choices": {
+        "A": "宛先アドレスとワイルドカードマスク",
+        "B": "宛先アドレスとサブネットマスク",
+        "C": "宛先アドレスとプロトコル",
+        "D": "送信元アドレスとワイルドカードマスク",
+        "E": "送信元アドレスとサブネットマスク"
+      },
+      "answer": [
+        "D"
+      ],
+      "selectCount": 1,
+      "explanation": "正解: D\n\n設問の条件に合う選択肢を整理します。\n【正解の要点】\n・(D) 送信元アドレスとワイルドカードマスク\n【ほかの選択肢】\n・(A) 宛先アドレスとワイルドカードマスク → 設問の条件・用語定義と一致しないため不正解。\n・(B) 宛先アドレスとサブネットマスク → 設問の条件・用語定義と一致しないため不正解。\n・(C) 宛先アドレスとプロトコル → 設問の条件・用語定義と一致しないため不正解。\n・(E) 送信元アドレスとサブネットマスク → 設問の条件・用語定義と一致しないため不正解。"
+    },
+    {
+      "id": 3,
+      "question": "標準アクセスリストの説明として正しいものは次のどれですか。（2つ選択）",
+      "choices": {
+        "A": "パケットがどこへ送信されるかを条件に指定することができる",
+        "B": "パケットの送信元にできるだけ近い場所に置く必要がある",
+        "C": "パケットの送信元IPアドレスのみチェックすることができる",
+        "D": "アクセスリストは番号によってのみ識別される",
+        "E": "ワイルドカードマスクを省略することができる"
+      },
+      "answer": [
+        "C",
+        "E"
+      ],
+      "selectCount": 2,
+      "explanation": "正解: C、E\n\n設問の条件に合う選択肢を整理します。\n【正解の要点】\n・(C) パケットの送信元IPアドレスのみチェックすることができる\n・(E) ワイルドカードマスクを省略することができる\n【ほかの選択肢】\n・(A) パケットがどこへ送信されるかを条件に指定することができる → 設問の条件・用語定義と一致しないため不正解。\n・(B) パケットの送信元にできるだけ近い場所に置く必要がある → 設問の条件・用語定義と一致しないため不正解。\n・(D) アクセスリストは番号によってのみ識別される → 設問の条件・用語定義と一致しないため不正解。"
+    },
+    {
+      "id": 4,
+      "question": "拡張アクセスリストの説明として正しいものは次のどれですか。",
+      "choices": {
+        "A": "送信元アドレスと宛先アドレスを条件に指定できるが、プロトコルは指定できない",
+        "B": "拡張アクセスリストは、パケットフィルタリングのためだけに使用される",
+        "C": "拡張アクセスリストは、ワイルドカードマスクを省略することができる",
+        "D": "拡張アクセスリストは、プロトコル固有のパケットをフィルタリングするために使用される",
+        "E": "拡張アクセスリストは発信インターフェイスにのみ適用が可能である"
+      },
+      "answer": [
+        "D"
+      ],
+      "selectCount": 1,
+      "explanation": "正解: D\n\n設問の条件に合う選択肢を整理します。\n【正解の要点】\n・(D) 拡張アクセスリストは、プロトコル固有のパケットをフィルタリングするために使用される\n【ほかの選択肢】\n・(A) 送信元アドレスと宛先アドレスを条件に指定できるが、プロトコルは指定できない → 設問の条件・用語定義と一致しないため不正解。\n・(B) 拡張アクセスリストは、パケットフィルタリングのためだけに使用される → 設問の条件・用語定義と一致しないため不正解。\n・(C) 拡張アクセスリストは、ワイルドカードマスクを省略することができる → 設問の条件・用語定義と一致しないため不正解。\n・(E) 拡張アクセスリストは発信インターフェイスにのみ適用が可能である → 設問の条件・用語定義と一致しないため不正解。"
+    },
+    {
+      "id": 5,
+      "question": "拡張ACLとして有効な識別番号は次のどれですか。",
+      "choices": {
+        "A": "69",
+        "B": "99",
+        "C": "100",
+        "D": "299",
+        "E": "1099"
+      },
+      "answer": [
+        "C"
+      ],
+      "selectCount": 1,
+      "explanation": "(config)#access-list100permitipanyany ( config)#interfacefastethernet1 (config-if)#ipaccess-group100in したがって 、 選択肢Aが正解です 。 選択肢BはFa1インターフェイスのアウトバウンドに適用しています 。 なお 、 Fa0インターフェイスであればアウトバウンドに適用しても同様のフィルタ リングを実現できます 。 選択肢Cは1行目のプロトコルがt叩になっています 。 DとEは送信元Pアドレス と宛知Pアドレスの指定が逆になっています 。 また 、 Eはインターフェイスへ の適用も閻違っています 。 送信元旧アドレス : 19216 & 100 / 26 宛先旧アドレス : 192.16820 ℃ / 26 ーコ ロ 192168.1住0 / 26 192168.20.0 / 26 しかし 、 設問ではACLが次のように設定されています 。 list鬮0denytcp192ユ6 & 2圧00立0.6 」 192ユ6 & 10 。 0圓63eqsmtp access- 會送信元 access-list1denytcp19乙168. 間 』 0.0 』 . 日192.168.10 』 0刈63eqxww 會送信元 正しく設定するには 、 送信元と宛先を次のように入れ替える必要があり"
+    },
+    {
+      "id": 6,
+      "question": "アクセスリストの説明として正しいものは次のどれですか。",
+      "choices": {
+        "A": "ルータを通過するパケットをフィルタリング対象とする",
+        "B": "アクセスリストを作成するときの番号は自由に決めることができる",
+        "C": "標準ACLと拡張ACLを、1つのインターフェイスの同じ方向に適用することができる",
+        "D": "アクセスリストの末尾にdenyステートメントを作成し、不要なトラフィックをフィルタリングする必要がある",
+        "E": "既存のアクセスリストにステートメントを追加すると、先頭に挿入される"
+      },
+      "answer": [
+        "A"
+      ],
+      "selectCount": 1,
+      "explanation": "正解: A\n\n設問の条件に合う選択肢を整理します。\n【正解の要点】\n・(A) ルータを通過するパケットをフィルタリング対象とする\n【ほかの選択肢】\n・(B) アクセスリストを作成するときの番号は自由に決めることができる → 設問の条件・用語定義と一致しないため不正解。\n・(C) 標準ACLと拡張ACLを、1つのインターフェイスの同じ方向に適用することができる → 設問の条件・用語定義と一致しないため不正解。\n・(D) アクセスリストの末尾にdenyステートメントを作成し、不要なトラフィックをフィルタリングする必要がある → 設問の条件・用語定義と一致しないため不正解。\n・(E) 既存のアクセスリストにステートメントを追加すると、先頭に挿入される → 設問の条件・用語定義と一致しないため不正解。"
+    },
+    {
+      "id": 7,
+      "question": "アクセスリストの条件として使用されるワイルドカードマスクの説明として正しいものは次のどれですか。（2つ選択）",
+      "choices": {
+        "A": "1を指定するとIPアドレスの対応するビットの値をチェックする",
+        "B": "アドレスのどの部分を読み取るかを指定するための情報である",
+        "C": "48ビットのビット列を10進数で表記する",
+        "D": "特定のホストを指定する場合、ワイルドカードマスクはすべて1を設定する",
+        "E": "ワイルドカードマスクを使用すると複数のステートメントを1つに集約することができる"
+      },
+      "answer": [
+        "B",
+        "E"
+      ],
+      "selectCount": 2,
+      "explanation": "正解: B、E\n\nワイルドカードマスクは、直前に指定しにPアドレスに対して「どの部分をチェックするか」を指定するための情報です(B)。\nACLのステートメント(条件文)の中召IPアドレスを指定するときには、ワイルドカードマスクを使用します。\nワイルドカードマスクは32ビットの値で、8ビットずつドット(つで区切って10進数で表記します)。\n「0」を指定するどPアドレスの対応するビットの値をチェックし、「1」を指定するとPアドレスの対応するビットの値を無視します(A)。\n条件に特定のホストアドレスを指定する場合、IPアドレス32ビットすべてをチェックし、指定した値と-致する必要があります。\nしたがって、ワイルドカードマスクはすべて0の00。\n0(10進数)」を設定します(D)。\n逆に、すべてのIPアドレスを条件にする場合、IPアドレス32ビットは何もチェックする必要がないため、ワイルドカードマスクはすべて1の「255フ55フ55。\n255(10進数)」を設定します。\n特定範囲のアドレスに対して同じ条件を指定するとき、ワイルドカードマスクをうまく利用すると複数のステートメントを1行に集約することができます(E)。\n先頭24ビットをチェックする017216.1.00℃.0255条件にすべてのPアドレスを指定するには、アドレスの32ビットすべてを無視します。\nつまり、何もチェックする必要がないということです。\nしたがって、ワイルドカードマスクには「25525525525引を指定します。\nまた、このとき指定す箚Pアドレスにどのような値を指定しても無視されるため「000」を使用します。\n【すべてのIPアドレスの指定】IPアドレスワイルドカードマスクO00000C〕00C00℃OC0000℃OC0師1111111t11111111.1111111111"
+    },
+    {
+      "id": 8,
+      "question": "次の①～③の条件に該当するIPアドレスとワイルドカードマスク、またはキーワードを選択してください。",
+      "choices": {
+        "A": "deny",
+        "B": "any",
+        "C": "172.16.1.0 0.0.0.255",
+        "D": "172.16.1.0 255.255.255.0",
+        "E": "host 192.168.1.100",
+        "F": "0.0.0.0 0.0.0.0",
+        "G": "192.168.1.100 host"
+      },
+      "answer": [
+        "E",
+        "C",
+        "B"
+      ],
+      "selectCount": 3,
+      "explanation": "正解: E、C、B\n\n蛉P410000.0255255.255フ55の場合、anyキーワードを代用して省路できます。\nanyキ-ワ-ドは、IPアドレス部分も省略できるため、記述を短くすることができて非常に便利です(③=B)。\n選択肢FまPアドレス0.000をすべてチェックする条件になっているため不正解です。\ndenyというキーワードはありません(A)。\n特定のホストアドレスを条件に指定する際のワイルドカ-ドマスク0.000は、hostキーワードで代用することができます。\nh。\nstキ-ワードまPアドレスの前に設定します(G)OIPアドレス192コ68L100を指定する際の「192」68亠100000℃」は、「host192.168亠100」で表現できます(①=E)O特定のサブネットを条件に指定する場合、IPアドレスのネットワークアドレス(サプネットアドレス)部分のビットをチェックし、指定した値と一致する必要があります。\nサプネットマスクは、ネットワーク部(サプネット部含む)を1、ホスト部を0で表現しています。\nしたがって、サプネットマスクの1と0を反転・ACLのワイルドカードマスクには2つのキーワードがある-特定のホストアドレスを指定host<IPアドレス>-すべてのアドレスを指定*any",
+      "type": "mapping",
+      "imageNote": null
+    },
+    {
+      "id": 9,
+      "question": "172.16.2.0/24のサブネットからのパケットを許可するアクセスリストのステートメントを選択してください。",
+      "choices": {
+        "A": "access-list 1 permit 172.16.2.0 255.255.255.0",
+        "B": "access-list 10 permit 172.16.2.0 0.0.0.255",
+        "C": "access-list 99 deny 172.16.2.0 0.0.0.255",
+        "D": "access-list 100 permit 172.16.2.0 0.0.0.255",
+        "E": "access-list 1 deny 172.16.2.0 0.0.0.255"
+      },
+      "answer": [
+        "B"
+      ],
+      "selectCount": 1,
+      "explanation": "正解: B\n\n設問の条件に合う選択肢を整理します。\n【正解の要点】\n・(B) access-list 10 permit 172.16.2.0 0.0.0.255\n【ほかの選択肢】\n・(A) access-list 1 permit 172.16.2.0 255.255.255.0 → 設問の条件・用語定義と一致しないため不正解。\n・(C) access-list 99 deny 172.16.2.0 0.0.0.255 → 設問の条件・用語定義と一致しないため不正解。\n・(D) access-list 100 permit 172.16.2.0 0.0.0.255 → 設問の条件・用語定義と一致しないため不正解。\n・(E) access-list 1 deny 172.16.2.0 0.0.0.255 → 設問の条件・用語定義と一致しないため不正解。"
+    },
+    {
+      "id": 10,
+      "question": "アクセスリストをインターフェイスに適用するためのコマンドは次のどれですか。",
+      "choices": {
+        "A": "(config-if)#ip access-group <acl-number> { in | out }",
+        "B": "(config-if)#access-list ip <acl-number> { in | out }",
+        "C": "(config-if)#ip access-list <acl-number> { in | out }",
+        "D": "(config)#ip access-group <acl-number> { in | out }",
+        "E": "(config)#access-list <acl-number> interface <interface> { in | out }"
+      },
+      "answer": [
+        "D"
+      ],
+      "selectCount": 1,
+      "explanation": "正解: D\n\nACLをインターフェイスへ適用するには、次のコマンドを使用します。\n物番号付きA(Lをインターフェイスに適用(config-if)#ipaccess-groupくacl-nunber>{inーout}以上から、選択肢Dが正解です。\n選択肢AはACLを適用する方向がインバウンドになっています。\nBは1行目と2行目のpe「mitとdenyが逆になっています。\nEはACLを0/0インターフェイスに適用しています。\nこの場合、172コ630.0サプネット上からのパケットはFa0/1インターフェイスからも転送できなくなってしまいます。\nCは1行目のワイルドカ-ドマスクが0住255255であり、172.16.x.xからのパケットをすべて拒否するため、172コ6.20℃のサプネット上からのパケットも破棄されてしまいます。\nまた、適用するインターフェイスも間違っています。\n42/426﻿13."
+    },
+    {
+      "id": 11,
+      "question": "図のようなネットワークにおいて、サブネット172.16.30.0/24上のホストからのパケットのみS0/0インターフェイスから転送できないようにするための設定を選択してください。",
+      "choices": {
+        "A": "R1(config)#access-list 99 deny 172.16.30.0 0.0.0.255\nR1(config)#access-list 99 permit 0.0.0.0 255.255.255.255\nR1(config)#interface serial0/0\nR1(config-if)#ip access-group 99 in",
+        "B": "R1(config)#access-list 1 permit 172.16.30.0 0.0.0.255\nR1(config)#access-list 1 deny any\nR1(config)#interface serial0/0\nR1(config-if)#ip access-group 1 out",
+        "C": "R1(config)#access-list 10 deny 172.16.30.0 0.0.255.255\nR1(config)#access-list 10 permit 0.0.0.0 255.255.255.255\nR1(config)#interface fastethernet0/0\nR1(config-if)#ip access-group 10 in",
+        "D": "R1(config)#access-list 99 deny 172.16.30.0 0.0.0.255\nR1(config)#access-list 99 permit any\nR1(config)#interface serial0/0\nR1(config-if)#ip access-group 99 out",
+        "E": "R1(config)#access-list 1 deny 172.16.30.0 0.0.0.255\nR1(config)#access-list 1 permit 172.16.20.0 0.0.0.255\nR1(config)#interface fastethernet0/0\nR1(config-if)#ip access-group 1 in"
+      },
+      "answer": [
+        "A"
+      ],
+      "selectCount": 1,
+      "explanation": "正解: A\n\n設問の条件に合う選択肢を整理します。\n【正解の要点】\n・(A) R1(config)#access-list 99 deny 172.16.30.0 0.0.0.255\nR1(config)#access-list 99 permit 0.0.0.0 255.255.255.255\nR1(config)#interface serial0/0\nR1(config-if)#ip access-group 99 in\n【ほかの選択肢】\n・(B) R1(config)#access-list 1 permit 172.16.30.0 0.0.0.255\nR1(config)#access-list 1 deny any\nR1(config)#interface serial0/0\nR1(config-if)#ip access-group 1 out → 設問の条件・用語定義と一致しないため不正解。\n・(C) R1(config)#access-list 10 deny 172.16.30.0 0.0.255.255\nR1(config)#access-list 10 permit 0.0.0.0 255.255.255.255\nR1(config)#interface fastethernet0/0\nR1(config-if)#ip access-group 10 in → 設問の条件・用語定義と一致しないため不正解。\n・(D) R1(config)#access-list 99 deny 172.16.30.0 0.0.0.255\nR1(config)#access-list 99 permit any\nR1(config)#interface serial0/0\nR1(config-if)#ip access-group 99 out → 設問の条件・用語定義と一致しないため不正解。\n・(E) R1(config)#access-list 1 deny 172.16.30.0 0.0.0.255\nR1(config)#access-list 1 permit 172.16.20.0 0.0.0.255\nR1(config)#interface fastethernet0/0\nR1(config-if)#ip access-group 1 in → 設問の条件・用語定義と一致しないため不正解。",
+      "image": "images/figures/ch10_q11.png",
+      "imageNote": null
+    },
+    {
+      "id": 12,
+      "question": "サブネット172.16.11.96/27上の、最初と最後のアドレスを除くホストからのパケットを拒否するための標準アクセスリスト10を設定しましたが、要件を満たしません。アクセスリストのステートメントをどのような順番に並び替える必要がありますか。",
+      "choices": {
+        "A": "③ → ④ → ② → ①",
+        "B": "④ → ① → ② → ③",
+        "C": "① → ③ → ④ → ②",
+        "D": "② → ① → ④ → ③"
+      },
+      "answer": [
+        "A"
+      ],
+      "selectCount": 1,
+      "explanation": "正解: A\n\n・P413番号付き拡張ACLは、標準ACLと同様にa((e55-t<acl-number>コマンドを使用してステートメント(条件文)を作成します。\n拡張ACLでは複数の項目を条件に指定します。\n物番号付き拡張A(Lの作成(config)#access-listくacl-number>{permitーdeny)くprotocoじくsource>くwildcard>[くoperator-port>)くdestination>くwildcard>[くoperator-port>lーestablished]・拡張ACLの番号を100~199、2000~2699の範囲で指定条件に一致した場合に許可する・pe「mは。\n采件に-致した場合に拒否する・denyプロトコルを指定(にp、udp、icmp、私ospf、9IPなど)・鼬0t0(Ol。\n送信元IPアドレスを指定・50u冖・ワイルドカードマスクを指定・wlldcard・以下の演算子(operator)の後ろにボート番号またはアフ・ope「atO「-poリケ-ションプロトコル名を指定(オプション)等しい(equal)neq・等しくない(notequal)により小さい0e55物an)gt:より大きい(greaterthan)四e・範囲(inclusiverange)・・宛先IPアドレスを指定・destinatlOnTCPのACKZットが1のバケットを条件に指定(オプショ・establlshed-ン)。\n外部からのSYN(コネクション確立要求)を拒否することができる。\nプロトコルにt叩を指定した場合のみ使用可能以上から、選択肢(が正解です。\n代表的なプロトコルのボート(ウェルノウンボート)番号は、次のとおりです。\nP413ACLの照合は、シーケンス番号の小さい順(上から順)に行われます。\nシーケンス番号を省路してステートメントを作成した場合、1番目のステートメントは自動的に10番になり、2行目以降は10ずつ加算した番号が割り当てられます。\nつまり、ステートメントを設定した順に照合されます。\n条件に-致したバケットはその時点で処理され、それ以降のステ-トメントは評価されません。\n設問のACLIOは1番目にpe「mitanyを設定し、すべての送信元からのバケットを許可しています。\nすべてのバケットが1番目のステートメントにマッチし、それ以降のステートメントは評価されません。\nACLのステートメントは限定された条件ほど先に設定する必要があります。\n【間違ったステートメントの順番】ACLIO番号送信元IP処理10any(すべて)許可拒否2017216-11.96/27許可3017216.1t97許p4017216第1」26"
+    },
+    {
+      "id": 13,
+      "question": "番号付き拡張IPアクセスリストのステートメントを作成するとき、指定する条件の順番が正しいものを選択してください。",
+      "choices": {
+        "A": "送信元IPアドレス → 宛先IPアドレス → プロトコル → 送信元ポート → 宛先ポート",
+        "B": "送信元IPアドレス → 送信元ポート → 宛先IPアドレス → 宛先ポート → プロトコル",
+        "C": "プロトコル → 送信元IPアドレス → 送信元ポート → 宛先IPアドレス → 宛先ポート",
+        "D": "宛先IPアドレス → 宛先ポート → 送信元IPアドレス → 送信元ポート → プロトコル",
+        "E": "プロトコル → 宛先IPアドレス → 送信元IPアドレス → 宛先ポート → 送信元ポート"
+      },
+      "answer": [
+        "C"
+      ],
+      "selectCount": 1,
+      "explanation": "正解: C\n\n設問の条件に合う選択肢を整理します。\n【正解の要点】\n・(C) プロトコル → 送信元IPアドレス → 送信元ポート → 宛先IPアドレス → 宛先ポート\n【ほかの選択肢】\n・(A) 送信元IPアドレス → 宛先IPアドレス → プロトコル → 送信元ポート → 宛先ポート → 設問の条件・用語定義と一致しないため不正解。\n・(B) 送信元IPアドレス → 送信元ポート → 宛先IPアドレス → 宛先ポート → プロトコル → 設問の条件・用語定義と一致しないため不正解。\n・(D) 宛先IPアドレス → 宛先ポート → 送信元IPアドレス → 送信元ポート → プロトコル → 設問の条件・用語定義と一致しないため不正解。\n・(E) プロトコル → 宛先IPアドレス → 送信元IPアドレス → 宛先ポート → 送信元ポート → 設問の条件・用語定義と一致しないため不正解。"
+    },
+    {
+      "id": 14,
+      "question": "図のようなネットワークにおいて、内部ネットワークからインターネットへの通信はWebブラウザを使用したWebアクセスのみ許可し、それ以外のすべてのパケットをフィルタリングしたい。要件を満たすアクセスリストの設定を選択してください。（2つ選択）",
+      "choices": {
+        "A": "access-list 100 permit tcp 192.168.100.64 0.0.0.15 any eq 80",
+        "B": "access-list 100 permit tcp 192.168.100.64 0.0.0.31 0.0.0.0 255.255.255.255 eq 80",
+        "C": "interface serial0/0\naccess-group 100 in",
+        "D": "access-list 100 permit udp 192.168.100.64 0.0.0.31 any eq 80",
+        "E": "access-list 100 permit tcp 192.168.100.64 0.0.0.31 any eq 80",
+        "F": "interface serial0/0\nip access-group 100 out"
+      },
+      "answer": [
+        "B",
+        "F"
+      ],
+      "selectCount": 2,
+      "explanation": "正解: B、F\n\nB、F・P414拡張ACLでは、バケットの送信元Pアドレスだけでなく、宛先IPアドレスやプロトコル、ボート番号をチェックできます。\n特定のプロトコルを条件に指定する場合、拡張ACLを使用します。\nwebプラウザを使用するユーザはインターネット上で公開されているwebサ-バとHTTPで通信を行うため、フロトコルには「t叩」を、ポ-ト番号には「80」を指定します。\n内部ネットワークにある2つのサブネット(192」6&100.64/28、192.16&1000/28)は、ワイルドカードマスク0.00.31を設定することで1つのステートメントに集約できます。\n1921田」00.6・・11000000.10101000℃1100100℃1000000192.1田一100.80。\n。\n・11000000.1010100住01100100.01010000上位27ビット共通ワイルドカードマスク0℃.031今回は内部ネットワ-クからインターネットへのハケットを制御するために、拡張ACLをSer圓インタ-フェイスにアウトバウンドで適用する必要があります。\nTCP/UDPTCPTCPTCPTCPTCPしDP、TCPしDPしDPUDPTCPTCPしDPしDPUDP・「CPC.IDP110POP3SNMP(TRAPS)162SNMP443H・「TPS520",
+      "image": "images/figures/ch10_q14.png",
+      "imageNote": null
+    },
+    {
+      "id": 15,
+      "question": "172.16.0.0/24と172.16.1.0/24のサブネットからサーバ172.16.24.100へのTelnet接続のみを拒否するためにアクセスリストを作成しました。追加すべきステートメントは次のどれですか。",
+      "choices": {
+        "A": "access-list 100 permit tcp any any",
+        "B": "access-list 100 deny tcp 172.16.1.0 0.0.0.255 host 172.16.24.100 eq 23",
+        "C": "access-list 101 permit ip any any",
+        "D": "access-list 100 deny tcp 172.16.1.0 0.0.0.255 host 172.16.24.100 eq 20",
+        "E": "access-list 100 permit ip any any"
+      },
+      "answer": [
+        "B",
+        "E"
+      ],
+      "selectCount": 2,
+      "explanation": "P416 トメントが自動的に挿入されます 。 設問のように指定のトラフィックのみを 拒否し 、 その他のトラフィックを許可するには 、 ACLの最後に 「 permitipany any 」 のステートメントが必要になります (B)O 選択肢Aは 、 1行目にすべてを許可するステートメントが入るため 、 すべての トラフィックが送信されます 。 また 、 設問では 、 ACLIOOをR2のGi1 / 1のインバウンドに割り当てています 。 R2のGil / 1で受信する192168.10 。 0 / 26と192.168フ0 。 0 / 26の通信トラフィック には 、 次のようなアドレスが指定されています 。 【 トラフィックの送信元 / 宛先アドレス 】 Gi1 / 0 インターネット P414 ACLの最終行には 、 すべてのバケットを拒否 ( 破棄 ) する 「 暗黙のdenyany というステートメントが自動的に挿入されます 。 したがって 、 最低1つは許 可 (permt) ステートメントを作成する必要があります 。 設問のACLは 、 1行のdenyステートメントが作成され 、 ワイルドカードマスク 001.255によって2つのサフネットを集約しています 。 したがって 、 選択肢B とDは不要な設定です 。 またDは 、 「 eq20 」 とポート番号の指定も間違"
+    },
+    {
+      "id": 16,
+      "question": "図のようなネットワークにおいて、サーバ172.31.5.5/27へのpingを拒否し、それ以外のアクセスを許可するためのアクセスリストを選択してください。",
+      "choices": {
+        "A": "access-list 100 deny icmp any host 172.31.5.5\naccess-list 100 permit ip any any\ninterface fastethernet 1\nip access-group 100 in",
+        "B": "access-list 100 deny icmp any host 172.31.5.5\naccess-list 100 permit ip any any\ninterface fastethernet 1\nip access-group 100 out",
+        "C": "access-list 100 deny tcp any host 172.31.5.5\naccess-list 100 permit ip any any\ninterface fastethernet 1\nip access-group 100 in",
+        "D": "access-list 100 deny icmp host 172.31.5.5 any\naccess-list 100 permit ip any any\ninterface fastethernet 1\nip access-group 100 in",
+        "E": "access-list 100 deny icmp host 172.31.5.5 any\naccess-list 100 permit ip any any\ninterface fastethernet 0\nip access-group 100 out"
+      },
+      "answer": [
+        "A"
+      ],
+      "selectCount": 1,
+      "explanation": "正解:Ax.xからのパケットをすべて拒否するため、172コ6.20℃のサプネット上からのパケットも破棄されてしまいます。\nまた、適用するインターフェイスも間違っています。\n42/426﻿13.",
+      "image": "images/figures/ch10_q16.png",
+      "imageNote": null
+    },
+    {
+      "id": 17,
+      "question": "図のようなネットワークにおいて、192.168.20.0/26と192.168.10.0/26間の通信でTCPポート25と80のトラフィックを拒否し、その他を送信したいが要件どおりに動作しません。解決方法として適切なものを選択してください。（2つ選択）",
+      "choices": {
+        "A": "ACL100の最初に「permit ip any any」の条件を追加する",
+        "B": "ACL100の最後に「permit ip any any」の条件を追加する",
+        "C": "ACL100の送信元と宛先のアドレスの値を入れ替える",
+        "D": "ACL100をR2のGi1/0のアウトバウンドに割り当てる",
+        "E": "ACL100をR1のGi1/0のインバウンドに割り当てる"
+      },
+      "answer": [
+        "B",
+        "C"
+      ],
+      "selectCount": 2,
+      "explanation": "正解: B、C\n\n設問の条件に合う選択肢を整理します。\n【正解の要点】\n・(B) ACL100の最後に「permit ip any any」の条件を追加する\n・(C) ACL100の送信元と宛先のアドレスの値を入れ替える\n【ほかの選択肢】\n・(A) ACL100の最初に「permit ip any any」の条件を追加する → 設問の条件・用語定義と一致しないため不正解。\n・(D) ACL100をR2のGi1/0のアウトバウンドに割り当てる → 設問の条件・用語定義と一致しないため不正解。\n・(E) ACL100をR1のGi1/0のインバウンドに割り当てる → 設問の条件・用語定義と一致しないため不正解。",
+      "image": "images/figures/ch10_q17.png",
+      "imageNote": null
+    },
+    {
+      "id": 18,
+      "question": "図のようなネットワークにおいて、PC1からR1への任意のインターフェイスへのSSHアクセスを拒否し、それ以外のアクセスは許可したい。要件を満たすアクセスリストを選択してください。",
+      "choices": {
+        "A": "access-list 100 deny tcp host 172.16.1.100 host 172.16.1.1 eq 22\naccess-list 100 permit ip any any\ninterface GigabitEthernet1/0\nip access-group 100 in",
+        "B": "access-list 100 deny tcp host 172.16.1.100 host 172.16.1.1 eq 22\naccess-list 100 permit ip any any\ninterface GigabitEthernet1/0\nip access-group 100 out",
+        "C": "access-list 100 deny tcp host 172.16.1.100 host 172.16.1.1 eq 23\naccess-list 100 permit ip any any\ninterface GigabitEthernet1/0\nip access-group 100 in",
+        "D": "access-list 100 deny tcp host 172.16.1.100 any eq 22\naccess-list 100 permit ip any any\ninterface GigabitEthernet1/0\nip access-group 100 out",
+        "E": "access-list 100 deny tcp host 172.16.1.100 any eq 22\naccess-list 100 permit ip any any\nline vty 0 4\naccess-class 100 in",
+        "F": "access-list 100 deny tcp host 172.16.1.100 any eq 23\naccess-list 100 permit ip any any\nline vty 0 4\naccess-class 100 in"
+      },
+      "answer": [
+        "A"
+      ],
+      "selectCount": 1,
+      "explanation": "正解: A\n\n設問の条件に合う選択肢を整理します。\n【正解の要点】\n・(A) access-list 100 deny tcp host 172.16.1.100 host 172.16.1.1 eq 22\naccess-list 100 permit ip any any\ninterface GigabitEthernet1/0\nip access-group 100 in\n【ほかの選択肢】\n・(B) access-list 100 deny tcp host 172.16.1.100 host 172.16.1.1 eq 22\naccess-list 100 permit ip any any\ninterface GigabitEthernet1/0\nip access-group 100 out → 設問の条件・用語定義と一致しないため不正解。\n・(C) access-list 100 deny tcp host 172.16.1.100 host 172.16.1.1 eq 23\naccess-list 100 permit ip any any\ninterface GigabitEthernet1/0\nip access-group 100 in → 設問の条件・用語定義と一致しないため不正解。\n・(D) access-list 100 deny tcp host 172.16.1.100 any eq 22\naccess-list 100 permit ip any any\ninterface GigabitEthernet1/0\nip access-group 100 out → 設問の条件・用語定義と一致しないため不正解。\n・(E) access-list 100 deny tcp host 172.16.1.100 any eq 22\naccess-list 100 permit ip any any\nline vty 0 4\naccess-class 100 in → 設問の条件・用語定義と一致しないため不正解。\n・(F) access-list 100 deny tcp host 172.16.1.100 any eq 23\naccess-list 100 permit ip any any\nline vty 0 4\naccess-class 100 in → 設問の条件・用語定義と一致しないため不正解。",
+      "image": "images/figures/ch10_q18.png",
+      "imageNote": null
+    },
+    {
+      "id": 19,
+      "question": "あるルータにアクセスリストを割り当てましたが、受信したすべてのトラフィックの転送が許可されてしまいます。原因として最も考えられることは次のどれですか。（2つ選択）",
+      "choices": {
+        "A": "該当するpermit文の定義範囲が狭すぎる",
+        "B": "該当するpermit文の定義範囲が広すぎる",
+        "C": "該当するdeny文の定義範囲が広すぎる",
+        "D": "該当するpermit文がアクセスリストの最初に記述されている",
+        "E": "該当するdeny文がアクセスリストの最初に記述されている"
+      },
+      "answer": [
+        "B",
+        "D"
+      ],
+      "selectCount": 2,
+      "explanation": "正解: B、D\n\n設問の条件に合う選択肢を整理します。\n【正解の要点】\n・(B) 該当するpermit文の定義範囲が広すぎる\n・(D) 該当するpermit文がアクセスリストの最初に記述されている\n【ほかの選択肢】\n・(A) 該当するpermit文の定義範囲が狭すぎる → 設問の条件・用語定義と一致しないため不正解。\n・(C) 該当するdeny文の定義範囲が広すぎる → 設問の条件・用語定義と一致しないため不正解。\n・(E) 該当するdeny文がアクセスリストの最初に記述されている → 設問の条件・用語定義と一致しないため不正解。"
+    },
+    {
+      "id": 20,
+      "question": "192.168.1.1/24ホストからWebサーバ172.16.1.1へのWeb通信を許可するアクセスリストを、Webサーバ接続用インターフェイスのインバウンドに割り当てたい。要件を満たすステートメントは次のどれですか。",
+      "choices": {
+        "A": "access-list 100 permit tcp host 192.168.1.1 host 172.16.1.1 eq 80",
+        "B": "access-list 100 permit tcp host 172.16.1.1 eq 80 host 192.168.1.1",
+        "C": "access-list 100 permit tcp host 192.168.1.1 eq 80 host 172.16.1.1",
+        "D": "access-list 100 permit tcp host 172.16.1.1 host 192.168.1.1 eq 80"
+      },
+      "answer": [
+        "A"
+      ],
+      "selectCount": 1,
+      "explanation": "正解: A\n\n蛉P418設問では、webサーバ接続用インターフェイスのインバウンドにACLを割り当てるため、webサーバから受信するトラフィックがACLの制御対象となります。\nしたがって、誓可すべきトラフィックのアドレスは次のようになります。\n【トラフィックの送信元/宛先アドレス】宛先:192.168.1.1宛先ポ-ト番号:ランダム送信元:17216亠1送信元ポート番号:80←旧パケット匚コ↑Webサーバ接続用インターフェイスのWebサ-バ17216」.1インヾウンドにACLを割り当てるこの場合、宛先IPアドレスは「ホストのIPアドレス」、宛先ポ-ト番号は「ランダムボ-ト番号」がセットされます。\nまた送信元IPアドレスは「webサバのIPアドレス」、送信元ポ-ト番号は、HTTP(web通信)を指定する「80」がセットされます。\nしたがって、アクセスリストの適切なステートメントは次のようになります。\n送信元ポート番号"
+    },
+    {
+      "id": 21,
+      "question": "次の出力を参照し、1行目に172.16.1.1からサーバ（192.168.1.100）へのトラフィックを許可するステートメントを追加するために必要なコマンドを選択してください。（2つ選択）",
+      "choices": {
+        "A": "Router(config)#access-list extended TEST",
+        "B": "Router(config-ext-nacl)#permit ip host 172.16.1.1 host 192.168.1.100",
+        "C": "Router(config-ext-nacl)#permit 5 ip host 172.16.1.1 host 192.168.1.100",
+        "D": "Router(config)#ip access-list TEST",
+        "E": "Router(config)#ip access-list extended TEST",
+        "F": "Router(config-ext-nacl)#5 permit ip host 172.16.1.1 host 192.168.1.100"
+      },
+      "answer": [
+        "E",
+        "F"
+      ],
+      "selectCount": 2,
+      "explanation": "正解: E、F\n\n設問の条件に合う選択肢を整理します。\n【正解の要点】\n・(E) Router(config)#ip access-list extended TEST\n・(F) Router(config-ext-nacl)#5 permit ip host 172.16.1.1 host 192.168.1.100\n【ほかの選択肢】\n・(A) Router(config)#access-list extended TEST → 設問の条件・用語定義と一致しないため不正解。\n・(B) Router(config-ext-nacl)#permit ip host 172.16.1.1 host 192.168.1.100 → 設問の条件・用語定義と一致しないため不正解。\n・(C) Router(config-ext-nacl)#permit 5 ip host 172.16.1.1 host 192.168.1.100 → 設問の条件・用語定義と一致しないため不正解。\n・(D) Router(config)#ip access-list TEST → 設問の条件・用語定義と一致しないため不正解。",
+      "image": "images/figures/ch10_q21.png",
+      "imageNote": null
+    },
+    {
+      "id": 22,
+      "question": "作成したすべてのアクセスリストの内容を確認するためのコマンドは次のどれですか。",
+      "choices": {
+        "A": "show access-lists",
+        "B": "show access-lists all",
+        "C": "show access-lists 1",
+        "D": "show ip access-lists all",
+        "E": "show access-lists detail"
+      },
+      "answer": [
+        "A"
+      ],
+      "selectCount": 1,
+      "explanation": "正解: A\n\n設問の条件に合う選択肢を整理します。\n【正解の要点】\n・(A) show access-lists\n【ほかの選択肢】\n・(B) show access-lists all → 設問の条件・用語定義と一致しないため不正解。\n・(C) show access-lists 1 → 設問の条件・用語定義と一致しないため不正解。\n・(D) show ip access-lists all → 設問の条件・用語定義と一致しないため不正解。\n・(E) show access-lists detail → 設問の条件・用語定義と一致しないため不正解。"
+    }
+  ]
+}

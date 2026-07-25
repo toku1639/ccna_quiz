@@ -1,0 +1,66 @@
+﻿20.
+P558
+logging trap notifications コ マ ン ド を 設 定 す る と 、 seve ⅲ y の 数 値 が 0 ~ 5
+の メ ッ セ ー ジ が syslog サ ー バ に 通 知 さ れ ま す 。 0 ~ 5 に 該 当 す る メ ッ セ ー ジ は 、
+Emergency/Alerts/Critica /Errors/Warnings/Notifications の 6値 で す ( 解 答
+1 7 を 参 照 ) 。
+選 択 肢 の イ ベ ン ト と メ ッ セ ー ジ の 対 応 関 係 は 次 の よ う に な り ま す ( 数 値 は
+seventy の 値 ) 。
+ネ ッ ト ワ ー ク デ バ イ ス の 再 起 動 (A)
+・ syslog サ ー バ へ の ロ グ 送 信 の 開 始 (B)
+・ debug コ マ ン ド 実 行 時 の メ ッ セ ー ジ ( 0
+・ ル - ト フ ラ ッ ピ ン ク の 発 生 (D)
+し た が っ て 、 選 択 肢 A が 正 解 で す 。
+選 択 肢 D の ル ー ト フ ラ ッ ピ ン グ は 、 ル ー テ ィ ン グ テ ー ブ ル の ル ー ト が 短 時 間
+に 頻 繁 に 変 更 さ れ る 現 象 の こ と で す 。 ル ー ト フ ラ ッ ピ ン グ は 、 ル ー テ ィ ン グ
+プ ロ ト コ ル の 設 定 ミ ス な ど が 原 因 で 発 生 し ま す 。
+syslog メ ッ セ - ジ の seve ⅱ ty を 覚 え ま し よ う 。
+試 験 対 策
+第 14 章
+18.
+・ P557
+logging t 「 ap コ マ ン ド を 使 用 す る と 、 5 内 。 g サ ー バ に 送 信 さ れ る シ ビ リ テ ィ
+レ ベ ル を 制 限 で き ま す 。 指 定 し た severity 以 下 の SysIog メ ッ セ ー ジ が 送 信 さ れ
+ま す 。
+ネ ッ ト ワ ー ク デ バ イ ス の 管 理 ( 解 答 )
+・ Notifications ( 5 )
+・ fO 「 m on ( 6 )
+Debuggng ( 7 )
+・ lnfO 「 m on ( 6 )
+ー 構 袁 syslog メ ッ セ ー ジ の severity の 設 定
+(config ) #logging trap く severity>
+ー severItyfU ( 0 ~ 7 ) ま た は seve ロ ty 名 を 指 定
+・ severlty
+logging trap 4 コ マ ン ト を 実 行 す る と 、 severityfä が 0~4 の syslog メ ッ セ ー
+ジ が 送 信 さ れ ま す 。 つ ま り 、 severlty 値 5 の Notifications ( 通 知 ) (B) 、 6 の
+lnformational ( 情 報 ) 、 7 の Debugyng ( テ パ ッ グ ) は ト ラ ッ プ さ れ ま せ ん 。
+・ logging trap <severitY> コ マ ン ド で syslog メ ッ セ ー ジ を 制 限 で き る
+・ logging な 叩 コ マ ン ド で 指 定 し た 値 以 上 の 重 大 な メ ッ セ ー ジ は す べ
+試 験 対 策
+て 送 信 さ れ る
+重 大 度 の 高 い Sy 」 四 メ ッ セ ー ジ ほ ど severity 値 は 小 さ い
+蛉 P558
+テ パ ッ ク で 出 力 さ れ る メ ッ セ ー ジ の 先 頭 に は 、 「 現 在 の 日 付 と 時 刻 」 ま た は 「 デ
+バ イ ス が 起 動 し て か ら の 経 過 時 間 」 が ス タ ン フ さ れ ま す 。 テ パ ッ グ メ ッ セ ー
+ジ の タ イ ム ス タ ン プ を 設 定 す る に は 、 service timesta mps debug コ マ ン
+ド を 使 用 し ま す ( 0 。
+デ バ ッ グ の タ イ ム ス タ ン プ の 設 定
+(config) #service timestamps debug [ uptime ー datetime
+[ msec Ⅱ
+・ デ バ イ ス が 起 動 し て か ら の 経 過 時 間 を ス タ ン フ す る ( オ
+・ uptlme
+プ シ ョ ン )
+・ ロ ー カ ル に 設 定 ま た は NTP で 同 期 さ れ た 日 付 と 時 刻 を ス タ
+ン プ す る ( オ プ シ ョ ン )
+ミ リ 秒 単 位 で 表 示 ( オ プ シ ョ ン )
+・ P558
+ロ グ メ ッ セ ー ジ を 5Y5b9 サ ー バ へ 送 信 す る に は 、 logging <ip-address> コ
+マ ン ド を 使 用 し て sy 引 。 g サ ー バ の P ア ド レ ス ま た は ホ ス ト 名 を 指 定 す る 必 要 が
+あ り ま す 。
+サ ー バ へ 送 信 さ れ る Sy 引 og メ ッ セ ー ジ を 4 以 下 に 制 限 す る に は 、 logging trap
+コ マ ン ド を 使 用 し ま す ( 解 答 18 を 参 照 ) 。
+以 上 か ら 、 選 択 肢 ( が 正 解 で す 。 D は syslog サ ー バ の 指 定 が 不 足 し て お り 、
+logg 朝 g コ マ ン ド も 間 違 っ て い ま す 。 そ の 他 の 選 択 肢 は 不 正 な コ マ ン ド で す 。
+・ d e 朝 me ・
+57 /
+576

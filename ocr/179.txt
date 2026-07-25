@@ -1,0 +1,73 @@
+﻿ロ
+図 の よ う な ネ ッ ト ワ ー ク が あ り ま す 。 ク ラ イ ア ン ト が イ ン タ ー ネ ッ ト に
+ア ク セ ス で き る よ う に 、 RI で デ フ ォ ル ト ル - ト を OSPF ル ー ト と し て 通
+知 す る よ う 設 定 し ま し た 。 し か し 、 サ イ ト A の ク ラ イ ア ン ト は イ ン タ ー
+ネ ッ ト に ア ク セ ス で き ま せ ん 。 出 力 を 参 照 し 、 問 題 の 解 決 方 法 と し て 正
+し い も の を 選 択 し て く だ さ い 。
+R2#show ip route
+Gateway 0 土 last resort is not set
+10.0 』 』 / 8 is variably subnetted, 5 subnets. 3 masks
+10.10 コ 』 / 30 is directly connected, GigabitEthemet1/0
+C
+10.10.1 圓 』 / 24 is directly connected, GigabitEthernet1/1
+C
+10.10.101 』 / 24 [ 110 / 1 引 引 via 10.10.1.1. 圓 : 15 : 05. GigabitEthernet1/0
+0
+R2#show running-config
+く 0utput omitted>
+router ospf 1
+router-id 2.2.2.2
+auto-cost reference-bandwidth 1 圓 0
+network 10. 10.1.2 0 』 . 0.0 area 0
+network 10. 10.1 圓 . 1 0.0.0 』 area 0
+サ イ ト A
+1 0 。 10 100 ℃ / 24
+イ ン タ ー ネ ッ ト
+Gi1 / 0 G ⅱ ノ 0
+101 し 1.0 / 30
+ISP
+日 2
+100.0 ℃ / 30
+サ イ ト 日
+10.10101 .0 / 24
+第 9 章
+R1#show ip route
+Gateway Of last resort iS not set
+OSPF ( 間 題 )
+A.
+RI の Gi1 / 0 イ ン タ ー フ ェ イ ス で ipsumma 「 yadd 「 e55 コ マ ン ド を 実
+行 す る
+RI で ip 「 oute 住 0.0.00. 住 0.0 10.10.1.2 コ マ ン ド を 実 彳 ラ す る
+B.
+RI で ip routeo. 0.0.00.0.0.0 10.0.0.1 コ マ ン ド を 実 彳 す る
+C.
+R2 で default-information originate コ マ ン ド を 実 行 す る
+D.
+R2 で ip 「 outeO. 0.0.00. 住 0.0 10.10.1.1 コ マ ン ド を 実 行 ・ す る
+E.
+10 』 』 』 / 8 is variably subnetted. 7 subnets, 3 masks
+10 』 』 . 0 / 30 is directly connected, GigabitEthernet1/1
+10.1 圧 1 』 / 30 is directly connected, GigabitEthernet1/0
+10.1 圧 1 圓 . 0 / 24 10 / 11 ] ⅵ 己 10.1 圧 1.2. 圓 : 圓 : 0 乙 GigabitEthernet1/0
+10.10.101 』 / 24 is directly connected. GigabitEthernet3/0
+RI # 曲 OW running-config
+く output omitted>
+router ospf 1
+router-id 1 . 1 . 1. 1
+に 0 - COSt reference-bandwidth 1 圓 圓
+network 10.1 圧 101.1 0 』 』 』 area 0
+network 10.1 圧 1.1 0.0 』 』 area 0
+default- information originate
+・ P398
+ロ 36
+OSPF ル ー テ ィ ン グ プ ロ ト コ ル で 、 宛 先 ネ ッ ト ワ ー ク に 対 す る ロ ー ド バ
+ラ ン シ ン グ を 制 御 す る こ と が で き る コ マ ン ド は 次 の と れ で す か 。
+( 2 つ 選 択 )
+( config-if)#clock rate
+( config-if) #bandwidth
+( config-if) # ip ospf cost
+( config-if ) # ip ospf priority
+( config-router) #distance ospf
+・ P399
+369
+3 6 8

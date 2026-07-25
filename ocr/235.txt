@@ -1,0 +1,87 @@
+﻿ロ
+WAN で 使 用 さ れ る デ バ イ ス の 説 明 ① ~ ③ に 当 て は ま る も の を す べ て 選
+択 し て く だ さ い 。
+① 通 信 回 線 と DTE を 相 互 接 続 し 、 信 号 の 動 機 や 通 信 速 度 の 制 御 な ど を 行
+う 回 線 終 端 装 置
+② デ ー タ を 送 受 信 す る ユ ー ザ 側 の デ ー タ 端 末 装 置
+③ 通 信 事 業 者 と 加 入 者 宅 を 結 ぶ 通 信 回 線
+A.
+DTE
+モ デ ム
+C.
+ロ
+ア ド レ ス 変 換 の 統 計 情 報 を 確 認 す る こ と が で き る コ マ ン ド は 次 の ど れ で
+す か 。
+A.
+ShOW 10 nat statistics
+B.
+OW IP nat translations
+C.
+show nat traffic
+D.
+show nat status
+E.
+show
+ip nat tOtal translations
+第 12 章
+イ ン タ ー ネ ッ ト 接 続 と WAN ( 問 題 )
+D.
+ロ ー カ ル ル ー プ
+E.
+CSU/DSU
+P504
+ロ
+22.
+WAN の 特 徴 と し て 正 し い も の を 選 択 し て く だ さ い 。 ( 3 つ 選 択 )
+A.
+WAN サ ー ビ ス を 受 け る た め に 専 用 の 通 信 機 器 が 必 要 で あ る
+B.
+地 理 的 に 離 れ た 拠 点 の N を 相 互 接 続 す る ネ ッ ト ワ ー ク で あ る
+C.
+WAN サ ー ビ ス を 受 け る た め に 通 信 事 業 者 の サ ー ビ ス を 利 用 す る
+必 要 が あ る
+D.
+一 般 的 に LAN よ り も 通 信 速 度 が 高 速 で あ る
+LAN と 同 様 に 月 額 の 費 用 負 担 が 必 要 で あ る
+E.
+P507
+ロ
+本 社 ネ ッ ト ワ ー ク の 管 理 者 は 、 離 れ た 拠 点 と 通 信 を 行 う た め に ポ イ ン ト
+ツ ー ポ イ ン ト の シ リ ア ル リ ン ク を 設 定 す る 必 要 が あ り ま す 。 リ モ ー ト
+ル ー タ に は シ ス コ 製 で は な い ル ー タ を 使 用 し て い ま す 。 本 社 ル ー タ の シ
+リ ア ル イ ン タ ー フ ェ イ ス の 設 定 と し て 正 し い も の を 選 択 し て く だ さ い 。
+( config)* interface serial 0 / 0
+(config-if)#ip address 172.16.1.1 255.255.255.252
+( config-if) 昇 no shutdown
+A.
+・ P505
+ロ
+23
+WAN で 使 用 さ れ る デ ー タ リ ン ク 層 カ プ セ ル 化 プ ロ ト コ ル は 次 の ど れ で
+す か 。 ( 4 つ 選 択 )
+圧
+HDLC
+C.
+フ レ ー ム リ レ ー
+D.
+ISD
+( config) interface serial 0 / 0
+(config-if)#ip address 172.16.1.1 255.255.255.252
+( config-if ) #encapsulation ietf
+( config-if) #no shutdown
+B.
+( config) # interface serial 0 / 0
+(config-if)#ip address 172.16.1.1 255.255.255.252
+( config-if) #encapsulation 叩
+( config-if) 弁 no shutdown
+C.
+P505
+( config) interface serial 0 / 0
+(config-if)#ip address 172.16.1.1 255.255.255.252
+( config-if)#enc 叩 sulation frame-relay
+( config-if) #authentication chap
+( config-if) 0 shutdown
+D.
+P509
+4 8 1
+480

@@ -1,0 +1,84 @@
+﻿26.
+A 、 D
+25.
+・ P448
+蛉 P447
+ル ー タ 上 で lPv6 と 旧 / 4 の ル ー テ ィ ン グ が 有 効 に な っ て い る と き 、 ル ー テ ィ ン ク
+テ ー プ ル は 別 々 に 管 理 さ れ ま す 。 v6 の ル ー テ ィ ン グ テ ー ブ ル を 表 示 す る に
+は 、 show ipv6 「 oute コ マ ン ド を 使 用 し ま す (E)O
+show ip 「 。 ute コ マ ン ド (A) は 、 4 ル ー テ ィ ン グ テ - プ ル を 表 示 し ま す 。 選
+択 肢 B 、 C 、 D は 不 正 な コ マ ン ド で す 。
+【 show ipv6 「 。 ute コ マ ン ド の 出 力 例 】
+R1#show ipv6 route 新
+1W6 Routing Table ー 8 entries
+C0des: C - Connected, L - Local, S - Static,
+U - Per-user Static route
+ll ー ISIS LI. 12 - ISIS L2, IA ー ISIS interarea, IS - ISIS sunmary
+0 - OSPF intra. 訂 - OSPF inter. 匪 1 - OSPF ext 1. 匪 2 - OSPF ext 2
+0N1 - OSPF NSSA ext ム 0N2 - OSPF NSSA ext 2
+1 : ツ 64 / 0 ]
+C 2 圓 1 : 410.
+. FastEthernet0/0
+V 1 a
+0 : 1 : ・ 1 / 128 国 /
+L 2 圓 1 : 410 :
+. FastEthernet0/0
+VI 己
+C 2 圓 1 : 41 圧
+. Seria10/0/0
+V 1 a
+・ 0 : 2 : ・ 1 / 128 [ 0 / 引
+L 2 圓 1 : 410.
+. Seri 己 10 / 0 加
+VI 己
+0 : 3 : : / 64 い 20 /
+R 2 圓 1 : 41 圧
+Seria10/0/0
+FE80: : 21B : 54FF : FE54 : 1660.
+V 1 a
+・ 410 : 0 : 4 : ツ 64 に 20 / 引
+R 2 圓 1 .
+Seria10/0/0
+FE80 : : 21 圧 54 辟 : 54 : 1660 ′
+V 1 a
+L FE80.
+. Nu110
+VIa
+L 辟 圓 :
+. 110
+VLa
+Pv6 の ス タ テ ィ ッ ク ル ー ト を 設 定 す る コ マ ン ド は 次 の と お り で す 。
+物 v6 ス タ テ ィ ッ ク ル ー ト の 設 定
+(config)*ipv6 route く ipv6-address>/ く prefix-length>
+{ く nexthop> ー く interface> } [ distance ]
+プ レ フ ィ ッ ク ス を 指 定
+ゆ v6- add 肥 5
+プ レ フ ィ ッ ク ス 長 を 指 定
+・ prefix-length• ・
+ネ ク ス ト ホ ッ プ の ア ド レ ス を 指 定
+・ nexthop
+- 出 力 イ ン タ ー フ ェ イ ス を 指 定
+•interface
+ー ア ド ミ 二 ス ト レ ー テ ィ フ デ ィ ス タ ン ス 値 を 指 定 。 テ フ ォ
+・ distance
+ル ト は 1
+R - RIP, B - BGP
+出 力 イ ン タ ー フ ェ イ ス が SO / 0 / 1 に な る よ う に 2000 : : 1 / 128 へ の ス タ テ ィ ッ ク
+ル ー ト を R3 に 設 定 す る に は 、 ネ ク ス ト ホ ッ プ に RI の SO / 0 川 の ア ド レ ス を 指 定
+し ま す 。 し た が っ て 、 RI の ス タ テ ィ ッ ク ル ー ト の 設 定 コ マ ン ド は 次 の よ う に
+な り ま す 。
+R3(config)#ipv6 route 2000 : : 1 / 128 2013 : : 1 / 126
+<ipv6 ・ address>/<prefix-length> <nexthop>
+バ ッ ク ア ッ プ ル ー ト を 設 定 す る に は 、 ア ド ミ ニ ス ト レ ー テ イ プ テ ィ ス タ ン ス
+の 値 を デ フ ォ ル ト の 1 よ り も 大 き い 値 に し ま す 。 こ れ に よ っ て 、 正 常 時 は ア
+ド ミ ニ ス ト レ ー テ イ プ デ ィ ス タ ン ス 値 が 1 の ル ー ト が ル ー テ ィ ン グ テ ー プ ル
+に 格 納 さ れ 、 障 言 時 に は バ ッ ク ア ッ プ ル ー ト が 格 納 さ れ ま す 。 以 上 か ら 、 バ ッ
+ク ア ッ プ ル ー ト の 設 定 コ マ ン ド は 次 の よ う に な り ま す 。
+ネ ク ス ト ホ ッ プ は R2 の 50 ′ 0 川 の ア ド レ ス
+R3(config)#ipv6 route 2000 : : 1 / 128 2023 : : 2 / 125 10
+今 回 は AD 値 を 10 に 設 定
+第 い 章
+一 p く 6 の 実 装 ( 解 答 )
+Png で 学 習 し た ル - ト
+46 /
+466

@@ -1,0 +1,74 @@
+﻿ロ
+次 の ス イ ッ チ の 出 力 を 参 照 し 、 対 向 デ バ イ ス の モ ー ド を 選 択 し て く だ
+さ い 。
+第 6 章 EtherChannel
+解 答
+Switch\show lacp neighbor
+S - Device is requesting SIOK [ACPDIJS
+日 s :
+F - Device is requesting Fast LACPDIJs
+A - Device iS in Active
+P ー Device
+IS
+in Passive ItlOde
+1 .
+A 、 B
+P266
+EtherChannel ( ィ ー サ チ ャ ネ ル ) は 、 複 数 の イ - サ ネ ッ ト ボ - ト を 1 つ の
+論 理 チ ャ ネ ル に グ ル ー プ 化 す る 技 術 で あ り 、 シ リ ア ル ボ ー ト で は 使 用 で き ま
+せ ん (c) 。
+EtherchanneI は シ ス コ が 開 発 し た ボ ー ト チ ャ ネ ル テ ク ノ ロ ジ ー で す が 、 の ち
+に 旧 EE に よ っ て 8023ad で 規 定 さ れ ま し た (B)O 一 般 的 に は リ ン ク ア グ リ ケ ー
+シ ョ ン (Link Aggregation) と 呼 は れ 、 シ ス コ 製 以 外 の 機 器 で も 使 用 さ れ て い
+ま す (E)O
+レ イ ヤ 3 ス イ ッ チ の 場 合 、 L2 ホ ー ト ( ス イ ッ チ ホ ー ト ) と 日 ボ ー ト ( ル ー テ ッ
+ド ボ - ト ) の 両 方 で 使 用 可 能 で す (A) 。
+EtherChannel は STP の 下 に 動 作 し 、 チ ャ ネ ル ク ル ー プ 内 の 複 数 の 物 理 ボ ー ト を
+1 つ の ポ ー ト チ ャ ネ ル イ ン タ ー フ ェ イ ス と し て 扱 い ま す (D)O
+Channel group 1 neighbors
+第 6 章
+Partner ・ S information:
+EtherChannel ( 解 笨 [I)
+LACP port
+0per
+Port
+PO
+Port
+Priority
+Dev ID
+Age
+Key
+Nunber
+State
+Fa1 / 0 / 9
+SP
+32768
+聞 b し ccdd.3612
+17S
+0X1
+0xB
+0x3D
+稔 1 / 0 / 11 SP
+32 ? 68
+aabb. ccdd. 3634
+26S
+0xD
+3D
+passlve
+圧
+actlve
+desirable
+C.
+D.
+autO
+E.
+・ Ethe 「 Ch 聞 nel は 複 数 の イ - サ ネ ッ ト ボ ー ト を 1 つ の 仮 想 ボ - ト と し
+( 扱 う
+試 験 対 策
+・ IEEE 802 3ad で 規 定 さ れ て い る
+・ L2 ホ ー ト と L3 ホ ー ト で 使 用 可 能
+・ 複 数 の リ ン ク を 使 用 し て ロ ー ド バ ラ ン シ ン グ ( 負 荷 分 散 ) し た い と
+き は 、 EtherChannel を 設 定 す る
+・ P280
+273
+272

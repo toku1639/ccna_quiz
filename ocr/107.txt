@@ -1,0 +1,119 @@
+﻿ロ
+9.
+図 の よ う な 構 成 で 、 す べ て の リ ン ク 帯 域 幅 は 100MbP5 に な っ て い ま す 。
+STP の 指 定 ボ ー ト に な る の は 次 の ど れ で す か 。 ( 3 つ 選 択 )
+Priority : 32768
+MAC Address : 001 921 b. 1 1 1 1
+ロ
+プ リ ッ ジ プ ラ イ オ リ テ ィ 値 を 変 更 す る た め の コ マ ン ド は 次 の ど れ で
+す か 。
+A.
+(config-vlan) #spanning-tree priority く priority>
+(config) #spanning-tree priority く priority> vlan く vlan-id 〉
+圧
+(config-vlan) \priority く priority>
+(config) #spanning-tree vlan く vlan-id> priority く priority 〉
+D.
+(config) #spanning-tree vlan く vlan-id> <priority>
+E.
+SW
+FaO/2
+FaO/1
+第 5 章
+蛉 P239
+STP ( 問 題 )
+FaO/1
+SW
+FaO/2
+Priority : 32768
+MAC Address : 001 d. Oac3.0000
+A.
+SWI の FaO / 1
+5W1 の FaO / 2
+B.
+S V2 の FaO / 1
+C.
+D.
+5W2 の FaO / 2
+SW3 の FaO/1
+E.
+SW3 の FaO/2
+FaO/1
+SW
+FaO/2
+Priority : 32768
+MAC Address : 001 d ℃ 098.0000
+ロ
+ス パ ニ ン グ ッ リ ー ト ボ ロ ジ に お い て 、 非 ル ー ト ス イ ッ チ 上 の ル - ト
+ボ ー ト を 選 択 す る 際 に 使 用 さ れ る 値 は 次 の ど れ で す か 。
+ル ー ト パ ス コ ス ト
+A.
+B.
+ポ ー ト プ ラ イ オ リ テ ィ
+C.
+VTP リ ビ ジ ョ ン 番 号
+D.
+ポ ー ト プ ラ イ オ リ テ ィ と MAC ア ド レ ス
+E.
+ボ ー ト MA ( ア ド レ ス
+P240
+・ P242
+ロ
+図 の よ う な ネ ッ ト ワ - ク 構 成 で SWI を ル - ト ブ リ ッ ジ と し て 選 出 し て
+い ま す 。 各 ス イ ッ チ は ど の ボ ー ト の バ ス コ ス ト 値 も 変 更 し て い ま せ ん 。
+こ の と き 、 SW4 の ル ー ト ボ ー ト の ル ー ト バ ス コ ス ト は い く つ に な り ま
+す か 。
+MACAddress 001d7a37.1099
+GiO/1
+ロ 1 。
+図 の よ う な 構 成 で 、 す べ て の ス イ ッ チ で STP が 有 効 に な っ て い ま す 。
+BPDU の 受 信 の み 行 っ て い る ボ ー ト を 2 つ 挙 げ て く だ さ い 。
+FaO/1
+FaO/3
+SW2u
+F 日 0 / 2
+MAC Address ・ 001 d.9ab9 ℃ 51 a
+GiO/1
+SW
+FaO/1
+SW4
+FaO/2
+FaO/1
+SWI
+FaO/2
+FaO/3
+A
+FaO/3
+SW
+FaO/1
+FaO/1
+FaO/2
+FaO/1
+FaO/3
+FaO/1
+SW
+FaO/1
+FaO/2
+FaO/2
+MAC Address 001d7ab5.1028
+く プ リ ッ ジ >
+プ リ ッ ジ プ ラ イ オ リ テ ィ
+SWI :
+32768
+SW2.
+8192
+SW3.
+8192
+5W4 :
+4096
+SW
+MAC Address : 001 d9808. f839
+MAC ア ド レ ス
+0000.0 ( 1 1 占 678
+0000- 21 。 1 122
+0000 0 ( 0F4433
+0000.0 ( 67 A901
+・ P240
+P243
+2 2 5
+224

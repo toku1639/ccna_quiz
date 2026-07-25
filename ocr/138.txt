@@ -1,0 +1,75 @@
+﻿ロ 14
+priority の 値 、 お よ び ル ー タ の a ( tive / standby 状 態 を 確 認 で き る コ マ
+ン ド は 次 の ど れ で す か 。
+A.
+ShOW interfaces
+show hsrp
+B.
+ShOW standby
+C.
+ShOW running-config
+D.
+show cdp neighbor
+E.
+ロ
+次 の 出 力 を 参 照 し 、 RTI に 設 定 し て い る HSRP の コ マ ン ド を 選 択 し て く
+だ さ い 。
+RT1#sh0W standby brief
+P indicates configured t0 preempt.
+Virtua1
+1 朧 . 1 圧 1. 200
+Standby
+1 ? 2.15.1.253
+lnterface Grp
+Pri P State Active
+10
+1 圓 P Active 朝 c
+P297
+第 7 章
+A.
+RTI ( config) #interface fastethernet 0
+RT1(config-if)#standby 10 ゆ 172.16.1.
+200
+RTI ( config-if)#standby preempt
+B.
+RTI ( config) #interface fastethernet 0
+RT1(config-if)#standby 10 ip 172.16.1
+. 200
+C.
+RTI ( config) #interface fastethernet 0
+RT1(config-if)#standby 10 ip 172.16.1
+. 200
+RTI ( config-if) #standby 10 preempt
+D.
+RTI ( config) #interface fastethernet 0
+RT1(config-if)#standby 10 ip 172.16.1.200
+RTI ( config- (f) #standby 10 priority 100
+E.
+RTI ( config) #interface fastethernet 0
+RT1(config-if)#standby 10 ip 172.16.1.200
+RT1(config-if)#standby 10 10Ca1
+ロ 15
+HSRP イ ン タ - フ ェ イ ス ト ラ ッ キ ン グ の 説 明 と し て 適 切 な も の を 選 択 し
+て く だ さ い 。
+A.
+イ ン タ ー フ ェ イ ス ト ラ ッ キ ン グ を 利 用 し て ル ー ト を 切 り 替 え る
+に は 、 ス タ ン バ イ ル ー タ に プ リ エ ン プ ト を 設 定 す る 必 要 が あ る
+B.
+イ ン タ ー フ ェ イ ス ト ラ ッ キ ン グ を 設 定 す る ル ー タ に は 、 プ リ エ
+ン プ ト も 設 定 し な け れ は な ら な い
+C.
+ト ラ ッ キ ン グ 対 象 と し て 指 定 さ れ た イ ン タ ー フ ェ イ ス か ダ ウ ン
+し た と き 、 ア ク テ ィ ブ ル ー タ は He ⅱ 0 メ ッ セ ー ジ の 送 信 を 停 止 す
+る た め 、 ス タ ン バ イ ル ー タ が ア ク テ ィ ブ に な る
+D.
+イ ン タ ー フ ェ イ ス ト ラ ッ キ ン グ を 有 効 に す る と 、 常 に プ ラ イ オ
+リ テ ィ の 高 い ル ー タ か ア ク テ ィ ブ ル ー タ と し て 動 作 す る
+ト ラ ッ キ ン グ 対 象 と し て 指 定 さ れ た イ ン タ ー フ ェ イ ス が ダ ウ ン
+す る と 、 プ ラ イ オ リ テ ィ 値 は 0 に な る た め 、 ス タ ン バ イ ル ー タ
+が ア ク テ ィ ブ に な る
+・ P298
+レ イ ヤ 3 冗 長 化 ( 問 題 )
+E.
+P296
+2 8 /
+2 8 6

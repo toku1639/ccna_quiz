@@ -1,0 +1,347 @@
+{
+  "chapter": 7,
+  "title": "レイヤ3冗長化",
+  "topics": [
+    "HSRP",
+    "VRRP"
+  ],
+  "questions": [
+    {
+      "id": 1,
+      "question": "Ciscoのルーティングデバイスにおいて、仮想のIPアドレスをアドバタイズすることで透過的なフェイルオーバーを実現するプロトコルは次のどれですか。",
+      "choices": {
+        "A": "EIGRP",
+        "B": "DHCP",
+        "C": "FHRP",
+        "D": "IPCP"
+      },
+      "answer": [
+        "C"
+      ],
+      "selectCount": 1,
+      "explanation": "正解:CRPは複数のレイヤ3デバイスをグループ化して仮想ルータを構成し、デフォルトゲートウェイの透過的フェイルオーバーを実現するプロトコルの総称。\nEIGRPはルーティング、DHCPはアドレス割当、IPCPはPPPネゴシエーション用。"
+    },
+    {
+      "id": 2,
+      "question": "デフォルトゲートウェイの冗長化を行うプロトコルは次のどれですか。（3つ選択）",
+      "choices": {
+        "A": "RARP",
+        "B": "EBGP",
+        "C": "HSRP",
+        "D": "OSPF",
+        "E": "GLBP",
+        "F": "VRRP"
+      },
+      "answer": [
+        "C",
+        "E",
+        "F"
+      ],
+      "selectCount": 3,
+      "explanation": "正解: C、E、F\n\nC、E、F・P282テフォルトゲートウェイの冗長化を行うフロトコルには、次の3つがあります。\n・HSRP(()シスコ独自のフロトコル・VRRP(F)RFC3768で定義されている標準フロトコル・GLBP(E)シスコ独自のプロトコル。\nデフォルトゲートウェイの冗長化に加え、ロードバランシング(負荷分散)も実現できるRARP(A)はMACアドレスからIPアドレスを取得するためのプロトコル、EBGP(B)は異なるASのピア間で使用するルーティングフロトコル、OSPF(D)はリンクステートルーティングプロトコルです。\n・デフォルトゲートウェイを冗長化するプロトコルは次の3つ-HSRP-VRRP-GLBP・HSRPはシス独自のテフォルトケートウェイの冗長化フロトコル・HSRPグループは仮想ルータ、アクテイプルータ、スタンバイルー"
+    },
+    {
+      "id": 3,
+      "question": "HSRPグループの構成要素を選択してください。（3つ選択）",
+      "choices": {
+        "A": "仮想ルータ",
+        "B": "スタンバイルータ",
+        "C": "マスタールータ",
+        "D": "アクティブルータ",
+        "E": "バックアップルータ",
+        "F": "制御ルータ"
+      },
+      "answer": [
+        "A",
+        "B",
+        "D"
+      ],
+      "selectCount": 3,
+      "explanation": "正解:A、B、DSRPグループは仮想ルータと複数の実ルータで構成され、アクティブルータ1台とスタンバイルータ1台が選出される。\nマスター・バックアップはVRRPの用語。"
+    },
+    {
+      "id": 4,
+      "question": "HSRPが提供する冗長機能の説明として適切なものは次のどれですか。",
+      "choices": {
+        "A": "仮想IPアドレスと仮想MACアドレスをクライアントに提供することで、デフォルトゲートウェイを冗長化する",
+        "B": "複数ルートをメトリック値で管理し、メトリックが一番小さいルートをメインパスとする",
+        "C": "VLANごとにルートブリッジを指定でき、VLANごとに使用するパスを変更して負荷分散する",
+        "D": "複数の物理リンクを1つの論理的なリンクとして扱い、帯域の拡張やリンクの負荷分散機能を提供する"
+      },
+      "answer": [
+        "A"
+      ],
+      "selectCount": 1,
+      "explanation": "正解:ASRPは仮想IP（VIP）と仮想MACをホストのデフォルトゲートウェイとして提供し、アクティブルータがARP応答と転送を行う。\nBはルーティング、CはPVST+、DはEtherChannelの説明。"
+    },
+    {
+      "id": 5,
+      "question": "図のような構成でRT1とRT2のFa0インターフェイス上でHSRPグループ1を設定しました。仮想IPアドレスは192.168.1.100を指定しています。その他のHSRPの設定はデフォルトのままです。このとき、クライアントからのARPリクエストに応答するのは次のどれですか。",
+      "choices": {
+        "A": "RT2が仮想ルータのIPアドレスを応答する",
+        "B": "RT1がFa0インターフェイスのMACアドレスを応答する",
+        "C": "RT1が仮想ルータのMACアドレスを応答する",
+        "D": "RT1が仮想ルータのIPアドレスを応答する",
+        "E": "RT2が仮想ルータのMACアドレスを応答する",
+        "F": "RT2がFa0インターフェイスのMACアドレスを応答する"
+      },
+      "answer": [
+        "E"
+      ],
+      "selectCount": 1,
+      "explanation": "正解:EアクティブルータがARPに仮想MACで応答する。\nプライオリティ同値（デフォルト100）ならIPアドレスが大きい方がアクティブ。\nRT2（192.168.1.102）>RT1（192.168.1.101）のためRT2が応答。",
+      "imageNote": null,
+      "image": "images/figures/ch07_q05.png"
+    },
+    {
+      "id": 6,
+      "question": "問5の構成で、クライアントのPCに設定するデフォルトゲートウェイのIPアドレスとして最適なものを選択してください。",
+      "choices": {
+        "A": "192.168.1.1",
+        "B": "192.168.1.100",
+        "C": "192.168.1.101",
+        "D": "192.168.1.102",
+        "E": "192.168.1.101または192.168.1.102"
+      },
+      "answer": [
+        "B"
+      ],
+      "selectCount": 1,
+      "explanation": "正解: B\n\nあるルータのルーティングテープルに、受信したバケットの宛先Ⅲアドレスに該当するルート情報が複数存在する場合、バケットはどのルートを使用して転送されますか。\nA.複数のルートを使用して口-ドバランシングするルーティングテ-プルに最初に登録されたル-トを使用するB.C.メトリックが最小のルートを使用するD.プレフィックス長が最も長く一致するル-トを使用するE.アドミニストレーティブディスタンス値が最小のルートを使用するP326ロルーティングテーブルを確認するコマンドは次のどれですか。\niproutingA.showD.shOWiprouterShOWrouting-tableE.ShOWゆrouteB.C.showrouting・P324305304"
+    },
+    {
+      "id": 7,
+      "question": "HSRPの仮想MACアドレスは次のどれですか。",
+      "choices": {
+        "A": "0000.0c07.ac01",
+        "B": "0000.5e00.ac01",
+        "C": "0007.c007.0110",
+        "D": "000c.07ac.0001",
+        "E": "0007.5e00.0101"
+      },
+      "answer": [
+        "A"
+      ],
+      "selectCount": 1,
+      "explanation": "正解: A\n\n.ACOI會仮想ルータのMACアトレスLocalvirtualMACaddressis0000.0C07.ACOI()ldefault)Hellotime3sec,hOldtime10sec會H酣0タイマー値、Ho旧タイマーNexthellosentin0.031secsPreemptionenabled←プリエンプトが有効ActiverouterislocalStandbrouteris10.1.1.2←スタンバイルータのIPアドレスpriority100(default100)←プライオリティは100Groupnameishsrp-Fa0/3-l(default)"
+    },
+    {
+      "id": 8,
+      "question": "HSRPのデフォルトのタイマー値は次のどれですか。",
+      "choices": {
+        "A": "Hello：1秒、Hold：3秒",
+        "B": "Hello：3秒、Hold：10秒",
+        "C": "Hello：5秒、Hold：15秒",
+        "D": "Hello：30秒、Hold：90秒"
+      },
+      "answer": [
+        "B"
+      ],
+      "selectCount": 1,
+      "explanation": "正解: B\n\n設問の条件に合う選択肢を整理します。\n【正解の要点】\n・(B) Hello：3秒、Hold：10秒\n【ほかの選択肢】\n・(A) Hello：1秒、Hold：3秒 → 設問の条件・用語定義と一致しないため不正解。\n・(C) Hello：5秒、Hold：15秒 → 設問の条件・用語定義と一致しないため不正解。\n・(D) Hello：30秒、Hold：90秒 → 設問の条件・用語定義と一致しないため不正解。"
+    },
+    {
+      "id": 9,
+      "question": "HSRPの動作として正しいものを選択してください。（2つ選択）",
+      "choices": {
+        "A": "グループの中でアクティブルータを1台選出し、残りのルータすべてがスタンバイルータとして動作する",
+        "B": "グループの中でアクティブルータとスタンバイルータをそれぞれ1台選出し、残りのルータはその他ルータとして扱われる",
+        "C": "グループ内のルータで仮想IPアドレスと仮想MACアドレスを共有する",
+        "D": "アクティブルータのみがHelloメッセージを送信する",
+        "E": "デフォルトでHelloメッセージを1秒ごとに送信する"
+      },
+      "answer": [
+        "B",
+        "C"
+      ],
+      "selectCount": 2,
+      "explanation": "正解: B、C\n\nB、C・P284HSRPを3台以上で構成した場合、1台をアクティフルータ、1台をスタンバイルータとして選出し、残っのルータはその他ルータという扱いになります(A、B)oHSRPでは、最大4台までのルータを同じグループ内に含めることができます。\nグルーフ内のルータは、同じ仮想IPアドレスと仮想MACアドレスを共有します(()。\nHSRPでは、同じグルーフのルータ間でHeⅡ。\nメッセージをやり取りしています。\nアクテイプルータとスタンバイルータがHeⅡ0メッセージを送信し、その他ルータはHeメッセージを送信しません(D)O定期的にHe恥メッセージを送信することで、アクテイプルータとスタンバイルータのプライオリティやpアドレスなどのバラメ-タを互いに把握しています。\nデフォルトでは3秒ごとにHeⅡ。\nメッセージを送信します(E)O・プリエンプト有効化により、プライオリティが最大のルータが常にアクテイプし-タになる"
+    },
+    {
+      "id": 10,
+      "question": "2台のCiscoルータでHSRPを構成するための適切な設定は次のどれですか。",
+      "choices": {
+        "A": "RT1(config-if)#standby 1 ip 172.16.1.253\nRT2(config-if)#standby 1 ip 172.16.1.254",
+        "B": "RT1(config-if)#standby 1 ip 172.16.1.254\nRT2(config-if)#standby 2 ip 172.16.1.254",
+        "C": "RT1(config-if)#standby 1 ip 172.16.1.254\nRT2(config-if)#standby 1 ip 172.16.1.254",
+        "D": "RT1(config-if)#standby 1 ip 172.16.1.253\nRT2(config-if)#standby 2 ip 172.16.1.254"
+      },
+      "answer": [
+        "C"
+      ],
+      "selectCount": 1,
+      "explanation": "正解: C\n\n蛉P285HSRPはサブネットことに有効にするため、インターフェイスコンフィギュレ-ションモ-ドから次のコマンドで設定します。\n物HSRPの有効化(config-if)#standby[<group-number>]ip[くip-address>]・クループ番号を0~255の範囲で指定(オプション)。\n・9「oup-numberデフォルトは0。\n仮想Ⅲアドレスを指定(オプション)。\n省路した場合、・ip-addressH酬0を受信するまで仮想ル-タを認識できずにラ-こングステートになるしたがって、グループ番号、仮想アドレスともに同じ値の選択肢(が正解です。\n選択肢Bはグループ番号が異なるため、同-のHSRPグループとして認識できません。\nまた、Aは仮想IPアドレスが異なるため、同一グループとして認識できません。\nDはグルーフ番号と仮想IPアドレスの両方が異なっています。"
+    },
+    {
+      "id": 11,
+      "question": "プライオリティが最大のHSRPルータが即時にアクティブな役割を持つためのキーワードは次のどれですか。",
+      "choices": {
+        "A": "ip address",
+        "B": "preempt",
+        "C": "version",
+        "D": "priority",
+        "E": "active"
+      },
+      "answer": [
+        "B"
+      ],
+      "selectCount": 1,
+      "explanation": "正解:Bpreemptを設定すると、後から追加した高プライオリティルータも即座にアクティブになれる。\npriorityは値の指定のみ。"
+    },
+    {
+      "id": 12,
+      "question": "HSRPのアクティブルータを再起動後にも必ずアクティブルータにしたい場合、必要なコマンドは次のどれですか。",
+      "choices": {
+        "A": "standby 1 priority 0",
+        "B": "standby 1 preempt",
+        "C": "standby version 2",
+        "D": "standby 1 timers 1 3",
+        "E": "standby 1 ip 10.1.1.254"
+      },
+      "answer": [
+        "B"
+      ],
+      "selectCount": 1,
+      "explanation": "正解: B\n\nP285HSRPではアクティブルータの安定性を重視するため、いったんアクテイプルータが選出されると、現在のアクテイプルータより上位のルータが起動してもアクテイプし-タの権利を渡しません。\nしたがって、アクティブル-タがシャットタウンし、スタンバイル-タがアクテイプル-タに昇格したあとは、元のアクテイプルータか起動し(もアクティブルータには復帰しません。\n再起動後でも確実にアクテイプルータに復帰させたい場合は、プリエンプト機能を設定する必要があります(B)Oデフォルトでは、HSRPのプリエンプト機能は無効になっています。\n選択肢Aはプライオリティを設定するコマンドです。\ncはHSRPのバージョンを指定するコマンド、DはHSRPのタイマー値を指定するコマンドです(設問では、HeIloタイマーを1秒、H。\nタイマーを3秒に指定)。\nEは、HSRPを有効にして仮想アドレスを指定するコマンドです。"
+    },
+    {
+      "id": 13,
+      "question": "次の出力を参照し、RT1に設定しているHSRPのコマンドを選択してください。\n\nRT1#show standby brief\n                     P indicates configured to preempt.\nInterface   Grp  Pri P State   Active          Standby         Virtual IP\nFa0         10   100 P Active  local           172.16.1.253    172.16.1.200",
+      "choices": {
+        "A": "RT1(config)#interface fastethernet 0\nRT1(config-if)#standby 10 ip 172.16.1.200\nRT1(config-if)#standby preempt",
+        "B": "RT1(config)#interface fastethernet 0\nRT1(config-if)#standby 10 ip 172.16.1.200",
+        "C": "RT1(config)#interface fastethernet 0\nRT1(config-if)#standby 10 ip 172.16.1.200\nRT1(config-if)#standby 10 preempt",
+        "D": "RT1(config)#interface fastethernet 0\nRT1(config-if)#standby 10 ip 172.16.1.200\nRT1(config-if)#standby 10 priority 100",
+        "E": "RT1(config)#interface fastethernet 0\nRT1(config-if)#standby 10 ip 172.16.1.200\nRT1(config-if)#standby 10 local"
+      },
+      "answer": [
+        "C"
+      ],
+      "selectCount": 1,
+      "explanation": "正解: C\n\n蛉P286showstandbybriefコマンドは、HSRPの要約情報を表示します。\n【showstandbybriefコマンドの出力例】RT1#showstandbybrief[ÉöiEJPindicatesconfiguredtopreempt.Standby172.16.1.253-1lnterfaceGrpPriPStateActive101圓PActive101①②③④⑤①設定したインターフェイス②HSRPクループ③プライオリティ④プリエンプト設定の有無⑤ステータス⑥アクテイプルータのアドレス(自身の場合は(al)⑦スタンバイルータのIPアドレス⑧仮想IPアドレス出力から、RTIのFインターフェイスにHSRPグループ10が設定され、仮想IPアドレスは172.161.200です。\nまた、フライオリティはアフォルト(100)のままであり、プリエンプトは有効になっています。\nRTIはアクテイプルータとして動作していることか確認できます。\nRTIのHSRP設定は次のとおりです。\nVirtualIP172.16.1.2圓showinterfacesは、ポートことの受信フレームの統計情報とレイヤ1とレイヤ2の状態を表示するコマンドです(A)。\nshowhs「pは、不正なコマンドです(B)。\nshowrunning-configは、設定情報を表示するためのコマンド(D)、showcdpneighborは、CDPの隣接デバイス情報を要約表示するコマンドです(E)O29/296﻿2行目「5ねteisActive」から、RTIはアクテイプであり、対向のRT2はスタンバイルータであることがわかります(A)O4行目「VirtLIPIIPョdd爬55is192168亠250」から、HSRPクループ1の仮想ルータのIPアドレスは192コ681250です(D)O5行目「ActiveⅥ員u引MACaddressis0000.0(07“01」はHSRPグ丿し-フ1の仮想MA(アドレスを示しています。\nアクテイプル-タであるRTIが送信するHeの送信元は仮想ルータのMACアドレスになりますが、RT2(スタンバイルータ)のHe恥は自身のMA(アドレスが送信元になります(E)O9行目「Preemptionenabled」はRTI自身がstandby1p「eemptコマンドによりフリエンプトが有効であることを示しますが、対向のRT2で有効かどうかは不明です(c)o12行目「prio「ity110(configured110)」はRTIがstandby1prionty110コマンドにより、プライオリティを110に変更していることを示しています(F)O13行目新氈klnterfaceFastEthernet1stateLJpdecrement10」はstandby1改fastethernet1コマンド(decreme",
+      "image": "images/figures/ch07_q13.png",
+      "imageNote": null
+    },
+    {
+      "id": 14,
+      "question": "priorityの値、およびルータのactive／standby状態を確認できるコマンドは次のどれですか。",
+      "choices": {
+        "A": "show interfaces",
+        "B": "show hsrp",
+        "C": "show standby",
+        "D": "show running-config",
+        "E": "show cdp neighbor"
+      },
+      "answer": [
+        "C"
+      ],
+      "selectCount": 1,
+      "explanation": "正解: C\n\n・P287レイヤ3冗長化(解答)プライオリティ値、およびアクティブ/スタンバイの状態を確認するには、showstandbyコマンドを使用します(0。\n【showstandbyコマンドの出力例】RT1#shOWstanby@@lFastEthernetO/3Group1StateiSActive←Rいがアクテイプ6statechanges,laststatechange03:35:16VirtualIPaddressis10.1.1.254←仮想ルータのPアドレスActivevirtualト鳳Caddressis0000.0C07.ACOI會仮想ルータのMACアトレスLocalvirtualMACaddressis0000.0C07.ACOI()ldefault)Hellotime3sec,hOldtime10sec會H酣0タイマー値、HoIPタイマーNexthellosentin0.031secsPreemptionenabled←プリエンプトが有効ActiverouterislocalStandbrouteris10.1.1.2←スタンバイルータのpアドレスpriority100(default100)←プライオリティは100Groupnameishsrp-Fa0/3-l(default)"
+    },
+    {
+      "id": 15,
+      "question": "HSRPインターフェイストラッキングの説明として適切なものを選択してください。",
+      "choices": {
+        "A": "インターフェイストラッキングを利用してルートを切り替えるには、スタンバイルータにプリエンプトを設定する必要がある",
+        "B": "インターフェイストラッキングを設定するルータには、プリエンプトも設定しなければならない",
+        "C": "トラッキング対象として指定されたインターフェイスがダウンしたとき、アクティブルータはHelloメッセージの送信を停止するため、スタンバイルータがアクティブになる",
+        "D": "インターフェイストラッキングを有効にすると、常にプライオリティの高いルータがアクティブルータとして動作する",
+        "E": "トラッキング対象として指定されたインターフェイスがダウンすると、プライオリティ値は0になるため、スタンバイルータがアクティブになる"
+      },
+      "answer": [
+        "A"
+      ],
+      "selectCount": 1,
+      "explanation": "正解:Aトラッキング対象IFダウン時はプライオリティがdecrement分減少しHelloで通知。\nフェイルオーバーにはスタンバイ側のpreemptが必要。\nDはpreemptの説明、Eは0になるわけではない。"
+    },
+    {
+      "id": 16,
+      "question": "RT1とRT2に対して同一グループのHSRPを設定しています。次の出力を参照し、説明が適切なものを選択してください。（3つ選択）\n\nRT1#show standby\nFastEthernet0 - Group 1\n  State is Active\n    5 state changes, last state change 00:03:03\n  Virtual IP address is 192.168.1.250\n  Active virtual MAC address is 0000.0c07.ac01\n    Local virtual MAC address is 0000.0c07.ac01 (v1 default)\n  Hello time 3 sec, hold time 10 sec\n    Next hello sent in 1.552 secs\n  Preemption enabled\n  Active router is local\n  Standby router is 192.168.1.253, priority 100 (expires in 9.760 sec)\n  Priority 110 (configured 110)\n    Track interface FastEthernet1 state Up decrement 10\n  Group name is \"hsrp-Fa0-1\" (default)",
+      "choices": {
+        "A": "RT2はHSRPグループ1のアクティブルータである",
+        "B": "RT1にはstandby 1 track fastethernet 1コマンドを設定している",
+        "C": "RT2にはstandby 1 preemptコマンドを設定している",
+        "D": "HSRPグループ1の仮想IPアドレスは192.168.1.250である",
+        "E": "RT1およびRT2が送信するHSRP Helloの送信元MACアドレスは0000.0c07.ac01である",
+        "F": "RT1にはstandby 1 priority 110コマンドを設定している"
+      },
+      "answer": [
+        "B",
+        "D",
+        "F"
+      ],
+      "selectCount": 3,
+      "explanation": "正解: B、D、F\n\nB、D、F・P288出力はRTIのHSRPグルーフ1の情報を表示しています。\n【showstandbyコマンドの出力例】RT1#shOWstandby@El1FastEthernet0-Group1StateiSActive←RTIがアクテイプ25statechanges,laststatechange00:01』33VirtualIPaddressis192.168.1.馮0←仮想ルータPアドレス4ActivevirtualMACaddressis圓00.0C07.01←仮想ルータのMA(アドレス5LocalvirtualMACaddressis00圓.0C07.ac01()ldefault)6Hellotime3sec,holdtime10sec78Nexthellosentin1.552secsPreemptionenabled←プリエンプトが有効9Activerouteris10Cd1Standbyrouteris192.168.1.253.priority100(expiresin9.%0sec)PrioritL410(configured110)←プライオリティを110に設定12インターフェイスTrackinterfaceFastEthernetlstateUdecrement10←トラッキングを13設定Groupnameis\"hsrp-Fa0-l\"(default)14299298﻿",
+      "image": "images/figures/ch07_q16.png",
+      "imageNote": null
+    },
+    {
+      "id": 17,
+      "question": "HSRPv2の新機能として適切なものは次のどれですか。",
+      "choices": {
+        "A": "インターフェイストラッキング",
+        "B": "プリエンプト",
+        "C": "仮想MACアドレス",
+        "D": "255を超えるグループ番号"
+      },
+      "answer": [
+        "D"
+      ],
+      "selectCount": 1,
+      "explanation": "正解: D\n\n蛉P288HSRPにはハージョン1とバージョン2があります。\nHSRPⅵはクルーフ番号を0~255の範囲で設定しますが、HSRPv2では0~4095の範囲が有効です。\nつまり、新機能として255を超えるクループ番号をサホートしています(D)Oバージョン1と2では、仮想MACアドレス、Heメッセージの宛先マルチキャストアドレス、バケットフォーマットなどが異なるため、同-クループ内のすべてのルータを同じバージョンで設定する必要があります。\nデフォルトはバージョン1で動作し、standbyversion{1ー2}コマンドを使用して変更できます。\n【HSRPバージョンの比較】HSR円(ージョン1HSRPノ(ージョン2グループ番号0~2550~4095仮想MACアドレス0000.0み0000℃f.fxxxHSRPメッセージの宛先2240-02224-0-0コ02(UDPitt—ト:1985)(lJDPjt{—ト:1985)インターフェイストラッキング(A)とフリエンプト(B)はHSR内1からサポートされている機能です。\nバージョンによって仮想MACアドレスは異なりますが新機能ではありません(C)。"
+    },
+    {
+      "id": 18,
+      "question": "VRRPの説明として正しいものは次のどれですか。",
+      "choices": {
+        "A": "グループの中からマスタールータを1台選出し、残りのルータすべてがバックアップルータとして動作する",
+        "B": "プライオリティのデフォルト値は200である",
+        "C": "すべてのルータがアドバタイズメントメッセージを送信する",
+        "D": "アドバタイズメントメッセージの送信間隔は、デフォルトで3秒である",
+        "E": "デフォルトではプリエンプト機能が無効である"
+      },
+      "answer": [
+        "A"
+      ],
+      "selectCount": 1,
+      "explanation": "正解: A\n\nP289蛉P289showvrrpコマンドは、VRRPの動作情報を表示します。\n【showvr「pコマンドの出力例】RT1#showvrrp@ö€lFastEthernet0/1ーGroup1StateisBackup←RTIがバックアップ2VirtualIPaddressis10.1.10.254←仮想ルータpアドレス(仮pアドレス)3VirtualMACaddressis0000.5e00.01014會仮想ルータのMA(アドレス(仮2MACアドレス)AdvertisementintervaliS1.000sec←アドバタイスメントタイマー値Preemptionenabled←プリエンプトが有効PriorityiS100←プライオリティは100MasterRouteris10.1.10.3,priorityis100MasterAdvertisementintervalis1』00secMasterDownintervalis3.609sec(expiresin3.477sec)2行目の「5teisBackup」から、RTIはバックアップであることがわかります(E)O3行目の「VirtuallPaddressis10亠10フ54」から、VRRPグルーフ1の仮想ルータのpアドレス(仮想|pアドレス)は、10亠10フ54であるとわかります(0。\n4行目の「VirtualMACadd「essis0000ちe00-0101」は、VRRPグ丿レーフ1の仮想MACアドレスを示しています(D)。\nネットワーク内のホストがデフォルトケートウェイのMACアドレスを問い合わせた際には、この仮想MACアドレスを通知します。\n5行目の「AdvertisementintervaFs1。\n圓0sec]は、アドバタイズメントのタイマーを示しています。\nテフォルトは1秒なので、デフォルトから変更していないことがわかります(B)O6行目の「preemptionenabled」から、プリエンプト機能は有効であることがわかります(F)Oテフォルトでは、VRRPのフリエンプト機能は有効になっています。\n7行目の「priority100」から、プライオリティは100となります。\nVRRPCはプライオリティのデフォルト値は100なので、テフォルトから変更していないことがわかります(A)OVRRP(VirtualRouterRedundancyprotocol)は、デフォルトゲートウェイの冗長化を行う標準プロトコルです。\n基本的な仕組みはHSRPと同様ですが、使用する用語やメッセ-ジのタイマ-などのバラメータが異なります。\nVRRP特有の用語には「マスタ-ル-タ」と「アドバタイスメント」があります。\nマスタ-ル-タは、HSRPの「アクティブル-タ」に相当します。\nグル-フ内で1台のマスタールータを選出し、マスタールータ以外の"
+    },
+    {
+      "id": 19,
+      "question": "VRRPの仮想MACアドレスは次のどれですか。",
+      "choices": {
+        "A": "0000.0c07.ac01",
+        "B": "0000.0c07.ab01",
+        "C": "0000.5e00.0101",
+        "D": "0000.5eac.0101",
+        "E": "0000.5c07.ac01"
+      },
+      "answer": [
+        "C"
+      ],
+      "selectCount": 1,
+      "explanation": "正解:CVRRP仮想MACは0000.5e00.01固定＋グループ番号（16進）。\nグループ1なら0000.5e00.0101。"
+    },
+    {
+      "id": 20,
+      "question": "次の出力を参照し、説明が正しいものを選択してください。（3つ選択）\n\nRT1#show vrrp\nFastEthernet0/1 - Group 1\n  State is Backup\n  Virtual IP address is 10.1.10.254\n  Virtual MAC address is 0000.5e00.0101\n  Advertisement interval is 1.000 sec\n  Preemption enabled\n  Priority is 100\n  Master Router is 10.1.10.3, priority is 100\n  Master Advertisement interval is 1.000 sec\n  Master Down interval is 3.609 sec (expires in 3.477 sec)",
+      "choices": {
+        "A": "プライオリティはデフォルトのままである",
+        "B": "アドバタイズメントメッセージの送信間隔は、デフォルトから変更されている",
+        "C": "仮想IPアドレスは10.1.10.3である",
+        "D": "仮想MACアドレスは0000.5e00.0101である",
+        "E": "このルータがマスタールータである",
+        "F": "プリエンプト機能は有効である"
+      },
+      "answer": [
+        "A",
+        "D",
+        "F"
+      ],
+      "selectCount": 3,
+      "explanation": "正解:A、D、FStateBackup（E誤）。\n仮想IP10.1.10.254（C誤）。\n仮想MAC0000.5e00.0101（D）。\nPriority100はデフォルト（A）。\nAdvertisement1秒もデフォルト（B誤）。\nPreemptionenabled（F）。",
+      "image": "images/figures/ch07_q20.png",
+      "imageNote": null
+    }
+  ]
+}

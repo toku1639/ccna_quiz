@@ -1,0 +1,86 @@
+﻿22.
+A 、 B 、 C
+21 .
+P480
+P480
+第 12 章
+WAN (Wide Area Network) は 、 地 理 的 に 離 れ た LAN と LAN を 相 互 に 接 続 す
+る 広 域 ネ ッ ト ワ ー ク で す (B)O 電 気 通 信 事 業 者 ( サ ー ビ ス プ ロ バ イ ダ ま た
+は キ ャ リ ア ) が 設 置 し た 機 器 や 敷 設 し た ケ ー ブ ル に よ っ て 構 築 さ れ た ネ ッ ト
+ワ - ク を 利 用 し て 接 続 し ま す ( ( ) 。 企 業 は WAN サ - ビ ス に 契 約 し て 拠 点 間 の
+通 信 を 実 現 す る た め 、 初 期 費 用 と 月 額 の 通 信 料 が 必 要 に な り ま す 。 ま た 、 利
+用 す る WAN サ ー ビ ス ( あ る い は WAN テ ク ノ ロ ジ ー ) に 応 じ て 、 加 入 者 側 に 専
+用 の 通 信 機 器 ( DSL モ テ ム や ケ ー フ ル モ テ ム な ど ) が 必 要 に な り ま す (A)O
+LAN (Local Area Network) は 月 額 通 信 料 が 不 要 で す (E) 。 - 般 的 に 、 通 信 速
+度 は WAN よ り も LAN の 方 が 高 速 で す (D) 。
+shOW ip nat statisti ( 5 コ マ ン ド は 、 NAT の 統 計 情 報 を 表 示 し ま す (A)O こ
+の コ マ ン ド を 使 用 す る と 、 ア ド レ ス 変 換 を 実 行 し た 回 数 や 変 換 に 失 敗 し た 回
+数 な ど の 統 情 報 の ほ か に 、 inside / ou 朝 de イ ン タ ー フ ェ イ ス 、 NAT プ ー ル 、
+ダ イ ナ ミ ッ ク NAT の 設 定 情 報 な ど も 確 認 で き ま す 。
+【 show ip nat statistics コ マ ン ド の 出 力 例 】
+NAT-RO#shOW ip nat statistics 匡 】 ← N 統 計 情 報 の 表 示
+T0tal active translations: 8 ( 1 static, 7 dynamic;
+7 extended)
+← ①
+Peak translations : 1 occurred 圓 : 圓 : 51 d90 ← ②
+Outside interfaces:
+Seria10/0/0 物 ③
+lnside interfaces.
+FastEthernetO/0. FastEthernetO/1
+物 ④
+Hits: 732 囲 Misses: 0 ← ⑤
+CEF Trans lated packets : 7311 ん CEF Punted packets.
+96
+← ⑥
+Expired translations: 11 ← ⑦
+Dynamic mappings ・
+ー lnside Source
+[ld: 引 access-list 1 釀 DPAT refcount 3 ← ⑨
+po 釀 DPAT: netmask 255.255.255.248 ← ⑩
+s tart 1.1 コ ユ end 1. 止 1.4 ← ⑩
+1 ( 100 % ),
+type generic, tOtal addresses 4. allocated
+0 ←
+llllsses
+Total doors : 0
+Appl doors: 0
+r111 訌 doors: 0
+Queued Packets: 0
+① ア ク テ イ プ な 変 換 工 ン ト リ の 数
+② ビ ー ク 時 の 変 換 工 ン ト リ 数
+③ 外 部 ネ ッ ト ワ ー ク (outside) を 指 定 し た イ ン タ ー フ ェ イ ス
+④ 内 部 ネ ッ ト ワ ー ク (inside) を 指 定 し た イ ン タ ー フ ェ イ ス
+⑤ ア ド レ ス 変 換 に 成 功 し た 回 数 と 失 敗 し た 回 数
+⑥ CEF に よ っ て 高 速 に ス イ ッ チ ン ク さ れ た バ ケ ッ ト の 数
+⑦ タ イ ム ア ウ ト に よ っ て ク リ ア さ れ た 変 換 工 ン ト リ の 数
+⑧ タ イ ナ ミ ッ ク NAT (PAT) の 設 定 情 。 未 設 定 の 場 合 は ⑨ ~ ⑩ は 表 示 さ れ な い
+⑨ in 引 desou e の 設 定 で 、 ACLI と フ - ル 「 DPAT 」 を 定 義 し 、 現 在 の 参 照 カ ウ ン ト 数 を 表 示
+⑩ プ ー ル 「 DPA お で 定 義 さ れ た サ プ ネ ッ ト マ ス ク
+⑩ プ ー ル 「 DPATJ で 定 義 さ れ た ア ド レ ス の 範 囲
+⑩ プ ー ル 「 DPAT 」 で 定 義 さ れ た ア ド レ ス の 数 、 割 り 当 て た 数 、 変 換 に 失 敗 し た 数
+イ ン タ ー ネ ッ ト 接 続 と WAN ( 解 答 )
+・ WAN は 地 理 的 に 離 れ た LAN 同 士 を 相 互 接 続 す る ネ ッ ト ワ ー ク
+・ 電 気 通 信 事 業 者 が 提 供 す る WAN サ ー ビ ス を 利 用 す る た め 、 月 額 の
+試 験 対 策
+コ ス ト が 発 生 す る
+23.
+B 、 C 、 F 、 G
+・ P480
+WAN で 使 用 さ れ る テ - タ リ ン ク 層 の カ プ セ ル 化 フ ロ ト コ ル に は 、 次 の よ う な
+も の が あ り ま す 。
+・ HDLC (High-Level Data LinkControl) (B)
+同 期 シ リ ア ル 回 線 上 で 使 用 す る デ ー タ リ ン ク 層 カ フ セ ル 化 フ ロ ト コ ル で
+す 。 丐 0 ( 国 際 標 準 化 機 構 ) に よ っ て 標 準 化 さ れ て い ま す が 、 各 べ ン ダ で
+独 自 に 変 更 が 加 え ら れ て い ま す 。
+・ ppp (point to point p 「 0t0 ( (l) (F)
+同 期 お よ び 非 同 期 通 信 の ポ イ ン ト ツ ー ポ イ ン ト 接 続 で 使 用 さ れ る デ ー タ リ
+ン ク 層 プ ロ ト コ ル で 、 RFC1551 に よ っ て 定 義 さ れ て い ま す 。 マ ル チ プ ロ ト
+コ ル 環 境 を サ ポ ー ト し 、 認 証 、 圧 縮 、 マ ル チ リ ン ク 、 エ ラ ー 訂 正 な ど の 機
+能 を 備 え て い ま す 。
+・ X. 25
+灯 LI 耳 が 勧 告 し た バ ケ ッ ト 交 換 方 式 に お け る WAN 通 信 の イ ン タ ー フ ェ イ ス
+規 で す 。 x フ 5 ネ ッ ト ワ ー ク の 加 入 者 は 、 専 用 線 や ア ナ ロ グ ダ イ ヤ ル ア ッ フ
+に よ っ て サ ー ビ ス フ ロ バ イ ダ と 接 続 し ま す 。 工 ラ ー 訂 正 や 再 送 機 能 を 行 う
+た め 低 速 な WAN サ ー ヒ ス で あ り 、 現 在 は ほ と ん ど 使 用 さ れ て い ま せ ん 。
+5 0 5
+504

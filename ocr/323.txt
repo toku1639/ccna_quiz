@@ -1,0 +1,70 @@
+﻿ユ ー ザ ア カ ウ ン ト の 作 成
+(config) #username く username> password く password>
+ま た は
+(config) #username く username> secret く password> ※ バ ス ワ ー ト を 階 号 化
+ホ ス ト 名 の 設 定
+(config)#hostname く hostname>
+ド メ イ ン 名 の 設 定
+(config)*ip domain-name く domain-name>
+暗 号 鍵 の 生 成
+(config) #crypto key generate rsa
+55H バ ー ジ ョ ン の 設 定
+(config)#ip ssh version { 1 ー 2 }
+SSH の み 許 可
+(config)* line vty く line-number>
+(config- line ) #transport input ssh
+※ デ フ ォ ル ト は transport input 訓 で あ る た め 、 55H も 許 可 さ れ て い る
+ロ ー カ ル 認 証 の 有 効 化
+(config- line login 10 ( れ
+以 上 か ら 、 要 件 に 従 っ て 適 切 に 設 定 し て い る 選 択 肢 D が 正 解 で す 。
+選 択 肢 A は t 「 anspo 「 t input 55h コ マ ン ド が 不 足 し て い ま す 。 B は transport input
+コ マ ン ド で Te et と SSH の 両 方 を 許 可 し て い ま す 。 c は ロ ー カ ル 認 証 が 有 効 化
+さ れ て い ま せ ん 。
+B 、 C
+・ P639
+コ ン ソ ー ル ボ ー ト や VTY ( 仮 想 端 末 ) ボ ー ト を 使 用 し て 筐 理 ア ク セ ス す る と き 、
+ユ ー ザ 名 と パ ス ワ ー ド の 入 力 を 要 求 し 、 ユ ー ザ 認 証 す る よ う に 構 成 で き ま す 。
+ユ ー ザ 認 証 を 利 用 す る と 、 複 数 の 理 者 で バ ス ワ ー ド を 共 有 す る 必 要 が な く
+な り ま す 。 ま た 、 ル ー タ へ の ロ グ イ ン が 許 可 さ れ た 正 規 ユ ー ザ な の か を 判 別
+で き ま す 。
+ュ ー ザ ア カ ウ ン ト ( ユ ー ザ 情 報 ) を コ ン フ ィ ギ ュ レ ー シ ョ ン フ ァ イ ル 内 に 格
+納 し て ル - タ 自 身 で 認 証 を 行 う 方 法 を ロ ー カ ル 認 証 と い い ま す 。
+ロ ー カ ル 認 証 の 設 定 に は 次 の コ マ ン ド を 使 用 し ま す 。
+物 ユ ー ザ ア カ ウ ン ト ( ユ ー ザ 情 報 ) の 作 成
+(config) #username く username> password く password>
+ま た は
+(config) #username く username> secret く password> ※ バ ス ワ
+ー ド を 暗 号 化
+物 ロ ー カ ル 認 証 の 有 効 化
+(config-line) #login local
+username passwo 「 d コ マ ン ド の 場 合 、 パ ス ワ - ド は フ レ - ン テ キ ス ト で
+「 unning イ 。 nfig に 表 示 さ れ る た め 脆 弱 と い え ま す (B)O
+設 問 の 設 定 で は 、 R 。 し te 「 A に 対 し て 同 時 に 最 大 5 つ の VTY ア ク セ ス が 可 能 で
+す (A) 。
+login ( コ マ ン ド で ロ ー カ ル 認 証 が 有 効 に な っ て い る た め 、 Route 「 A へ の
+net 接 続 時 に ユ ー サ 名 が 要 求 さ れ ま す (E)O ユ ー サ 名 に adminl 、 バ ス ワ ー
+ド に 〔 cna を 入 力 す る と ユ ー サ 認 証 が 成 功 し 、 Route 「 A に 管 理 接 続 で き ま す 。 ラ
+イ ン コ ン フ ィ ギ ュ レ ー シ ン モ ー ド の p ョ ssword コ マ ン ド の 設 定 は 使 用 さ れ ま
+せ ん ( 0 。
+特 ttEXEC モ ー ト へ 移 行 す る た め の バ ス ワ ー ド は 、 enable password コ マ ン ド で
+設 定 し て い ま す 。 service password-encryption コ マ ン ド も 設 定 し て い な い た め 、
+バ ス ワ ー ド は 暗 号 化 さ れ ま せ ん (D)O
+第 16 章
+ネ ッ ト ワ ー ク テ パ イ ス の セ キ ュ リ テ ィ 機 能 ( 解 答 )
+13.
+・ P641
+設 問 の 設 定 コ マ ン ド の 1 行 目 か ら 6 行 目 ま で は 、 AAA 機 能 を 有 効 に し 、 VTY に
+リ モ ー ト ロ グ イ ン す る 際 の 認 証 方 法 と ハ ス ワ - ド を 指 定 し て い ま す (AAA 機
+能 に つ い て は 、 解 答 27 を 参 照 ) 。
+設 問 で は 、 特 権 モ ー ド に 移 る と き の パ ス ワ ー ド が 問 わ れ て い ま す 。 特 権 モ ー
+ド に 移 行 す る た め の パ ス ワ ー ド に は 、 イ ネ ー フ ル バ ス ワ ー ド と イ ネ ー フ ル
+シ ー ク レ ッ ト バ ス ワ ー ド が あ り 、 両 方 設 定 さ れ て い る 場 合 は 、 イ ネ ー フ ル シ ー
+ク レ ッ ト パ ス ワ ー ド が 優 先 さ れ ま す 。 設 問 で は イ ネ ー プ ル シ ー ク レ ッ ト バ ス
+ワ ー ド と し て 「 te5t1234 ! 」 が 設 定 さ れ て い る た め 、 選 択 肢 ( が 正 解 で す 。
+ロ - カ ル 認 証 の 設 定 を 覚 え て お き ま し よ う 。
+login loc 引 の 場 合 、 password コ マ ン ド は 不 要
+試 験 対 策
+・ P640
+05 ( 0 ル ー タ を 55H サ ー バ と し て 設 定 す る に は 、 次 の コ マ ン ド が 必 要 で す 。
+65 /
+656

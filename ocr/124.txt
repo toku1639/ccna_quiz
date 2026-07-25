@@ -1,0 +1,64 @@
+﻿RSTP で は 、 BPDU の 処 理 や ポ ー ト の 役 割 、 ボ ー ト の 状 態 な ど を 新 し く 定 義 し 、
+リ ン ク が ポ イ ン ト ツ ー ポ イ ン ト の 場 合 は タ イ マ ー に 依 存 し な い で 1 秒 以 内 の
+高 速 コ ン バ ー ジ ェ ン ス ( 収 束 ) を 実 現 し ま す (A 、 B)O
+25.
+蛉 P231
+PO 代 Fast の 設 定 に は 、 次 の 2 つ の 方 法 が あ り ま す 。 グ ロ ー バ ル に PO 「 tFast を 設 定
+し た 場 合 は 、 す べ て の ア ク セ ス ポ ー ト で P 。 「 tFas す 機 能 が 有 効 に な り ま す 。
+物 す べ て の ア ク セ ス ポ ー ト 上 で Po 「 tFast を 有 効 化
+(config) #spanning-tree portfast default
+丨 構 特 定 の ボ ー ト 上 で po 「 tFast を 有 効 化
+( config-if) #spanning-tree portfast
+ほ か の 選 択 肢 は す べ て 無 効 な コ マ ン ド で す 。
+・ IEEE 802 1 w の RSTP は コ ン バ ー ジ ェ ン ス ( 収 束 ) が 高 速 で あ る
+ボ ー ト の 役 割 と ボ ー ト の 状 態 を 新 し く 定 義 し て い る
+試 験 対 策
+・ IEEE 802 コ D の STP と 互 換 性 が あ る
+・ RSTP は PVST + と 連 動 し て 動 作 で き る
+第 5 章
+STP ( 解 答 )
+28.
+・ P232
+朝 t 引 yst ス イ ッ チ で RSTP を 有 効 に す る に は 、 グ ロ ー バ ル コ ン フ ィ ギ ュ レ ー
+シ ョ ン モ ー ド か ら spanning-tree mode rapid-pvst コ マ ン ド を 実 行 し ま
+す (D)O
+デ フ ォ ル ト で は spanning-tree mode pvst コ マ ン ド が 設 定 さ れ 、 PVST + が 有
+効 な 状 態 で す 。 現 在 の 動 作 は 、 show spanning-tree コ マ ン ド の 出 力 2 行 目 の
+p 「 0t0C6 部 分 で 確 認 で き ま す 。
+【 PVST + モ ー ド の 場 合 】
+Switch#shOW spanning-tree [ ~
+26.
+A 、 B
+・ P231
+BPDU ガ ー ド の 設 定 に は 、 次 の 2 つ の 方 法 が あ り ま す 。 グ ロ - バ ル に BPDU を 設
+定 し た 場 合 は 、 す べ て の P 。 「 tFast 対 応 ホ ー ト に 対 し て BPDU ガ ー ド 機 能 が 有 効
+に な り ま す 。
+物 す べ て の p 。 代 Fast ボ ー ト で BPDU%— ド を 有 効 化
+(A)
+( config) #spanning-tree portfast bpduguard default
+物 特 定 の ポ ー ト 上 で BPDU ガ ー ド を 有 効 化
+( config-if)*spanning-tree bpduguard enable
+ほ か の 選 択 肢 は す べ て 無 効 な コ マ ン ド で す 。
+VLANOOOI
+Spanning tree enabled protocol ieee
+← PVST + で 動 作 し て い る
+【 Rapid PVST 十 モ - ド の 場 合 】
+Switch#show spanning-tree
+27.
+A 、 D
+・ P231
+RSTP (Rapid spanningTreeP 「 0t0()D は 、 STP の コ ン バ ー ジ ェ ン ス が 遅 い と い
+う 問 題 を 解 決 す る た め 、 IEEE 802. lw と し て 標 準 化 さ れ ま し た (E)O
+RSTP も 従 来 の STP と 同 じ フ ロ セ ス で ル ー ト フ リ ッ ジ を 選 出 し 、 非 ル ー ト プ リ ッ
+ジ は 1 つ の ル ー ト ボ ー ト を 持 ち 、 各 セ ク メ ン ト に 1 つ の 指 定 ポ ー ト が 選 出 さ れ
+ま す 。 冗 長 リ ン ク で は 、 STP と 同 様 に ル ー ト ブ リ ッ ジ か ら 最 も 遠 い ポ ー ト に 対
+し て フ レ ー ム の 送 受 信 を 禁 止 し ま す 。
+RSTP は 下 位 互 換 性 が あ り 、 STP (IEEE 802 」 D ) が 動 作 す る ス イ ッ チ と の 相 互
+運 用 が 可 能 で す (D)O ま た 、 RSTP は PVST + と 連 動 し て 動 作 し ま す (C)O RSTP
+と PVST + の 動 作 モ ー ド を RPVST + ま た は Rapid PVST 十 (Rapid Pe 「 VLAN
+SpanningTree Plus) と い い ま す 。
+VLANO 001
+Spanning tree enabled protocol rstp
+tRapid PVST+ で 動 作 し て い る
+259
+2 5 8

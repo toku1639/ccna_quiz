@@ -1,0 +1,46 @@
+﻿12.
+P272
+show lacp neighbor コ マ ン ド は 、 対 向 ス イ ッ チ の し ACP の 状 態 を 表 示 し ま す 。
+【 show lacp neighbor コ マ ン ド の 出 力 例 】
+Switch#show lacp neighbor 司
+日 叫 s.
+S - Device is requesting Slow LACPDUs
+F - Device is requesting Fast LACPDUs
+- Device Active
+Partner infornation.
+Channel 9r0 叩 1 neighbors
+Device iS in Passive mode
+フ ラ グ 「 P 」 の 説 明
+Port
+1 / 0 / 9
+LACP port
+Flags Priority
+SP
+32768
+Dev ID
+aabb. ccdd. 3612
+aabb. ccdd. 3634
+17S
+Oper
+0X1
+Port
+Number
+0xB
+Port
+State
+0x3D
+1 / 0 / 11 SP
+32768
+対 向 ス イ ッ チ の モ ー ド
+第 プ 圍
+レ イ ヤ 3 冗 長 化
+■ HSRP
+・ VRRP
+出 力 の 一 番 下 の 行 の 「 F に gs 」 列 に は 、 対 向 ス イ ッ チ の モ ー ド が 表 示 さ れ ま す 。
+「 P 」 は pass ⅳ e モ ー ド を 意 味 す る た め 、 対 向 ス イ ッ チ の モ ー ド は passiveC あ る
+こ と が わ か り ま す (A)O
+showlacp neighbo 「 コ マ ン ド は 対 向 ス イ ッ チ の モ ー ド を 表 示
+- P ・ ~ ・ •Passive
+-A•• ・ ・ ・ ・ Active
+試 験 対 策
+280

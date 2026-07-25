@@ -1,0 +1,22 @@
+{
+  "exam": "200-301 CCNA",
+  "source": "徹底攻略 Cisco CCNA 問題集",
+  "chapters": [
+    { "id": 1, "title": "ネットワーク基礎", "file": "chapter01.json", "ready": true },
+    { "id": 2, "title": "TCP/IP", "file": "chapter02.json", "ready": true },
+    { "id": 3, "title": "Ciscoデバイスの導入", "file": "chapter03.json", "ready": true },
+    { "id": 4, "title": "VLANとVLAN間ルーティング", "file": "chapter04.json", "ready": true },
+    { "id": 5, "title": "STP", "file": "chapter05.json", "ready": true },
+    { "id": 6, "title": "EtherChannel", "file": "chapter06.json", "ready": true },
+    { "id": 7, "title": "レイヤ3冗長化", "file": "chapter07.json", "ready": true },
+    { "id": 8, "title": "ルーティングの基礎", "file": "chapter08.json", "ready": true },
+    { "id": 9, "title": "OSPF", "file": "chapter09.json", "ready": true },
+    { "id": 10, "title": "IPv4アクセスリスト", "file": "chapter10.json", "ready": true },
+    { "id": 11, "title": "IPv6の実装", "file": "chapter11.json", "ready": true },
+    { "id": 12, "title": "インターネット接続とWAN", "file": "chapter12.json", "ready": true },
+    { "id": 13, "title": "無線LAN（WLAN）", "file": "chapter13.json", "ready": true },
+    { "id": 14, "title": "ネットワークデバイスの管理", "file": "chapter14.json", "ready": true },
+    { "id": 15, "title": "仮想化とインテリジェントネットワーク", "file": "chapter15.json", "ready": true },
+    { "id": 16, "title": "ネットワークデバイスのセキュリティ機能", "file": "chapter16.json", "ready": true }
+  ]
+}

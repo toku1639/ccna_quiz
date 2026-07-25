@@ -1,0 +1,81 @@
+﻿ロ
+21.
+次 の 出 力 を 参 照 し 、 1 行 目 に 172.16.1.1 か ら サ ー バ ( 192.168.1.100 ) へ
+の ト ラ フ ィ ッ ク を 許 可 す る ス テ ー ト メ ン ト を 追 加 す る た め に 必 要 な コ マ
+ン ド を 選 択 し て く だ さ い 。 ( 2 つ 選 択 )
+Router#show access-lists
+Extended IP access list TEST
+10 deny ip 172.16.1.0 0 . 0.0.255 host 192.168.1.100
+20 deny ip 172.16.2.0 0 . 0.0.255 host 192.168.1.100
+30 permit ip any any
+ロ
+あ る ル ー タ に ア ク セ ス リ ス ト を 割 り 当 て ま し た が 、 受 信 し た す べ て の ト
+ラ フ ィ ッ ク の 転 送 が 許 可 さ れ て し ま い ま す 。 原 因 と し て 最 も 考 え ら れ る
+こ と は 次 の ど れ で す か 。 ( 2 つ 選 択 )
+A.
+該 当 す る permit 文 の 定 義 範 囲 が 狭 す き る
+圧
+該 当 す る permit 文 の 定 義 範 囲 が 広 す き る
+C.
+該 当 す る deny 文 の 定 義 範 囲 が 広 す ぎ る
+D.
+該 当 す る permit 文 が ア ク セ ス リ ス ト の 最 初 に 記 述 さ れ て い る
+E.
+該 当 す る deny 文 か ア ク セ ス リ ス ト の 最 初 に 記 述 さ れ て い る
+P435
+A.
+Router (config) #access-l ist extended TEST
+ロ
+ネ ッ ト ワ ー ク 管 理 者 は 、 192.168 1.1 / 24 ホ ス ト か ら web サ ー バ
+172.16.1.1 へ の Web 通 信 を 許 可 す る ア ク セ ス リ ス ト を 作 成 し 、 ル ー タ
+の Web サ ー バ 接 続 用 イ ン タ ー フ ェ イ ス の イ ン バ ウ ン ド に 割 り 当 て た い
+と 考 え て い ま す 。 要 件 を 満 た す ス テ ー ト メ ン ト は 次 の ど れ で す か 。
+access-list 100 permit tcp hOSt 192.168.1.1 hOSt
+172.15.1.1 eq 80
+access—list
+100 permit tcp host 192.168.1.1 eq 80
+圧
+ho st 172. 16. 1. 1
+access—list
+100 permit tcp host 172.16.1.1 eq 80 host
+192. 168.1.1
+100 permit tcp host 172.16.1.1 host
+192.168 コ . 1 eq 80
+Router(config-ext-nacl)#permit ip hOSt 172.16.1.1
+host 192. 168. 1. 100
+B.
+第 10 章
+Router(config-ext-nacl)#permit 5 ip host 172.16.1.1
+host 192. 168. 1. 100
+C.
+一 P 《 4 ア ク セ ス リ ス ト ( 問 題 )
+Router (config) #ip access- list TEST
+Router (config)#ip access- list extended TEST
+D.
+E.
+C.
+Router(config-ext-nacl)#5 permit ip host 172.16.1.1
+host 192. 168. 1. 100
+E
+D.
+P436
+P436
+ロ
+作 成 し た す べ て の ア ク セ ス リ ス ト の 内 容 を 確 認 す る た め の コ マ ン ド は 次
+の ど れ で す か 。
+A.
+show
+access— lists
+ShOw access- lists a11
+B.
+show
+access— lists 1
+C.
+show
+ip access-lists ー
+D.
+show access- lists detai 1
+E.
+P438
+419
+41 8

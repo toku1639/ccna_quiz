@@ -1,0 +1,12 @@
+# 書籍スキャン原本（ジャンクション、サイズ大）。切り抜き済みの images/figures のみ管理する
+book_images/
+
+# 作業用の一時ファイル
+_tmp_*
+_probe_*
+images/_preview/
+images/_work/
+
+# Python
+__pycache__/
+*.pyc

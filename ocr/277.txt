@@ -1,0 +1,84 @@
+﻿ロ
+NetFlow で 、 同 一 の フ ロ ー で あ る と 識 別 す る た め に 一 致 し な け れ ば な ら
+40.
+な い フ ィ ー ル ド は 次 の ど れ で す か 。 ( 4 つ 選 択 )
+A.
+入 力 イ ン タ ー フ ェ イ ス
+B.
+送 信 元 MA ( ア ド レ ス
+C.
+送 信 元 甲 ア ド レ ス
+D.
+出 力 イ ン タ ー フ ェ イ ス
+E.
+宛 先 旧 ア ド レ ス
+F.
+ネ ク ス ト ホ ッ プ ア ド レ ス
+G.
+宛 先 ボ ー ト 番 号
+(config) #interface fastethernet 0
+(config-if) #ip flOW ingress
+(config-if)#ip flow egress
+(config) # ip flow-export destination 192.168.1.100 9995
+(config) # ip flow-export vel 、 sion 5
+(config) #interface fastethernet 0
+(config-if)#ip flow egress
+(config) # ip flow-export destination 192.168.1.100 9996
+(config) #ip flow-export version 5
+C.
+第 14 章
+D.
+ネ ッ ト ワ ー ク デ バ イ ス の 管 理 ( 問 題 )
+P592
+P592
+ロ 4
+NetFlow で 収 集 し た キ ャ ッ シ ュ 情 報 を 確 認 す る こ と が で き る コ マ ン ド は
+次 の ど れ で す か 。
+A.
+show ip flow export
+show ip cache f
+B.
+show ip flow
+C.
+show ip netflow
+D.
+show netflow sampling
+E.
+ロ
+41.
+図 の よ う な ネ ッ ト ワ ー ク に お い て 、 RTI の FaO イ ン タ ー フ ェ イ ス で 送 受
+信 さ れ る v4 ト ラ フ ィ ッ ク を 計 測 す る た め に Net 日 ow を 設 定 し ま す 。
+Net 日 ow は バ ー ジ ョ ン 5 を 使 用 し ま す 。 正 し い 設 定 を 選 択 し て く だ さ い 。
+FaO
+RTI
+P593
+Net 日 ow コ レ ク タ
+192168.1.10 ) ( UDP / 96 )
+ロ 43
+Flexible Net 日 。 w で 甲 v4 ト ラ フ ィ ッ ク を 追 跡 す る た め に イ ン タ ー フ ェ イ
+ス に 適 用 す る の は 次 の ど れ で す か 。
+フ ロ ー モ ニ タ
+A.
+フ ロ ー レ コ - ド
+B.
+フ ロ ー エ ク ス ポ ー タ
+C.
+フ ロ ー サ ン プ ラ
+D.
+A.
+( config) #interface fastethernet 0
+( config-if) #ip flow ingress
+(config-if)#ip flOW egress
+(config)#ip cef
+( config) #ip flow-export destination 192
+. 158. 1. 100 9996
+( config)#interface fastethernet 0
+( config-if) #ip 員 ow ingress
+(config)#ip cef
+( config) #ip flow-export destination 192.
+168.1. 100 9996
+(config)#ip flow-export version 5
+・ P594
+圧
+565
+564

@@ -1,0 +1,864 @@
+{
+  "chapter": 14,
+  "title": "ネットワークデバイスの管理",
+  "topics": [
+    "CDP/LLDP",
+    "Telnet/Syslog/デバッグ",
+    "NTP/バックアップ",
+    "SNMP/NetFlow/IP SLA"
+  ],
+  "questions": [
+    {
+      "id": 1,
+      "question": "CDPの説明として正しいものは次のどれですか。（3つ選択）",
+      "choices": {
+        "A": "CDPを使用するとケーブルリングミスによるトラブルを解決できる",
+        "B": "IEEEで規定された標準プロトコルである",
+        "C": "ネットワーク層で動作するプロトコルである",
+        "D": "ブロードキャストドメイン内にあるシスコデバイスの情報を収集できる",
+        "E": "データリンク層で動作するため、ネットワーク層のアドレス情報を収集できない",
+        "F": "直接接続されていないシスコデバイスの情報を検出できる",
+        "G": "直接接続された隣接するシスコデバイスの情報を収集できる",
+        "H": "シスコ独自のプロトコルである"
+      },
+      "answer": [
+        "A",
+        "G",
+        "H"
+      ],
+      "selectCount": 3,
+      "explanation": "正解: A、G、H\n\n設問の条件に合う選択肢を整理します。\n【正解の要点】\n・(A) CDPを使用するとケーブルリングミスによるトラブルを解決できる\n・(G) 直接接続された隣接するシスコデバイスの情報を収集できる\n・(H) シスコ独自のプロトコルである\n【ほかの選択肢】\n・(B) IEEEで規定された標準プロトコルである → 設問の条件・用語定義と一致しないため不正解。\n・(C) ネットワーク層で動作するプロトコルである → 設問の条件・用語定義と一致しないため不正解。\n・(D) ブロードキャストドメイン内にあるシスコデバイスの情報を収集できる → 設問の条件・用語定義と一致しないため不正解。\n・(E) データリンク層で動作するため、ネットワーク層のアドレス情報を収集できない → 設問の条件・用語定義と一致しないため不正解。\n・(F) 直接接続されていないシスコデバイスの情報を検出できる → 設問の条件・用語定義と一致しないため不正解。",
+      "imageNote": null
+    },
+    {
+      "id": 2,
+      "question": "CDPの動作の説明として正しいものを選択してください。",
+      "choices": {
+        "A": "CDPはデフォルトで有効化されている",
+        "B": "30秒間隔で定期的にCDPメッセージを送信している",
+        "C": "CDPメッセージはブロードキャストで定期的に送信される",
+        "D": "CDPメッセージはイーサネットインターフェイスのみサポートしている",
+        "E": "CDPはグローバルで有効化され、特定インターフェイス上でのみ無効化できない"
+      },
+      "answer": [
+        "A"
+      ],
+      "selectCount": 1,
+      "explanation": "正解:APはデフォルト有効。\nSNAP対応メディアで動作しイーサネット以外も可。\n送信は約60秒間隔のマルチキャスト(B,C誤り)。",
+      "imageNote": null
+    },
+    {
+      "id": 3,
+      "question": "図を参照し、RT2でCDPを利用して検出できるデバイスを挙げてください。",
+      "choices": {
+        "A": "SW1",
+        "B": "SW2",
+        "C": "RT1",
+        "D": "RT3",
+        "E": "SW3",
+        "F": "SW4",
+        "G": "SW5",
+        "H": "HUB1"
+      },
+      "answer": [
+        "A",
+        "B",
+        "D"
+      ],
+      "selectCount": 3,
+      "explanation": "正解: A、B、D\n\nRELEASESOFTWARE(fc2)Copyright(c)19託-2007byCiscoSystems,lnc.CompiledThu22ebー0713:57bymyl2ProtocolHello:OUIx0圓00C.ProtocolIDX0112.payloadlen=27,value=00000000阯0102200圓圓0圓圓圓圓1日54AF9C80F印圓0VTPManagementDomain:'ICND・•\\.'TPドメイン名NativeVLAN:1←ネイテイプVLANDulex:full←全二重通信※「showcdpentry・」でも同じ結果が表示されるP555CDPはデータリンク層で動作するため、インターフェイスに丨Pアドレスが設定されていない場合でも、CDPメッセージを送信できます。\nCDPメッセージには、接続インターフェイスやプラットフォームなどの情報が含まれますが、設定されていないIPアドレスの情報は含まれません(()。\nアドレスの設定がなくてもCDPは動作します(A)OほかのインターフェイスのIPアドレスを流用することはありません(B)OIPアドレスがないことにより情報が制限されることはありません(D)OIPアドレスの設定がなくてもCDPは動作し、ほかのテパイスからの情報を受信します(E)O・showcdpneighborsdetail(またはshowcdpentryつは、CDPの詳細情報を表示CDPC検出した隣接デバイスのPアドレスを確認できる",
+      "imageNote": null,
+      "image": "images/figures/ch14_q03.png",
+      "explanationImage": "images/figures/ch14_q03_ans.png"
+    },
+    {
+      "id": 4,
+      "question": "次の出力を表示するためのコマンドを選択してください。",
+      "choices": {
+        "A": "show ip route",
+        "B": "show mac-address-table",
+        "C": "show ip interface",
+        "D": "show cdp neighbors",
+        "E": "show interfaces"
+      },
+      "answer": [
+        "D"
+      ],
+      "selectCount": 1,
+      "explanation": "正解:DeviceID/LocalIntrfce/Platform/PortID形式はshowcdpneighborsの要約出力。",
+      "imageNote": null,
+      "image": "images/figures/ch14_q04.png"
+    },
+    {
+      "id": 5,
+      "question": "次の図と出力を参照し、①〜④に当てはまるものを選択してください。",
+      "choices": {
+        "A": "Cisco 2811",
+        "B": "Cisco 1760",
+        "C": "Catalyst 2954",
+        "D": "Fa0/0",
+        "E": "Fa0/12",
+        "F": "S1/0",
+        "G": "S1/1",
+        "H": "Router1",
+        "I": "Router2",
+        "J": "Switch2"
+      },
+      "answer": [
+        "B",
+        "E",
+        "I",
+        "G"
+      ],
+      "selectCount": 4,
+      "explanation": "正解: B、E、I、G\n\nbin會ファイルサイズ(約30M日)會イメージファイル名1D4419328bytesavailable(四5198朧bytesused)RT1#copyflash:tftp:匡亟ー←フラッシュメモリから一FTPサーバへのコビーを実行Sourcefilenalne日?c181x-advipservicesk9-mz.151-4.M5.bin@iEI←①Addressorname0fremoteh0St[]?172.16.1.100巨司←のDestinationfilenanelc181x-advipservicesk9-nz.15ト4.M5.bin]?匡】←③Ⅱ凵ロⅡⅡ!!!←コビー実行中を示している172.16亠100RT1åRTI#581580﻿28.",
+      "imageNote": null,
+      "type": "mapping",
+      "mappingLabels": [
+        "①",
+        "②",
+        "③",
+        "④"
+      ],
+      "image": "images/figures/ch14_q05.png"
+    },
+    {
+      "id": 6,
+      "question": "隣接するCiscoルータのIPアドレスを確認できるコマンドは次のどれですか。（2つ選択）",
+      "choices": {
+        "A": "show cdp entry *",
+        "B": "show cdp address",
+        "C": "show cdp neighbors",
+        "D": "show cdp neighbors detail",
+        "E": "show ip address"
+      },
+      "answer": [
+        "A",
+        "D"
+      ],
+      "selectCount": 2,
+      "explanation": "正解: A、D\n\n設問の条件に合う選択肢を整理します。\n【正解の要点】\n・(A) show cdp entry *\n・(D) show cdp neighbors detail\n【ほかの選択肢】\n・(B) show cdp address → 設問の条件・用語定義と一致しないため不正解。\n・(C) show cdp neighbors → 設問の条件・用語定義と一致しないため不正解。\n・(E) show ip address → 設問の条件・用語定義と一致しないため不正解。",
+      "imageNote": null
+    },
+    {
+      "id": 7,
+      "question": "図のようなネットワークにおいて2台のCiscoデバイスを接続しています。ルータ間のシリアルネットワークはサブネットマスク255.255.255.252を設定しています。次の出力を参照し、説明として正しいものを選択してください。（3つ選択）",
+      "choices": {
+        "A": "CentralのシリアルインターフェイスのIPアドレスは10.1.1.2である",
+        "B": "CentralルータはCisco 2811である",
+        "C": "BranchルータはCisco 2811である",
+        "D": "CentralのシリアルインターフェイスのIPアドレスは10.1.1.1である",
+        "E": "CDPメッセージはCentralのSerial0/0/0で受信された",
+        "F": "CDPメッセージはBranchのSerial0/0/0から送信された"
+      },
+      "answer": [
+        "C",
+        "D",
+        "E"
+      ],
+      "selectCount": 3,
+      "explanation": "正解: C、D、E\n\nC、D、E・P554shOWcdpentry・コマンドは、CDPで検出されたすべての隣接テパイスの詳細情報を表示します。\n設問の出力は、CentralルータCshowcdpentry物コマンドを実行し、B尾既hルータのCDP情報を表示しています。\n出力3~4行目の「Entryaddress」から、Branchにアドレス10亠1フを設定していることがわかります。\nサフネットマスク255フ55255フ52ののの場合、使用可能なホストアドレスは2値なので、CentのシリアルインターフェイスのPアドレスは10亠1.1と考えられます(A、D)O・アドレス:10亠1.2/30・・・・・ネットワークアドレス:10亠1℃/30プロードキャストアドレス.10亠1.3ホストアドレスの範囲:10.1亠1~10亠12出力5行目の「Pfo「m」から、Bnchルータは05002811であることが匯認できます(()。\nこの出力からは、Cenな引ルータの機種はわかりません(B)O出力6行目の「lnte「face」は自身(central)のインターフェイス名を表示し、「Po「いD」は隣接テパイスのインターフェイス名を表示しています。\nしたがって、Centr引はSe「i引0/0/0インターフェイス、B「anchはSe「iaIP/0/1インタ-フェイスを使用して接続していることが確認でき、CDPメッセ-ジはcentralのse朝00/0で受信されたことがわかります(E、F)O",
+      "imageNote": null,
+      "image": "images/figures/ch14_q07.png"
+    },
+    {
+      "id": 8,
+      "question": "CDPが有効になっているネイバーデバイスのインターフェイスで、IPアドレスが設定されていませんでした。そのときCDPはどのように動作しますか。正しい説明を選択してください。",
+      "choices": {
+        "A": "CDPは動作しない",
+        "B": "CDPは動作するが、ほかのインターフェイスのIPアドレスを流用して通知する",
+        "C": "CDPは動作するが、ネイバーのIPアドレスの情報は通知されない",
+        "D": "CDPは動作するが、ネイバーの情報はすべて通知されない",
+        "E": "CDPは動作するが、ほかのデバイスからの情報を受信しない"
+      },
+      "answer": [
+        "C"
+      ],
+      "selectCount": 1,
+      "explanation": "正解: C\n\n設問の条件に合う選択肢を整理します。\n【正解の要点】\n・(C) CDPは動作するが、ネイバーのIPアドレスの情報は通知されない\n【ほかの選択肢】\n・(A) CDPは動作しない → 設問の条件・用語定義と一致しないため不正解。\n・(B) CDPは動作するが、ほかのインターフェイスのIPアドレスを流用して通知する → 設問の条件・用語定義と一致しないため不正解。\n・(D) CDPは動作するが、ネイバーの情報はすべて通知されない → 設問の条件・用語定義と一致しないため不正解。\n・(E) CDPは動作するが、ほかのデバイスからの情報を受信しない → 設問の条件・用語定義と一致しないため不正解。",
+      "imageNote": null
+    },
+    {
+      "id": 9,
+      "question": "LLDPの説明として正しいものは次のどれですか。（2つ選択）",
+      "choices": {
+        "A": "TLVをサポートしている",
+        "B": "シスコ独自のプロトコルである",
+        "C": "UDPで動作する",
+        "D": "LLDPは60秒間隔で送信される",
+        "E": "LLDPの送信間隔を変更することができる"
+      },
+      "answer": [
+        "A",
+        "E"
+      ],
+      "selectCount": 2,
+      "explanation": "正解: A、E\n\nA、E蛉P555LLDP(LinkLayerDiscoveryP「0t000Dは、自身の情報をアドバタイズする近隣探索プロトコルで、IEEE802コABで標準化されています(B)OLLDPは、(DPと同様にテータリンク層で動作します(c)oLLDPはTLVをサホートし、タイプ(Type)、長さ(Length)、値(value)の属性を使用してさまざまな情報をアドバタイズします(A)OLLDPの送信間隔はデフォルトで30秒ですが(D)、グローバルコンフィギュレーションモードか引IPptimerくse(>コマンドを使用すると変更することができます(E)O",
+      "imageNote": null
+    },
+    {
+      "id": 10,
+      "question": "LLDPをグローバルに有効化するためのコマンドは次のどれですか。",
+      "choices": {
+        "A": "lldp run",
+        "B": "lldp enable",
+        "C": "lldp receive",
+        "D": "lldp on",
+        "E": "lldp transmit"
+      },
+      "answer": [
+        "A"
+      ],
+      "selectCount": 1,
+      "explanation": "正解: A\n\nを1.100時刻取得(config)#ntpserver10.1.1.100(config)#ntpserver1住1」.101(config)#ntpp「10.1.1.2(config)#ntppeer10工1.1【時刻データの同期(上位NTPサーバと接続不可の場合】上位NTPサーノ、上位NTPサーバ10-1ココ0110.1.1.100(config)#ntpserver10コ亠101(config)#ntppeer10亠1.1P560NTP(NetworkTimeProtocol)は、ネットワークに接続される機器の時刻情報を同期させるためのプロトコルです)。\nネットワーク上の各デバイスが保持する時刻をすべて同じにしておくと、収集したログの正確なタイムスタンプを基にしてイベントの関連付けや解析を行うことができます。\nその他の選択肢は、次の用途で利用されます。\n・55H(A)・ネットワーク経由でリモートからの安全な仮想端末接続を・SNMP(B)・ネットワークデバイスを監視・制御する・HTTP(D)・・。\nクライアント(webプラウサなど)とw曲サ-バ間でデータを送受信する・STP(E)・レイヤ2デバイスの冗長トボロジでフレームのループを防ぐ",
+      "imageNote": null
+    },
+    {
+      "id": 11,
+      "question": "LLDPで収集したすべての情報を表示するコマンドは次のどれですか。",
+      "choices": {
+        "A": "show lldp",
+        "B": "show lldp detail",
+        "C": "show lldp neighbors",
+        "D": "show lldp neighbors detail",
+        "E": "show lldp all"
+      },
+      "answer": [
+        "D"
+      ],
+      "selectCount": 1,
+      "explanation": "正解: D\n\n設問の条件に合う選択肢を整理します。\n【正解の要点】\n・(D) show lldp neighbors detail\n【ほかの選択肢】\n・(A) show lldp → 設問の条件・用語定義と一致しないため不正解。\n・(B) show lldp detail → 設問の条件・用語定義と一致しないため不正解。\n・(C) show lldp neighbors → 設問の条件・用語定義と一致しないため不正解。\n・(E) show lldp all → 設問の条件・用語定義と一致しないため不正解。",
+      "imageNote": null
+    },
+    {
+      "id": 12,
+      "question": "リモートルータからVTY（仮想端末）にログインを開始するために使用するIOSコマンドは次のどれですか。",
+      "choices": {
+        "A": "Router#vty",
+        "B": "Router#telnet",
+        "C": "Router#ping",
+        "D": "Router(config)#line vty 0 4",
+        "E": "Router(config-line)#login"
+      },
+      "answer": [
+        "B"
+      ],
+      "selectCount": 1,
+      "explanation": "正解: B\n\nネットワークデバイスの管理(解答)、、Telnetサーバ17216.1.2/24日T2くRT2の設定>ⅱ「IPⅵY04passwordCCNATelnetクライアント.′日TIRTI#telnet172.16.1.2・P55517216コ.1/24コンソ-ルLLDPをグロ-バルに有効化するには、次のコマンドを使用します。\n物LLDPをデバイス全体で有効化(config)#lldprun・・・・(A)LLDPはテフォルトで無効になっています。\nLLDPをグロ-バルで再び無効化するには、nolldprunコマンドを実行します。\n特定のインタ-フェイスから阯DPの送受信を抑制するには、次のコマンドを使用します。\n第LLDPを受信しない(config-if)lldpreceive物文LLDPを送信しない(config-if)#nolldptransmit選択肢はBとDは不正なコマンドです。\n管理者linevty04コマンドは、引固(0~4)のVTYボ-トを設定することができるラインコンフィギュレ-ションモ-ドに移行します(D)Oラインコンフィギュレ-ションモードでloginコマンドを設定すると、バスワ-ドによる認証が有効になります(E)apingコマンドは、てMPのエコー要求とエコー応答を使用してリモートデバイスとの接続性を確認します(C)O選択肢Aは不正なコマンドです。",
+      "imageNote": null
+    },
+    {
+      "id": 13,
+      "question": "リモートデバイス上でTelnetセッションを中断する方法は次のどれですか。",
+      "choices": {
+        "A": "exitコマンド",
+        "B": "[Ctrl] + [Shift] + [6]キーを押したあとに、[x]キーを押す",
+        "C": "[Ctrl] + [x]キーを押す",
+        "D": "[Ctrl] + [Alt] + [6]キーを押したあとに、[x]キーを押す",
+        "E": "[Ctrl] + [Alt] + [Shift]キーを押したあとに、[E]キーを押す"
+      },
+      "answer": [
+        "B"
+      ],
+      "selectCount": 1,
+      "explanation": "正解: B\n\nP55600℃5では、Te丨netセッシンを保持したままの状態で、元のデバイスのCLIに民ることができます。\nつまり、セッションの中断ができます。\n中断したテパイスのセッションを再開する際は、再びパスワードを人力する必要はなく、中断前と同じプロンプトで操作をすぐに再開することができるため、篋理者は目的のデバイスにすばやくアクセスして作業が行えます。\nTenetセッションを中断するには、[]+[新ト-同キ-を押し、3つのキ-を放した直後に図キ-を押します(B)Oこの操作を行うと、セッションを保持した状態で自身(ロ-カル)のプロンプトに戻ります。\nexitコマンドは、リモートデバイス上でセッションを終了するときのコマンドです(A)。\nP555LLDPによって収集した詳細情報を表示するには、次のコマンドを使用します。\n物LLDPの詳細情報を表示#showlldpneighborsdetailまたはーくdevice-id>}#showlldpentry{showlldp(A)はLLDPのクローバルな情報を表示します。\nshowlldpneighbors・netセッションを中断するには、回可+〔]+同つ区を押す",
+      "imageNote": null
+    },
+    {
+      "id": 14,
+      "question": "RT1にコンソール接続している管理者が、192.168.12.2へTelnet接続してRT2へリモートログインしました。Ctrl+Shift+6のあとxでセッションを中断してRT1のEXECモードへ戻った。このとき、[Enter]キーを押すと、どのプロンプトが表示されますか。",
+      "choices": {
+        "A": "RT1#",
+        "B": "RT1>",
+        "C": "RT2#",
+        "D": "RT2>"
+      },
+      "answer": [
+        "D"
+      ],
+      "selectCount": 1,
+      "explanation": "正解: D\n\n・P556syslogメッセージはファシリティ(facility)によって分類できます。\nファシリティは0~23の合計24種類あり、OS(またはアプリケーション)によってファシリティの持つ意味合いが異なります。",
+      "imageNote": "RT1#telnet 192.168.12.2 → Password → RT2> → 中断後RT1# → EnterでRT2>"
+    },
+    {
+      "id": 15,
+      "question": "あるルータへTelnet接続した管理者が、デバッグを実行してメッセージをモニタリングするために必要なコマンドは次のどれですか。",
+      "choices": {
+        "A": "#monitor debug",
+        "B": "#debug terminal",
+        "C": "#terminal monitor",
+        "D": "#terminal debug enable",
+        "E": "#service monitor"
+      },
+      "answer": [
+        "C"
+      ],
+      "selectCount": 1,
+      "explanation": "正解: C\n\n・P55705C0℃5にはテパック機能があります。\nデバックはルータやスイッチのあるプロセスに関する動作をリアルタイムに表示します。\nデバッグを利用すると、特定のプロセスやプロトコルが正しく動作しているかを確認できるため、トラブルシューティンクや動作検証で役立ちます(デバッグについては解答21の出力例を参照)。\nテフォルトでは、テパックなどのロクメッセージはコンソールボートにのみ出力されます。\nTelnet接続をしている管理者がdebugコマンドを実行してもメッセ-ジは表示されません。\nTeIPet接続時にテパッグメッセージを表示するには、特tEEXECモードからterminalmonitorコマンドを実行する必要があります(0。\nその他の選択肢は不正なコマンドです。\n説明Emergency(緊急)システムが利用できなくなる緊急の状態(D)AIerts(アラート)システムを安定させるための迅速な対処が必要な状態Critical(重要)注意すべき危険な状態(0Errors(工ラー)問題を究明できるエラー状態(E)4warnings(警告)重大な問題ではないが注意すべき状態(A)Notifications(通知)正常だが注意すべき状態lr0「maⅱon(情報)状態通知メッセ-ジ(F)Debugging(テパッグ)トラブルシュート用のデバッグメッセージ(B)低・テパックでは、フロセスに関する動作をリアルタイムに確認できる・Telnet接続時にデバッグを使用するには、#terminalmonito「コマン",
+      "imageNote": null
+    },
+    {
+      "id": 16,
+      "question": "Syslogメッセージのデフォルトのファシリティは次のどれですか。",
+      "choices": {
+        "A": "local4",
+        "B": "local5",
+        "C": "local6",
+        "D": "local7",
+        "E": "local8"
+      },
+      "answer": [
+        "D"
+      ],
+      "selectCount": 1,
+      "explanation": "正解: D\n\n設問の条件に合う選択肢を整理します。\n【正解の要点】\n・(D) local7\n【ほかの選択肢】\n・(A) local4 → 設問の条件・用語定義と一致しないため不正解。\n・(B) local5 → 設問の条件・用語定義と一致しないため不正解。\n・(C) local6 → 設問の条件・用語定義と一致しないため不正解。\n・(E) local8 → 設問の条件・用語定義と一致しないため不正解。",
+      "imageNote": null
+    },
+    {
+      "id": 17,
+      "question": "次のSyslogメッセージのseverityを重要度の高い順に並べてください。",
+      "choices": {
+        "A": "Warnings",
+        "B": "Debugging",
+        "C": "Critical",
+        "D": "Emergency",
+        "E": "Errors",
+        "F": "Informational"
+      },
+      "answer": [
+        "D",
+        "C",
+        "E",
+        "A",
+        "F",
+        "B"
+      ],
+      "selectCount": 6,
+      "explanation": "正解: D、C、E、A、F、B\n\nsyslogメッセ-ジの重大度(レベル)は、シビリティ(severity:重大度)という0~7の数値で定義されています。\nseveⅢyの値は小さいほど重大度が高く、それそれに対応した名前が次のように決められています。\n【syslogメッセージのseverity】名前車大度seventY",
+      "imageNote": null,
+      "type": "ordered"
+    },
+    {
+      "id": 18,
+      "question": "次のコマンドを実行したとき、送信されないトラップを選択してください。",
+      "choices": {
+        "A": "Emergency",
+        "B": "Notifications",
+        "C": "Alerts",
+        "D": "Errors",
+        "E": "Warnings"
+      },
+      "answer": [
+        "B"
+      ],
+      "selectCount": 1,
+      "explanation": "正解: B\n\n・P557loggingt「apコマンドを使用すると、5内。\ngサーバに送信されるシビリティレベルを制限できます。\n指定したseverity以下のSysIogメッセージが送信されます。\nネットワークデバイスの管理(解答)・Notifications(5)・fO「mon(6)Debuggng(7)・lnfO「mon(6)ー構袁syslogメッセージのseverityの設定(config)#loggingtrapくseverity>ーseverItyfU(0~7)またはseveロty名を指定・severltyloggingtrap4コマントを実行すると、severityfäが0~4のsyslogメッセージが送信されます。\nつまり、severlty値5のNotifications(通知)(B)、6のlnformational(情報)、7のDebugyng(テパッグ)はトラップされません。\n・loggingtrap<severitY>コマンドでsyslogメッセージを制限できる・loggingな叩コマンドで指定した値以上の重大なメッセージはすべ",
+      "imageNote": "Router(config)#logging trap 4"
+    },
+    {
+      "id": 19,
+      "question": "172.16.1.254のSyslogサーバへseverity4以下のSyslogメッセージを送信するための正しい設定を選択してください。",
+      "choices": {
+        "A": "(config)#syslog server 172.16.1.254 / (config)#logging trap 4",
+        "B": "(config)#logging server 172.16.1.254 / (config)#logging trap 0 4",
+        "C": "(config)#logging 172.16.1.254 / (config)#logging trap 4",
+        "D": "(config)#logging trap 4 172.16.1.254",
+        "E": "(config)#syslog server 172.16.1.254 / (config)#logging trap 0 4"
+      },
+      "answer": [
+        "C"
+      ],
+      "selectCount": 1,
+      "explanation": "正解: C\n\n圓0.圓0.000』圓.0圓』圓』圓.圓0創円、ケットサイズことの割合を表示IPowSwitchingCache.278544bytes←NetFlowキャッシュのサイズ3active,4093inactive,9added461ager11S′0flowd110CfailuresActiveflowstilneoutin30minutes←アクテイプタイマ-(デフォルトは30分)lnactive員0timeoutin15seconds←非アクテイプタイマー(デフォルトは15秒)IPSubowCache,34056bytes3active.1021inactive.9added.9addedtoflow0allocfailures.0forcefree1曲聞0chunksaddedlastclearingofstatistics00:03:01PacketsActive(Sec)Idle(Sec)ProtocolTotalFIOWSPacketsBytes/Sec/日OW/Pkt/Sec/FIOW/OW員0UDP-other76592.536.413.2IP-other1圓15.6Tota52602.614』",
+      "imageNote": null
+    },
+    {
+      "id": 20,
+      "question": "次のコマンドを設定した場合、どのようなイベントが通知されますか。正しいものを選択してください。",
+      "choices": {
+        "A": "ネットワークデバイスの再起動",
+        "B": "syslogサーバへのログ送信の開始",
+        "C": "debugコマンド実行時のメッセージ",
+        "D": "ルートフラッピングの発生"
+      },
+      "answer": [
+        "A"
+      ],
+      "selectCount": 1,
+      "explanation": "正解: A\n\nP558loggingtrapnotificationsコマンドを設定すると、seveⅲyの数値が0~5のメッセージがsyslogサーバに通知されます。\n0~5に該当するメッセージは、Emergency/Alerts/Critica/Errors/Warnings/Notificationsの6値です(解答17を参照)。\n選択肢のイベントとメッセージの対応関係は次のようになります(数値はseventyの値)。\nネットワークデバイスの再起動(A)・syslogサーバへのログ送信の開始(B)・debugコマンド実行時のメッセージ(0・ル-トフラッピンクの発生(D)したがって、選択肢Aが正解です。\n選択肢Dのルートフラッピングは、ルーティングテーブルのルートが短時間に頻繁に変更される現象のことです。\nルートフラッピングは、ルーティングプロトコルの設定ミスなどが原因で発生します。\nsyslogメッセ-ジのseveⅱtyを覚えましよう。",
+      "imageNote": "(config)#logging 10.1.1.10 / (config)#logging trap notifications"
+    },
+    {
+      "id": 21,
+      "question": "デバッグメッセージのタイムスタンプを設定するためのコマンドは次のどれですか。",
+      "choices": {
+        "A": "(config)#service debug timestamps",
+        "B": "(config)#enable debug timestamps",
+        "C": "(config)#service timestamps debug",
+        "D": "(config)#debug timestamps enable",
+        "E": "(config)#debug service timestamps"
+      },
+      "answer": [
+        "C"
+      ],
+      "selectCount": 1,
+      "explanation": "正解: C\n\n設問の条件に合う選択肢を整理します。\n【正解の要点】\n・(C) (config)#service timestamps debug\n【ほかの選択肢】\n・(A) (config)#service debug timestamps → 設問の条件・用語定義と一致しないため不正解。\n・(B) (config)#enable debug timestamps → 設問の条件・用語定義と一致しないため不正解。\n・(D) (config)#debug timestamps enable → 設問の条件・用語定義と一致しないため不正解。\n・(E) (config)#debug service timestamps → 設問の条件・用語定義と一致しないため不正解。",
+      "imageNote": null
+    },
+    {
+      "id": 22,
+      "question": "Ciscoデバイスのシステムクロックを表示するコマンドは次のどれですか。",
+      "choices": {
+        "A": "show clock",
+        "B": "show system clock",
+        "C": "show system time",
+        "D": "show clock system"
+      },
+      "answer": [
+        "A"
+      ],
+      "selectCount": 1,
+      "explanation": "正解: A\n\n・P559コンピュータ内部にはクロックと呼ばれる独自の時計が備わっています。\nシステムが起動した瞬間から稼働し、さまさまな時刻サ-ビスに使用されるクロックを、システムクロックといいます。\nCis(0デバイスの現在のシステムクロックを表小するには、showclO(kコマンドを使用します(A)。\nその他の選択肢は不正なコマンドです。\n【showclo(kコマンドの出力例】Router#showclock14:40:06.431UTCMonFeb132017時刻タイムゾーン日付579578﻿①送信元(コビ-元)のファイル名を入力。\nshow朝sh:コマンドで確認したIP5イメージのファイル名を入力※以前の情報が反映されて[]内にファイル名が目動表示されるときは、何も入力せずに匠司を押す②TFサーバの丨pアドレスまたはホスト名(名前解決している場合)を入力③宛先(コピー先)のファイル名を入力。\nデフォルトでは、送信元で指定したファイル名になる。\n[]内のファイル名でよけれは、何も入力せずに匡司を押す。\n宛先ファイル名を変更する場合は、ファイル名を入力してから巨を押す",
+      "imageNote": null
+    },
+    {
+      "id": 23,
+      "question": "Ciscoルータに内蔵されているメモリとそれに関連する用語を、①〜④に分類してください。",
+      "choices": {
+        "A": "running-config",
+        "B": "ブートストラップ",
+        "C": "ROMモニタ",
+        "D": "ROM",
+        "E": "RAM",
+        "F": "startup-config",
+        "G": "Cisco IOSソフトウェアイメージ",
+        "H": "コンフィギュレーションレジスタ",
+        "I": "ルーティングテーブル",
+        "J": "NVRAM",
+        "K": "FLASH",
+        "L": "POST"
+      },
+      "answer": [
+        "B,C,D,L",
+        "A,E,I",
+        "F,H,J",
+        "G,K"
+      ],
+      "selectCount": 4,
+      "explanation": "正解: B、A、F、G\n\n①B、C、D、L②A、E.I③F、H、J④G、KP559Cⅸ0ルータにはROM、RAM、NVRAM、フラッシュメモリが内蔵されています。\n各メモリの特性と役割は、次のとおりです。\n・ROM(ReadOnツMemory)(D)読み込み専用のメモリで、ル-タを起動するためのマイクロコードや、バスワードリカバリなど、障害復IPを行うためのプログラムが格納されています(①)。\n【ROMに格納されているプログラム】プログラム説明POST(い電源投入時にCPUや各種メモリ、インターフェイスなどのハードウェア検査を実施する自己診断プログラムプートスト℃Sをロードするためのフログラム。\nコンフィギュレーションレジスタ値に基づいて℃sを検索してロードするラッフ(B)(デフォルトはフラッシュメモリを検索してロードする)バスワードリカバリや℃5ダウンロードなど、トラブルROMモ二タ(ROMMON)(C)シューティングの際に使用する・RAM(RandomA(〔e55Memory)(E)読み書き可能ですが、ル-タの電源を切ると記録した内容が消えてしまうメモリです。\nルータが起動しているときの作業領域として使用され、稼働中のコンフィギュレーションファイルであるrunningィonfig(A)、05、ルーティングテーフル①、ARPテープルなどが保持されます(②)。\n・NVRAM(Non-VolatileRandomAccessMemory)(」)不揮発性ランタムアクセスメモリとも呼はれ、電源を切っても内容が消えないメモリです。\n筥理者はNV日AM内にルータの起動時に使用される設定情報を、startup-config(F)という名のコンフィギュレーションファイルとして格納しておきます(③)。\nまた、コンフィギュレーションレジスタ(H)も格納されています。\n・FLASH(K)自由に読み書き可能なメモリで、ル-タの電源を切っても内容は消えません(④)。\n主ロ05ソフトウェアイメージ(G)が格納されています。\n95ソフトウェアは圧縮されているため、ルータ起動時にフートストラッフによってRAM上に展開して読み込まれることになります。",
+      "imageNote": "①ROM系 ②RAM/running-config等 ③NVRAM/startup-config ④FLASH/IOS",
+      "type": "mapping",
+      "mappingLabels": [
+        "①",
+        "②",
+        "③",
+        "④"
+      ]
+    },
+    {
+      "id": 24,
+      "question": "IOSイメージを外部サーバへバックアップする際に使用するコマンドは次のどれですか。",
+      "choices": {
+        "A": "#copy flash: tftp:",
+        "B": "#copy running-config nvram:",
+        "C": "#copy running-config flash:",
+        "D": "#copy flash: nvram:",
+        "E": "#copy nvram: tftp:"
+      },
+      "answer": [
+        "A"
+      ],
+      "selectCount": 1,
+      "explanation": "正解: A\n\n・P560ルータのフラッシュメモリにある95イメージを、ネットワーク上の外部サーバへバックアップするにはcopyコマンドを実行します。\nこのとき、コピー元のファイル名、リモートホストのIPアドレス、コピー先のファイル名を入力するように求められます。\nコピー時に表示される感嘆符①は、コピ-フロセスが実行中であることを意味しています。\nそれそれの感嘆符は、10個のパケットが正常に転送されたことを示しています。\n第フラッシュメモリのファイルをTFTPサーバへコピー(mode・#)#copyflash:tftp:・・・・(A)00Sイメージのバックアップ】フラッシュメモリIOS",
+      "imageNote": null
+    },
+    {
+      "id": 25,
+      "question": "RAMにある現在のコンフィギュレーションを外部サーバへバックアップする際に使用するコマンドは次のどれですか。",
+      "choices": {
+        "A": "#copy flash: host:",
+        "B": "#copy running-config tftp:",
+        "C": "#copy startup-config tftp:",
+        "D": "#copy running-config nvram:",
+        "E": "#copy running-config startup-config"
+      },
+      "answer": [
+        "B"
+      ],
+      "selectCount": 1,
+      "explanation": "正解: B\n\nBP560コンフィギュレーションファイルをTFTPなどの外部サーバにバックアップしておくと、機器にトラブルが発生した場合や、変更した設定を元の状態に戻したいときなどに便利です。\nルータ(またはスイッチ)の現在のコンフィギュレ-ション(running-config)をT日pサ-バへコピ-する場合は、copyrunning-configtftp:コマンドを使用します(B)Ocopyコマンドを実行すると、サーバのIPアドレスと宛先ファイル名の入力を求めるメッセージが表示されます。\nデフォルトのファイル名は「<hostname>-confg」です。\n別のファイル名で保存するときは、ファイル名を入力して匡キーを押します。\nファイルはテキスト形式で保存されるため、メモ張などのエデイタで開いて内容を確認できます。\n(copyrunning-configtftp:コマンドの例】RT1åping172.16.1.100匡亟〕←朴サ-バとの接続性を確認するためにpiを実行TypeescapesequencetOabort.Sending5.100-byteICMPEchOStO172.16.1.100.timeoutis2seconds.Successrateis1圓percent(5/5),round-tripmin/avg/max-1/1/4:nsRTl\\copyrunning-configtftp:亘司←現在の設定をTFTPサーバへコビーAddressornameOfremotehost[に172.16.1.100:亠←TFTPサーバのpアドレスを指定Destinationfilename[rtl-conf引?匡を司←保存時のファイル名はデフォルトのままで実行物「!」はバケットか正常に転送されたことを示しているコビーが完了し、ファイル1244bytescopiedin0.488secs(2549bytes/sec)←サイズとコピーに要した時間わ俵小されるTFTPServercopyfiash:tftp:【℃sイメ-ジのバックアップ例】RT1#ping172.16.1.100←幵サーバとの接続性を確認typeescapesequencet0己borしSending5第100-byteICMPEchost0172.16.1.100′timeoutis2seconds:!!!!!←pingが成功し、接続性が確認できたSuccessrateis1圓percent(5/5),round-tripmin/avg/max:1/1/4rnsRT1#showflash:匡を]・IOSのファイル名を確認--date/time----length--path29515415Jan28201509:38:06,圓:圓c181x-advipservicesk9-mz.151-",
+      "imageNote": null
+    },
+    {
+      "id": 26,
+      "question": "ネットワークデバイスの時刻同期を行うために利用されるプロトコルは次のどれですか。",
+      "choices": {
+        "A": "SSH",
+        "B": "SNMP",
+        "C": "NTP",
+        "D": "HTTP",
+        "E": "STP"
+      },
+      "answer": [
+        "C"
+      ],
+      "selectCount": 1,
+      "explanation": "正解: C\n\n0S00ルータをNTPサーバとして設定するには、ntpmasterコマンドを使用します(()。\nこのコマンドを実行すると、Ciscoルータは、NTPサーバとの接続が失われた場合に、自身が持つ時刻データを使用してⅥpサーバとして動作できます。\n選択肢Aのntpserverは、NTPクライアントを疋するコマンドです。\n選択肢Bのntppeerは、同じレベルのデバイスと相互に時刻を同期するためのコマンドです。\n上位のNTPサーバへの接続が失われた場合に、ピアのデバイスから時刻を取得できます。\n【時刻データの同期】上位NTPサーバ",
+      "imageNote": null
+    },
+    {
+      "id": 27,
+      "question": "CiscoルータをNTPクライアントに設定するコマンドは次のどれですか。",
+      "choices": {
+        "A": "(config)#ntp master",
+        "B": "(config)#ntp server <ip-address>",
+        "C": "(config)#ntp client",
+        "D": "(config)#ntp service enable",
+        "E": "(config)#ntp mode client"
+      },
+      "answer": [
+        "B"
+      ],
+      "selectCount": 1,
+      "explanation": "正解: B\n\n時刻取得ルータをNTPクライアントとして設定する場合、グローバルコンフィギュレションモードからntp史Ⅳe「くip-address>コマンドを使用します(B)。\nntpmasterコマンド(A)は、ルータをNTPサ-バとして設定するときのコマンドです。\nそれ以外の選択肢は不正なコマンドです。\nビア10.1.1210.1.1.1・NTPクライアントの設定(config)#ntpserver・NTPサ-バの設定(config)#ntpmaster",
+      "imageNote": null
+    },
+    {
+      "id": 28,
+      "question": "CiscoルータをNTPサーバとして動作させるコマンドは次のどれですか。",
+      "choices": {
+        "A": "ntp server",
+        "B": "ntp peer",
+        "C": "ntp master",
+        "D": "ntp authenticate",
+        "E": "ntp primary"
+      },
+      "answer": [
+        "C"
+      ],
+      "selectCount": 1,
+      "explanation": "正解: C\n\n設問の条件に合う選択肢を整理します。\n【正解の要点】\n・(C) ntp master\n【ほかの選択肢】\n・(A) ntp server → 設問の条件・用語定義と一致しないため不正解。\n・(B) ntp peer → 設問の条件・用語定義と一致しないため不正解。\n・(D) ntp authenticate → 設問の条件・用語定義と一致しないため不正解。\n・(E) ntp primary → 設問の条件・用語定義と一致しないため不正解。",
+      "imageNote": null
+    },
+    {
+      "id": 29,
+      "question": "show ntp statusコマンドの出力で表示される情報には何がありますか。正しいものを選択してください。（2つ選択）",
+      "choices": {
+        "A": "時刻を同期しているNTPサーバのIPアドレス",
+        "B": "設定されているNTPサーバ",
+        "C": "時刻が同期されているか",
+        "D": "NTPピアのバージョン",
+        "E": "NTPピアが静的に構成されているか"
+      },
+      "answer": [
+        "A",
+        "C"
+      ],
+      "selectCount": 2,
+      "explanation": "正解: A、C\n\nshOWntpstatusコマンドを使用すると、C0デバイスにおけるNTPの動作状況を確認できます。\n具体的には、同期しているⅥPサーバのPアドレスや、時刻データの同期の状況などが確認できます(A、0。\n【showntpstatusコマンドの出力例】Router#sh0Wntpstatus@é(_lClOCkisstratum5.referenceis10.4.2.454會ーpサーバと同期會Ⅱpサーバのアドレスnominalfreqis250.0000Hz,actualfreqis250.5臼0Hz,precisionisみキ18referencetimeisD3696計7E3019A9(02:12:07.492UTCFriMay252012)clockoffsetis417.2868msec,rootdelayis2.85msecrootdispersionis673.42msec,peerdispersionis261.80msecその他の選択肢の情報は取得できません。",
+      "imageNote": null
+    },
+    {
+      "id": 30,
+      "question": "NTPクライアントとして動作しているデバイスで、NTPサーバを信頼できるデバイスとして構成するにはどのような設定が必要ですか。適切な設定を選択してください。（2つ選択）",
+      "choices": {
+        "A": "NTP認証を有効にする",
+        "B": "NTPサーバでプライベートキーを作成する",
+        "C": "NTPサーバのIPアドレスを指定する",
+        "D": "タイムゾーンを確認する",
+        "E": "NTPのバージョンを確認する"
+      },
+      "answer": [
+        "A",
+        "C"
+      ],
+      "selectCount": 2,
+      "explanation": "正解: A、C\n\nA、CP561時刻同期フロトコルのNTPは、ⅥPサーバの認証機能をサポ-トしています。\nこれにより、NTPクライアントは、接続するNTPサ-バが信頼できる正規のサハかどうかを確認できます。\n認証機能を設定するには、NTPサーバとNTPクライアントの両方でNTP認証機能を有効にし、認証用のキーを作成します(A)ONTPクライアント側では、NTPサーバのPアドレスを指定し、認証用のキーを割り当てます(0。\nNTP認証(サーバ/クライアント)で使用される設定コマンドは次のとおりです。\n・NTPサ-バのNTP認証の設定物NTP認証の有効化(config)#ntpauthenticate物認証キーの作成(config)#ntpauthentication-keyくnumber>md5くstring>物認証キーの指定(config)#ntptrusted-keyくnumber>0黼gドnいauthenticate(conig)#ntpauthenticateon「gドntpa』he曲ⅸトk1md5cisco(config)#ntpauthentlcation-keyl加5ciSCO(confg)#ntptrusted•key1(conig)#ntptrusted・keyl(con瓸)#ntpⅣe「10亠1」00key1NTP認証の設定では、NTPサーバによる秘密鍵(プライベートキー)の生成やタイムゾーンの確認などは必要ありません(B、D)O現在使用されている主なⅥpはバージョン3とバージン4ですが、どちらもNTP認証をサポートするため、バージンの確認は必要ありません(E)。\n585584﻿隣接する機器の情報を収集するプロトコルです。\nMACアドレステ-プレ(E)はスイッチが保持する物理ボートとMACアドレスを対応付けたデータベースです。\n・P56231.A、B、EP561SNMP(SimpleNetworkManagementProtocol)は、Ⅲネットワーク上のネットワーク機器を-元管理するためのフロトコルです。\nネットワーク管理者はSNMPを利用することで、大規模なネットワーク上のさまさまなネットワーク機器やサーバを監視・管理できます。\nSNMPで取得した理情報を使って、トラブルが発生したときにすばやく原因を突き止め、それを解決することができます。\nSNMPは次の構成要素を使用します。\nSNMPマネージャ(B)・・SNMP工ージェントから必要な情報を収集し、ネットワーク機器を管理するデバイス。\n収集した情報を解析し、その結果をレホ-トやクラフに加工できるージェント(E)・・管理対象機器(ルータ、スイッチ、サ-バなど)・SNMP工の情報収集を行う機器または、常駐するプロクラム。\n・管理対象オブジェクト(情報)で構成される管理データベースsyslogサ-バはネットワ-ク機器や各種サーバから送信",
+      "imageNote": null
+    },
+    {
+      "id": 31,
+      "question": "SNMPの構成要素は次のどれですか。（3つ選択）",
+      "choices": {
+        "A": "MIB",
+        "B": "SNMPマネージャ",
+        "C": "Syslogサーバ",
+        "D": "PID",
+        "E": "SNMPエージェント"
+      },
+      "answer": [
+        "A",
+        "B",
+        "E"
+      ],
+      "selectCount": 3,
+      "explanation": "正解: A、B、E\n\nSNMP(SimpleNetworkManagementProtocol)は、Ⅲネットワーク上のネットワーク機器を-元管理するためのプロトコルです。\nネットワーク管理者はSNMPを利用することで、大規模なネットワーク上のさまさまなネットワーク機器やサーバを監視・管理できます。\nSNMPで取得した理情報を使って、トラブルが発生したときにすばやく原因を突き止め、それを解決することができます。\nSNMPは次の構成要素を使用します。\nSNMPマネージャ(B)・・SNMP工ージェントから必要な情報を収集し、ネットワーク機器を管理するデバイス。\n収集した情報を解析し、その結果をレホ-トやクラフに加工できるージェント(E)・・管理対象機器(ルータ、スイッチ、サ-バなど)・SNMP工の情報収集を行う機器または、常駐するプロクラム。\n・管理対象オブジェクト(情報)で構成される管理データベースsyslogサ-バはネットワ-ク機器や各種サーバから送信されるログ情報を蓄積し、将来のログ解析に備えるための機器です(C)。\nPID(ProductlD)は0“。\n05イメージのライセンスを取得する際に必要なしDに含まれる製品番号です(D)。",
+      "imageNote": null
+    },
+    {
+      "id": 32,
+      "question": "SNMPエージェントが保持するデータベースは次のどれですか。",
+      "choices": {
+        "A": "トポロジテーブル",
+        "B": "LLDP",
+        "C": "LSDB",
+        "D": "MIB",
+        "E": "MACアドレステーブル"
+      },
+      "answer": [
+        "D"
+      ],
+      "selectCount": 1,
+      "explanation": "正解: D\n\nSNMP工-ジェントは、筐理対象機器(ル-夕、スイッチ、サ-バなど)上の情報収集フログラムです。\n平常時はSNMPマネ-ジャからの要求に対して応答し、イベント発生時は自発的にSNMPメッセ-ジを生成します。\nSNMP工ージェントはM旧()anagementlnfo「mationBase)と呼はれるデータベースを保持しています(D)。\nM旧にはSNMP工ージェントの設定情報や統計情報などが含まれています。\nトボロジテーブル(A)はE石RPやOSPFで使用されるデータベースです。\nOSPFルータがLSAを格納するデータベースはLSDB(0とも呼ばれています。\nLLDP⑧は58/586﻿デフォルトではすべてのトラップタイプが送信されます。\nSNMPマネージャに対するトラップ送信を有効化するために、snmp-serve「enabletpsコマンド(D)も別途設定する必要があります。\nその他の選択肢は不正なコマンドです。\nSNMPはIJDPを使用しているため、ホーリングやトラップによるSNMPパケットがネットワーク上で破棄された場合、トランスポート層における再送処理を行いません。\nそこで信頼性を確保するために、SNMPマネージャではボーリングを実行すると、そのメッセージに対する応答(GetResponse)を-定時間待ち、返信がなけれは再びボーリングを実行します。\n一方、SNMP工-ジェントでは、Trapの代わりにⅲfo(lnformRequest)を送信することで、相手が受信したことを確認できます。\nlnformはSNMPv2(SNMPv2c)で追加されました。\n以上から、SNMP工ージェントからSNMPへ送信されるメッセ-ジは、T「叩(A)&lnfo「m(B)になります(lnf。\n「mは到達確認を行うT「叩であり、実質的にはトラッフの-種です)。",
+      "imageNote": null
+    },
+    {
+      "id": 33,
+      "question": "SNMPエージェントによって生成されるメッセージは次のどれですか。（2つ選択）",
+      "choices": {
+        "A": "Trap",
+        "B": "Inform",
+        "C": "Get",
+        "D": "Set"
+      },
+      "answer": [
+        "A",
+        "B"
+      ],
+      "selectCount": 2,
+      "explanation": "正解:A、B設問の条件に合う選択肢を整理します。\n【正解の要点】・(A)Trap・(B)Inform【ほかの選択肢】・(C)Get→設問の条件・用語定義と一致しないため不正解。\n・(D)Set→設問の条件・用語定義と一致しないため不正解。",
+      "imageNote": null
+    },
+    {
+      "id": 34,
+      "question": "SNMPエージェントがトラップを送信するための設定は次のどれですか。",
+      "choices": {
+        "A": "(config)#ip snmp host",
+        "B": "(config)#snmp-server location",
+        "C": "(config)#ip snmp traps",
+        "D": "(config)#snmp-server enable traps",
+        "E": "(config)#snmp-server host"
+      },
+      "answer": [
+        "E"
+      ],
+      "selectCount": 1,
+      "explanation": "正解: E\n\n・P562SNMP工ージェントがトラップを送信するには、snmp-serverhostコマンドを設定する必要があります(E)Oこのコマンドで指定したアドレスに対してトラップを送信します。\n物SNMPトラップの設定(config)#snmp-serverhostくhost-addr>[version{1ー2c丨3{authーnoauth丨priv}Ⅱくcomunity-string〉・SNMPマネージャのPアドレスまたはホスト名をhost-記d「指定SNMPバージョン(1、、3)を指定(オプション)。\n・vers•onハージョン3の場合、認証に求められるセキュリティレベルとしてauth、noauth、p前から選択authNopriv(認証あり、号化なし)noAuthNoPriv(認証なし、階号化なし。\nデフォauthPriv(認証あり、暗号化あり)version1またはve「引on2[はコミュニティストリング、verson3の場合はSNMPv3ユーザ名を指定",
+      "imageNote": null
+    },
+    {
+      "id": 35,
+      "question": "ユーザベースのアクセスが最初に許可されたSNMPのバージョンは次のどれですか。",
+      "choices": {
+        "A": "SNMPv1",
+        "B": "SNMPv2",
+        "C": "SNMPv2c",
+        "D": "SNMPv3"
+      },
+      "answer": [
+        "D"
+      ],
+      "selectCount": 1,
+      "explanation": "正解: D\n\n蛉P562SNMPv2(SNMPv2c)までは、バスワードのような役割を持つコミュニティ名を使用して認証を行っていました。\nコミュニティ名はフレ-ンテキストであるため、コミュニティ名か簡単に知られてしまう危険性かありました。\nSNMPv3(バージョン3)ではセキュリティ機能が強化され、認証と暗号化が可能になりました。\nSNMPv3ではユーサおよびグループことにセキュリティポリシーを定義し、必要に応じてアクセスを制限することができます(D)OSNMPv3のセキュリティ機能を使用するには、ユーザことに暗号化アルゴリズム、ハッシュアルゴリズム、バスワードを定義する必要があります。\nSNMPv3では、次の3つのレベルのセキュリティを選択できます。\n。\n認証なし、暗号化なし・noAuthNoPrivMD5またはSHA認証、暗号化なし・authNoPriv・・MD5またはSHA認証、CBC-DESE号化・authPriv※AuthはAuthentication(認証)、privはpnvacy(プライバシ-)の路・SNMPv3の認証では、「ユ-ザ」と「グル-プ」を定義する必要がある・SNMPv3は、ユーザことにMIPへのアクセスを制御できるネットワークデバイスの管理(解答)・ボーリング(SNMPマネージャSNMP工ージェント第定期的なエージェント監視",
+      "imageNote": null
+    },
+    {
+      "id": 36,
+      "question": "SNMPv2で追加されたコマンドは次のどれですか。（2つ選択）",
+      "choices": {
+        "A": "GetBulkRequest",
+        "B": "InformRequest",
+        "C": "GetRequest",
+        "D": "GetNextRequest",
+        "E": "GetResponse"
+      },
+      "answer": [
+        "A",
+        "B"
+      ],
+      "selectCount": 2,
+      "explanation": "正解: A、B\n\nA、BP563SNMPv1では、次の5つのSNMPコマンドが定義されています。\nこれらのコマンドは、SNMPメッセージとしてSNMPマネージャとSNMP工ージェント間でやり取りされます。\n【SNMPv1のコマンド】コマンドメッセージの方向説明GetRequest(C)マネージャ指定したOIDに対応する情報の要求工ージェントマネージャ指定した0Dの次の情報の要求GetNextRequest(D)工ージェントマネージャSNMP工ージェントの制御要求SetRequest工ージェント工ージェントマネージャからの要求に対する応答GetResponse(E)マネ-ジャージェントSNMP工ージェントからの自発的なマネージャ状態通知",
+      "imageNote": null
+    },
+    {
+      "id": 37,
+      "question": "SNMPv3の説明として正しいものは次のどれですか。（3つ選択）",
+      "choices": {
+        "A": "ユーザベースのアクセスが最初に許可されたバージョンである",
+        "B": "セキュリティレベルはauthPrivとauthNoPrivの2つである",
+        "C": "ユーザ認証を行うために、グループとユーザを定義する必要がある",
+        "D": "コミュニティストリングによる認証が行われる",
+        "E": "GetBulkRequestとInformRequestのメッセージが追加された最初のバージョンである",
+        "F": "認証、暗号化、メッセージの完全性の機能が追加された"
+      },
+      "answer": [
+        "A",
+        "C",
+        "F"
+      ],
+      "selectCount": 3,
+      "explanation": "正解: A、C、F\n\nSNMPv3ではセキュリティが強化され、認証、暗号化、メッセージの完全性の機能が追加されました(F)。\nSNMPv2までは、コミュニティストリング(バスワード)による認証でしたが、SNMPv3からはユーザベースの認証が許可されました(A、D)O591590﻿42.",
+      "imageNote": null
+    },
+    {
+      "id": 38,
+      "question": "Cisco IOS MIBを利用してルータ構成をバックアップする際に使われるプロトコルはどれですか。",
+      "choices": {
+        "A": "LLDP",
+        "B": "CDP",
+        "C": "ARP",
+        "D": "SNMP",
+        "E": "FTP"
+      },
+      "answer": [
+        "D"
+      ],
+      "selectCount": 1,
+      "explanation": "正解: D\n\nP563CiscoIOSMIPを使用し、C翫。\nル-タの構成ファイルをハックアッフすることができます。\nバックアップの取得では、TFTPサーバで05(005MIPの構成ファイルのオプジェクト番号を指定します。\nその際はSNMPプロトコルが使用されます(D)OLLDP(A)は、隣接デバイスに自分の機器情報を通知するプロトコルで、標準化されています。\nCDP(B)は、LLDPと同様に自分の機器情報を通知することができますが、シスコ独自のプロトコルです。\nARP(C)は、アドレスからMACアドレスを調べるためのプロトコルです。\nFTP(E)は、ファイル転送用のプロトコルです。\nネットワークデバイスの管理(解答)工",
+      "imageNote": null
+    },
+    {
+      "id": 39,
+      "question": "NetFlowを使用する目的は次のどれですか。（3つ選択）",
+      "choices": {
+        "A": "ネットワークを利用するアプリケーションやユーザの監視",
+        "B": "ネットワークセキュリティの実装",
+        "C": "パケットキャプチャ",
+        "D": "セキュリティ分析",
+        "E": "従量制の課金"
+      },
+      "answer": [
+        "A",
+        "D",
+        "E"
+      ],
+      "selectCount": 3,
+      "explanation": "正解: A、D、E\n\n蛉P563Net日owでは、ルータを通過するトラフィックの統計情報をフロ-単位で効率的に収集することができます。\n収集された統計データは、さまざまな用途で利用されています。\nNetFlowの「フロー」とは、特定の送信元から特定の宛先に対する単方向のトラフィックを指しています。\nNetFlowは、次に示す主な目的のすべ(または一部に使用されます。\n・ネットワークを利用するアプリケーシンやユーザの継続的な監視(A)・ネットワーク上のトラフィックを集計し、セキュリティの分析を行う(D)・リソースの使用率に対する従量制の課金(E)・測定情報を基に効率的なネットワーク設計を行うなどパケットキャフチャはデバイスを通過するあらゆるパケットを記録することでNe旧。\nwを使用する目的ではありません(C)。\nNet日。\nwがセキュリティ機能を提供することはありません(B)。\nSNMPv2(SNMPv2c)では、次の2つのコマンドが追加されました。\n【SNMPv2で追加されたコマンド】コマンドメッセージの方向説明GetBulkRequestマネージャ高速に複数の情報を取得するときに(A)工ージェント使用lnformRequest工ージェント自発的な状態通知の際に、マネ-マネージャジャへ認証応答を要求Get3uIkRequestは、繰り返す回数を指定できる点でGetRequestと異なります。\nlnformRequestは、SNMPVIにおいてなapメッセージが受信できない可能性がある問題を解決するためにSNMPv2で追加されました(解答33を参照)。",
+      "imageNote": null
+    },
+    {
+      "id": 40,
+      "question": "NetFlowで、同一のフローであると識別するために一致しなければならないフィールドは次のどれですか。（4つ選択）",
+      "choices": {
+        "A": "入力インターフェイス",
+        "B": "送信元MACアドレス",
+        "C": "送信元IPアドレス",
+        "D": "出力インターフェイス",
+        "E": "宛先IPアドレス",
+        "F": "ネクストホップアドレス",
+        "G": "宛先ポート番号"
+      },
+      "answer": [
+        "A",
+        "C",
+        "E",
+        "G"
+      ],
+      "selectCount": 4,
+      "explanation": "正解: A、C、E、G\n\nA、C、E、G・P565蛉P564フローは、次の7つの属性(keyフィールド)の組み合わせに基づいて識別されます。\nこれらのフィールド値が1つでも違っていれば、そのバケットは別のフローのものとみなされます。\n・送信元Pアドレス(0・宛先Pアドレス(E)・送信元ポ-ト番号宛先ポート番号(G)・レイヤ3プロトコル・T05(TypeofService)・入力インタ-フェイス(A)shOWip(a(heれOWコマンドを使用すると、NetFlowで収集したキャッシュ情報を表示できます(B)。\n【showipcacheflowコマンドの出力例】RT1#showipcacheOW巨司(365tOtalpackets).IPpacketsizedistribution1-3264961281601922242562883203523844164484800圓846.%8.049.010』000圓.002.圓0』00.000』00002.圓05125445%1D241536204825307235844096鮖08』圓』圓』",
+      "imageNote": null
+    },
+    {
+      "id": 41,
+      "question": "図のようなネットワークにおいて、RT1のFa0インターフェイスで送受信されるIPv4トラフィックを計測するためにNetFlowを設定します。NetFlowはバージョン5を使用します。正しい設定を選択してください。",
+      "choices": {
+        "A": "(config)#interface fastethernet 0\n(config-if)#ip flow ingress\n(config-if)#ip flow egress\n(config)#ip cef\n(config)#ip flow-export destination 192.168.1.100 9996",
+        "B": "(config)#interface fastethernet 0\n(config-if)#ip flow ingress\n(config)#ip cef\n(config)#ip flow-export destination 192.168.1.100 9996\n(config)#ip flow-export version 5",
+        "C": "(config)#interface fastethernet 0\n(config-if)#ip flow ingress\n(config-if)#ip flow egress\n(config)#ip flow-export destination 192.168.1.100 9996\n(config)#ip flow-export version 5",
+        "D": "(config)#interface fastethernet 0\n(config-if)#ip flow egress\n(config)#ip flow-export destination 192.168.1.100 9996\n(config)#ip flow-export version 5"
+      },
+      "answer": [
+        "C"
+      ],
+      "selectCount": 1,
+      "explanation": "正解: C\n\nFa0インターフェイスで送受信されるトラフィックをNeⅢ。\nwで収集する場合、次の設定が必要です。\n【NetFIowの設定例】(config)#interfacefastethernet0匡を]←Fa0インターフェイスの設定モードへ移行(config-if)#ipowingress匡亟〕物受信のフロー情報を取集(config-if)#ipOWegress巨司←送信のフロー情報を収集(config)ⅱ0flow-exportdestination192.168.1.1圓9996匡を:eNetFlowコレクタを設定(config)#ipflow-e0version5巨三$NetFlowJ←ジョンを設定IPv4の(EFはデフォルトで有効になっています。\n以上から、選択肢Cが正解です。\nAはNeⅢ。\nwバ-ジョンの設定が不足しているため、外部へ工クスポートされません。\nBは送信パケットで、Dは受信パケットでNe旧。\nwが有効化されていません。\nDstIPaddressPrSrcPDstPPktsPrSrcPDstPDstIPaddressPktsフロー172.1圧1.206圓1745A0224』.0.559圓圓圓圓10810.1.1.2圓%45A0圓17DstIfDstIfFョいNullFa1SrcIPaddressSrcIPaddress10コ.1.2圓172.16.1.2172.16.1.2SrcIfSrcIf1Fョ0Fa0①⑧⑤⑥⑦①SrcIf:パケットを受信したインターフェイス②cl%dd「es新送信元Pアドレス③Ds丗:パケットを送信したインターフェイス。\nアスタリスクい)は、応答フローであることを示す④DstlPaddress:宛先丨IPアドレス⑤pr:プロトコル番号(16進表記)0畑615(T〔p)、0X59189(OSPF)⑥5てp:送信元ポート番号(16進表記)0X17つ23⑦D:宛先ポート番号(16進表記)⑧Pkts:パケット数593592﻿①フローレコードの作成フローレコードを作成し、keyフィールドおよびnonkeyフィールドを指定します(n。\nnkeyフィールド値を変更しても新規フローは作成されません。\nパケット数やバイト数をn。\nnkeyフィールドに指定できます)。\n②フローエクスポータの設定収集したトラフィック情報の出力先を指定します。\n③フローモニタの作成フローモニタを作成し、レコードとフローエクスポータを指定します。\n④フローモニタの適用インターフェイスに対してフローモニタを適用します。\n⑤フローサンプラの設定(オプション)フローサンプラを作成してパケットを選択するモードとレ-トを指定し、インターフェイスに適用します。\nshowip剌OWexpo代コマンド(A)では、Net日OW工クスポートが正しく設定されているかを認できます。\nその他の選択肢は不正なコマンドです。\n【showipflowexportコマンドの出力例】RT1#showipflowexport@@FIOWexportv9isenabledformaincacheExportsourceanddestinationdetailsVRFID:DefaultDestination(1)10.1.1.100(9995)・フローを送信する宛先刎IPアドレスとポート番号Version9flOwrecords21flowsexportedin12udpdatagrams0flowsfailedduetolackofexportpacketexportpacketssentuptOprocesslevelwereexportpacketsdroppedduet0nofibweredroppedduetOadjacencyissuesexportpacketswered",
+      "imageNote": null,
+      "image": "images/figures/ch14_q41.png",
+      "explanationImage": "images/figures/ch14_q41_ans.png"
+    },
+    {
+      "id": 42,
+      "question": "NetFlowで収集したキャッシュ情報を確認することができるコマンドは次のどれですか。",
+      "choices": {
+        "A": "show ip flow export",
+        "B": "show ip cache flow",
+        "C": "show ip flow",
+        "D": "show ip netflow",
+        "E": "show netflow sampling"
+      },
+      "answer": [
+        "B"
+      ],
+      "selectCount": 1,
+      "explanation": "正解: B\n\n設問の条件に合う選択肢を整理します。\n【正解の要点】\n・(B) show ip cache flow\n【ほかの選択肢】\n・(A) show ip flow export → 設問の条件・用語定義と一致しないため不正解。\n・(C) show ip flow → 設問の条件・用語定義と一致しないため不正解。\n・(D) show ip netflow → 設問の条件・用語定義と一致しないため不正解。\n・(E) show netflow sampling → 設問の条件・用語定義と一致しないため不正解。",
+      "imageNote": null
+    },
+    {
+      "id": 43,
+      "question": "Flexible NetFlowでIPv4トラフィックを追跡するためにインターフェイスに適用するのは次のどれですか。",
+      "choices": {
+        "A": "フローモニタ",
+        "B": "フローレコード",
+        "C": "フローエクスポータ",
+        "D": "フローサンプラ"
+      },
+      "answer": [
+        "A"
+      ],
+      "selectCount": 1,
+      "explanation": "正解: A\n\n・P565FlexibleNetFlowは、NetFIowバージョン5と同様にルータを経由するトラフィックの統計情報を収集できるC。\nIOS機能の1つです。\n引e刈bleNetFIowでは、NetFlowバージョン5で固定されていた7つのke/フィールドを拡張し、より多くのフィールドから自由に選択してフローを柔軟に識別することができます。\nFlexibleNe旧owは、次の4つのコンボーネントで構成されます。\n・フローレコード(FlowRecord)ⅸeyフィールドとnonkeyフィールドの組み合わせ(B)フローエクスポータ(FIowExporter)-キャッシュ内のトラフィック情報をNetFlowコレクタが稼働する外部サーバに工クスポート(出力)する(c)・フロ-モ二タ(FIowMonitor)・トラフィックの収集を実行するためにインターフェイスに適用する(A)・フローサンプラ(FlowSampIer)・分析対象のパケット数を制限し、FlexibleNetFlowによる(PU使用率を軽減するために使用される(D)FlexibleNetFlowは、次の手順で設定します。\nSLA①serviceLevelAgreement)は、測定用のパケットを定期的に生成して特定のIPアドレスへ送信し、ネットワ-クのパフォーマンスを監視および測定す箚OS機能のひとつです。\n甲SLAを利用すると、新しいPサービスの導入が容易になり、ネットワークの信頼性が向上します。\nSLAでは、次のようなことができます。\n・エッジツーエッジのネットワークのアベイラヒリティ監視例)パケットロスの統計情報・ネットワークパフォーマンスの監視と表示(B)例)ネットワークの遅延と応答時間・ネットワーク動作のトラブルシューティンク例)工ンドッーエンドのネットワーク接性の認(A)595594﻿45.",
+      "imageNote": null
+    },
+    {
+      "id": 44,
+      "question": "IP SLAの説明として正しいものは次のどれですか。（2つ選択）",
+      "choices": {
+        "A": "特定の宛先へパケットを送信し、定期的な接続性の確認ができる",
+        "B": "ネットワークパフォーマンスの測定を行うことができる",
+        "C": "IPパケットを暗号化して安全にリモートアクセスを行うことができる",
+        "D": "パケットのフィルタリングによってセキュリティレベルを高めることができる",
+        "E": "インターネットを利用する際に事業者がIPパケットのサービス品質が保証される"
+      },
+      "answer": [
+        "A",
+        "B"
+      ],
+      "selectCount": 2,
+      "explanation": "正解: A、B\n\n設問の条件に合う選択肢を整理します。\n【正解の要点】\n・(A) 特定の宛先へパケットを送信し、定期的な接続性の確認ができる\n・(B) ネットワークパフォーマンスの測定を行うことができる\n【ほかの選択肢】\n・(C) IPパケットを暗号化して安全にリモートアクセスを行うことができる → 設問の条件・用語定義と一致しないため不正解。\n・(D) パケットのフィルタリングによってセキュリティレベルを高めることができる → 設問の条件・用語定義と一致しないため不正解。\n・(E) インターネットを利用する際に事業者がIPパケットのサービス品質が保証される → 設問の条件・用語定義と一致しないため不正解。",
+      "imageNote": null
+    },
+    {
+      "id": 45,
+      "question": "IP SLAのICMPエコー動作の説明として正しいものは次のどれですか。",
+      "choices": {
+        "A": "IP SLA動作の実行間隔はミリ秒単位で指定する",
+        "B": "IP SLA動作のスケジューリングはいつでも変更することができる",
+        "C": "ICMPパケットを送信するために、送信元と宛先の両方のIPアドレスを設定する必要がある",
+        "D": "ICMPパケットの頻度を定義する"
+      },
+      "answer": [
+        "D"
+      ],
+      "selectCount": 1,
+      "explanation": "正解: D\n\n設問の条件に合う選択肢を整理します。\n【正解の要点】\n・(D) ICMPパケットの頻度を定義する\n【ほかの選択肢】\n・(A) IP SLA動作の実行間隔はミリ秒単位で指定する → 設問の条件・用語定義と一致しないため不正解。\n・(B) IP SLA動作のスケジューリングはいつでも変更することができる → 設問の条件・用語定義と一致しないため不正解。\n・(C) ICMPパケットを送信するために、送信元と宛先の両方のIPアドレスを設定する必要がある → 設問の条件・用語定義と一致しないため不正解。",
+      "imageNote": null
+    },
+    {
+      "id": 46,
+      "question": "IP SLAのICMPエコー動作で、宛先アドレスまでのネットワークの遅延を確認できる項目は次のどれですか。",
+      "choices": {
+        "A": "Number Of successes",
+        "B": "Operation time to live",
+        "C": "Latest operation start time",
+        "D": "Latest RTT",
+        "E": "Latest operation return code"
+      },
+      "answer": [
+        "D"
+      ],
+      "selectCount": 1,
+      "explanation": "正解: D\n\n・P566SLA動作のスケジューリングは、テストが実行されたあとで変更することはfrequencyコマンドを使用して秒単位で設定することができます(A)01PフェイスのIPアドレスがセットされます(C)。\n甲SLAテストの実行間隔は、あります。\n送信元IPアドレスは、デフォルトでは宛先に最も近いインターしたにMPパケットを送信するために、宛先Ⅲアドレスを設定する必要が甲SLAてMP工コー動作は、CMPパケットの頻度を定義します(D)。\n生成できません(B)。\n・P566次に、IPSLA(MP工コ-テストを実施したときの、出力結果を示します。\n報を嫗認できます。\nSLA計測後にshowip5恰statisticsコマンドを実行すると、ⅢSLAの統計情【showipslastatisti(5コマンドの出力例】RT1#showipslastatistics第IPSLASLatest0perationStatisticsIPSLAoperationid:1物オペレーション番号LatestRTT:1milliseconds←最新のR育(D)Latestoperationstarttime:02:31:03UTCMonNOV142016←Latestoperationreturncode:OK←最新の戻りコート(9NuIIlberOfsuccesses.7←旧SLA1テストが成功した回数(A)NuItLberOffailures:0←旧5い1テストが失敗した回数OperationtimetOlive:Forever←残り処理時は永久⑧最新の計測実行時刻に)仮想化とインテリジェントネットワーク・仮想サーバークラウドコンピューティング•SDN・自動化/プログラマビリティ・QoSいtestRTTは、宛先から戻ってくるまでの往復時間を表します。\nこれによって、パケットが宛先に到達するまでのネットワークの遅延を置認できます(D)。",
+      "imageNote": null
+    }
+  ]
+}

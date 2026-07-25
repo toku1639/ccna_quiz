@@ -1,0 +1,150 @@
+﻿37.
+記 号 ・ 数 字
+ー ジ
+678
+P649
+ま せ ん ( ( 、 D) 。
+DHCP]t ケ ッ ト の み を 転 送 し た り 、 す べ て の バ ケ ッ ト が 破 棄 さ れ る こ と は あ り
+DH ( P ス ヌ ー ビ ン ク バ イ ン デ ィ ン ク デ ー タ ベ ー ス を 参 照 し ま す 。
+ケ ッ ト を 破 棄 し ま す (A 、 B)O こ の と き 、 正 し い か ど う か を 判 断 す る た め に
+ア ド レ ス の 組 み 合 わ せ が 正 し い か ど う か を 検 査 し 、 正 し く な い 場 合 は ARP バ
+信 頼 で き な い ポ - ト で は 、 受 信 し た ARP ハ ケ ッ ト に 含 ま れ 箚 p ア ド レ ス と MAC
+ボ ー ト と し て 動 作 し ま す 。
+的 に 信 頼 で き る ボ ー ト に 設 定 さ れ て い な い た め 、 テ フ ォ ル ト で 信 頼 で き な い
+目 で FastEthernet 0 / 1 を VLAN 1 0 に 所 属 さ せ て い ま す 。 FastEthernet 0 / 1 は 、 明 示
+設 問 で は 、 設 定 の 1 行 目 で 、 VLANIO か ら VLAN20 に 対 し て DAI を 有 効 に し 、 4 行
+索 弓
+加 進 数
+炻 進 数
+20D0 ツ ヨ -
+2 ~ 生 0.0 当
+フ 2 生 0-0-6
+2WAY 状 態 を を
+2 進 数 。
+3 ウ ェ イ ハ ン ド シ ェ イ ク
+ま 。 4 ト ン ネ ル ,
+aaa revv-model コ マ ン ド
+( 055 ・ cl 5 コ マ ン ド
+己 d05 引 i 式 コ マ ン ド
+Adjacency テ - プ ル
+こ dmini 引 「 謝 ⅳ 目 y dO 、 1
+AIerts
+allowed VOAN••
+AP マ ネ - ジ ャ イ ン タ ー フ ェ イ ス ・
+ARP ス プ - フ ィ ン ク
+ARP リ ク エ ス ト ・
+ARP リ プ ラ イ
+ASBR
+AS 集 約 LSA ・
+AS 〔 ⅱ
+AS 外 部 LSA
+authNoPr•v
+こ 凵 物 pn リ -
+autO 。 。
+AutonomOuS
+BackboneFast
+bandwldth コ マ ン ド ・ ・
+b ヨ Ⅲ に 「 「 notd コ マ ン ド
+BDR
+BPD し ・
+- - -42 巳
+429.
+~ 455
+- - 宿 86
+・ ・ ・ 460
+- モ 70
+・ 659
+500
+534
+・ ・ ・ 275
+・ う 32
+・ - 市 19
+- -150
+・ ・ ワ 02
+- モ 29
+~ 425
+618
+・ 71
+- -677
+1 ヨ 3
+- う 78
+当 47
+~ 378
+丐 05
+ー っ 75
+ー 宿 99
+モ 60
+・ ・ ワ 37
+。 517.
+68.
+499.
+71.
+BPDu フ ィ ル タ
+BPDu フ レ - ム フ ォ - マ ッ ト
+CAPWAP -
+CCMP
+CE ル ー タ
+d 朝 朝 可 0m1 謝 01 originate コ マ ン ド
+Debugging
+D d イ ン タ ー 丿 0 し
+DCE
+D3D バ ケ ッ ト
+CSIJ 。
+CSMA/CD
+CSMA/CA
+は yp [ 0k 町 9 ぎ 当 引 e a コ マ ン ド
+CRUD
+C に ヨ ト
+CRC 値 。 ー
+CPIJ ACL ・ ・
+copy れ lnmng ェ 0 g tftp: コ マ ン ド
+CO ⅲ 、 0 A\<Jidance
+CLI
+clear ip 0 、 メ process コ マ ン ド
+ci 0 イ apw ヨ p イ on 0 Ⅱ ぎ
+05 〔 0 25 -
+0 DNA 朝 n に -
+0 0 ACI
+CHAP 認 こ 1
+ch ne ト 0 「 0 凵 p コ マ ン ド
+ch 聞 nel ・ oupmo 亜 聞 コ マ ン ド ・
+D ト ( P リ 6
+DHCP REQUEST
+DHCP OFFER
+DHCP 05 こ OVER
+DHCP ACK
+DHCP
+Destination unreachable メ ッ セ
+desrable
+覧 rip を on コ マ ン ド 。 。
+d 物 ィ 0 玉 0 「 コ マ ン ド
+・ ・ ・ 2 57
+- -2 ヨ 7
+567
+・ ・ ・ 619
+・ ・ ・ 623
+・ ・ つ 76
+・ 629
+・ 61 7
+・ ・ ・ 394
+・ 657
+・ ・ 丐 34
+索
+35
+・ ・ 676
+・ - う 79
+・ ・ ・ 397
+274
+~ 275
+488
+489
+489
+489
+489
+6 7 9
+79.
+79.
+79.
+フ 8 ,
+馮 9.
+198.

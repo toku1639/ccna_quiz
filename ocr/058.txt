@@ -1,0 +1,101 @@
+﻿ロ
+次 の 図 と 出 力 を 参 照 し 、 説 明 が 正 し い も の を 選 択 し て く だ さ い 。
+( 4 つ 選 択 )
+A.
+RTI の FastEthe 「 netO イ ン タ ー フ ェ イ ス で は 半 ニ 重 に 設 定 し て
+い る
+B.
+デ ュ プ レ ッ ク ス の 不 - 致 が 発 生 し て い る
+RTI の Fa Ethe 「 netO イ ン タ ー フ ェ イ ス で は 全 ニ 重 に 設 定 し て
+C.
+い る
+RTI の FastEthe 「 netO イ ン タ ー フ ェ イ ス で は カ ウ ン タ が - 度 も ク
+リ ア さ れ て い な い
+5W1 の FaO / 1 イ ン タ ー フ ェ イ ス は 全 ニ 重 で 動 作 し て い る
+E.
+RTI の FastEthe 「 netO イ ン タ ー フ ェ イ ス で は ジ ャ ム 信 号 を 受 信 し
+E
+た こ と に よ っ て CRC 工 ラ ー カ ウ ン タ が 増 加 し て い る
+G.
+RTI の FastEthernetO イ ン タ ー フ ェ イ ス で は 速 度 を 10Mbps に 設 定
+し て い る
+RTI の FastEthe 「 netO イ ン タ ー フ ェ イ ス で は カ プ セ ル 化 タ イ プ を
+H.
+ARPA に 設 定 し て い る
+・ PI 56
+第 3 章
+FaO/1
+FaO
+日 TI
+D.
+058 テ パ イ ス の 導 入 ( 問 題 )
+RT1#sh0w interfaces fastethernet 0
+FastEthernet0 is 叩 . line prctocol is up
+Hardware is PQ3_TSEC, address is 圓 lb. 5492.75 訓 (bia 圓 lb. 5492.76 訓 )
+2
+lnternet address is 1 工 1.1.254 / 24
+3
+4
+MTU 15 圓 bytes, BYI 10 圓 圓 Kbit/sec, DLY 1 圓 usec,
+reliability 255 / 255. txload 1 / 255 , rx10 記 1 / 255
+5
+Encapsulation ARPA, loopback not set
+6
+7
+Keepalive set ( 10 sec)
+Full-duplex, 100 北 / s. 100BaseTX/FX
+8
+9
+ARP type: ARPA, ARP Timeout 04 : 圓 : 圓
+Last input 圓 : 00 : 09. output 圓 : 圓 : 09. output hang never
+Last clearing Of ShOW interface counters never
+ー 叩 ut queue: 0 / 乃 / 0 / 0 (size/max/drops/flushes); T0tal output drops.
+Queueing strategy: fifo
+0utput queue: 0 / 40 (size/max)
+5 minute input rate 334 圓 0 bits/sec. 130 packets/sec
+5 minute output rate 3340 圓 bits/sec. 130 packets/sec
+間 17 ? packets input, 22189784 bytes
+Received 614 broadcasts ( 0 IP lnulticasts)
+0 runts, 0 giants, 0 throttles
+5 input errors, 5 CRC. 0 frame, 0 overrun, 0 ignored
+0 watchdog
+0 input packets ⅵ 朝 dribble condition detected
+70975 packets output. 22225854 bytes. 0 underruns
+0 0utput e 0 ご 0 collisions, 5 interface resets
+403 unknown protocol drops
+0 babbles, 0 late collision, 0 deferred
+0 lOSt carrier, 0 carrier
+0 output buffer failures, 0 output buffers swapped out
+ロ 4 。
+コ マ ン ド の 入 力 途 中 で メ ッ セ ー ジ が 割 り 込 ん で 表 示 さ れ た と き 、 入 力 し
+て い た コ マ ン ド が 再 表 示 さ れ る よ う に す る に は 、 ど の コ マ ン ド を 使 用 し
+ま す か 。
+A.
+B.
+C.
+D.
+E.
+( config-line ) 弁 logging synchronous
+( config) 物 10 logging console
+( config-l ine )#privilege level 15
+( config 10 四 ing console 7
+( config-l ine ) #command synchronous
+ロ 41
+デ フ ォ ル ト 状 態 の ル ー タ で コ マ ン ド を タ イ プ ミ ス し た 場 合 、 ど の よ う に
+動 作 し ま す か 。 正 し い も の を 選 択 し て く だ さ い 。
+A.
+コ マ ン ド を 修 正 し よ う と す る
+B.
+コ マ ン ド を Ⅲ ア ド レ ス に 解 決 し よ う と す る
+C.
+ス ペ ル が 最 も 似 て い る コ マ ン ド を 実 行 し よ う と す る
+D.
+何 も し な い
+E.
+工 ラ ー メ ッ セ ー ジ を 表 示 す る
+RTI#
+*Feb 1 05 : 25 : 08.046 : %CDP-4-DUPLEX_MISMATCH: duplex mismatch discovered on
+FastEthernetC (not half d 叩 1 歌 ), with 1 FastEthernetC/1 (half duplex).
+PI 58
+1 2 /
+126

@@ -1,0 +1,49 @@
+﻿DH ( P の 4 つ の メ ッ セ ー ジ の 役 割 を 覚 え ま し よ う 。
+・ DHCP ク ラ イ ア ン ト は DHCP DISCOVER メ ッ セ ー ジ を 送 信 し て DHCP
+試 験 対 策
+サ ー バ を 発 見 す る
+・ DHCP ク ラ イ ア ン ト が 設 定 情 報 を 取 得 す る と き 、 DISCOVER と
+REQUEST は プ ロ ー ド キ ャ ス ト で 送 信 さ れ る
+P473
+第 12 章
+Cisco IOS は 、 DHCP サ ー バ と し て の 機 能 を す べ て 備 え て お り 、 0S00 ル ー タ お
+よ び 朝 yst ス イ ッ チ を DHCP サ ー バ と し て 動 作 さ せ る こ と が 可 能 で す 。
+DHCP サ ー バ の 設 定 手 順 お よ び コ マ ン ド は 、 次 の と お り で す 。
+DHCP プ ー ル の 作 成
+(config) åip dhcp po く P001- n e >
+(dhcp-config)#
+・ P00 ト n ヨ me ・ ・ , ー フ ー ル の 名 前 を 指 定 。 名 前 は 任 意 の 数 値 ま た は 文 字 列 を
+指 定 で き る
+ネ ッ ト ワ ー ク ア ド レ ス の 指 定
+(dhcp-config) #network く network> l<subnet-mask> ー / く prefix-
+length>]
+デ フ ォ ル ト ケ ー ト ウ ェ イ の 指 定
+(dhcp-config) #default-router く ip-address>
+除 外 す 箚 P ア ド レ ス の 指 定
+(config) #ip 曲 叩 excluded-address く ip-address> (<last-ip-
+address> ]
+DHCP ク ラ イ ア ン ト に 通 知 す る デ フ ォ ル ト ゲ ー ト ウ ェ イ を 指 定 す る に は 、
+DHCP コ ン フ ィ キ ュ レ ー シ ョ ン モ ー ド か ら default - 「 outer コ マ ン ド を 使 用 し
+ま す (B 、 ( ) 。 そ の 他 の 選 択 肢 は 不 正 な コ マ ン ド で す 。
+イ ン タ ー ネ ッ ト 接 続 と WAN ( 解 答 )
+P472
+P か ら ダ イ ナ ミ ッ グ P ア ド レ ス を 取 得 す る 場 合 、 イ ン タ ー ネ ッ ト 接 続 用 イ ン
+タ ー フ ェ イ ス は DHCP ク ラ イ ア ン ト と し て 動 作 す る よ う に 設 定 し ま す 。 05 ( 。
+ル ー タ で は ip address dhcp コ マ ン ド を 設 定 す る と 、 そ の イ ン タ ー フ ェ イ ス
+が DHCP に よ っ 召 P ア ド レ ス を 取 得 で き る よ う に な り ま す (A)
+そ の 他 の 選 択 肢 は 不 正 な コ マ ン ド で す 。
+物 DHCP ク ラ イ ア ン ト の 設 定
+(config-if)* ip address dhcp
+[ISP か ら ダ イ ナ ミ ッ グ p ア ド レ ス を 取 得 】
+( イ ン タ ー ネ ッ ト 接 続 用 イ ン タ ー フ ェ イ ス )
+ダ イ ナ ミ ッ ク IP ア ド レ ス を 取 得
+DHCP サ ー バ
+顧 客 の 内 部 ネ ッ ト ワ ー ク
+G ℃ / 0
+ISP
+ア ク セ ス ネ ッ ト ワ ー ク
+イ ン タ ー ネ 外
+DHCP ク ラ イ ア ン ト
+と し て 動 作
+491
+490

@@ -1,0 +1,107 @@
+﻿【 show ip ospf interface コ マ ン ド の 出 力 例 】
+Router1fshow ip ospf interface 匡 亟 〕
+FastEthernet0/l is 叩 . line proto こ 01 is up
+lnternet Address 172.16.1.1 / 24. Area 0
+Process ID 1 , Router ID 1.1.1.1 , Network Type BROADCAST, COSt:
+ル ー タ
+Transmit Delay is 1 sec, State DR, Priority 1
+Designated Router (ID) 1.1.1.1. lnterface address 17 乙 16.1.1
+NO backup designated router on this network
+Timer intervals configured, He110 10. Dead 40. Wait 40. Retransmit 5
+く output omitted>
+37.
+A 、 C 、 F 、 G
+P370
+次 の コ マ ン ド を 使 用 す る と 、 ル ー タ 自 身 の OSPF ル ー タ ID を 確 認 で き ま す 。
+・ show ip 0r0t0C0 ls (A)
+ル - テ ィ ン グ フ ロ セ ス の パ ラ メ - タ と
+現 在 の 状 態 を 表 示
+・ show ip 0 叩 f (G) -
+OSPF の 全 般 的 な 情 報 の 表 示
+・ show ip ospf interface ( ( ) ・
+OSPF イ ン タ - フ ェ イ ス に 関 す る 情 報
+の 表 示
+・ show ip ospf database (F)
+LSDB の 表 示
+【 shOW ip p 「 0t0 ( Ols コ マ ン ド の 出 力 例 】
+Router1#shOW ip 0r0t0C0 ー s 匡 ー
+Routing proto ( 01 is "ospf 1 ・
+0utgoing update filter list for all
+interfaces iS not
+lncoming update filter list for all
+interfaces iS not
+Router ID 1. 1. 1. 1 ← ル ー 釧 D
+Number Of areas in this router is 1.
+1 normal 0 stub 0 nssa
+Maximum path: 4
+Routing for Networks ・
+172. 16.0. 0 0. 0. 25 5. 255 area 0
+Reference bandwidth unit is 100 mbps
+Routing lnformation Sources :
+Gateway
+[)istance
+3.3.3. 3
+110
+2. 2. 2. 2
+110
+Distance: (default is 110 )
+【 show ipospfdatabase コ マ ン ド の 出 力 例 】
+Router1#shOW ip ospf database 匡 ー
+第 9 章
+OSPF ( 解 答 )
+OSPF Router with ID ( 1.1.1.1 ) (Process ID 1 )
+ル ー タ
+(Area 0 )
+Router Link States
+Age
+Seq#
+Checksurn Link count
+ADV Router
+1. 1. 1.1
+178
+0X8 圓 圓 圓 2 0X0005D6
+2. 2.2.2
+124
+0X8 圓 圓 圓 3 脉 圓 囲 AA 3
+3 3.3.3
+110
+0X8 圓 圓 圓 2 0x00B2BD 3
+show ip ospf neighbo 「 コ マ ン ド (B) は 、
+認 識 し て い る OSPF ネ イ バ ー の リ ス ト
+を 表 示 し ま す 。 ネ イ ハ ー の ル ー タ 旧 を 確 認 す る こ と は で き ま す が 、 自 身 に 設
+定 さ れ た ル ー ダ D は 表 示 さ れ ま せ ん ( 解 答 38 を 参 照 ) 。
+show ip route ospf コ マ ン ド (D) は 、 ル ー テ ィ ン ク テ ー プ し 内 の OSPF ル ー ト
+の み を 表 示 し ま す 。 ル ー テ ィ ン グ テ ー プ ル に ル ー ダ D が 表 示 さ れ る こ と は あ
+り ま せ ん 。 選 択 肢 E は 不 正 な コ マ ン ド で す 。
+【 show ip ro 猷 eospf コ マ ン ド の 出 力 例 】
+Router1#Sh0w ip route ospf
+172.16.0 』 / 24 is subnetted, 4 subnets
+172.16.4 』 [ 110 / 1554 ] via 1 ? 2.16.2.2. 圓 : 朧 : 23.
+FastEthernet0/O
+17 と 163 』 [ 110 / 155 引 via 1 朧 . 16.2.2.
+FastEthernet0/0
+圓 : 朧 : 23 ′
+Link ID
+1.1.1. 1
+2.2.2. 2
+3.3.3.3
+【 show ip ospf コ マ ン ド の 出 力 例 】
+Router1#shOw ip Ospf
+Routing Process •ospf 1 " with ID 1.1.1 1
+← ル - タ
+Start time: 2d22h. Time elapsed: 00 : 03 : 35.948
+Supports on single TOS ( 10S0 ) routes
+Supports opaque LSA
+Supports Link-loca1 Signa1ing (LLS)
+SupportS area transit capabil ity
+Router is not originating router-LSAs with maximum metric
+lnitial SPF schedule delay 5000 msecs
+Minimum hold time between two consecutive SPFs 10000 msecs
+Maximum wait time between twO consecutive SPFS 10000 msecs
+lncremental- SPF disabled
+Minimum LSA interval 5 secs
+く output omitted>
+0
+0
+401
+400

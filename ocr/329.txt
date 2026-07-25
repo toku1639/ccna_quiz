@@ -1,0 +1,68 @@
+﻿【 show port-security address コ マ ン ド の 出 力 例 】
+SWl#show port-security address 匡 亟 〕 物 セ キ ュ ア MA ( ア ド レ ス を 確 認
+Secure Mac Address Table
+Vlan Mac Address Type
+Ports
+Remaining Age
+(mins )
+26.
+・ P646
+多 要 素 認 証 と は 、 PC や サ ー バ 、 ネ ッ ト ワ ー ク 機 器 な ど に ロ グ イ ン す る 際 に 、 2
+つ 以 上 の 要 素 を 組 み 合 わ せ る 認 証 の こ と で す 。 複 数 の 要 素 を 使 用 す る こ と で 、
+単 - の 要 素 の 認 証 よ り も セ キ ュ リ テ ィ の 強 度 が 高 ま り ま す 。
+認 証 の 要 素 は 、 大 別 す る と 次 の 3 種 類 に な り ま す 。
+・ ユ ー ザ の み が 知 り う る 情 報 の こ と 。 ID 、 バ ス ワ ー ド 、 円 N コ ー
+・ 知 識 要 素 ・
+ド 、 秘 密 の 質 間 な ど が あ る
+・ 所 持 要 素
+・ ユ ー サ の み が 所 持 す る 物 の こ と 。 て カ ー ド 、 ワ ン タ イ ム パ
+ス ワ ー ド 、 ハ ー ド ウ ェ ア ト ー ク ン 、 デ ジ タ ル 署 名 な ど が
+あ る
+・ ユ ー サ が 持 つ 身 体 的 特 徴 の こ と 。 顔 、 指 紋 、 網 膜 、 声 な ど
+が あ る
+F 訓 / 3
+圓 21. 9b1b. 549d
+SecureSticky
+TOtal Addresses in systeln (excluding one 託 per port)
+Max Addresses llmit in System ( excluding one mac per port) : 8192
+SKI#
+第 16 章
+ネ ッ ト ワ ー ク テ パ イ ス の セ キ ュ リ テ ィ 機 能 ( 解 答 )
+生 体 要 素 ・
+FaO / 3 ボ - ト に 対 す る ポ - ト セ キ ュ リ テ ィ の 設 定 は 、 「 unning-config に 保 存 さ
+れ ま す 。
+【 show running-config コ マ ン ド の 出 力 例 】
+SW1#show running-config 巨 司
+く output omitted>
+【 多 要 素 認 証 】
+生 体 要 素
+所 持 要 素
+知 識 要 素
+℃ カ ー ド
+デ ジ タ ル 署 名
+ID
+′ ヾ ス ワ -
+PIN コ ー
+interface FastEthernet0/3
+switchport mode access
+switchport port-security
+switchport port-security mac-address
+sticky
+switchport port-security mac
+sticky 0021. 9b1b. 549d
+-address
+2 つ 以 上 を 組 み 合 わ せ る
+選 択 肢 の 中 で 多 要 素 認 証 に 該 当 す る の は 、 ユ ー サ 名 と バ ス ワ ー ド ( 知 識 要 素 ) 、
+モ バ イ ル デ バ イ ス ( 所 持 要 素 ) を 使 用 し て い る 選 択 肢 ( で す 。
+選 択 肢 A の 場 合 、 ユ ー サ 名 、 バ ス ワ ー ド 、 資 格 情 報 は い ず れ も 知 識 要 素 の た め 、
+多 要 素 認 証 に は な り ま せ ん 。
+B に あ る キ ー フ ォ プ は 、 認 証 機 能 を 組 み 込 ん だ 小 型 装 置 の こ と を 指 し ま す 。
+た と え は 、 車 の キ ー の 代 わ り に 使 用 す る ス マ ー ト フ ォ ン 認 証 な ど が キ ー フ ォ
+プ に 該 当 し ま す 。 ス マ ー ト フ ォ ン 認 証 の 場 合 、 キ - フ ォ ブ の ア フ リ ケ - シ ョ
+ン を ス ワ イ フ で 起 動 す る と 、 車 両 メ ー カ ー か ら メ - ル リ ン ク が 送 信 さ れ ま す 。
+こ の リ ン ク を タ ッ プ す る こ と で 、 認 証 が 行 わ れ ま す 。 認 証 に 使 用 す る の は ス
+マ ー ト フ ォ ン ( 所 持 要 素 ) の み な の で 、 多 要 素 認 証 に は な り ま せ ん 。
+D の P 爪 コ ー ド や 電 話 番 号 も 知 識 要 素 の た め 、 多 要 素 認 証 に は な り ま せ ん 。
+く output omitted>
+669
+668

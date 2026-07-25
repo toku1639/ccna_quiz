@@ -1,0 +1,74 @@
+﻿【 service timestamps debug コ マ ン ド の 設 定 例 (datetime msec) 】
+R2 ( config) \service timestamps debug datetime msec 匡 亟 〕
+會 デ バ ッ ク の タ イ ム ス タ ン フ 設 定
+R2(config)\exit@El
+R2#
+Nov 23 18 : 圓 : 29.883 : ÆYS-5-CONFIG_I : Configured 朝 0 ェ console by console
+R2\debug cdp packets 巨 司 ← ( DP デ バ ッ ク を 有 効 化
+CDP packet infO debugging is on
+R2# ・ デ バ ッ グ
+、 ov 23 18 : 圓 : 47.667 : CDP-PA: version 2 packet sent out on FastEthernet0
+會 タ イ ム ス タ ン プ ( 現 在 の 日 付 と 時 刻 を ミ リ 秒 単 位 で 示 し て い る )
+NOV 23 18 : 01 : 17.927 : CDP-PA: Packet received from RI on interface FastEthernet0
+、 ov 23 18 : 01 : 17.931 :
+・ *Entry found in cache* ・
+Nov 23 18 : 01 : 27.779 : CDP-PA: version 2 packet sent out on FastEthernet1
+、 OV 23 18 : 01 : 44.459 : CDP-PA: version 2 p に sent 0Llt on FastEthernet0
+R2#no debug 日 11 匡 亟 う ← デ バ ッ グ を 無 効 化
+AII possible debugging has been turned Off
+R2#
+23.
+① B 、 C 、 D 、 L ② A 、 E.I ③ F 、 H 、 J ④ G 、 K
+P559
+C ⅸ 0 ル ー タ に は ROM 、 RAM 、 NVRAM 、 フ ラ ッ シ ュ メ モ リ が 内 蔵 さ れ て い ま す 。
+各 メ モ リ の 特 性 と 役 割 は 、 次 の と お り で す 。
+・ ROM (Read On ツ Memory) (D)
+読 み 込 み 専 用 の メ モ リ で 、 ル - タ を 起 動 す る た め の マ イ ク ロ コ ー ド や 、 バ
+ス ワ ー ド リ カ バ リ な ど 、 障 害 復 旧 を 行 う た め の プ ロ グ ラ ム が 格 納 さ れ て い
+ま す ( ① ) 。
+【 ROM に 格 納 さ れ て い る プ ロ グ ラ ム 】
+プ ロ グ ラ ム
+説 明
+POST ( い
+電 源 投 入 時 に CPU や 各 種 メ モ リ 、 イ ン タ ー フ ェ イ ス な ど
+の ハ ー ド ウ ェ ア 検 査 を 実 施 す る 自 己 診 断 プ ロ グ ラ ム
+プ ー ト ス ト
+℃ S を ロ ー ド す る た め の フ ロ グ ラ ム 。 コ ン フ ィ ギ ュ レ ー
+シ ョ ン レ ジ ス タ 値 に 基 づ い て ℃ s を 検 索 し て ロ ー ド す る
+ラ ッ フ ( B )
+( デ フ ォ ル ト は フ ラ ッ シ ュ メ モ リ を 検 索 し て ロ ー ド す る )
+バ ス ワ ー ド リ カ バ リ や ℃ 5 ダ ウ ン ロ ー ド な ど 、 ト ラ ブ ル
+ROM モ 二 タ
+(ROMMON)(C) シ ュ ー テ ィ ン グ の 際 に 使 用 す る
+・ RAM (Random A ( 〔 e55 Memory) (E)
+読 み 書 き 可 能 で す が 、 ル - タ の 電 源 を 切 る と 記 録 し た 内 容 が 消 え て し ま う
+メ モ リ で す 。 ル ー タ が 起 動 し て い る と き の 作 業 領 域 と し て 使 用 さ れ 、 稼 働
+中 の コ ン フ ィ ギ ュ レ ー シ ョ ン フ ァ イ ル で あ る running ィ onfig (A) 、 05 、 ル ー
+テ ィ ン グ テ ー フ ル ① 、 ARP テ ー プ ル な ど が 保 持 さ れ ま す ( ② ) 。
+・ NVRAM (Non-Volatile Random Access Memory) ( 」 )
+不 揮 発 性 ラ ン タ ム ア ク セ ス メ モ リ と も 呼 は れ 、 電 源 を 切 っ て も 内 容 が 消 え
+な い メ モ リ で す 。 筥 理 者 は NV 日 AM 内 に ル ー タ の 起 動 時 に 使 用 さ れ る 設 定 情
+報 を 、 startup-config (F) と い う 名 の コ ン フ ィ ギ ュ レ ー シ ョ ン フ ァ イ ル と
+し て 格 納 し て お き ま す ( ③ ) 。 ま た 、 コ ン フ ィ ギ ュ レ ー シ ョ ン レ ジ ス タ (H)
+も 格 納 さ れ て い ま す 。
+・ FLASH (K)
+自 由 に 読 み 書 き 可 能 な メ モ リ で 、 ル - タ の 電 源 を 切 っ て も 内 容 は 消 え ま せ
+ん ( ④ ) 。 主 ロ 05 ソ フ ト ウ ェ ア イ メ ー ジ (G) が 格 納 さ れ て い ま す 。 95
+ソ フ ト ウ ェ ア は 圧 縮 さ れ て い る た め 、 ル ー タ 起 動 時 に フ ー ト ス ト ラ ッ フ に
+よ っ て RAM 上 に 展 開 し て 読 み 込 ま れ る こ と に な り ま す 。
+第 14 章
+ネ ッ ト ワ ー ク デ バ イ ス の 管 理 ( 解 答 )
+22.
+・ P559
+コ ン ピ ュ ー タ 内 部 に は ク ロ ッ ク と 呼 ば れ る 独 自 の 時 計 が 備 わ っ て い ま す 。 シ
+ス テ ム が 起 動 し た 瞬 間 か ら 稼 働 し 、 さ ま さ ま な 時 刻 サ - ビ ス に 使 用 さ れ る ク
+ロ ッ ク を 、 シ ス テ ム ク ロ ッ ク と い い ま す 。
+Cis ( 0 デ バ イ ス の 現 在 の シ ス テ ム ク ロ ッ ク を 表 小 す る に は 、 show clO ( k コ マ
+ン ド を 使 用 し ま す (A) 。 そ の 他 の 選 択 肢 は 不 正 な コ マ ン ド で す 。
+【 showclo ( k コ マ ン ド の 出 力 例 】
+Router#show clock
+14 : 40 : 06. 431 UTC Mon Feb 13 2017
+時 刻 タ イ ム ゾ ー ン
+日 付
+579
+578

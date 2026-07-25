@@ -1,0 +1,16 @@
+﻿17.
+E
+P501
+172.16.2.0/24からインターネットへ同時アクセスするには、permit ACL、ip nat inside source list 1 interface serial 0 overload、inside/outsideの設定が必要です。
+18.
+D
+P502
+複数内部ローカルを1つの外部インターフェイスアドレスに対応させるにはoverloadオプションを付加します。
+19.
+A
+P502
+show ip nat translationsのinside global列が外部送信元アドレス（172.18.100.1）です。
+第12章
+インターネット接続とWAN(解答)
+501
+502

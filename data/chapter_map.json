@@ -1,0 +1,21 @@
+{
+  "chapters": [
+    {"n": 1, "title": "ネットワーク基礎", "qStart": "002", "qEnd": "007", "aStart": "008", "aEnd": "016"},
+    {"n": 2, "title": "TCP/IP", "qStart": "017", "qEnd": "026", "aStart": "027", "aEnd": "049"},
+    {"n": 3, "title": "Ciscoデバイスの導入", "qStart": "050", "qEnd": "059", "aStart": "060", "aEnd": "075"},
+    {"n": 4, "title": "VLANとVLAN間ルーティング", "qStart": "076", "qEnd": "087", "aStart": "088", "aEnd": "105"},
+    {"n": 5, "title": "STP", "qStart": "106", "qEnd": "112", "aStart": "113", "aEnd": "127"},
+    {"n": 6, "title": "EtherChannel", "qStart": "128", "qEnd": "130", "aStart": "131", "aEnd": "135"},
+    {"n": 7, "title": "レイヤ3冗長化", "qStart": "136", "qEnd": "139", "aStart": "140", "aEnd": "147"},
+    {"n": 8, "title": "ルーティングの基礎", "qStart": "148", "qEnd": "156", "aStart": "157", "aEnd": "173"},
+    {"n": 9, "title": "OSPF", "qStart": "174", "qEnd": "182", "aStart": "181", "aEnd": "199"},
+    {"n": 10, "title": "IPv4アクセスリスト", "qStart": "200", "qEnd": "204", "aStart": "205", "aEnd": "214"},
+    {"n": 11, "title": "IPv6の実装", "qStart": "215", "qEnd": "230", "aStart": "220", "aEnd": "230"},
+    {"n": 12, "title": "インターネット接続とWAN", "qStart": "231", "qEnd": "242", "aStart": "239", "aEnd": "254"},
+    {"n": 13, "title": "無線LAN（WLAN）", "qStart": "255", "qEnd": "257", "aStart": "258", "aEnd": "271"},
+    {"n": 14, "title": "ネットワークデバイスの管理", "qStart": "272", "qEnd": "279", "aStart": "280", "aEnd": "293"},
+    {"n": 15, "title": "仮想化とインテリジェントネットワーク", "qStart": "294", "qEnd": "298", "aStart": "299", "aEnd": "311"},
+    {"n": 16, "title": "ネットワークデバイスのセキュリティ機能", "qStart": "312", "qEnd": "319", "aStart": "320", "aEnd": "338"}
+  ],
+  "note": "Ranges are approximate from OCR sidebars; extractors must refine by reading images."
+}

@@ -1,0 +1,70 @@
+﻿【 show ipinterface コ マ ン ド の 出 力 例 】
+RT1#show ip interface fastethernet 0 司
+FastEthernetO iS u ー line rotocol iS u
+← イ ン タ ー フ ェ イ ス の 状 態
+lnternet address is 192. 168 . 1. 62 27
+Broadcast address is 255. 255.255. 255
+Address determined by setup command
+MTU is 1500 bytes
+Helper address is not set
+Directed broadcast forwarding is disabled
+Outgoing access list is not set
+lnbound access list is not set
+Proxy ARP is enabled
+LOC 己 1 Proxy ARP is disabled
+Security level is default
+Split horizon is enabled
+ICMP redirects are always sent
+ICMP unreachables are always sent
+ICMP mask replies are never sent
+【 show p 「 0t0 ( 0 コ マ ン ド の 出 力 例 】
+RT1#show protocols 司
+Global values :
+lnternet Protocol routing is enabled
+BRIO is administratively down, line protOCOl is down
+BRIO : 1 is administratively down, 1 ine protOCOl
+iS down
+BRIO : 2 is administratively down. 1 ine protocol
+iS down
+FastEthernet0 is 叩 . line Pr0t0001 is 叩
+lnternet address is 192.168.1.62 / 27
+會 ア ド レ ス と サ プ ネ ッ ト マ ス ク ( プ レ フ ィ ッ ク ス 長 )
+FastEthernet1 is administratively down. line 2r0t0C01 IS down
+FastEthernet2 is up, line protocol is down
+FastEthernet3 is up. line protocol is down
+FastEthernet4 is up, line protocol is down
+<Output omitted>
+第 3 章
+0S8 デ バ イ ス の 導 入 ( 解 答 )
+show ip interface brief コ マ ン ド (E) で は 、 甲 ア ド レ ス は 認 で き ま す が サ ブ
+ネ ッ ト マ ス ク の 情 報 は 表 示 さ れ ま せ ん 。 show 仙 p - ( onfig コ マ ン ド (B) で
+は N Ⅶ AM に 保 存 し た と き の 設 定 報 が 表 示 さ れ ま す が 、 現 在 の イ ン タ ー フ ェ
+イ ス に 設 定 さ れ て い る 旧 ア ド レ ス と は 限 り ま せ ん 。 選 択 肢 C は 不 正 な コ マ ン ド
+で す 。
+show running-config コ マ ン ド (E) で は 、 設 定 し た ア ド レ ス は 確 認 で き ま す
+が イ ン タ - フ ェ イ ス の 状 態 は 表 示 さ れ ま せ ん 。 show p ⅶ 。 5 コ マ ン ド (F)
+は ル - テ ィ ン グ プ ロ ト コ ル の 設 定 情 報 を 表 示 し ま す 。 選 択 肢 G は 不 正 な コ マ
+ン ド で す 。
+33.
+A 、 B 、 C 、 D
+・ P122
+ル ー タ の イ ン タ ー フ ェ イ ス の 状 態 を 確 認 で き る の は 、 次 の コ マ ン ド で す 。
+・ show interfaces (A)
+・ shOW ip interface ( ( )
+・ show ip interface brief (D)
+・ show protocols (B)
+34.
+B 、 E
+P123
+朝 t 引 Y5t2960 ( レ イ ヤ 2 ス イ ッ チ ) の ボ ー ト お よ び ル ー タ の イ ン タ ー フ ェ イ ス
+に は 、 次 の よ う な 特 徴 の 違 い が あ り ま す 。
+【 朝 ta ツ 5t2960 の ポ ー ト 】
+・ 物 理 ボ ー ト に は 甲 ア ド レ ス を 割 り 当 て る こ と は で き な い (D)
+・ Telnet/SSH な ど の 筐 理 目 的 で 、 ス イ ッ チ 全 体 に 筐 理 用 の P ア ド レ ス を 割 り 当
+て る こ と が で き る (E)
+・ 物 理 ポ ー ト の テ フ ォ ル ト は n 。 shutd 。 wn で あ る (A 、 B)
+【 ル ー タ の イ ン タ - フ ェ イ ス 】
+・ イ ン タ ー フ ェ イ ス ご と ロ P ア ド レ ス を 割 り 当 て る こ と が で き る (E)
+・ イ ン タ ー フ ェ イ ス の テ フ ォ ル ト は shutdown で あ る (A 、 B 、 C)
+1 5 3
+1 5 2

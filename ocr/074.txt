@@ -1,0 +1,76 @@
+﻿42.
+41 .
+・ P 128
+各 イ ン タ ー フ ェ イ ス に 接 続 先 や 使 用 目 的 な ど が わ か る よ う な 説 明 文 を 記 述 し
+て お く と 、 筐 理 や ト ラ ブ し シ ュ ー テ ィ ン ク の 際 に 役 立 ち ま す 。
+イ ン タ ー フ ェ イ ス 説 明 文 は 、 次 の コ マ ン ド で 設 定 し ま す 。
+物 イ ン タ ー フ ェ イ ス 説 明 文 の 設 定
+(config-if ) #description く string>
+- ・ 説 明 文 を 入 力
+・ strlng
+以 上 か ら 、 選 択 肢 C が 正 解 で す 。 設 定 し た 説 明 文 は 、 show 「 unning-config や
+show inte 「 f 25 コ マ ン ド で 表 示 さ れ ま す 。 B は 設 定 す る モ ー ド が 違 っ て い ま
+す 。 そ の 他 の 選 択 肢 は 不 正 な コ マ ン ド で す 。
+P127
+ル ー タ の 初 期 設 定 で は 、 DNS に よ る 名 前 解 決 が 有 効 に な っ て い ま す 。 名 前 解
+決 が 有 効 の 場 合 、 コ マ ン ド 以 外 の 文 字 列 を ホ ス ト 名 と 解 釈 し 、 プ ロ ー ド キ ャ
+ス ト で DNS サ ー バ に 問 い 合 わ せ を 行 い ま す 。 タ イ プ ミ ス を し て コ マ ン ド と し
+て 認 識 で き な い 場 合 は 、 ホ ス ト 名 と し て 解 釈 す る た め 、 甲 ア ド レ ス に 名 前 解
+決 し よ う と 試 み ま す (B)O
+名 前 解 決 を 行 っ て い る 間 は プ ロ ン プ ト 操 作 が で き な い 状 態 に な る た め 、 名 前
+解 決 は 無 効 に す る の が - 般 的 で す 。 無 効 に す る に は no ip domain-lookup
+コ マ ン ド を 使 用 し ま す 。
+【 名 前 解 決 か 有 効 の 場 合 】
+Router#aaa@@l ← 文 字 列 を 入 力
+Translating 第a主 … domain server ( 25 25525 引 25 引
+に 55255255255 )
+lr 己 ns 信 t 新 9 "己dギ … domain server に 55255255255 )
+or unable tO find ( 01P 」 t address
+IJnknown ( 01m30d computer に 2 ′
+RO 」 te 朝 ← プ ロ ン プ ト か 表 示 さ れ る ま で に 時 間 が か か る
+第 3 章
+0S8 デ バ イ ス の 導 入 ( 解 答 )
+プ ロ ー ド キ ャ ス ト で 問 い 合 わ せ を 行 う 。
+こ の 問 は 操 作 不 可
+43.
+① 192.168.100.1 ② 192.168.100.1 1 1 ③ 255.255.255.0
+④ 09 : 00 : 26 : 38 : 8f : 84 ⑤ 09 : 00 : 26
+P 1 28
+Linux で は 、 次 の コ マ ン ド を 使 用 す る こ と で 、 ネ ッ ト ワ - ク 関 連 の バ ラ メ - タ
+を 確 認 で き ま す 。
+・ ip route
+・ ip add shOW
+テ フ ォ ル ト ゲ - ト ウ ェ イ や ス タ テ ィ ッ ク ル - ト な ど シ
+ス テ ム の ル ー テ ィ ン グ テ ー プ ル を 表 小 す る
+・ ・ NIC に 割 り 当 て ら れ た 甲 ア ド レ ス や MA ( ア ド レ ス な ど
+を 確 認 す る
+ip route お よ び ipadd show コ マ ン ド の 出 力 例 は 次 の と お り で す 。
+【 ip route/ipadd show コ マ ン ド の 出 力 例 】
+コ # ゆ route 匡 ー
+default via 192.16 & 1 圓 . 1 dev ens9 proto static
+會 テ フ ォ ル ト ケ ー ト ウ ェ イ の 甲 ア ド レ ス ( ① )
+192.168.1 圓 . 0 / 24 dev ensg proto kernel scope link src 192.168.1 圓 .111
+【 名 前 解 決 が 無 効 の 場 合 】
+ROLter(config)Nno ip donain-lookupi@i€l
+← 名 前 解 決 を 無 効
+Router(config)\exitlEI
+RouteråaaaEr"' ← タ イ プ ミ ス
+Router\aaae€l
+Translating aaa
+Translating aaa"
+% Unknown 00m 囀 記 or computer name, or unable tO find computer address
+Router\
+1 #ip addr show eth0 巨 三
+eth0:mtu 15 圓 qdisc pfifo_fast state UP qlen 1 圓 0
+link/ether 09 : 圓 : 26 : 38 : 8f : 84 brd ff.ff.ff:ff:ff:ff
+tMAC ア ド レ ス ( ④ 、 ⑤ )
+・ net 192.158.1 圓 . 111 / 24 brd 192.158.1 圓 . 255 scope 0b dynamic eth0
+例 P ア ド レ ス 、 サ プ ネ ッ ト マ ス ク ( ② 、 ③ )
+val id_lft 3023SeC preferred_lft 3023sec
+inet6 fe80 : : a00 : 27ff : fe38 : 8f84 / 64 scope link
+v 己 1 id_lft forever preferred lft forever
+問 い 合 わ せ し な い の で 、
+即 時 に プ ロ ン プ ト 操 作 が 可 能
+な お 、 タ イ フ ミ ス を し て も 、 そ の 他 の 選 択 肢 の よ う な 動 作 は し ま せ ん 。
+159
+1 5 8

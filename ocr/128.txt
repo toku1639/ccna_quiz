@@ -1,0 +1,90 @@
+﻿ロ
+Ethe て hannel を 動 的 に 形 成 お よ び 維 持 す る た め の シ ス コ 独 自 の プ ロ ト
+コ ル は 次 の ど れ で す か 。
+A.
+LAPD
+PAdP
+B.
+PAgP
+D.
+LACP
+ロ
+1 .
+EtherChannel の 説 明 と し て 正 し い も の を 選 択 し て く だ さ い 。 ( 2 つ 選 択 )
+A.
+レ イ ヤ 3 ス イ ッ チ の L2 ボ ー ト と L3 ボ ー ト の 両 方 で 使 用 で き る
+IEEE 802.3ad で 規 定 さ れ て い る
+B.
+C.
+複 数 の シ リ ア ル ポ ー ト を 1 つ の 論 理 チ ャ ネ ル に グ ル ー プ 化 す る
+Ethe て hannel に よ っ て 仮 想 的 に 1 つ の リ ン ク と し て 扱 う た め STP
+D.
+は 動 作 し な い
+E.
+シ ス コ が 開 発 し た 技 術 で あ り 、 シ ス コ 製 の 機 器 間 で の み 使 用 す
+る こ と が で き る
+P273
+P275
+第 6 章
+ロ
+EtherChanneI に お け る PAgp の モ ー ド は 次 の ど れ で す か 。 ( 2 つ 選 択 )
+5.
+EtherChannel ( 問 題 )
+ロ
+EtherChannel を 使 用 す る メ リ ッ ト は 次 の ど れ で す か 。 ( 4 つ 選 択 )
+A.
+ロ ー ド バ ラ ン シ ン ク
+B.
+帯 域 幅 の 増 加
+c.
+設 定 の 簡 素 化
+D.
+セ キ ュ リ テ ィ の 強 化
+E.
+耐 障 害 性 の 向 上
+プ ロ ー ド キ ャ ス ト ス ト ー ム の 回 避
+G.
+コ リ ジ ョ ン ド メ イ ン の 分 割
+A.
+passlve
+B.
+autO
+C.
+desirable
+D.
+E.
+actlve
+・ P275
+ロ
+6.
+ネ ゴ シ ェ ー ト し な い で Ether ( hann を 設 定 す る と き の コ マ ン ド は 次 の
+ど れ で す か 。
+A.
+(config-if-range) #channel-group く channel-group-nunber> static
+(config-if-range) #channel-group く channel-group-nunber> on
+B.
+(config-if-range) # 曲 聞 ne ト 鱈 oup く channel-group-number> enable
+C.
+(config-if-range) #channel-group く channel-group-nunber> active
+D.
+(config-if-range) #channel-group く channel-group-number> node on
+E.
+P276
+P274
+3.
+Ethe 「 ( hann を 設 定 す る と き 、 チ ャ ネ ル グ ル ー プ 内 で 同 じ 設 定 に す る
+必 要 が な い の は 次 の ど れ で す か 。
+A.
+ア ク セ ス ポ ー ト ま た は ト ラ ン ク ポ ー ト の 設 定
+ト ラ ン ク ポ ー ト に お け る ネ イ テ ィ ブ VLAN の 設 定
+圧
+c.
+ボ ー ト の speed お よ ひ dup 厄 x の 設 定
+D.
+ポ ー ト の des 朝 pti 。 n の 設 定
+E.
+ア ク セ ス ポ ー ト に お け る V い N の 割 り 当 て
+ロ
+P274
+26 /
+266

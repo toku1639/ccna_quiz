@@ -1,0 +1,102 @@
+﻿ロ
+9.
+ル ー タ に お い て 「 ping 10.1.1.1 」 を 実 行 し よ う と し て い ま す 。 こ の と き 、
+オ プ シ ョ ン コ マ ン ド で 指 定 で き る も の は 次 の ど れ で す か 。
+A.
+宛 先 ボ ー ト 番 号
+B.
+送 信 元 ボ ー ト 番 号
+C.
+送 信 元 Ⅲ ア ド レ ス
+D.
+出 力 イ ン タ ー フ ェ イ ス
+E.
+プ ロ ト コ ル
+ロ
+( ata ツ st ス イ ッ チ を 初 期 化 す る 際 に 必 要 な コ マ ン ド 3 つ を 正 し い 順 に 選
+択 し て く た さ い 。
+A.
+#reload
+*erase start 叩 -config
+B.
+#delete startup-config
+C.
+#delete vlan. dat
+D.
+#reset
+E.
+#erase vlan. dat
+F.
+第 3 章
+058 テ パ イ ス の 導 入 ( 問 題 )
+PI 34
+P133
+ロ 1 。
+拡 張 ping で 指 定 す る こ と が で き る の は 次 の ど れ で す か 。 ( 3 つ 選 択 )
+A.
+TCP ま た は UDP
+B.
+タ ー ゲ ッ ト Ⅲ ア ド レ ス
+バ ケ ッ ト 数
+C.
+D.
+デ ー タ グ ラ ム の サ イ ズ
+ロ
+図 の 構 成 に お い て 、 最 初 の ping の 成 功 率 か 100 % に な ら な か っ た 原 因 と
+考 え ら れ る の は 次 の ど れ で す か 。
+日 3
+TFTP
+SW#ping 1 圧 1.1.1
+Type escape sequence 朝 abort.
+Sending 舅 100-byte ICMP Ech0S t0 10.1.1.1 , timeout is 2 seconds:
+ロ 1 1
+図 の ネ ッ ト ワ ー ク に お い て 、 RI で 「 traceroute 10.1.6.2 」 を 実 行 し た
+と き の 出 力 を 参 照 し 、 RI が TFTPサーバと 通 信 す る と き に 使 用 す る ル ー
+ト を 選 択 し て く だ さ い 。
+Success rate is percent / 5), round-trip min/avg/max = 50 / 54 / 59 1t1S
+SW#ping 1 圧 1.1.1
+Type escape sequence t0 己 bor し
+Sending 5 ′ 100-byte ICMP Echos t0 1 圧 1.1.1 ′ tineout is 2 seconds:
+success rate is 1 鬨 percent ( 5 / 5), round-trip min/avg/max = 56 / 5 54
+1 0 」 」
+10 亠 22
+日 2
+10t2 第
+1 住 1 .4.2
+日 4
+1 住 1 お 」
+1 0 コ .52
+10.1.1.1
+10 亠 31
+TFTP Server
+101 お .2
+1 0 亠 5 第
+10 工 32
+A.
+ス イ ッ チ に よ る MA ( ア ド レ ス テ ー プ ル の 検 索 に 時 間 が か か っ た
+ル ー テ ィ ン グ テ ー プ ル に 宛 先 ネ ッ ト ワ ー ク の 情 報 が な か っ た
+圧
+ARP に よ っ て デ フ ォ ル ト ゲ ー ト ウ ェ イ の MA ( ア ド レ ス を 解 決 し て
+C.
+い る
+D.
+ス イ ッ チ の 転 送 方 式 か ス ト ア ア ン ド フ ォ ワ ー ド に な っ て い る
+E.
+ス イ ッ チ で プ ロ ー ド キ ャ ス ト ス ト ー ム か 発 生 し た
+・ P13
+R1\traceroute 10 コ . 6.2
+Type escape sequence tO abort.
+Tracing the route tO IO コ フ
+1 1 圧 1 . 3 . 2 0 ms ec 0 msec 4 mse c
+2 1 圧 1 . 5 . 2 44 msec 28 msec 32 msec
+3 1 圧 1 . 6 . 2 64 tnse c , 60 msec
+RI#
+RI → R2 で 破 棄
+RI → R3 で 破 彙
+C.
+D.
+A.
+RI → R2 → R4
+B.
+1 1 3
+・ PI 38

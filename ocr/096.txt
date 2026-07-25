@@ -1,0 +1,68 @@
+﻿23.
+21 .
+A 、 B 、 E
+P 1 70
+ト ラ ン ク ホ ー ト の 訓 。 wed v し AN か ら 特 定 の VLAN を 削 除 す る に は 、 次 の コ マ ン
+ド を 使 用 し ま す 。
+物 特 定 VLAN の 削 除
+(config-if) #switchport trunk allowed ⅵ remove く vlan-id>
+蛉 P169
+設 問 の 出 力 は 、 show ⅵ an コ マ ン ド を 使 用 し た も の で す 。 出 力 の 前 半 に は 左 か
+ら VLAN 、 VLAN 名 、 ス テ ー タ ス 、 そ の VLAN に 所 属 し て い る ア ク セ ス ホ ー ト
+が 表 示 さ れ ま す 。 VLAN20 の po 部 分 に 「 FaO / 3 」 が あ る た め 、 Fa0 / 3 ボ ー ト に
+は VLAN20 が 関 連 付 け ら れ て い ま す ( 0 。 P 。 粥 部 分 に ト ラ ン ク ホ ー ト は 表 示
+さ れ ま せ ん (F)O Fa 眄 は 表 示 さ れ て い な い た め 、 ト ラ ン ク ポ ー ト と し て 動 作
+し て い る と 考 え ら れ ま す (B)O
+出 力 の 後 半 に は 、 VLAN タ イ プ 、 FDD で 使 用 す る s 川 D (security Association
+lDentIfier) 、 MTIJ 、 使 用 中 の STP 、 FDDI ま た は ト ー ク ン リ ン グ で 使 用 す る パ ラ メ ー
+タ な ど が 表 示 さ れ ま す 。 show vlan brief コ マ ン ド を 使 用 す る と 、 こ の 後 半 部
+分 は 省 略 さ れ ま す (D) 。
+管 理 者 は オ プ シ ョ ン で VLAN に 管 理 し や す い 名 前 を 設 定 す る こ と が で き ま す 。
+VLAN 作 成 時 に n 引 飛 コ マ ン ド を 省 略 し た 場 合 、 VLAN 番 号 を 基 に し た 名 前 が 設
+定 さ れ ま す 。 VLAN20 の 場 合 、 デ フ ォ ル ト で は VLAN0020 と い う 名 前 に な り ま
+す (E)O
+VLANI お よ び VLAN1002 ~ 1 圓 5 は デ フ ォ ル ト の VLAN で 、 削 除 し た り 名 前 を 変
+更 し た り す る こ と は で き ま せ ん (A 、 G)O
+第 4 章
+く LAN と く LAN 間 ル ー テ ィ ン グ ( 解 答 )
+選 択 肢 A の sw 飛 hpo 「 t t 「 unk allowed vlan 100 は 、 VLAN 1 00 の み を 許 可 す る コ マ
+ン ド で す 。 B の switchport t 「 unk allowed vlan add 1 00 は 、 VLAN 100 を 追 加 す る
+コ マ ン ド で す 。 D 、 E は 不 正 な コ マ ン ド で す 。
+24.
+蛉 P 1 70
+ネ イ テ ィ ブ VLAN は ボ ー ト こ と に 変 更 す る こ と が で き 、 デ フ ォ ル ト で は VLANI
+が ネ イ テ イ プ VLAN と し て 設 定 さ れ て い ま す 。 ネ イ テ ィ ブ VLAN の 変 更 に は 、
+次 の コ マ ン ド を 使 用 し ま す (D)O
+ー 構 ネ イ テ ィ 3VLAN の 変 更
+(config- (f)#switchport trunk native vlan く vlan-id>
+・ showvlan コ マ ン ド の P 。 部 分 に ト ラ ン ク ポ ー ト は 表 示 さ れ な い
+表 示 な し は 「 ト ラ ン ク ボ ー ト 」 と 判 断 で き る
+試 験 対 策
+25.
+B 、 E
+P 1 71
+デ フ ォ ル ト で は VLANI が ネ イ テ ィ フ VLAN な の で 、 VLANI の フ レ ー ム に は タ グ
+を 付 加 せ す 転 送 し ま す 。 VLANI の フ レ ー ム に タ グ を 付 加 し た い 場 合 は 、 次 の
+2 つ の 方 法 を 使 用 で き ま す 。
+switchport trunk native ⅵ an で ネ イ テ ィ ÜVLAN を 変 更 (B)
+vlan dOt1 q tag native で す べ て の VLAN に タ グ を 付 加 (E)
+1 つ 目 の 方 法 で は 、 VLANI に は タ ク が 付 加 さ れ ま す が 、 変 更 し た ネ イ テ イ プ
+に は タ グ が 付 加 さ れ ま せ ん 。 し た が っ て 、 タ グ な し フ レ ー ム が 存 在 す る こ と に
+な り ま す 。 す べ て の v い N に タ グ を 付 加 し た い 場 合 は 、 2 つ 目 の 方 法 を 使 用 し ま す 。
+ー 構 す べ て の VLAN に タ グ を 付 加
+(config)#vlan dotlq tag native
+選 択 肢 D の sw な hport nonegotlate は 、 DTP を 無 効 に す る コ マ ン ド で す 。 そ の 他
+の 選 択 肢 は 、 す べ て 不 正 な コ マ ン ド で す 。
+22.
+・ P170
+ト ラ ン ク は デ フ ォ ル ト で す べ て の VLAN 範 囲 (VLAN 1 ~ 4094 ) が 許 可 さ れ ま す 。
+ト ラ ン ク ポ ー ト に 不 要 な VLAN フ レ ー ム を 転 送 さ せ す に 、 必 要 な VLAN だ け を
+許 可 す る 機 能 を a owed VLAN と い い ま す 。
+次 の コ マ ン ド で 設 定 し ま す 。
+物 allowed \/ い N の 設 定
+(config-if) *switchport trunk allowed vlan く ⅵ 聞 ー id 〉 ・
+・ vlan-id ~ 複 数 の VLAN を 許 可 す る 場 合 、 カ ン マ や ハ イ フ ン を 使 用 し て 指 定
+選 択 肢 E の sw な hpo 「 t trunk allowed vlan add <vlan-id> は 、 許 可 す る VLAN を
+追 加 す る た め の コ マ ン ド 。 そ れ 以 外 は 不 正 な コ マ ン ド で す 。
+203
+2 0 2

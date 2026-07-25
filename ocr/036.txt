@@ -1,0 +1,49 @@
+﻿【 L2 ヘ ッ ダ と L3 ヘ ッ ダ の ア ド レ ス 】
+① Destination MAC ( 宛 先 MAC ア ド レ ス ) - Router1 の Fa1 の MAC ア ド レ ス (B)
+② S 」 ℃ e MAC ( 送 信 元 MAC ア ド レ ス ) 。 Router2 の Fa1 の MAC ア ド レ ス (E)
+③ Destination 旧 ( 宛 先 旧 ア ド レ ス ) : ホ ス ト A の 旧 ア ド レ ス (K)
+④ Source 旧 ( 送 信 元 旧 ア ド レ ス ) : ホ ス ト B の 旧 ア ド レ ス ①
+・ FTP (File Transfer p 「 0t0 ( OI)
+TCP/IP ネ ッ ト ワ ー ク 経 由 で 信 頼 性 の あ る フ ァ イ ル 転 送 機 能 を 提 供 し ま す ( ⑤
+第 2 章
+TCP/IP( 解 答 )
+TFTP (Trivial File Transfer protocol)
+TCP/IP ネ ッ ト ワ ー ク 経 由 で 効 率 の 良 い コ ネ ク シ ョ ン レ ス 型 の フ ァ イ ル 転 送
+機 能 を 提 供 し ま す (D)O
+・ SMTP (Simple Mail Transfer P 「 0t0 ( ol)
+ク ラ イ ア ン ト が 電 子 メ ー ル を 送 信 す る 、 ま た は メ ー ル サ ー バ 間 で メ ー ル の
+や り 取 り を し ま す ( ② =A)O
+・ POP3 (post Office protocol version3)
+ク ラ イ ア ン ト が メ - ル サ ー バ か ら 電 子 メ ー ル を 受 信 す る と き に 使 用 し ま す
+L2
+Rou に 「 2
+Switch3
+Rou に 「 1
+Switch2
+Switch1
+・ Telnet
+ネ ッ ト ワ ー ク 経 由 で 、 ほ か の 端 末 を 遠 隔 操 作 す る 仮 想 端 未 機 能 を 提 供 し ま
+す ① 。
+・ 55H (Secure SHell)
+Te ⅲ et と 同 様 に 、 ネ ッ ト ワ - ク 経 由 の 仮 想 端 末 機 能 を 提 供 し ま す 。 SSH で 送
+信 さ れ る テ ー タ は す べ て 暗 号 化 さ れ る た め 、 - 連 の 操 作 を 安 全 に 行 え ま す
+( ④ = 0 。
+・ SNMP (simple Network Management P 「 0t0 ( OI)
+TCP/IP ネ ッ ト ワ ー ク 上 の ル ー タ 、 ス イ ッ チ 、 サ ー バ な ど の 通 信 機 器 を 監 視 、
+制 御 す る た め の 機 能 を 提 供 し ま す ( ③ =G)O
+・ NTP (Network Time p 「 0t0 ( ol)
+ネ ッ ト ワ ー ク 経 由 で コ ン ピ ュ ー タ 内 部 の シ ス テ ム ク ロ ッ ク を 正 し く 調 整
+( 同 期 ) し ま す ( ① =E)O
+・ ル ー タ が バ ケ ッ ト を 転 送 す る と き 「 レ イ ヤ 2 フ レ ー ム の ヘ ッ タ と ト
+レ ー ラ 」 が 変 更 さ れ る ( レ イ ヤ 3 ヘ ッ タ の ア ド レ ス は 変 更 さ れ な い )
+試 験 対 策
+29.
+① E ② A ③ G ④ C
+⑤ F ⑥ J
+P54
+TC 明 P ア プ リ ケ ー シ ョ ン 層 に は 、 次 の よ う な プ ロ ト コ ル が あ り ま す 。
+・ HTTP (HyperTextTransfer p 「 0t0 ( ol)
+ク ラ イ ア ン ト ( web ブ ラ ウ サ な ど ) と web サ ー バ 間 で デ ー タ を 送 受 信 し ま
+す (H)O
+・ HTTPS (HyperText T 「 ansfer p 「 0t0 ( 引 secure)
+web ブ ラ ウ ザ と web サ - バ 間 の 通 信 に SSL の 暗 号 化 を 実 装 し ま す ( ⑥ =

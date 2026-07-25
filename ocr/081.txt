@@ -1,0 +1,157 @@
+﻿ロ
+図 の よ う な ネ ッ ト ワ ー ク が 構 成 さ れ て い ま す 。 ホ ス ト A と ホ ス ト B は 通
+信 す る こ と が で き ま せ ん 。 5W1 と SW2 の 出 力 を 参 照 し 、 こ の 問 題 の 原
+因 と 考 え ら れ る も の を 選 択 し て く だ さ い 。
+→ 、 FaO/1
+ロ
+図 の よ う な ネ ッ ト ワ ー ク が 構 成 さ れ て い ま す 。 ホ ス ト A は ホ ス ト D と 通
+信 が で き ま せ ん 。 SWI と SW2 の 出 力 を 参 照 し 、 こ の 問 題 の 原 因 と 考 え
+ら れ る も の を 選 択 し て く だ さ い 。
+VLAN 1
+[ コ
+VLAN 1
+匚 ]
+Ho 引 0
+FaO/1
+FaO/8
+FaO/8
+FaO/1
+[ コ
+SW2
+第 4 章
+VLANI 00
+VLANIOO
+FaO/2
+VLAN2
+FaO/2
+VLAN2
+HostA
+192.168.1 33 / 27
+く LAN と く N 間 ル ー テ ィ ン グ ( 問 題 )
+ロ
+ロ
+ロ
+ホ ス ト B
+ホ ス ト A
+SHl€show interfaces switchpcrt
+SW2 を 並 int 既 f 凱 部 S ⅵ t 叩
+物 コ e : 新 0
+川 e :
+SNitchport: Enabled
+Switchport: Enabled
+Administrative Mode: に 礪 k
+Admmstrative Hode: trunk
+0 tion 物 : trunk
+00 訂 鼓 朝 こ 社 : 聞 k
+Administrative Trunking Encapsulation: d0tlq
+翫 ⅲ n tr 計 ⅳ 2 聞 ki Enc tion : dctlq
+09e ⅱ on 引 Trunking c 叩 s し ね び 聞 : d0tlq
+0perational Trunking c 叩 su い い on : dOtlq
+立 got 減 101 0f Trunking: 0 :
+40t 辷 ticn 0f を ki : 節
+Access Mcde VLkN: ー (default)
+Access M0de リ L 1 (default)
+に ki Native de れ 嫺 ( 虻 ⅳ e)
+凱 Nätive MOde リ L : 10 に 聞 は )
+Voice VLÅN: none
+Voice リ L ncne
+Administrative p ⅵ v 聞 host-associaticn: none
+AdInmstrative private-vlan st -0 00 t10t1 : no 記
+Administrative prlvate-vlatl 叩 01 : ncne
+田 ⅲ St 職 i pri リ 鼓 1 ′ は 曜 叩 衂 聞
+Administrative private-vlan trunk natil/e VLAN• none
+Admmstrative private-vlan trunk native リ L ncne
+Administrative private-vlatl trunk 齟 儲 psul : d0tlq
+翫 ⅲ ⅲ St ⅳ き pri に t い 翻 に k 2 叩 su は ion : d0 山
+Administrative private-vlatl trunk 1 VLAls: none
+Admnistrat1ve private-vlan trunk no 飜 れ s : none
+Adninistrative p ⅵ v セ 聞 trunk private l/LANs: ncne
+Adninistrative private-vlan び 聞 k private 曁 羆 闇
+tion 飜 10
+0p 釭 社 i00 p ⅱ v 社 ⅵ : none
+Trunk1ng VLANS Enabled: 1 ト 繝
+Trunking }LAIS Enabled: 間 -1
+u ⅲ 剪 肛 s Enabled: 2-1C'01
+Pruning 鼎 s Enabled: 期
+Capture M0de Disabled
+Capture Y0de 肭
+C 叩 加 r を 胤 s d : 阯 し
+[ 叩 血 e V お A110ued: ALL
+と ot t を d 信
+Prctected: false
+面 kn0 な ast blocked: 嗣 d
+Un に 0 聞 unicest 0 ed : 朝 50Me0
+面 k10 multicast blocked: disabled
+脈 雇 Ⅷ 1 ic ぉ t b10 : : d 辷 曲 ヒ d
+Appllance trust: none
+Appliance trust. none
+Hos ℃
+Ho 引 日
+19216 巳 220 / 28
+192163230 / 28
+S 1 を s れ ow interfaces trunk
+Native vlan
+Mode
+Encapsulation
+Status
+desirable 8D2. lq
+trunking
+Vlans 日 IIO d on trunk
+ト 4094
+Vlans allowed and
+active 10
+1 コ 0 圓
+Port
+F 訓 / 8
+Port
+ド ョ 0 / 8
+Port
+Fa0/8
+Vlans in spanning tree forwarding state and not pruned
+1 コ 0 圓
+Port
+F 訓 / 8
+SW2#show interfaces trunk
+Native ⅵ
+Encapsulation
+Status
+80 乙 lq
+trunking
+Mode
+autO
+Vlans allowed on trunk
+1-4094
+Port
+Fa0/8
+Port
+Fa0/8
+Vlans allowed and active in management domain
+1.10 圓
+Port
+F / 8
+Vlans in spanning tree forwarding state and not pruned
+1 コ 圓 0
+Port
+F / 8
+A.
+VTP の プ ル ー ニ ン グ か 有 効 に な っ て い る
+訓 owedVlAN か 一 致 し て い な い
+B.
+C.
+ネ イ テ ィ ブ V い N が 一 致 し て い な い
+ト ラ ン ク プ ロ ト コ ル が 一 致 し て い な い
+D.
+E.
+DTPD\ 動 作 し て い な い
+A.
+ネ イ テ イ プ VLAN が 一 致 し て い な い
+圧
+カ プ セ ル 化 タ イ プ か 一 致 し て い な い
+ト ラ ン ク モ ー ド が 一 致 し て い な い
+C.
+D.
+ホ ス ト A と ホ ス ト D の ネ ッ ト ワ ー ク ア ド レ ス が 異 な っ て い る
+ト ラ ン ク で VLAN2 が ア ク テ イ プ に な っ て い な い
+E.
+・ P206
+P205

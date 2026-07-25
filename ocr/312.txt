@@ -1,0 +1,76 @@
+﻿ロ
+ル ー タ の コ ン ソ ー ル ボ ー ト に P ( を 接 続 し て ロ グ イ ン す る 際 に 、 バ ス ワ ー
+ド 「 ( is ( 0 」 の 入 力 が 必 要 に な る よ う 設 定 し た い 。 正 し い コ マ ン ド は 次
+の ど れ で す か 。
+A.
+(config)*line console 1
+(config-line 溿 login password CiScO
+password CiSCO
+1 ine aux 0
+1 ine vty 0 4
+login
+transport input I
+end
+(config) *console 0
+(config-line ) #password cisco
+(config-line 溿 login
+圧
+第 16 章
+A.
+login コ マ ン ド か 不 足 し て い る
+B.
+設 定 し た バ ス ワ ー ド を 反 映 す る た め に ル ー タ の 再 起 動 が 必 要
+password コ マ ン ド の 設 定 が 誤 っ て い る
+C.
+D.
+特 権 EXEC モ ー ド の バ ス ワ ー ド が 不 足 し て い る
+バ ス ワ ー ド が 暗 号 化 さ れ て い な い
+E.
+ネ ッ ト ワ ー ク テ パ イ ス の セ キ ュ リ テ ィ 機 能 ( 問 題 )
+(config) #line console 1
+(config-line ) #password cisco
+(config-line ) # login
+C.
+P650
+(config) *line console 0
+(config-line ) #password cisco
+(config-line ) # login
+D.
+ロ
+3.
+RTI に 対 し て 次 の コ マ ン ド を 実 行 し ま し た 。 こ の と き の 動 作 の 説 明 と し
+て 正 し い も の を 選 択 し て く だ さ い 。 ( 2 つ 選 択 )
+RT1(config)#1ine vty 0 4
+RTI (config-l ine ) #password cisco
+RT1(config-line)#no login
+P650
+-1
+ロ 2. あ る 管 理 者 は ル ー タ に コ ン ソ ー ル バ ス ワ ー ド を 設 定 し 、 い っ た ん ロ グ ア
+ウ ト し ま し た 。 し か し 、 再 び コ ン ソ ー ル ボ ー ト か ら 管 理 ア ク セ ス を 試 み
+て も バ ス ワ ー ド 要 求 は あ り ま せ ん 。 次 の 出 力 を 参 照 し 、 原 因 と 考 え ら れ
+る も の を 選 択 し て く だ さ い 。
+RT1#shOW running-config
+Current configuration : 13 73 bytes
+! Last configuration change 09 : 13 : 08 UTC Wed Jan 29 2015
+version 15. 1
+servi ce t imestamps debug datetime msec
+service timestamps log datetilne msec
+no service password-encryption
+hostnane RTI
+A.
+同 時 に 4 つ の リ モ ー ト 管 理 接 続 が 可 能 に な る
+圧
+同 時 に 5 つ の リ モ ー ト 管 理 接 続 が 可 能 に な る
+no login コ マ ン ド を 設 定 し て い る た め 、 RTI へ の Telnet 接 続 は で
+C.
+き な い
+バ ス ワ ー ド が 暗 号 化 さ れ て い な い た め 、 RTI へ の Telnet 接 続 は で
+き な い
+E.
+RTI へ の Teln 麒 接 続 時 に バ ス ワ - ド は 要 求 さ れ な い
+D.
+・ P651
+く output omitted>
+line con 0
+635
+634

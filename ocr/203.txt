@@ -1,0 +1,97 @@
+﻿ロ
+図 の よ う な ネ ッ ト ワ ー ク に お い て 、 192.168.20.0 / 26 と 192.168.10.0 / 26
+と の 通 信 で 、 TCPiK— ト 番 号 25 と ポ ー ト 番 号 80 の ト ラ フ ィ ッ ク を 拒 否
+し 、 そ の 他 の ト ラ フ ィ ッ ク は 送 信 し た い と 考 え て い ま す 。 そ こ で R2 を
+以 下 の よ う に 設 定 し ま し た が 、 要 件 ど お り に 動 作 し ま せ ん 。 こ の 問 題 を
+解 決 す る 方 法 と し て 適 切 な も の を 選 択 し て く だ さ い 。 ( 2 つ 選 択 )
+日 1
+R1\shOu ip int brief
+lnterface
+IP-Address
+OK?
+Method
+Status
+Protocol
+GigabitEthernetl/0 172.1 1 は
+YES
+叩
+叩
+い 叩 b 既 k0
+1 10.1.1
+YES
+叩
+叩
+い 叩 backl
+1 1 と 1
+YES
+LO 叩 back2
+1 工 1 1
+YES
+叩
+叩
+Gi1/O
+17216 コ .1
+61 / 0
+Gi1/1
+引 1 / 0
+イ ン タ ー ネ ッ ト
+R2
+PCI
+172.1 れ 100
+Gi1/1
+A.
+access-list 100 deny tcp host 17 乙 16.1.100 host 172.16.1.1 eq 22
+access-list 100 permit ip any any
+interface GigabitEthernet1/0
+ip access-group 1 圓 in
+第 10 章
+192.16 圧 10 。 0 / 26
+19216 & 200 / 26
+access-list 100 deny tcp host 172.16.1.100 host 172.16.1.1 eq 22
+access-list 100 permt ip any any
+interface GigabitEthernet1/0
+ip ヨ ess - 鱈 0 叩 1 圓 out
+B.
+一 P 《 4 ア ク セ ス リ ス ト ( 問 題 )
+R2#configure terminal
+R2(config)#access-list 100 deny tcp 192.158.20 』 圧 0. 工 63 192.168.10 』 0 』 . 工 日 eq smtp
+R2(config)#access-list 100 deny tcp 192.158.20 』 圧 0 』 . 63 192.168.10 刈 0 』 . 0. 日 eq www
+R2 (config)#interface 9i1
+R2 (config-if)#ip access-group 1 鬨 in
+access-list 100 deny tcp host 172.16.1.100 host 172.16.1.1 eq 23
+access-list 100 perlnit ip any any
+interface GigabitEthernet1/0
+ip access-group 1 圓 in
+C.
+A.
+ACLIOO の 最 初 に 「 permitipanyany 」 の 条 件 を 追 加 す る
+圧
+ACLI 00 の 最 後 に 「 permit ip any anyJ の 条 件 を 追 加 す る
+ACLI 00 の 送 信 元 と 宛 先 の ア ド レ ス の 値 を 入 れ 替 え る
+D.
+ACLI を R2 の 6i1 / 0 の ア ウ ト バ ウ ン ド に 割 り 当 て る
+E.
+ACLI を RI の Gi1 / O の イ ン バ ウ ン ド に 割 り 当 て る
+access-list 100 deny tcp host 172.16.1.100 any eq 22
+access-list 100 permit ip any any
+interface GigabitEthernet1/0
+ip access-group 100 out
+D.
+・ P433
+access-list 100 deny tcp host 172.16.1.100 any eq 22
+access-list 100 permit ip any any
+line vty 0 4
+access-class 100 in
+E.
+ロ 18
+図 の よ う な ネ ッ ト ワ ー ク に お い て 、 P ( 1 か ら RI へ の 任 意 の イ ン タ ー フ ェ
+イ ス へ の SSH ア ク セ ス を 拒 否 し 、 そ れ 以 外 の ア ク セ ス は 許 可 し た い と 考
+え て い ま す 。 要 件 を 満 た す ア ク セ ス リ ス ト を 選 択 し て く だ さ い 。
+access-list 100 deny tcp host 172.16.1.100 any eq 23
+access-list 100 permit ip any any
+line vty 0 4
+access—class 100
+E
+P434
+41 /
+416

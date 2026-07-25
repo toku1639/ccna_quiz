@@ -1,0 +1,91 @@
+﻿29.
+B 、 C
+蛉 P232
+Spanning tree enabled protocol
+Rapid PVST + で 動 作 し て い る 會
+Priority
+32769
+0013.8084. 12C0
+Address
+This bridge is the root
+Hello Time
+2 sec Max Age 20 sec Forward Delay 15 sec
+32 % 9 (priority 32 % 8 sys- id-ext 1 )
+Priority
+Bridge ID
+Address
+0013.8 囲 4. 12 団
+Hello Time
+2 sec Max Age 20 sec Forward Delay 15 sec
+Aging TiIne
+show spanning-t 「 ee の 出 力 か ら 、 次 の 内 容 が 確 認 で き ま す 。
+【 ス イ ッ チ の モ - ド と ボ ー ト の 確 認 】
+Switch#sh0W spanning-tree 〔 ~
+れ A 罰 圓 1
+Spanning tree enabled p 9 釀 rstp
+tRapid PVST 十 で 動 作 し て い る 、 B)
+Priority
+32 跖 9
+0009 コ C21. 5286
+Address
+Cost
+19
+1 (FastEthernet0/1 ) ← ル ー ト ボ ー ト に 、 D)
+Port
+Hello Time 2 sec Max Age 20 sec Forward Delay 15 sec
+出 力 の 下 か ら 2 行 目 に 「 Po 「 t 1 (FastEthernet0/1 ) 」 の 表 記 が あ り 、 「 This bridge
+isthe 「 00t 」 の 表 記 が な い こ と か ら 、 こ の ス イ ッ チ は ル ー ト プ リ ッ ジ で は な い
+と 判 断 で き ま す (E)O
+Root ID
+第 5 章
+STP ( 解 答 )
+R00t ID
+Prio.Nbr Type
+128.
+Edgf P2p ← 工 ッ ジ ボ
+ー ト
+128.
+P2p
+128.6
+P2p
+R01e Sts Cost
+Desg FÅD 19
+Desg FWD 19
+Desg FHD 19
+lnterface
+Fa0/1
+ド 訓 / 5
+Fa0/6
+P233
+30.
+蛉 P233
+RSTP の 工 ッ ジ ボ ー ト は 、 PC や サ ー バ な ど が 接 続 さ れ る こ と を 想 定 し 、 即 時 に
+フ ォ ワ ー デ ィ ン グ 状 態 へ 移 行 し ま す 。 誤 っ て 、 工 ッ ジ ホ ー ト に ス イ ッ チ が 接
+続 さ れ る と ル ー プ が 起 き る 可 能 性 が あ り ま す 。 そ こ で 、 工 ッ ジ ボ ー ト は BPDU
+を 受 信 す る と た だ ち に 工 ッ ジ ボ ー ト を 解 除 し 、 RSTP の 標 準 ポ ー ト へ 移 行 し ま
+す (B) 。 こ の と き 、 TCN (TopoIogy Change NotIfication : ト ボ ロ ジ 変 更 通 知 )
+BPDIJ を 生 成 し 、 ほ か の ス イ ッ チ に ネ ッ ト ワ ー ク が 変 化 し た こ と を 通 知 し ま す 。
+RSTP で は 、 ス イ ッ チ と 接 続 し て い な い ボ ー ト を 工 ッ ジ ボ ー ト と 呼 ひ 、 即 時 に
+フ ォ ワ ー テ ィ ン グ 状 態 へ 移 行 し ま す 。 工 ッ ジ ボ ー ト は シ ス コ 独 自 の P 。 酢 ast 機
+能 に 相 当 し ま す 。
+朝 yst ス イ ッ チ で は 、 spanning-tree por a 式 コ マ ン ド を 設 定 し た ホ ー ト
+を 工 ッ ジ ボ ー ト と し て 認 識 し ま す 。 こ の と き 、 showspanning-tree コ マ ン ド の
+Type 部 分 に 「 Edge 」 と 表 示 さ れ ま す (IEEE 802 ID の と き に も 同 様 に 「 Edge 」
+と 表 示 さ れ ま す ) (E)O
+【 エ ッ ジ ボ ー ト の 確 認 】
+fa0/1
+Switch#show running-config
+Building configuration
+Current configuration : 57 bytes
+interface FastEthernet0/1
+spanning-tree portfast ← 工 ッ ジ ボ ー ト (PortFast) を 設 定
+end
+・ エ ッ ジ ボ ー ト で BPDU を 受 信 す る と 、 工 ッ ジ ボ ー ト を 解 除 し て 標 準
+ポ ー ト に な る
+・ TCN BPDU を 生 成 し 、 他 の ス イ ッ チ に ネ ッ ト ワ - ク の 変 更 を 通 知 す る
+試 験 対 策
+← FaO / 1 の 設 定 を 表 示
+Switch#sh0w spanning-tree vlan 1 匠 司
+れ AN0001
+261
+260

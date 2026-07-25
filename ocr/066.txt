@@ -1,0 +1,75 @@
+﻿18.
+D 、 E
+17.
+・ P 1 16
+PI 1 6
+朝 t 引 yst ス イ ッ チ に 設 定 し た テ フ ォ ル ト ゲ ー ト ウ ェ イ は shOW running-
+( onfig コ マ ン ド で 確 認 で き ま す (A)O
+【 show running-config コ マ ン ド の 出 力 例 】
+SW2#show running-config@é〕
+Building configuration.
+Current configuration : 7 63 bytes
+FCS (FrameCheckSequence) に は 、 CRC 値 と 呼 ば れ る 値 が 格 納 さ れ て い ま す 。
+( R ( 値 は 、 宛 先 ア ド レ ス 、 送 信 元 ア ド レ ス 、 タ イ プ 、 テ ー タ の 各 フ ィ ー ル ド
+か ら 算 出 し た 値 で す 。 ス イ ッ チ は フ レ ー ム を 受 信 す る と 自 身 で も CRC 値 を 計
+算 し 、 受 信 し た CRC 値 と - 致 し な い 場 合 は エ ラ ー が 発 生 し た と 判 断 し て フ レ ー
+ム を 破 棄 し ま す 。 こ れ を CRC 工 ラ - と い い ま す 。 ( RC 工 ラ - の 原 因 と し て は 、
+N て や ケ ー プ ル の 不 良 な ど の 物 理 的 な 問 題 の ほ か に 全 二 重 / 半 二 重 の 不 一 致
+( テ ュ フ レ ッ ク ス の 不 - 致 ) な ど が 挙 げ ら れ ま す 。 工 ラ ー を い く つ 検 出 し た
+か は 、 ス イ ッ チ の イ ン タ ー フ ェ イ ス の 統 計 情 報 の 以 下 の カ ウ ン タ で 確 認 す る
+こ と が で き ま す 。
+・ input 0 「 5 カ ウ ン タ (D)
+•runts 、 giants 、 CRC 、 frame 、 0V0 「 「 un 、
+igno に d な ど の エ ラ - の 合 計 値 が 表 示 さ れ る
+CRC カ ウ ン タ (E)
+て RC 値 が 一 致 し な い 場 合 に カ ウ ン ト さ れ る
+【 イ ン タ ー フ ェ イ ス の 統 計 情 報 の 出 力 例 】
+Switch#show interfaces 匡 亟 」
+FastEthernet0/1 is 叩 , line protocol is up (connected)
+Hardware is Lance, address is 000d. f32e. 2 閥 1 (bia 000d. f32e.2701 )
+BN 1 圓 圓 0 i し DLY 1000 usec,
+reliability 255 / 255 , txload 1 / 255 , rxload 1 / 255
+Encapsulation ARPA, lOOPback not set
+Keepalive set ( 10 sec)
+Full-duplex. 100 / s
+く OUtUt ornitted>
+Received 956 broadcasts, 0 runts. 0 giants. 0 throttles
+0 in ut errors, 0 CRC. 0 frame, 0 overrun, 0 ignored,
+0 abort
+會 input 町 「 0 カ ウ ン タ と ( カ ウ ン タ
+0 watchdog, 0 multicast, 0 pause input
+0 input packets with dribble condition detected
+く outut 01nitted>
+そ の 他 の 選 択 肢 の 内 容 は 次 の と お り で す 。
+・ BW (A)
+Ba ndwidth ( 帯 域 幅 ) の 値 が 表 示 さ れ る 。 単 位 は kbps
+・ DLY ⑧
+•Delay ( 遅 延 ) の 値 が 表 示 さ れ る 。 単 位 は マ イ ク ロ 秒
+・ runts (C)•
+・ ・ 最 小 サ イ ズ 未 満 の フ レ ー ム ( ィ ー サ ネ ッ ト の 場 合 は 64 バ イ ト
+未 満 ) を 受 信 す る と 、 ス イ ッ チ は 正 常 な フ レ ー ム で な い と 判
+断 し 破 棄 す る 。 runts に は 破 棄 し た フ レ ー ム 数 が 表 示 さ れ る
+第 3 章
+0S8 デ バ イ ス の 導 入 ( 解 答 )
+version 12. 1
+く output omitted>
+interface Vlan1
+ip address 192.168.2.250 255.255.255 』 ← 管 理 用 甲 ア ド レ ス
+no ip route— cache
+ip default-gateway 192.168.2.254
+← デ フ ォ ル ト ゲ ー ト ウ ェ イ
+ip http server
+0
+COn
+line vty 0 4
+login
+line vty 5 15
+login
+end
+SW2#
+選 択 肢 B 、 C 、 E の コ マ ン ド で は デ フ ォ ル ト ゲ ー ト ウ ェ イ は 表 示 さ れ ま せ ん 。
+は 不 正 な コ マ ン ド で す 。
+デ フ ォ ル ト ケ ー ト ウ ェ イ は show 「 unning onfig で 確 認 す る
+試 験 対 策
+1 4 3
+14 2

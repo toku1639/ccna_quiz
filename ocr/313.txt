@@ -1,0 +1,62 @@
+﻿ロ
+あ る ル ー タ に 次 の コ マ ン ド を 実 行 し た と き 、 次 回 か ら 特 権 EXE ( モ ー ド
+に 移 行 す る た め に 必 要 と な る バ ス ワ ー ド を 選 択 し て く だ さ い 。
+ロ
+図 の よ う な ネ ッ ト ワ ー ク に お い て 、 管 理 者 A は SWI の コ ン ソ ー ル ボ ー ト
+か ら 管 理 ア ク セ ス し て い ま す 。 こ の と き 、 RTI に リ モ ー ト か ら 管 理 ア ク
+セ ス す る た め に telnet 172.16.1.254 コ マ ン ド を 実 行 し ま し た が 、 図 に
+示 し た よ う な メ ッ セ ー ジ が 表 示 さ れ て ロ グ イ ン で き ま せ ん で し た 。 こ の
+間 題 を 解 決 す る た め の 設 定 は 次 の ど れ で す か 。
+Router ( config )#enable password cisco
+Router ( config ) #enable secret ccna
+A.
+( ( 0
+B.
+ccna
+( is ( 。 ま た は ( ( na の ど ち ら か
+C.
+cis ( 0 と ( ( na の 両 方
+D.
+第 16 章
+管 理 者 A
+SW1#telnet 1 ? 2 . 16. 1 . 254
+Trying 172.16.1.254 ... Open
+Password required, but none set
+Connection tO 172.16.1.2 ら 4 closed by foreign hostl
+SWI#
+ネ ッ ト ワ ー ク テ パ イ ス の セ キ ュ リ テ ィ 機 能 ( 問 題 )
+P652
+ロ
+show running - ( onfig コ マ ン ド で 表 示 さ れ る プ レ ー ン テ キ ス ト の バ ス
+ワ ー ド を 暗 号 化 す る コ マ ン ド は 次 の ど れ で す か 。
+A.
+( config) #enable secret
+( config) れ ine console 0
+圧
+( config- line) #service password-encryption
+C.
+( config) れ ine console 0
+( config- line) #password encryption
+D.
+( config) fservice password-encryption
+( config) #plane password-encryption
+E.
+A.
+SW1(config)#ip default-gateway 172.16.1.254
+圧
+SWI (config) #interface vlan 1
+SW1(config-if)#ip address 172.16.1.1 255.255.255.0
+SWI ( config- (f) を no shutdown
+C.
+RTI ( config ) interface fastethernet 0
+RTI ( config- if ) #no shutdown
+P653
+D.
+RTI (config) #interface fastethernet 0
+RT1(config-if)#ip address 172.16.1.254 255.255.255.0
+RT1(config)#11ne vty 0 4
+RTI (config-line )#password cisco
+E.
+・ P652
+63 /
+636

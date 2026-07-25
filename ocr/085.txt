@@ -1,0 +1,93 @@
+﻿ロ
+図 の ネ ッ ト ワ ー ク で ル ー タ に VLAN 間 ル ー テ ィ ン グ を 設 定 し ま す 。 SWI
+と SW2 の 出 力 を 参 照 し 、 RI の ル ー タ に 設 定 す る コ マ ン ド を 選 択 し て く
+だ さ い 。
+ロ
+34.
+Catalyst 2960 ス イ ッ チ に V [ AN2 と VLAN3 に 所 属 す る ホ ス ト が 接 続 さ れ
+て お り 、 ル ー タ と 接 続 し て い る ス イ ッ チ ボ ー ト は ト ラ ン ク に 設 定 し て い
+ま す 。 こ の 構 成 に お い て ホ ス ト 間 の 通 信 を 実 現 す る た め ル - タ に 以 下 の
+設 定 を し ま し た が 、 ホ ス ト A と ホ ス ト B 間 の 通 信 が で き ま せ ん 。 原 因 と
+考 え ら れ る も の を 選 択 し て く だ さ い 。
+Router#show running-config
+く output omitted>
+FaO/1
+FaO/2
+FaO/1
+FaO/O
+第 4 章
+く LAN と く N 間 ル ー テ ィ ン グ ( 問 題 )
+S け 1 ( config) # interface fa0/1
+SWI (config-if ) #switchport mode trunk
+SWI (config) interface fa0/2
+SWI (config-if ) #switchport mode trunk
+SW1(config-if)#switchport trunk allowed vl 聞 10.20
+interface FastEthernet0
+no ip address
+speed autO
+full-duplex
+SW2 (config) \interface fa0/ 1
+SW2(config-if)#switchport trunk allowed vlan 10.20
+SW2 (config-if )#switchport mode trunk
+interface FastEthernet0.
+encapsulation dO に lQ 2
+ip address 192 . 168.2.1 255.255.255.0
+A.
+RI ( config) #interface fa0/ 0
+R1(config-if)#ip address 10.1.10.1 255.255.255.0
+RI (config) #interface fa0/1
+R1(config-if)#ip address 10.1.20.1 255.255.255.0
+interface FastEthernet0.
+encapsulation dOtlQ 3
+ip address 192 . 168.3.1 255.255.255.0
+RI ( config)#interface fa0/ 0.10
+RI ( config-subif) #encapsulation dotlq 10
+RI ( config-subif) #ip address 10
+. 1. 10. 1 2 55. 255. 255. 0
+RI ( config) #interface fa0/0.20
+R1(config-subif)#encapsulation dOt1q 20
+RI ( config-subif) #ip address 10
+. 1. 20. 1 2 55. 255. 255. 0
+B.
+interface FastEthernet0/1
+switchport mode trunk
+switchport nonegotiate
+FaO
+第 0 / 1
+ホ ス ト A ホ ス ト B
+く ホ ス ト A >
+く ホ ス ト B >
+ー P ア ド レ ス : 19216822 / 24
+ー P ア ド レ ス : 192 コ 68.3.3 / 24
+Default Gateway : 192 。 1682.1 Default Gateway : 192.16 圧 21
+A.
+ホ ス ト A の Ⅲ ア ド レ ス が 正 し く な い
+圧
+ホ ス ト A の デ フ ォ ル ト ゲ ー ト ウ ェ イ が 正 し く な い
+C.
+ホ ス ト B の デ フ ォ ル ト ゲ ー ト ウ ェ イ が 正 し く な い
+D.
+ス イ ッ チ に ネ イ テ イ プ V い N 設 定 を し て い な い
+ル ー タ の 物 理 イ ン タ ー フ ェ イ ス ロ P ア ド レ ス を 設 定 し て い な い
+E.
+F.
+ス イ ッ チ の ト ラ ン ク ポ ー ト に カ フ セ ル 化 タ イ プ を 設 定 し て い
+な い
+吟 P213
+RI ( config)#interface f 己 0 / 0.10
+RI (config-subif)#ip address 10
+. 1. 10. 1 255. 255. 255. 0
+RI (config) #interface fa0/0.20
+R1(config-subif)#ip address 10.1.20.1 255.255.255.0
+C.
+RI ( config) # interface fa0/ 0
+R1(config-if)#encapsulation dotlq 10
+R1(config-if)#ip address 10
+. 1. 10. 1 255.255. 255. 0
+RI ( config) #interface fa0/1
+R1(config-if)#encapsulation dotlq 20
+R1(config-if)#ip address 10
+. 1. 20. 1 255.255.255. 0
+D.
+・ P213
+180

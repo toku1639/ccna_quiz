@@ -1,0 +1,36 @@
+﻿45.
+46.
+596
+・ P566
+SLA 動 作 の ス ケ ジ ュ ー リ ン グ は 、 テ ス ト が 実 行 さ れ た あ と で 変 更 す る こ と は
+frequency コ マ ン ド を 使 用 し て 秒 単 位 で 設 定 す る こ と が で き ま す (A)01P
+フ ェ イ ス の 甲 ア ド レ ス が セ ッ ト さ れ ま す (c)o 甲 SLA テ ス ト の 実 行 間 隔 は 、
+あ り ま す 。 送 信 元 甲 ア ド レ ス は 、 テ フ ォ ル ト で は 宛 先 に 最 も 近 い イ ン タ ー
+し た に MP バ ケ ッ ト を 送 信 す る た め に 、 宛 先 Ⅲ ア ド レ ス を 設 定 す る 必 要 が
+甲 SLA て MP 工 コ ー 動 作 は 、 CMP バ ケ ッ ト の 頻 度 を 定 義 し ま す (D)O 生 成
+で き ま せ ん (B)O
+・ P566
+次 に 、 IPSLA ( MP 工 コ - テ ス ト を 実 施 し た と き の 、 出 力 結 果 を 示 し ま す 。
+報 を 嫗 認 で き ま す 。
+SLA 計 測 後 に show ip 5 恰 statistics コ マ ン ド を 実 行 す る と 、 Ⅲ SLA の 統 計 情
+【 showip sla statisti ( 5 コ マ ン ド の 出 力 例 】
+RT1#show ip sla statistics 第
+IPSLAS Latest 0peration Statistics
+IPSLA operation id : 1 物 オ ペ レ ー シ ョ ン 番 号
+Latest RTT: 1 milliseconds ← 最 新 の R 育 (D)
+Latest operation start time: 02 : 31 : 03 UTC Mon NOV 14 2016 ←
+Latest operation return code: OK ← 最 新 の 戻 り コ ー ト ( 9
+NuIIlber Of successes. 7 ← 旧 SLA 1 テ ス ト が 成 功 し た 回 数 (A)
+NuItLber Of failures : 0 ← 旧 5 い 1 テ ス ト が 失 敗 し た 回 数
+Operation time tO live: Forever ← 残 り 処 理 時 は 永 久 ⑧
+最 新 の 計 測
+実 行 時 刻 に )
+仮 想 化 と
+イ ン テ リ ジ ェ ン ト ネ ッ ト ワ ー ク
+・ 仮 想 サ ー バ
+ー ク ラ ウ ド コ ン ピ ュ ー テ ィ ン グ
+•SDN
+・ 自 動 化 / プ ロ グ ラ マ ビ リ テ ィ
+・ QoS
+い testRTT は 、 宛 先 か ら 戻 っ て く る ま で の 往 復 時 間 を 表 し ま す 。 こ れ に よ っ て 、
+バ ケ ッ ト が 宛 先 に 到 達 す る ま で の ネ ッ ト ワ ー ク の 遅 延 を 置 認 で き ま す (D)O

@@ -1,0 +1,95 @@
+﻿ロ
+8.
+ネ ッ ト ワ ー ク 管 理 者 は チ ャ ネ ル グ ル ー プ 1 に 4 つ の 物 理 イ ン タ ー フ ェ イ
+ス を ま と め て レ イ ヤ 3Ethe て hannel を 形 成 し ま す 。 こ の と き 、 ア ド レ
+ス は と の イ ン タ ー フ ェ イ ス 上 に 設 定 す る 必 要 が あ り ま す か 。
+A.
+最 も 番 号 の 小 さ い 物 理 イ ン タ ー フ ェ イ ス
+B.
+ボ ー ト チ ャ ネ ル 1 イ ン タ ー フ ェ イ ス
+C.
+最 も 番 号 の 大 き い 物 理 イ ン タ ー フ ェ イ ス
+D.
+チ ャ ネ ル グ ル ー プ 内 の い ず れ か 1 つ の イ ン タ ー フ ェ イ ス
+E.
+チ ャ ネ ル グ ル ー プ 内 の す べ て の イ ン タ ー フ ェ イ ス
+ロ
+2 台 の デ ィ ス ト リ ビ ュ ー シ ョ ン ス イ ッ チ 間 で Ethe て hann を 設 定 す る
+7.
+必 要 が あ り ま す 。 DSWI に 次 の コ マ ン ド を 設 定 し た と き 、 DSW2 に 必 要
+な コ マ ン ド を 選 択 し て く た さ い 。
+Gi3/1
+Gi3/2
+Gi1/1
+Gi1 / 2
+DSW2
+DSWI
+第 6 章
+DSWI ( conf (g) # interface range gigabitethernet 1 / 1
+DSWI ( conf ig- if-range) #channe l-group 2 mode auto
+DSWI ( conf ig- if-range)#switchport trunk encapsulation dotlq
+DSWI ( conf ig- if-range ) #switchport mode trunk
+P277
+ロ
+9.
+オ ー プ ン ス タ ン ダ ー ド な 方 法 に よ り レ イ ヤ 3EtherChann を 構 成 す る
+必 要 が あ り ま す 。 設 定 と し て 正 し い も の を 選 択 し て く だ さ い 。 ( 2 つ 選 択 )
+fa0/1
+A.
+interface range
+no switchport
+channel-group 1
+mode active
+intreface range f ョ 0 / 1
+channel-group 1
+mode active
+f ョ 0 / 1
+interface range
+switchport
+mode active
+channel-group 1
+fa0/1
+interface range
+no switchport
+channel-group 1 mode desirable
+interface PO 1
+no switchport
+ip address 10.1.1.1 255.255.255 』
+EtherChannel ( 問 題 )
+A.
+DSW2 (config) #interface range gigabitethernet 3 / 1 -
+DSW2 ( config-if-range) #channel-gro 叩 2 mode auto
+DSW2 (config-if-range) #switchport trunk encapsulation dotlq
+DSW2 ( config-if-range) #switchport mode trunk
+DSW2 (config) #interface range gigabitethemet 3 / 1 ー
+DSW2 ( config-if-range) #channel-gro 叩 1 mode passive
+DSW2 ( config-if-range) #switchport trunk encapsulation dotlq
+DSW2 (config-if-range) #switchport mode trunk
+DSW2 ( config) #interface range gigabitethernet 3 / 1 -
+DSW2 ( config-if-range) #channel-group 1 mode desirable
+DSW2 ( config-if-range) #switchport trunk encapsulation dotlq
+DSW2 (config-if-range) #switchport mode trunk
+B.
+B.
+C.
+C.
+D.
+DSW2 ( config) \interface range gigabitethernet 3 / 1 -
+DSW2 (config-if-range) #channel-gro 叩 2 mode active
+DSW2 ( config-if-range) #switchport trunk enc 叩 sulation dotlq
+DSW2 ( config-if-range) #switchport mode trunk
+DSW2 ( config) iiinterface range gigabitethernet 3 / 1 -
+DSW2 (config-if-range) #channel-gro 叩 2 mode on
+DSW2 ( config-if-range) \switchport trunk enc 叩 sulation dotlq
+DSW2 ( config-if-range) #switchport mode trunk
+D.
+E.
+interface po 1
+switchport
+ip address 10.1.1.1 255 . 255.255.0
+F.
+E.
+P278
+・ P276
+269
+2 6 8

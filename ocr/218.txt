@@ -1,0 +1,110 @@
+﻿ロ
+lPv6 の RA (Router Advertisement) メ ッ セ ー ジ の 説 明 と し て 正 し い も
+の は 次 の ど れ で す か 。 ( 2 つ 選 択 )
+A.
+に MPv6 バ ケ ッ ト タ イ プ 134 で 規 定 し て い る
+B.
+RA メ ッ セ ー ジ の 宛 先 は 近 隣 ノ ー ド の リ ン ク ロ ー カ ル ア ド レ ス で
+あ る
+C.
+ア ド バ タ イ ズ す る プ レ フ ィ ッ ク ス 長 は 64 ビ ッ ト で あ る
+D.
+ア ド バ タ イ ズ す る プ レ フ ィ ッ ク ス 長 は 48 ビ ッ ト で あ る
+ル ー タ の イ ン タ ー フ ェ イ ス 上 に 設 定 さ れ た v6 ア ド レ ス が 通 知
+E.
+さ れ る
+P462
+D.
+(config-if)#ipv6 address 2001 : db8 : 1230 : 1 : 100 / 64
+(config-if)#ipv6 address 2001 : db8 : 410 : 1 : : 100 / 64
+E.
+P463
+ロ 23
+ipv6 address autoconfig コ マ ン ド の 説 明 と し て 正 し い も の は 次 の ど れ
+で す か 。
+A.
+通 知 さ れ た プ レ フ ィ ッ ク ス と 自 動 生 成 し た イ ン タ ー フ ェ イ ス
+を 使 用 し て Ⅲ ア ド レ ス を 割 り 当 て る
+DHCP サ ー バ か 引 P ア ド レ ス を 自 動 取 得 す る
+B.
+リ ン ク ロ ー カ ル ア ド レ ス の み を 自 動 生 成 す る
+C.
+D.
+手 動 召 p ア ド レ ス を 割 り 当 て る
+ロ
+v6 ネ ッ ト ワ ー ク で 使 用 す る デ ィ ス タ ン ス ペ ク タ ー ル ー テ ィ ン グ プ ロ ト
+コ ル は 次 の ど れ で す か 。
+A.
+OSPFv3
+B.
+RlPv2
+EIGRP forlPv6
+C.
+D.
+RlPng
+E.
+RlPv3
+P464
+第 1 1 章
+ロ 24
+v6 イ ン タ ー フ ェ イ ス の 状 態 を 確 認 す る た め の コ マ ン ド は 次 の ど れ で
+す か 。
+一 p く 6 の 実 装 ( 問 題 )
+A.
+show
+interfaces
+show
+ip interface
+B.
+show ipv6 interface
+C.
+show ip v6 interface
+D.
+show v6 interface
+E.
+P462
+ロ
+Ⅲ v6 バ ケ ッ ト の ル ー テ ィ ン グ を 有 効 に す る た め の コ マ ン ド は 次 の ど れ で
+す か 。
+A.
+(config) *ipv6 enable
+(config-routing) #ipv6 enable
+B.
+(config) *ipv6 unicast-routing
+C.
+(config) *ip routing
+D.
+(config) *ip version 6
+E.
+P465
+ロ 2
+v6 の ル ー テ ィ ン グ テ ー プ ル を 表 示 す る た め の コ マ ン ド は 次 の ど れ で
+す か 。
+A.
+ShOW
+ip route
+ShOW
+ipv6 routing
+圧
+ShOW
+ip v6 route
+D.
+ShOW
+ipv6 unicast-route
+E.
+show ipv6 route
+・ P463
+ロ
+ル ー タ の イ ン タ ー フ ェ イ ス に Ⅲ v6 グ ロ ー バ ル ユ ニ キ ャ ス ト ア ド レ ス を 設
+定 す る た め の コ マ ン ド は 次 の ど れ で す か 。 ( 2 つ 選 択 )
+A.
+(config-if)#ip v6 address 2001 : db8 : 410 : 1 : : 100 / 64
+(config-if)#ipv6 address 2001 : db8 : 1230 : 1 : : / 64 eui-64
+B.
+(config-if)#ip v6 address 2001 : db8 : 1230 : 1 :
+/ 64
+: eui-64
+C.
+P466
+44 /
+446

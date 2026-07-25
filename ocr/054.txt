@@ -1,0 +1,106 @@
+﻿ロ
+MAC ア ド レ ス テ ー ブ ル の エ ー ジ ン グ タ イ ム を 変 更 す る コ マ ン ド は 次 の
+ど れ で す か 。
+A.
+mac-address aging-time
+mac-address aging
+B.
+mac-address-table aging-time
+C.
+mac-address-table aging
+D.
+address-tab le aging-time
+E.
+ロ
+次 の 出 力 を 参 照 し て く だ さ い 。 0010.7b98.32a ( の MA ( ア ド レ ス を 持 つ
+ホ ス ト へ フ レ ー ム を 転 送 す る 必 要 か あ り ま す 。 こ の と き 5W1 は フ レ ー
+ム を ど の よ う に 処 理 し ま す か 。
+SW1#show mac-address -table
+Mac Address Table
+V1an
+Mac Address
+Type
+Ports
+AII
+圓 13. C314. efc0
+STATIC
+CPU
+AII
+0100』CCC. cccc
+STATIC
+CPU
+0100. 0ccc. cccd
+STATIC
+AI I
+AII
+0100』Cdd. dddd
+STATIC
+CPU
+DYNAMIC Fa0/1
+1
+001b. 5492. 76 訓
+DYNAMIC Fa0/2
+0015. fade. 9048
+1
+DYNAMIC Fa0/3
+5475 d0dd. 34ac
+1
+Total Mac Addresses for this criterion : 7
+第 3 章
+058 テ パ イ ス の 導 入 ( 問 題 )
+PI 46
+ロ 24
+ス イ ッ チ ボ ー ト を 固 定 で 全 ニ 重 に 設 定 す る た め の コ マ ン ド は 次 の ど れ で
+す か
+( config-if) #no duplex autO
+( config-if) 井 no auto-negotiation
+( config-if ) #d 叩 lex h 己 は
+( config-if) #duplex autO
+( config-if) #d 叩 lex full
+A.
+こ の MAC ア ド レ ス の エ ン ト リ を 学 習 し て い な い た め 、 5W1 は フ
+レ ー ム を 破 棄 す る
+5W1 は フ レ ー ム を デ フ ォ ル ト ゲ ー ト ウ ェ イ に 転 送 す る
+圧
+5W1 は 受 信 し た ポ ー ト を 除 く す べ て の ポ ー ト か ら フ レ ー ム を 転
+C.
+送 す る
+SWI は 受 信 し た ポ ー ト を 除 く す べ て の ポ ー ト か ら ARP リ ク エ ス
+ト を 送 信 す る
+蛉 P146
+・ PI 46
+ロ 25
+P 。 E の 説 明 と し て 正 し い も の を 選 択 し て く だ さ い 。 ( 2 つ 選 択 )
+A.
+ィ ー サ ネ ッ ト 上 で PPP を 動 作 さ せ る 技 術 で あ る
+圧
+UTP ケ ー ブ ル 上 で 電 力 を 供 給 す る 技 術 で あ る
+c.
+電 力 供 給 の し き い 値 を 指 定 し た 場 合 、 し き い 値 よ り 少 な い 電 力
+が 消 費 さ れ る と 受 電 デ バ イ ス が 故 障 し た と み な し 、 ボ ー ト を
+シ ャ ッ ト ダ ウ ン 処 理 す る
+D.
+電 力 供 給 の し き い 値 を 指 定 し た 場 合 、 し き い 値 よ り 多 い 電 力 が
+消 費 さ れ る と 受 電 デ バ イ ス が 故 障 し た と み な し 、 ボ - ト を シ ャ ッ
+ト ダ ウ ン 処 理 す る
+05 ( 。 独 自 の 技 術 で あ る
+D.
+ロ
+22.
+MAC ア ド レ ス テ ー プ ル の デ フ ォ ル ト の エ ー ジ ン グ タ イ ム は 次 の ど れ で
+す か 。
+A.
+1 .800 秒
+圧
+60 秒
+C.
+600 秒
+300 秒
+D.
+900 秒
+E.
+E.
+P147
+P146
+1 1 9
+1 1 8

@@ -1,0 +1,102 @@
+﻿ロ 19
+次 の 出 力 を 参 照 し 、 説 明 が 正 し い も の を 選 択 し て く だ さ い 。
+Switch2#show spanning-tree vlan 10
+ロ
+PVST + の メ リ ッ ト は 次 の ど れ で す か 。
+A.
+v N こ と に ル ー ト ブ リ ッ ジ の 位 置 を 最 適 化 で き る
+B.
+ス イ ッ チ の ( PU サ イ ク ル を 小 さ く す る こ と が で き る
+リ ン ク 障 害 が 発 生 し た と き の コ ン バ ー ジ ェ ン ス を 高 速 化 す る こ
+C.
+と が で き る
+D.
+帯 域 幅 の 使 用 率 に 基 づ い て ル ー ト ブ リ ッ ジ の 位 置 を 自 動 的 に 最
+適 化 で き る
+1 つ の STP イ ン ス タ ン ス で ロ ー ド バ ラ ン シ ン ク を 提 供 す る
+VLANOOIO
+Spanning tree enabled protocol ieee
+Root ID
+Priority
+24585
+Address
+圓 13 ェ 123. ef
+Cost
+38
+6 (FastEthernet0/6)
+POrt
+Hello rime
+2 sec Max Age 20 sec
+Forward Delay 15 sec
+327 囎 (priority 32768 sys-id-ext 1 の
+Bridge ID
+Priority
+Address
+0015. face. 1b30
+llo ⅱ 飛
+2 sec Max Age 20 sec
+Forward Delay 15 sec
+Aging Time
+3 圓
+第 5 章
+E.
+STP(E 題 )
+P252
+ロ
+あ る ス イ ッ チ を VLAN2 の ル ー ト プ リ ッ ジ と し て 動 作 さ せ る た め に 必 要
+な コ マ ン ド は 次 の ど れ で す か 。
+A.
+(config) #interface vlan 2
+( config- (f) #spanning-tree root
+( config )#spanning-tree vlan 2 root prilnary
+圧
+( config)#spanning-tree
+root vlan 2
+C.
+( config ) #spanning-tree priority 1
+D.
+( config) #vlan 2
+E.
+( config-vlan) #spanning-tree root primary
+Role Sts Cost
+R00t 0 19
+Altn BLK 19
+lnterface
+F 訓 / 6
+Fa0/1
+Pri0.Nbr Type
+128.6
+128. ?
+P2p
+P2p
+A.
+switch2 は 1 0 個 の VLAN を 設 定 し て い る
+FaO / 6 ポ ー ト の 役 割 か ら 、 Switch2 は VLANIO の ル ー ト プ リ ッ ジ
+B.
+で あ る こ と が 確 認 で き る
+C.
+す べ て の ボ - ト の 役 割 が 指 定 に な っ て い な い た め 、 Switch2 は
+ル ー ト ブ リ ッ ジ で は な い
+D.
+ル ー ト ブ リ ッ ジ の MAC ア ド レ ス は 0015. fa ( e. 1b30 で あ る
+Switch2 は VLANIO の ブ リ ッ ジ プ ラ イ オ リ テ ィ を 24576 に 設 定 し
+E.
+て い る
+P254
+・ P253
+ロ
+STP が 動 作 す る ス イ ッ チ ボ ー ト で 、 ポ ー ト の 状 態 が プ ロ ッ キ ン グ か ら 即
+時 に フ ォ ワ ー デ ィ ン グ へ 移 行 す る シ ス コ 独 自 の 機 能 は 次 の ど れ で す か 。
+A.
+UplinkFast
+B.
+PortFast
+BackboneFast
+C.
+D.
+RSTP
+E.
+PVST
+・ P255
+229
+2 2 8

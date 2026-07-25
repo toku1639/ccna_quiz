@@ -1,0 +1,29 @@
+﻿⑤ 圍
+44.
+220
+蛉 P185
+VLAN50 の 設 定 に な っ て い る た め 、 甲 Phone は 音 声 ト ラ フ ィ ッ ク に VLANSO の
+チ は PC か ら の フ レ ー ム を V い NI の フ レ ー ム と し て 処 理 し ま す 。 Voice VLANh\
+ま す 。 PC か ら 送 信 さ れ た フ レ - ム は タ グ が 付 加 さ れ な い た め (A 、 E) 、 ス イ ツ
+断 で き ま す (D)O ま た Vo に e VLAN は 、 VLAN50 を 設 定 し て い る こ と が わ か り
+定 さ れ て い ま せ ん 。 し た が っ て 、 ト a0 / 2 は テ フ ォ ル ト の VLANI に 所 属 す る と 判
+show nning - ( on の 出 力 を 見 る と 、 特 定 の VLAN を 割 り 当 て る コ マ ン ド は 設
+VoiceVLAN を 設 定 し た 場 合 、 ど の よ う に タ グ が 付 加 さ れ る か を 問 う 設 問 で す 。
+タ グ を 付 加 し て 送 信 し ま す (B 、 0 。
+第
+VLAN50 タ グ
+FaO/2
+VoiceVLAN50
+VALNI
+PC テ ー タ
+Phone
+PC$— タ
+STP
+■ STP の 概 要
+■ STP の 基 本 動 作
+■ RSTP
+ー PortFast と BPDU ガ - ド
+ー STP
+・ PVST 十
+・ STP ト ボ ロ ジ の 設 計
+・ STP の ボー ト 状 態

@@ -1,0 +1,79 @@
+﻿【 show cdp neighbors detail コ マ ン ド の 出 力 例 】
+RouterA\show ( neighbors detail 朝 融 。
+Device ID : RouterB ← R 。 e 田 の 情 報
+Entry address (es) .
+IP address: 10. ヨ 』 . 2 ← レ イ ヤ 3 ア ド レ ス ()P ア ド レ ス )
+Platform: CiSCO 2811. Capabilities: Router Switch IGMP
+lnterface. Seria10/0/0. port 地 (outgoing port) : Ser ・ 0 / 0 加
+Holdtime
+168 sec
+自 身 の ボ ー ト 情 報
+隣 接 デ バ イ ス の ホ ー ト 情 報
+Version
+CiSCO IOS Software, 28 圓 Software (C2800NM-ADVENTERPRISEKg-M),
+Version 12.4 ( 12a), RELÆSE SOFTWARE (fc3) 判 os ソ フ ト ウ ェ ア と バ ー ジ ョ ン 情 報
+Technical Support : http: //h'V褓.cisco.com/techsupport
+Copyright (c) 1986-2 圓 7 by Cisco Systems, lnc.
+Compiled Thu 22 eb 7 17 : 12 by prod_rel_team
+advertisement version: 2
+VTP Management Domain:
+7.
+C 、 D 、 E
+・ P554
+shOW cd p entry ・ コ マ ン ド は 、 CDP で 検 出 さ れ た す べ て の 隣 接 テ パ イ ス の
+詳 細 情 報 を 表 示 し ま す 。
+設 問 の 出 力 は 、 Central ル ー タ Cshow cdp entry 物 コ マ ン ド を 実 行 し 、 B 尾 既 h ル ー
+タ の CDP 情 報 を 表 示 し て い ま す 。
+出 力 3 ~ 4 行 目 の 「 Entry address 」 か ら 、 Branch に ア ド レ ス 10 亠 1 フ を 設 定 し
+て い る こ と が わ か り ま す 。 サ フ ネ ッ ト マ ス ク 255 フ 55255 フ 52 の の の 場 合 、
+使 用 可 能 な ホ ス ト ア ド レ ス は 2 値 な の で 、 Cent の シ リ ア ル イ ン タ ー フ ェ イ
+ス の P ア ド レ ス は 10 亠 1 .1 と 考 え ら れ ま す (A 、 D)O
+・ ア ド レ ス : 10 亠 1 .2 / 30 ・ ・ ・ ・ ・ ネ ッ ト ワ ー ク ア ド レ ス : 10 亠 1 ℃ / 30
+プ ロ ー ド キ ャ ス ト ア ド レ ス . 10 亠 1 .3
+ホ ス ト ア ド レ ス の 範 囲 : 10.1 亠 1 ~ 10 亠 12
+出 力 5 行 目 の 「 P fo 「 m 」 か ら 、 B nch ル ー タ は 0500 2811 で あ る こ と が 匯 認 で
+き ま す ( ( ) 。 こ の 出 力 か ら は 、 Cen な 引 ル ー タ の 機 種 は わ か り ま せ ん (B)O
+出 力 6 行 目 の 「 lnte 「 face 」 は 自 身 (central) の イ ン タ ー フ ェ イ ス 名 を 表 示 し 、
+「 Po 「 い D 」 は 隣 接 テ パ イ ス の イ ン タ ー フ ェ イ ス 名 を 表 示 し て い ま す 。 し た が っ
+て 、 Centr 引 は Se 「 i 引 0 / 0 / 0 イ ン タ ー フ ェ イ ス 、 B 「 anch は Se 「 ia 旧 / 0 / 1 イ ン タ - フ ェ
+イ ス を 使 用 し て 接 続 し て い る こ と が 確 認 で き 、 CDP メ ッ セ - ジ は central の
+se 朝 00 / 0 で 受 信 さ れ た こ と が わ か り ま す (E 、 F)O
+第 14 章
+ネ ッ ト ワ ー ク デ バ イ ス の 管 理 ( 解 答 )
+- ← 次 の デ バ イ ス 情 報 と の 境 界
+Device ID : SwitchA ← SwitchA の 情 報
+Entry address (es) .
+肄 address. 172.16. 1.2
+Platform: cisco WS - C2960-48TT - し Capabilities: Switch IGMP
+lnterface : FastEthernet0/0, port ID (outgoing port) : FastEthernet0/9
+Holdtime
+157 sec
+Version
+Cisco 10S S0ftware, C2960 S0ftware (C2960-LANBASE-M),
+Version 12.2 ( 25 ) SEE3. RELEASE SOFTWARE (fc2)
+Copyright (c) 19 託 -2007 by Cisco Systems, lnc.
+Compiled Thu 22 eb ー 07 13 : 57 by myl
+2
+Protocol Hello: OUI x0 圓 00C. Protocol ID X0112.
+payload len=27,
+value=0000000
+0 阯 010220 0 圓 圓 0 圓 圓 圓 圓 1 日 54AF9C80F 印 圓 0
+VTP Management Domain: 'ICND ・ •\.'TP ド メ イ ン 名
+Native VLAN: 1 ← ネ イ テ イ プ VLAN
+Du lex: full ← 全 二 重 通 信
+※ 「 show cdp entry ・ 」 で も 同 じ 結 果 が 表 示 さ れ る
+P555
+CDP は デ ー タ リ ン ク 層 で 動 作 す る た め 、 イ ン タ ー フ ェ イ ス に 丨 P ア ド レ ス が 設 定
+さ れ て い な い 場 合 で も 、 CDP メ ッ セ ー ジ を 送 信 で き ま す 。 CDP メ ッ セ ー ジ に は 、
+接 続 イ ン タ ー フ ェ イ ス や プ ラ ッ ト フ ォ ー ム な ど の 情 報 が 含 ま れ ま す が 、 設 定
+さ れ て い な い 旧 ア ド レ ス の 情 報 は 含 ま れ ま せ ん ( ( ) 。
+ア ド レ ス の 設 定 が な く て も CDP は 動 作 し ま す (A)O ほ か の イ ン タ ー フ ェ イ
+ス の 旧 ア ド レ ス を 流 用 す る こ と は あ り ま せ ん (B)O 甲 ア ド レ ス が な い こ と に
+よ り 情 報 が 制 限 さ れ る こ と は あ り ま せ ん (D)O 甲 ア ド レ ス の 設 定 が な く て も
+CDP は 動 作 し 、 ほ か の テ パ イ ス か ら の 情 報 を 受 信 し ま す (E)O
+・ show cdp neighbors detail ( ま た は show cdp entry つ は 、 CDP の 詳
+細 情 報 を 表 示
+CDPC 検 出 し た 隣 接 デ バ イ ス の P ア ド レ ス を 確 認 で き る
+試 験 対 策
+571
+570

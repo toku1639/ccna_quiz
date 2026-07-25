@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <title>CCNA 一問一答</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <header class="topbar">
+    <button type="button" class="brand" id="btnHome" title="ホームへ">
+      <span class="brand-mark">CCNA</span>
+      <span class="brand-sub">200-301</span>
+    </button>
+    <div class="topbar-right">
+      <span class="progress-pill" id="progressPill" hidden></span>
+      <button type="button" class="icon-btn" id="btnSettings" title="設定" hidden>設定</button>
+    </div>
+  </header>
+
+  <main id="app">
+    <section class="view view-home" id="viewHome">
+      <div class="hero">
+        <p class="eyebrow">徹底攻略 Cisco CCNA 問題集</p>
+        <h1>一問一答で確実に定着させる</h1>
+        <p class="lede">黒本の問題・解答を章ごとに収録。選択、採点、解説の流れで学べます。</p>
+      </div>
+
+      <div class="stats-row" id="homeStats">
+        <div class="stat"><strong id="statChapters">—</strong><span>章</span></div>
+        <div class="stat"><strong id="statQuestions">—</strong><span>問題</span></div>
+        <div class="stat"><strong id="statMastered">—</strong><span>習得</span></div>
+      </div>
+
+      <div class="mode-cards">
+        <button type="button" class="mode-card" data-mode="chapter">
+          <span class="mode-label">章別練習</span>
+          <span class="mode-desc">章を選んで解く</span>
+        </button>
+        <button type="button" class="mode-card" data-mode="wrong" id="modeWrong">
+          <span class="mode-label">弱点復習</span>
+          <span class="mode-desc" id="modeWrongDesc">間違えた問題だけ</span>
+        </button>
+        <button type="button" class="mode-card" data-mode="random">
+          <span class="mode-label">ランダム</span>
+          <span class="mode-desc">全章から出題</span>
+        </button>
+      </div>
+
+      <h2 class="section-title">章一覧</h2>
+      <div class="chapter-grid" id="chapterGrid"></div>
+    </section>
+
+    <section class="view" id="viewChapter" hidden>
+      <button type="button" class="back-link" id="btnBackHome">ホーム</button>
+      <div class="chapter-hero">
+        <p class="eyebrow" id="chapterEyebrow">第1章</p>
+        <h1 id="chapterTitle">—</h1>
+        <p class="lede" id="chapterMeta">—</p>
+        <div class="topic-list" id="topicList"></div>
+      </div>
+      <div class="start-options">
+        <label class="check-row"><input type="checkbox" id="optShuffle" /> 出題順をシャッフル</label>
+        <label class="check-row"><input type="checkbox" id="optInstant" checked /> 解答後すぐに解説を表示</label>
+      </div>
+      <div class="cta-row">
+        <button type="button" class="btn primary" id="btnStartChapter">この章を開始</button>
+        <button type="button" class="btn ghost" id="btnStartUnmastered">未習得のみ</button>
+      </div>
+    </section>
+
+    <section class="view" id="viewQuiz" hidden>
+      <div class="quiz-header">
+        <button type="button" class="back-link" id="btnQuitQuiz">中断</button>
+        <div class="quiz-progress">
+          <div class="bar"><i id="quizBar"></i></div>
+          <span id="quizCounter">1 / 1</span>
+        </div>
+      </div>
+
+      <article class="quiz-card">
+        <div class="q-meta">
+          <span class="badge" id="qChapterBadge">第1章</span>
+          <span class="badge soft" id="qSelectHint">1つ選択</span>
+        </div>
+        <h2 class="q-text" id="qText"></h2>
+        <figure class="q-figure" id="qFigure" hidden>
+          <img id="qImage" alt="問題の図" />
+          <figcaption id="qFigCaption">タップで拡大</figcaption>
+        </figure>
+        <p class="q-note" id="qNote" hidden></p>
+        <div class="choices" id="choices"></div>
+        <div class="ordered-hint" id="orderedHint" hidden>下位層から順に選択（選択順が答えになります）</div>
+        <div class="quiz-actions">
+          <button type="button" class="btn primary" id="btnSubmit" disabled>解答する</button>
+          <button type="button" class="btn ghost" id="btnClear" hidden>クリア</button>
+        </div>
+        <div class="result-panel" id="resultPanel" hidden>
+          <div class="result-banner" id="resultBanner"></div>
+          <figure class="q-figure expl-figure" id="explFigure" hidden>
+            <img id="explImage" alt="解説の図" />
+            <figcaption>タップで拡大</figcaption>
+          </figure>
+          <div class="explanation" id="explanation"></div>
+          <button type="button" class="btn primary" id="btnNext">次へ</button>
+        </div>
+      </article>
+    </section>
+
+    <section class="view" id="viewResult" hidden>
+      <div class="result-hero">
+        <p class="eyebrow">結果</p>
+        <h1 id="resultScore">—</h1>
+        <p class="lede" id="resultSummary">—</p>
+      </div>
+      <div class="result-actions">
+        <button type="button" class="btn primary" id="btnRetryWrong">間違えた問題を復習</button>
+        <button type="button" class="btn ghost" id="btnRetryAll">もう一度すべて</button>
+        <button type="button" class="btn ghost" id="btnResultHome">ホームへ</button>
+      </div>
+      <div class="miss-list" id="missList"></div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>出典: 徹底攻略 Cisco CCNA 問題集 [200-301]（インプレス）</p>
+  </footer>
+
+  <script src="js/app.js" type="module"></script>
+</body>
+</html>

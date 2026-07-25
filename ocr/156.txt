@@ -1,0 +1,94 @@
+﻿ロ
+ネ ッ ト ワ ー ク 管 理 者 は 2 台 の 新 規 ル ー タ を 使 用 し て 図 の よ う な ネ ッ ト ワ ー
+ク を 構 築 し ま し た 。 出 力 は RTI と RT2 の running-config の 一 部 を 示 し て い
+ま す 。 ル - テ ィ ン グ プ ロ ト コ ル は 設 定 し て い ま せ ん 。 こ の と き 、 ホ ス ト
+A か ら RT2 の SO / 1 へ の ping は 成 功 し ま す が 、 ホ ス ト A か ら FTPサーバへ の
+ping は 失 敗 し ま す 。 こ の 問 題 の 原 因 と 考 え ら れ る の は 次 の ど れ で す か 。
+192-168-1-64 / 27
+192168.14 / 30
+192-168-136 / 27
+SO ノ 0
+SO / 1
+FaO ノ 0
+17230.20.0 / 24
+172312d0 / 24
+1722020 ℃ / 24
+ホ ス ト A
+ロ
+く RTI の config >
+RTl#ShOW running-config
+Building configuration.
+Current configuration : 1451 bytes
+く output omitted>
+interface FastEthernetO
+ip address 172.20.2 工 254 255.255.255.0
+speed autO
+full-dup lex
+interface FastEthernetl
+ip address 1 フ 2.31.20.253 255255.255.0
+d 叩 lex a 瓧 0
+speed autO
+ip route 172.30.20 』 255.255.255 』 172.31.20.254
+く output omitted>
+ロ
+FaO/O
+日 T2
+ホ ス ト A
+く RTI の config>
+interface FastEthernet 0 / 0
+ip address 19 15 1 5 25 土 255 マ 55224
+第 8 章
+ル ー テ ィ ン グ の 基 礎 ( 問 題 )
+interface 阯 : i 釀 0 加
+ip address 19 と 168.1 255.25 引 255.252
+く RT2 の config>
+interface FastEthernet 0 / 0
+ip address 192.168. t126 255 55.255.224
+interface serial 0 / 1
+ip address 192 - 168.1.6 255.255.255.252
+く RT2 の config >
+RT2#sh0R running-config
+Building configuration.
+Current configuration : 1625 bytes
+く output omitted>
+interface FastEthernetO
+ip address 172.30.20.254 255.255.255 』
+speed autO
+f 減 1- d 叩 x
+interface FastEthernetl
+ip address 172.31.20.254 255.255.255 』
+speed autO
+full-duplex
+ip route 0.0 』 』 0 』 . 0 』 172.2 圧 加 . 254
+く output omitted>
+ip route 192 コ 58.1.64 255. 255255.224 serial 0 / 1
+A.
+RTI は 192.168.1.96 / 27 へ の ル ー ト 情 報 を 持 っ て い な い
+B.
+RT2 で ip subnet-zero コ マ ン ド が 設 定 さ れ て い な い
+C.
+RTI と RT2 間 の シ リ ア ル ケ - プ ル が 異 な っ て い る
+D.
+重 複 し た サ プ ネ ッ ト ワ - ク を 割 り 当 て て い る
+E.
+RT2 の イ ン タ ー フ ェ イ ス の 設 定 が 正 し く な い
+・ P347
+ロ
+ネ ッ ト ワ ー ク 管 理 者 は 2 台 の 新 規 ル ー タ を 使 用 し て 図 の よ う な ネ ッ ト
+ワ ー ク を 構 築 し ま し た 。 出 力 は RTI と RT2 の running-config の 一 部 を 表
+示 し て い ま す 。 こ の と き 、 ホ ス ト A は サ ー バ と の 通 信 に 失 敗 し ま す 。 な お 、
+ホ ス ト A か ら RTI の Fa1 へ の ping は 成 功 し ま す 。 こ の 問 題 の 原 因 と 考 え
+ら れ る の は 次 の ど れ で す か 。
+A.
+RTI と RT2 間 の リ ン ク が ア ッ フ し て い な い
+B.
+RTI の ル ー テ ィ ン ク テ ー プ し が 更 新 さ れ て い な い
+RT2 で ip routing コ マ ン ド を 設 定 し て い な い
+C.
+RT2 で ス タ テ ィ ッ ク ル ー ト が 正 し く 設 定 さ れ て い な い
+D.
+RT2 の FaO イ ン タ ー フ ェ イ ス が 管 理 的 に 無 効 に な っ て い る
+E.
+323
+322
+・ P348

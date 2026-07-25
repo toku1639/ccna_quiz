@@ -1,0 +1,114 @@
+﻿ロ
+図 の よ う な ネ ッ ト ワ ー ク に お い て 、 4 台 の ス イ ッ チ で RSTP を 有 効 化 し て
+い ま す 。 こ の と き 、 デ ィ ス カ ー デ ィ ン グ 状 態 に な る ア ク セ ス 層 の ス イ ツ
+チ ボ ー ト は 次 の ど れ で す か 。
+Priority 。 4096
+MACAddress : 001d ℃ b8 1212
+テ ィ ス ト リ ビ ュ
+ー シ ョ : ノ 当 を
+DSWI
+ク 。 GiO/1
+ロ
+図 の よ う な 構 成 で 、 現 在 SW2 が ル ー ト プ リ ッ ジ 、 5W1 の FaO / 5 が ル ー ト
+ボ - ト 、 Fa0 / 4 が プ ロ ッ キ ン グ 状 態 で す 。 SWI の Fa0 / 4 を ル ー ト ボ - ト
+に 変 更 す る た め 、 5W1 の ボ ー ト に STP 関 連 の 設 定 を し ま し た が 、 ル ー ト
+ボ - ト は FaO / 5 の ま ま で し た 。 間 題 を 解 決 す る に は ど う し た ら い い で す
+か 。 SWI の 出 力 を 参 照 し 、 正 し い も の を 選 択 し て く だ さ い 。 ( 2 つ 選 択 )
+FaO/5
+FaO/1
+FaO/4
+FaO/2
+Priority : 8192
+MAC Address : 001 d ℃ b89.3434
+DSW2
+G 旧 / 1
+GiO/2
+第 5 章
+ル ー ト ブ リ ッ シ
+GIO / 2
+STP(E 題 )
+SW1#show spanning-tree
+VLAN0001
+Spanning tree enabled protocol rstp
+Priority
+32 % 9
+Root ID
+Address
+0 圓 9. 7C21. 5286
+CoSt
+19
+1 (FastEthernetO/ 引
+Port
+Hello Time
+2 sec Max Age 20 sec
+Forward Delay
+15
+SeC
+3 69 (priority 32768 sys-id-ext 1 )
+Bridge ID
+Priority
+Address
+圓 DO. D3B4. ACD2
+HellO Tit11e
+2 sec Max Age 20 sec
+Forward Delay
+15 sec
+A 亜 Time
+20
+GiO/1 GiO/2
+ASWV
+FaO / 6
+ASW2
+FaO/7
+Priority : 32768
+MAC Address : 001 Oac3.3434
+FaO/2
+FaO/1
+ア ク セ ス 層
+Priority ・ 32768
+MACAddress: 001 ま Oac3 コ 212
+A.
+ASWI の FaO / 1 ボ ー ト
+B.
+ASWI の FaO / 2 ポ ー ト
+C.
+ASWI の GiO / 1 ポ ー ト
+D.
+ASW2 の FaO / 6 ボ ー ト
+E.
+ASW2 の FaO 〃 ポ ー ト
+R01e
+Sts
+COSt
+PriO. Nbr
+Type
+Altn
+BLK
+19
+64.4
+P2p
+FWD
+19
+128.5
+Root
+P2p
+A.
+5W1 の FaO / 5 の ポ ー ト の コ ス ト の 値 を 10 に 変 更 す る
+SWI の FaO / 4 の ボ ー ト の コ ス ト の 値 を 10 に 変 更 す る
+B.
+SW2 の FaO / 1 の ポ ー ト の コ ス ト の 値 を 10 に 変 更 す る
+C.
+SW2 の FaO / 2 の ポ ー ト の コ ス ト の 値 を 10 に 変 更 す る
+D.
+5W1 の F-aO / 5 の ボ ー ト プ ラ イ オ リ テ ィ を 64 に 変 更 す る
+E.
+SW2 の FaO / 1 の ポ ー ト プ ラ イ オ リ テ ィ の 値 を 64 に 変 更 す る
+SW2 の FaO / 2 の ボ ー ト プ ラ イ オ リ テ ィ の 値 を 64 に 変 更 す る
+G.
+P26
+lnterface
+F / 4
+F / 5
+P263
+235
+234

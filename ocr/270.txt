@@ -1,0 +1,43 @@
+﻿25.
+5 5 0
+蛉 P526
+【 リ ン ク ア グ リ ゲ ー シ ョ ン の 設 定 例 】
+P 。 「 tFast を 設 定 す る
+・ フ ォ ワ ー テ ィ ン ク 状 態 に 直 ち に 移 行 さ せ る た め 、 ス パ ニ ン グ ッ 」 一 で
+n で 許 可 す る
+ト ラ ン ク ボ - ト に 設 定 し 、 WLC の VLAN に 合 わ せ て 適 切 な VLAN を allowed
+・ EtherChannelD モ - ド を 「 。 n 」 に す る
+で す 。 対 向 ス イ ッ チ で は 、 次 の よ う な 設 定 が 必 要 に な り ま す 。
+次 の 図 は 、 WLC と 対 向 ス イ ッ チ 閂 に お け る リ ン ク ア グ リ ゲ ー シ ョ ン の 設 定 例
+な お 、 リ ン ク ア ク リ ゲ ー シ ョ ン を 設 定 し て も 帯 域 の 制 限 は 発 生 し ま せ ん (D)O
+た め 、 対 向 ス イ ッ チ の EtherChannel の モ ー ド は 「 on 」 を 設 定 す る ( 0
+・ WLC で は 、 LACP お よ び PAgP ( 第 6 章 の 解 答 5 を 参 照 ) を サ ポ ー ト し て い な い
+は 、 集 約 し た 論 理 ボ ー ト は ユ ー サ ト ラ フ ィ ッ ク の 転 送 を 行 う (A 、 B)
+・ リ ン ク ア グ リ ケ ー シ ン を 構 成 し て い る 物 理 ポ ー ト が 1 つ で も し P し て い れ
+ン の 特 徴 は 、 次 の と お り で す 。
+の 間 で 設 定 す る こ と が 可 能 で す (E)O WLC で 設 定 す る リ ン ク ア グ リ ゲ - シ ョ
+リ ン ク ア グ リ ゲ ー シ ョ ン は 、 Cisco 無 線 LAN コ ン ト ロ ー ラ (WLC) と ス イ ッ チ
+さ れ ま す 。
+る た め の 技 術 で す 。 リ ン ク の 冗 長 化 や 、 利 用 可 能 な 帯 域 を 増 や す 場 合 に 利 用
+リ ン ク ア グ リ ゲ ー シ ョ ン は 、 複 数 の 物 理 ボ ー ト を 1 つ の 論 理 ホ ー ト に 集 約 す
+リ ン ク ア ク リ ケ - シ ョ ン
+第 圍
+・ SNMP
+・ NTP に よ る 時 刻 同 期
+ー Cis ( 0 ル ー タ の 管 理
+・ 05 ( 0 デ バ イ ス の 管 理 機 能
+ネ ッ ト ワ ー ク デ バ イ ス の 管 理
+WLC
+SSlD:Guest=VLAN50
+SSlD:Accounting=VLAN20
+SSlD:Sales=VLAN10
+ス イ ッ チ
+60 ノ 1
+G ℃ / 2
+(config)#interface range gi 1 ヨ
+(config-if-range) \channel-group 1 node on
+(config)#int port-channel 1
+(config-if)#switchpcrt trunk enc 叩 sulation dOtlq
+(config-if)#switchport trunk allowed ⅵ 聞 10. 間 . 50
+(config-if)øswitchpcrt m0de trunk
+(config-if)#spanning-tree portfast trunk

@@ -1,0 +1,58 @@
+﻿ロ
+ル ー タ の イ ン タ ー フ ェ イ ス に 直 接 OSPF を 設 定 し よ う と し て い ま す 。
+の と き 必 要 な バ ラ メ ー タ は 次 の ど れ で す か 。 ( 2 つ 選 択 )
+A.
+ワ イ ル ド カ ー ド マ ス ク
+圧
+ル ー タ 旧
+プ ラ イ オ リ テ ィ
+D.
+工 リ ア
+E.
+プ ロ セ ス 旧
+A.
+RT1(config)#router ospf 1
+RT1(config-router)#network 100.0.0.0 0.0.0.3 area 10
+RT1(config-router)#defau1t-network 1 圓 . 0.0.0
+RT1(config)#router 0 叩 f 1
+RTI (config-router) #defaul t-information originate
+B.
+RT1(config)#ip route 0.0.0.0 0.0.0.0 serial 0 / 0 / 0
+RT1(config)#router ospf 1
+RTI ( config-router)#default-information originate
+C.
+蛉 P397
+ロ
+を 参 照 し 、 RTI が OSPF で デ フ ォ ル ト ル ー ト を ア ド バ タ イ ズ す る た め
+の コ マ ン ド を 選 択 し て く だ さ い 。
+RT1(config)#ip route 0.0.0.0 0.0.0.0 serial 0 / 0 / 0
+RT1(config)#interface serial 0 / 0 / 0
+RT1(config-if)#default-information
+originate
+D.
+第 9 章
+OSPFArea10
+17216.121 / 24
+FaO/O
+日 T2
+FaO/O
+FaO/ 1
+1 721 巳 122 / 24
+1721622 / 24
+OSPF ( 間 題 )
+RT1(config)#ip route 0.0.0.0 0.0.0.0 serial 0 / 0 / 0
+RT1(config)#interface serial 0 / 0 / 0
+RT1(config-if)#ip ospf 1 area 10
+E.
+100 ℃ 2 / 30
+SO / 0 / 0
+P397
+<RTI の 設 定 >
+router ospf
+network 1 ? と 1 & 12 . 0 0 . 0 . 0 . 255 area 10
+く RT2 の 設 定 >
+router ospf
+network 172 コ 6. 1 と 0 0. 0 55 area 10
+network 172.15. 2.0 0 』 』 255 area 10
+36 /
+366

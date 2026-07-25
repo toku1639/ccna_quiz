@@ -1,0 +1,64 @@
+﻿【 音 声 VLAN の 設 定 例 】 ※ CDP は テ フ ォ ル ト で 有 効 化 さ れ て い る
+Switch ( config) interface fastethernet 0 / 1 巨 司
+Switch(config-if)#switchport mode access 新 新
+switch (config-if ) #switchport access vlan 10 匡 亟 〕
+Switch(config-if)#switchport voice vlan 20 亘 司
+Switch(config-if)#end(É8!€]
+Switch#show interfaces fastethernet 0 / 1 switchport
+Name : Fa0/ 1
+Switchport. Enabled
+Administrative MOde : static access ← 固 定 で ア ク セ ス ポ ー ト に 設 定
+Operational MOde : static access ← ア ク セ ス ポ ー ト と し て 動 作
+Administrative Trunking Encapsulation : dOtlq
+Negotiation 0f Trunking : Off
+Access MOde VLAN: 10 (VLANOOIO) ←テー タ VLAN
+Trunking Native MOde VLAN: 1 (default )
+Voice VLAN. 20 (VLAN0020)
+← 音 声 V52
+く output omitted>
+42.
+蛉 P184
+音 声 VLAN (voice VLAN) と は 、 図 の よ う に 1 つ の ス イ ッ チ ホ ー ト に C 阯 0 甲
+Phone と PC を 接 続 し た 際 に 、 音 声 ト ラ フ ィ ッ ク と テ ー タ ト ラ フ ィ ッ ク を 論 理
+的 に 異 な る ネ ッ ト ワ ー ク に 分 離 す る 機 能 で す 。
+【 音 声 v い N 】
+第 4 章
+く LAN と く LAN 間 ル ー テ ィ ン グ ( 解 答 )
+VLAN20
+( 音 声 VLAN)
+802.1 Q タ グ
+(VLAN : 20 )
+VLAN 10
+PC
+CatalystÄ イ ッ チ
+Cisco 旧 Phone
+ロ
+FaO/1
+ア ク セ ス ポ ー ト
+と し て 設 定
+朝 回 yst ス イ ッ チ は 、 CDP で 甲 Phone に 曰 声 VLAN を 通 知 し ま す 。 甲 Phone は
+音 ÄVLAN を 認 識 す る と 、 音 声 ト ラ フ ィ ッ ク に の み 802. IQ タ グ を 付 け て 送
+信 し ま す 。 こ れ に よ っ て 、 ス イ ッ チ は PC か ら の テ - タ と 甲 Phone か ら の 音 声
+を 別 の V い N と し て 識 別 で き ま す 。
+音 声 VLAN の 設 定 は Ca 国 ス イ ッ チ 側 で の み 行 い ま す 。 旧 Ph 。 ne を 接 続 す る ス
+イ ッ チ ボ ー ト 上 で ( DP を 有 効 化 し て い る 必 要 が あ り ま す ( 0 。
+ス イ ッ チ の ア ク セ ス ポ ー ト 上 に s Ⅷ t ( hpo 杙 voice ⅵ an コ マ ン ド を 使 用 し て
+音 声 VLAN を 設 定 し ま す (A 、 B 、 D)O こ れ に よ っ て 、 ア ク セ ス ポ ー ト で あ り
+な が ら 1 つ の ボ ー ト で 2 つ の VLAN ト ラ フ ィ ッ ク を 転 送 す る こ と が で き ま す 。 以
+上 か ら 、 選 択 肢 E が 正 解 で す 。
+( タ グ な し )
+・ 音 声 v し AN の 設 定 は 、 ア ク セ ス ポ ー ト に 対 し て 行 う
+音 声 V い N 機 能 を 使 用 す る 場 合 、 CDP を 有 効 に し て お く 必 要 が あ る
+試 験 対 策
+・ 音 声 VLAN は (config-if)#switchport voice ⅵ an コ マ ン ド で 設 定
+43.
+P185
+2 つ の イ ー サ ネ ッ ト ボ ー ト を 持 つ 旧 Phone で は 、 1 つ の ホ ー ト を ス イ ッ チ に 、 も
+う 1 つ の ホ ー ト を pc に 接 続 す る こ と が で き ま す 。 旧 Phone を pc に 接 読 す る こ と
+で 、 ス イ ッ チ の ボ ー ト 消 費 を 抑 え ら れ る は か 、 ケ ー プ ル の 配 線 が 簡 素 に な り
+ま す 。 設 問 の よ う に 接 続 す る と 、 PC か ら の デ ー タ を 受 信 し た 甲 Phone は 、 タ
+ク を 付 加 せ ず に そ の ま ま ス イ ッ チ に 送 信 し ま す (A)O 甲 Ph 。 ne 自 身 が 発 生 さ
+せ る 音 声 テ ー タ に は 、 voice VLAN に 割 り 当 て ら れ た VLAN の タ グ を 付 加 し て ス
+イ ッ チ に 送 信 し ま す (c)c
+21 9
+21 8

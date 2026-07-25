@@ -1,0 +1,104 @@
+﻿ロ
+8.
+( DP が 有 効 に な っ て い る ネ イ バ ー デ バ イ ス の イ ン タ ー フ ェ イ ス で 、 ア
+ド レ ス が 設 定 さ れ て い ま せ ん で し た 。 そ の と き ( DP は ど の よ う に 動 作 し
+ま す か 。 正 し い 説 明 を 選 択 し て く だ さ い 。
+A.
+( DP は 動 作 し な い
+( DP は 動 作 す る か 、 ほ か の イ ン タ ー フ ェ イ ス の 甲 ア ド レ ス を 流
+B.
+用 し て 通 知 す る
+CDP は 動 作 す る が 、 ネ イ バ ー の P ア ド レ ス の 情 報 は 通 知 さ れ な い
+CDP は 動 作 す る が 、 ネ イ バ ー の 情 報 は す べ て 通 知 さ れ な い
+CDP は 動 作 す る が 、 ほ か の デ バ イ ス か ら の 情 報 を 受 信 し な い
+吟 P571
+ロ
+隣 接 す る 0 “ 0 ル ー タ の ア ド レ ス を 確 認 で き る コ マ ン ド は 次 の ど れ で
+す か 。 ( 2 つ 選 択 )
+A.
+show cdp entry 本
+B.
+OW cdp address
+show cdp neighbors
+show cdp ne ighbors detail
+show ip address
+第 14 章
+ネ ッ ト ワ ー ク デ バ イ ス の 管 理 ( 問 題 )
+P569
+ロ
+の よ う な ネ ッ ト ワ ー ク に お い て 2 台 の Ci “ 。 デ バ イ ス を 接 続 し て い ま
+す 。 ル ー タ 間 の シ リ ア ル ネ ッ ト ワ ー ク は サ プ ネ ッ ト マ ス ク 255.255.255.
+252 を 設 定 し て い ま す 。 次 の 出 力 を 参 照 し 、 説 明 と し て 正 し い も の を 選
+択 し て く た さ い 。 ( 3 つ 選 択 )
+Central
+ロ
+9.
+乢 DP の 説 明 と し て 正 し い も の は 次 の ど れ で す か 。 ( 2 つ 選 択 )
+A.
+T Ⅳ を サ ポ ー ト し て い る
+B.
+シ ス コ 独 自 の プ ロ ト コ ル で あ る
+UDP で 動 作 す る
+C.
+LLDP は 60 秒 間 隔 で 送 信 さ れ る
+D.
+LLDP の 送 信 間 隔 を 変 更 す る こ と か で き る
+E.
+Branch
+Central#shOW Cdp entry
+Device ID: Branch
+Entry address ( (s) :
+IP address: 10 コ - 1.2
+Platform: Cisco 11.
+lnterface: Seria10 加 / 0.
+Holdtime
+172 sec
+く output omitted>
+P572
+Capabilities: Router Switch IGMP
+port ID (outgoing port): Seria10/0/l
+ロ 1 。
+乢 DP を グ ロ ー バ ル に 有 効 化 す る た め の コ マ ン ド は 次 の ど れ で す か 。
+A.
+lldp
+run
+圧
+lldp enable
+lldp
+C.
+recelve
+lldp
+D.
+on
+lldp
+transmit
+E.
+A.
+( en な 引 の シ リ ア ル イ ン タ - フ ェ イ ス の Ⅲ ア ド レ ス は 10.1.1.2 で
+あ る
+Cent ル ー タ は 05 ( 0 281 1 で あ る
+B.
+B 「 an ( h ル ー タ は 05 ( 0 2811 で あ る
+C.
+Cent 「 の シ リ ア ル イ ン タ ー フ ェ イ ス の Ⅲ ア ド レ ス は 10 亠 1 .1 で
+D.
+CDP メ ッ セ ー ジ は ( ent の Se 「 0 / 0 / 0 で 受 信 さ れ た
+CDP メ ッ セ ー ジ は B 「 an ( h の Se 「 ia 旧 / 0 / 0 か ら 送 信 さ れ た
+・ P572
+ロ 1 1
+LLDP で 収 集 し た す べ て の 情 報 を 表 示 す る コ マ ン ド は 次 の ど れ で す か 。
+A.
+show lldp
+show lldp detail
+B.
+show lldp ne ighbors
+C.
+show lldp ne ighbors detail
+D.
+E.
+show lldp all
+E.
+吟 P571
+555
+5 5 4
+・ P572

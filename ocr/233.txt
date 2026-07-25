@@ -1,0 +1,85 @@
+﻿ロ 15. 次 の 出 力 を 参 照 し 、 ス タ テ ィ ッ ク NAT を 定 義 し た と き の コ マ ン ド を 選 択
+し て く だ さ い 。
+ロ
+AT と NAPT の 違 い に つ い て の 説 明 と し て 正 し い も の を 選 択 し て く だ
+さ い 。
+A.
+NAT は 1 つ の ホ ス ト に 対 し て 1 つ の グ ロ ー バ ル ア ド レ ス が 必 要 に
+な る が 、 NAPT は 複 数 の ホ ス ト に 対 し て 1 つ の グ ロ ー バ ル ア ド レ
+ス を 使 用 し て 同 時 に イ ン タ ー ネ ッ ト ヘ ア ク セ ス で き る
+NAPT は シ ス コ 独 自 の 呼 び 方 で あ り 、 NAT と 同 じ ア ド レ ス 変 換 技
+術 で あ る
+NAT は 内 部 ロ ー カ ル ア ド レ ス を 内 部 グ ロ ー バ ル ア ド レ ス に 変 換
+す る 際 に 、 ボ ー ト 番 号 を 使 用 す る こ と で 複 数 の ホ ス ト が 1 つ の
+グ ロ ー バ ル ア ド レ ス を 使 用 し て 同 時 に イ ン タ ー ネ ッ ト ヘ ア ク セ
+ス で き る が 、 NAPT に は そ の 機 能 が な い
+NAT は Ⅲ バ ケ ッ ト の ア ド レ ス 変 換 を 行 う が 、 NAPT は Ⅲ の ほ か に
+複 数 の ル ー テ ィ ッ ド プ ロ ト コ ル を サ ポ ー ト し て い る
+NAPT は 内 部 ロ ー カ ル ア ド レ ス を 内 部 グ ロ ー バ ル ア ド レ ス に 変 換
+す る 際 に 、 MAC ア ド レ ス を 使 用 す る こ と で 複 数 の ホ ス ト が 1 つ
+の グ ロ ー バ ル ア ド レ ス を 使 用 し て 同 時 に イ ン タ ー ネ ッ ト ヘ ア ク
+セ ス で き る か 、 NAT に は そ の 機 能 か な い
+P498
+第 12 章
+NA1-Router#show ip nat translations
+Pro lnside glob
+lnside 10C
+- 198. 18.16 110
+192. 168. 四 .129
+イ ン タ ー ネ ッ ト 接 続 と WAN ( 問 題 )
+0utside 新 ( 訌
+0utside 虱 0b
+A.
+(config) #ip nat inside source static 198.18.167.110
+192.168 コ 9.129
+(config) #ip nat inside source static 192.
+168. 四 .129
+B.
+198.18.167.110
+(config) #ip nat source static 19 圧 18.167.
+110 192.168. 四 . 129
+(config) #ip nat source static 192.168.79
+129 198. 18.167. 110
+(config) #ip nat static inside 198.1 & 167.
+110 192. 168.79. 129
+B.
+C.
+D.
+P499
+ロ 16
+ダ イ ナ ミ ッ ク NAT を 設 定 す る た め に 必 要 な コ マ ン ド は 次 の ど れ で す か 。
+( 5 つ 選 択 )
+E.
+A.
+ip nat inside source list く 己 cl > P001 く P001- n 諏 e > overload
+ip nat routing
+B.
+access-list く acl> permit く source>
+C.
+ip nat translations
+D.
+E.
+ip nat outside
+ip nat inside source list く 託 POOI く pool-name>
+F.
+ip nat inside source dynamic く start-ip> く end-ip>
+ip nat PO 矼 く P00 ト 0 日 > く start-ip> く end-ip> netmask <mask>
+H.
+ip nat inside
+・ P499
+ロ
+AT の 設 定 に お い て 、 ove oad キ ー ワ ー ド は 何 を 意 味 し ま す か 。
+A.
+帯 域 幅 が 不 足 し て い る 場 合 、 一 部 の ホ ス ト は ア ド レ ス 変 換 が 停
+止 さ れ ア ク セ ス で き な い
+NAT プ - ル の Ⅲ ア ド レ ス が す べ て 使 用 さ れ て い る
+B.
+C.
+複 数 の 内 部 ホ ス ト が 外 部 ネ ッ ト ワ - ク の リ ソ ー ス に ア ク セ ス す
+る た め に 、 同 じ 甲 ア ド レ ス を 使 用 す る
+利 用 可 能 な 甲 ア ド レ ス の 数 を 超 え た 場 合 、 超 過 ト ラ フ ィ ッ ク は
+ほ か の ア ド レ ス プ ー ル を 使 用 す る
+P498
+D.
+47 /
+476

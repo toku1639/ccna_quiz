@@ -1,0 +1,86 @@
+﻿ロ
+ル ー タ の イ ン タ ー フ ェ イ ス を DH ( P ク ラ イ ア ン ト に す る コ マ ン ド は 次 の
+ど れ で す か 。
+IP address 0.0 . 0.0 255.255.255.255
+ip address 0.0.0.0 0.0.0.0.0
+B.
+ip address dhcp
+C.
+dhcp-client
+D.
+IP default-gateway
+E.
+ロ
+26.
+( i “ 0 ル ー タ の 電 源 を 投 入 し た と き 、 最 初 に 実 行 さ れ る の は 次 の ど れ で
+す か 。
+A.
+STP
+B.
+SETUP
+C.
+POST
+D.
+NVRAM
+第 3 章
+058 テ パ イ ス の 導 入 ( 問 題 )
+PI 49
+P147
+ロ 3 。
+各 イ ン タ ー フ ェ イ ス の 状 態 ① ~ ④ に 当 て は ま る も の を す べ て 選 択 し て く
+だ さ い 。
+ロ
+工 場 出 荷 時 の 0 “ 。 ル ー タ を 初 め て ブ ー ト し た 場 合 、 イ ー サ ネ ッ ト イ ン
+タ ー フ ェ イ ス に 設 定 さ れ て い る コ マ ン ド は 次 の ど れ で す か 。
+A.
+speed 100
+shutdown
+B.
+ipaddress <lPaddress>
+C.
+duplexhalf
+D.
+duplexfull
+E.
+① Seria10/0 is up, line protocol is up
+② Seria10/0 is 叩 . line protocol is down
+③ Seria10/0 is administratively do . line protocol is do 皿
+④ Seria10/0 is down, line proto ( 01 is down
+A.
+ping が 成 功 す る
+B.
+ロ ー カ ル で イ ン タ ー フ ェ イ ス を 無 効 に し て い る
+リ モ ー ト で イ ン タ ー フ ェ イ ス を 無 効 に し て い る
+C.
+D.
+レ イ ヤ 2 で 通 信 が 可 能 で あ る
+E.
+カ フ セ ル 化 タ イ フ の 不 一 致
+E
+ク ロ ッ ク レ ー ト が 設 定 さ れ て い な い
+G.
+ケ ー ブ ル が 不 適 切
+H.
+キ ー プ ア ラ イ プ が な い
+・ P148
+ロ
+ル ー タ の FaO イ ン タ ー フ ェ イ ス に ア ド レ ス 192.168.1.62 / 27 を 割 り 当
+て る た め の コ マ ン ド は 次 の ど れ で す か 。
+A.
+(config) #interface fastethernet 0
+(config-if)#ip address 192.168.1 2 255.255.255.240
+(config) #interface fastethernet 0
+圧
+(config-if)#ip address 192.168.1.62 mask 255.255.255.240
+(config) #interface fastethernet0
+(config-if)#address 192.168.1.62 255.255.255.224
+(config)# interface fastethernet 0
+(config-if)åip address 192.168.1.62 / 27
+(config)# interface fastethernet0
+(config-if)#ip address 192.168.1.62 255.255.255.224
+P148
+PI 49
+C.
+D.
+E.
+120

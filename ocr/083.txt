@@ -1,0 +1,86 @@
+﻿ロ
+図 の よ う な ネ ッ ト ワ ー ク に お い て 、 VLAN 間 ル ー テ ィ ン グ を 実 現 す る た
+め の 説 明 と し て 正 し い も の は 次 の ど れ で す か 。 ( 2 つ 選 択 )
+SO / 0 / 0
+ロ
+2 台 の ス イ ッ チ に V い N か 設 定 さ れ て い ま す 。 こ の 設 定 に 関 す る 説 明 と
+し て 正 し い も の を 選 択 し て く だ さ い 。 ( 2 つ 選 択 )
+SW2
+SWI
+匚 」
+匚 コ
+FaO/10
+FaO/1
+FaO/1
+FaO/10
+FaO/1 1
+第 4 章
+RTI
+Trunk
+FaO / 11
+FaO/O
+F20 / 8
+FaO/7
+ホ ス ト D
+ホ ス ト A
+く LAN と く N 間 ル ー テ ィ ン グ ( 問 題 )
+FaO/7
+SW2
+SWI
+ホ ス ト C
+ホ ス ト B
+SW1(config)#interface f / 1
+SK1(config-if)iSwitChPOrt trunk encapsulation dOt1q
+SWl(config-if)åswitchport mode trunk
+SKl(config-if)sKitchport trunk native vlan 10
+SW1(config-if)\switchport trunk allowed vlan 1 - 20
+1 に onfig 卩 新 te : f e れ 0 / 10
+SWl(config-if)#switchport access vlan 10
+SWl(config)Yinterface 11
+SWl(config-if)#switchport access vlan 加
+Trunk
+回
+回 国 ロ
+回
+VLAN2
+VLAN2
+VLAN3
+VLAN3
+A.
+RTI の FaO / 0 イ ン タ ー フ ェ イ ス と SWI の FaO / 8 ボ ー ト は 、 同 じ カ プ
+セ ル 化 タ イ プ を 設 定 す る 必 要 が あ る
+RTI の FaO / 0 イ ン タ ー フ ェ イ ス に 対 し て 、 サ プ イ ン タ ー フ ェ イ ス
+B.
+を 設 定 す る 必 要 が あ る
+C.
+す べ て の VLAN を 接 続 す る た め に RTI に は 複 数 の LAN イ ン タ ー
+フ ェ イ ス が 必 要 で あ る
+D.
+RTI と 5W1 間 の 接 続 に ク ロ ス ケ ー ブ ル が 必 要 で あ る
+E.
+ホ ス ト D と F 間 の 通 信 の と き 、 RTI を 経 由 し な い
+E
+ホ ス ト B と ホ ス ト ( は 同 じ デ フ ォ ル ト ゲ ー ト ウ ェ イ ア ド レ ス を 使
+用 す る
+P209
+SW2(config)#interface faO/l
+SW2(config-if)\switchport trunk encapsulation dOt1q
+SW2 (config-if)\switchport コ 00e trunk
+SW2(config-if)switchport trunk native vlan 11
+SW2(config-if)#switchport trunk allowed vlan 1 - 15
+SW2(config)#interface fa0 / 10
+SW2(config-if)\switChport access v い 「 10
+SW conf 地 in に 訂 ね 氈 f 訓 / 11
+SW2(config-if)åswitchport access vlan 20
+A.
+ホ ス ト A と ホ ス ト D は 通 信 可 能
+B.
+ホ ス ト A と ホ ス ト D は 通 信 不 可
+C.
+ホ ス ト B と ホ ス ト c は 通 信 可 能
+D.
+ホ ス ト B と ホ ス ト C は 通 信 不 可
+E.
+す べ て の ホ ス ト は 相 互 に 通 信 可 能
+P208
+17 /

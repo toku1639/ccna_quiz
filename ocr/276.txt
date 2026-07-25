@@ -1,0 +1,113 @@
+﻿ロ
+SNMPv2 で 追 加 さ れ た コ マ ン ド は 次 の ど れ で す か 。 ( 2 つ 選 択 )
+A.
+GetBulkRequest
+InformRequest
+B.
+C.
+GetRequest
+D.
+GetNextRequest
+E.
+GetResponse
+ロ
+SNMP 工 ー ジ ェ ン ト が 保 持 す る デ ー タ ベ ー ス は 次 の ど れ で す か 。
+32.
+ト ボ ロ ジ テ ー プ レ
+A.
+B.
+LLDP
+C.
+LSDB
+D.
+MIB
+E.
+MA ( ア ド レ ス テ ー ブ ル
+第 14 章
+ネ ッ ト ワ ー ク デ バ イ ス の 管 理 ( 問 題 )
+P590
+P586
+ロ 37
+SNMPv3 の 説 明 と し て 正 し い も の は 次 の ど れ で す か 。 ( 3 つ 選 択 )
+A.
+ユ ー ザ ヘ ー ス の ア ク セ ス が 最 初 に 許 可 さ れ た バ ー ジ ョ ン で あ る
+B.
+セ キ ュ リ テ ィ レ ベ ル は auth 円 ⅳ と authNoPriv の 2 つ で あ る
+c.
+ユ ー ザ 認 証 を 行 う た め に 、 グ ル ー プ と ユ ー サ を 定 義 す る 必 要 が
+あ る
+D.
+コ ミ ュ ニ テ ィ ス ト リ ン グ に よ る 認 証 が 行 わ れ る
+GetBulkRequest と lnformReq uest の メ ッ セ ー ジ が 追 加 さ れ た 最
+E.
+初 の バ ー ジ ョ ン で あ る
+F.
+認 証 、 暗 号 化 、 メ ッ セ ー ジ の 完 全 性 の 機 能 が 追 加 さ れ た
+ロ
+ー ジ ェ ン ト に よ っ て 生 成 さ れ る メ ッ セ ー ジ は 次 の ど れ で す か 。
+33.
+SNMP 工
+( 2 つ 選 択 )
+A.
+Trap
+lnform
+B.
+C.
+Get
+P587
+ロ 34
+ー ジ ェ ン ト が ト ラ ッ プ を 言 す る た め の 設 定 は 次 の ど れ で す か 。
+SNMP 工
+A.
+圧
+C.
+D.
+E.
+P590
+(config)#ip snmp host
+( config) #snmp-server location
+( config) #ip snmp traps
+( config) #snmp-server enable traps
+( config) #snmp-server host
+ロ 38
+顧 客 の ネ ッ ト ワ ー ク を 管 理 し て い る エ ン ジ ニ ア が 、 顧 客 ル ー タ 15 台 の
+構 成 を バ ッ ク ア ッ プ し よ う と し て い ま す 。 Cisco 95 M 旧 を 利 用 し て
+バ ッ ク ア ッ プ す る 予 定 で す が 、 こ の と き 使 わ れ る プ ロ ト コ ル は ど れ で
+す か 。
+A.
+LLDP
+B.
+CDP
+C.
+ARP
+P588
+SNMP
+D.
+ロ
+ー ザ ベ ー ス の ア ク セ ス が 最 初 に 許 可 さ れ た SNMP の バ ー ジ ョ ン は 次 の
+ど れ で す か 。
+A.
+SNMPv1
+圧
+SNMPv2
+C.
+SNMPv2c
+D.
+SNMPv3
+・ P591
+ロ 39
+Net 日 ow を 使 用 す る 目 的 は 次 の ど れ で す か 。 ( 3 つ 選 択 )
+A.
+ネ ッ ト ワ ー ク を 利 用 す る ア プ リ ケ ー シ ョ ン や ユ ー サ の 監 視
+B.
+ネ ッ ト ワ ー ク セ キ ュ リ テ ィ の 実 装
+バ ケ ッ ト キ ャ プ チ ャ
+C.
+D.
+セ キ ュ リ テ ィ 分 析
+E.
+従 量 制 の 課 金
+吟 P589
+563
+562
+・ P591

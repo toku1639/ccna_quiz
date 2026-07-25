@@ -1,0 +1,81 @@
+﻿9.
+A 、 E
+P271
+蛉 P269
+設 問 の 要 件 に は オ ー プ ン ス タ ン タ ー ド と あ る の で 、 標 準 プ ロ ト コ ル の LACP で
+EtherChannel を 設 定 し ま す 。 LACP で EtherChannel を 設 定 す る に は 、 active モ ー
+ド を 指 定 し ま す 。 レ イ ヤ 3 ス イ ッ チ の 物 理 ポ - ト は 、 テ フ ォ ル ト で は レ イ ヤ 2
+ボ - ト と し て 動 作 し て い る の で 、 レ イ ヤ 3 の Ethe h ョ nnel を 構 成 す る に は 、 物
+理 ホ ー ト を レ イ ヤ 3 ホ ー ト に 変 更 す る 必 要 が あ り ま す (A 、 B 、 ( 、 D)e
+ま た 、 物 理 ポ - ト を 設 定 す る 前 に 、 論 理 ボ ー ト を レ イ ヤ 3 ポ - ト に 変 更 す る
+必 要 が あ り ま す 。 論 理 ボ ー ト を レ イ ヤ 3 ボ ー ト に 変 更 す る こ と で 、 レ イ ヤ 3 ス
+イ ッ チ の 仮 想 ル ー タ に 論 理 ボ ー ト を 接 続 で き ま す (E 、 F)O
+show etherchannel 釶 mma Ⅳ コ マ ン ド は 、 EtherChannel の 設 定 情 報 の 概
+要 を 表 示 し ま す 。
+【 show etherchannel summary コ マ ン ド の 出 力 例 】
+DSW1#show etherchannel summary[€éié]
+P - in port-channel
+Flags
+down
+stand-alone S
+suspended
+H ー Hot-standby (LACP only)
+R ー Layer3
+S ー Layer2 ・ フ ラ グ 「 引 の 説 明
+f - failed tO al locate aggregator
+In use
+u ー unsuitable for bundling
+W
+waiting tO be aggregated
+d ー default port
+第 6 章
+EtherChannel ( 解 笨 [I)
+10.
+・ P270
+show etherchan nelä マ ン ド は 、 Ethe て hann の 設 定 状 況 を 表 示 し ま す 。
+【 showetherchannel コ マ ン ド の 出 力 例 】
+SW1#show etherchannel 司
+Channel-group listing.
+GrOup : 1 ← チ ャ ネ ル グ ル ー プ の 番 号
+Group state : L2 物 レ イ ヤ 2 ボ ー ト
+Ports : 2 Maxports
+16 ← チ ャ ネ ル グ ル ー プ に 繆 加 し て い る ポ ー ト 数
+Port-channels. 1 Max Port-channels = 16
+Protocol :
+LACP 物 動 作 し て い る プ ロ ト コ ル
+EtherChanneI の 設 定 で は 、 複 数 の 物 理 ボ ー ト で 速 度 や 二 重 モ ー ド な ど の 設 定
+を 揃 え る 必 要 が あ り ま す 。 show interfaces コ マ ン ド の 出 力 7 行 目 を 比 較 す る
+と 、 Fa0 / 1 は 「 100Mb / 5 」 、 Fa0 / 2 は 「 10Mb / 5 」 と 表 示 さ れ て お り 、 2 つ の 物 理
+ポ ー ト の 速 度 が 異 な っ て い る こ と が 確 認 で き ま す 。 そ の た め 、 Fa0 / 2 の 状 態 は
+「 FastEthernetO/2 is up,line p 「 0t0 ( 0 ⅱ 5 down 」 ( 2 行 目 ) と 表 示 さ れ る よ う に 、
+デ ー タ リ ン ク 層 レ ベ ル で タ ウ ン し て い ま す 。 以 上 か ら 、 選 択 肢 A が 正 解 で す 。
+接 続 し て い る ケ ー フ ル に 問 題 が あ る 場 合 、 ポ ー ト は 物 理 層 レ ベ ル で ダ ウ ン し
+ま す (E)O
+show lnte 「 f es コ マ ン ド の 出 力 7 行 目 に 「 FulI-dupIex 」 と 表 示 さ れ 、 ニ 重 モ ー
+ド の 設 定 は Fa0 / 1 と Fa0 / 2 で 一 致 し て い ま す (B)O
+チ ャ ネ ル グ ル ー フ 番 号 は 、 対 向 の 機 器 と 一 致 さ せ る 必 要 は あ り ま せ ん (c) 。
+ポ ー ト チ ャ ネ ル イ ン タ ー フ ェ イ ス に 甲 ア ド レ ス を 割 り 当 て る の は 、 レ イ ヤ
+3Ethe 「 Chann の 場 合 で す 。 今 回 は 「 Group state = L2 」 か ら わ か る よ う に レ
+イ ヤ 2EtherChanneIt8 の で 、 IP ア ド レ ス を 割 り 当 て る 必 要 は あ り ま せ ん (D)O
+-1
+Number
+Of channel—groups
+Number of aggregators :
+Group
+Port-channe1
+Protocol
+Ports
+Gi1/1(P) Gi1/2(P)
+P01(SU)
+LACP
+5 フ ラ グ は レ イ ヤ 2 ホ - ト と し て
+動 作 し て い る プ ロ ト コ ル
+動 作 し て い る こ と を 意 味 す る
+DSWI の 出 力 は 、 論 理 ポ ー ト は レ イ ヤ 2 ボ ー ト と し て 動 作 し て い る こ と を 示 し
+て い ま す 。 し た が っ て 、 no sw な hpo 代 コ マ ン ト は 設 定 さ れ て い な い と 判 断 で
+き ま す (A 、 E)O
+ま た 、 「 P 「 0t0 [ 0 凵 は 「 LACP 」 と な っ て い る の で 、 モ ー ド は active ま た は
+pass ⅳ e が 設 定 さ れ て い る と 判 断 で き ま す (c 、 D) 。 レ イ ヤ 2 ポ ー ト と し て 動 作
+し 、 な お か っ プ ロ ト コ ル に い CP を 使 用 す る コ マ ン ド は 、 選 択 肢 B に な り ま す 。
+279
+2 7 8

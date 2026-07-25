@@ -1,0 +1,104 @@
+﻿ロ 1 1
+2 台 の デ ィ ス ト リ ビ ュ ー シ ョ ン ス イ ッ チ 間 で Ethe て hann を 設 定 し ま し
+た 。 DSWI の 出 力 が 次 の よ う な 状 態 の 場 合 、 DSW2 に は ど の よ う な コ マ ン
+ド が 設 定 さ れ て い る と 推 察 で き ま す か 。 正 し い も の を 選 択 し て く だ さ い 。
+ロ
+10.
+2 台 の ス イ ッ チ 同 士 を 2 本 の リ ン ク で 接 続 し 、 EtherChannel で 1 つ の
+仮 想 ボ ー ト と し て 使 用 し た い と 考 え て い ま す 。 し か し 、 1 つ の ボ - ト が
+EtherChannel の ポー ト と し て 適 切 に 動 作 し て い ま せ ん 。 次 の 出 力 を 参
+照 し 、 原 因 と 考 え ら れ る も の を 選 択 し て く だ さ い 。
+SW1#show etherchannel
+Channel-group listing.
+Gi3/1
+Gi3/2
+Gi1 / 1
+Gi1 / 2
+DSW2
+DSWI
+DSW1#ShOw etherchannel summaNyr
+Flags :
+D ー down
+P ー in port-channel
+stand-alone s
+suspended
+H - Hot-standby (LACP only)
+R ー Layer3
+Layer2
+f ー fai led to al locate aggregator
+In u S e
+u ー unsuitable for bundling
+W
+waiting tO be aggregated
+d - default port
+第 6 章
+Group: 1
+Group state - レ
+Ports: 2 Maxports ご 15
+Port-channels: 1 Max Port-channels ニ 16
+Protocol : LACP
+EtherChannel ( 問 題 )
+SW1#show interfaces fa0/1
+FastEthernet0/1 ・ S up, line pro に 0001 is up (connected)
+(bia 0013. C314. efcl )
+hardware is Fast Ethernet. address is 圓 13. C314. efcl
+MTU 15 圓 bytes, BW 10 圓 圓 i し DLY 1 圓 usec,
+reliability 255 / 255. txload 1 / 255. rxload 1 / 255
+Enc 叩 sulation ARPA. 10 叩 back not set
+Keepalive set に 0 sec)
+Full-duplex. 100Mb/s. media type is 100BaseTX
+i 叩 ut 員 Ow - contr 矼 is unsupported 0utput f10K-contrOl is unsupported
+く output omitted>
+Number
+Of channel—groups
+Number of aggregators :
+Group
+Port-channe1
+P01(SU)
+1
+Protocol
+Ports
+Gi1/1(P) Gi1/2(P)
+LACP
+A.
+DSW2 ( config) #interface range gigabitethernet 3 / 1 ー 2
+DSW2 ( config- if-range ) 新 0 switchport
+DSW2 ( config- if-range ) #channel-group 1 mode active
+DSW2 ( config)#interface range gigabitethernet 3 / 1
+DSW2 ( config- if-range ) #channel-group 1 mode active
+DSW2 ( config) #interface range gigabitethernet 3 / 1
+DSWZ ( config- if-range ) #channel-group 1 mode desirable
+DSW2 ( config) #interface range gigabitethernet 3 / 1
+DSW2 ( config- if-range ) #channel-group 1 mode autO
+DSW2 ( config) #interface range gigabitethernet 3 / 1
+DSW2 ( config- if-range ) #no switchport
+DSW2 ( config- if-range) #channel-group 1 mode desirable
+SW1#show interfaces fa0/2
+FastEthernet0/2 is up, 1 ine r0t0C01 is down (notconnect)
+HardKare is Fast Ethernet, address is 圓 13 314 fC2 価 i 己 圓 13 314. efC2)
+MTIJ 15 bytes, BW 10 圓 0 Kbit, DLY 1 圓 0 usec.
+reliability 255 / 255. txload 1 / 255 , rxlo 記 1 / 255
+Encapsulation ARPA, 100Pb 矼 k not set
+Keepa1ive set ( 10 sec)
+Full-duplex. 10Mb な , media type is 100BaseTX
+i 叩 ut f 朝 に CO 社 r 釀 is unsupported output flow-control is unsupported
+く output 0111itted>
+B.
+C.
+D.
+A.
+FaO / 1 と FaO / 2 の 速 度 が 一 致 し て い な い
+FaO / 1 と FaO / 2 の ニ 重 モ ー ド か 一 致 し て い な い
+B.
+c.
+チ ャ ネ ル グ ル ー プ 番 号 か 一 致 し て い な い
+D.
+ポ ー ト チ ャ ネ ル イ ン タ ー フ ェ イ ス ロ p ア ド レ ス を 割 り 当 て て い
+な い
+FaO / 2 に 接 続 し て い る ケ ー ブ ル に 問 題 が あ る
+E.
+E.
+P279
+・ P278
+271
+270

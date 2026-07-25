@@ -1,0 +1,97 @@
+﻿【 show port-security コ マ ン ド の 出 力 例 】
+SWI を 曲 ow port-security[ÉöEl ← セ キ ュ ア ホ
+ー ト の 状 態 を 確 認
+Secure Port MaxSecureAddr CurrentAddr
+SecurityViolation Security Action
+(Count)
+( Count)
+(Count)
+Total Addresses ⅲ system ( excluding one mac per port)
+Max Addresses limit in system (excluding one mac per port)
+24.
+・ P645
+設 問 で は 、 ス イ ッ チ に ボ ー ト セ キ ュ リ テ ィ を 次 の よ う に 設 定 し て い ま す 。
+(config)\interface fastethernet 0 / 5 匠 司 ← Fa0 / 5 の イ ン タ - フ ェ イ ス 設 定 モ - ド へ ラ
+( config-if) #switchport mode access 匠 ← 静 的 な ア ク セ ス ホ ー ト の 設 定
+(config-if) #switchport port-security@€l
+← ポ ー ト セ キ ュ リ テ ィ を 有 効 化
+(config-if)#switchport port-security mac-address stic 匡 亟 」
+ス テ ィ ッ キ - ラ - ニ ン グ の 有 効 化 會
+Shutdown
+物 0 / 3
+②
+①
+: 8192
+第 16 章
+SWI#
+ネ ッ ト ワ ー ク テ パ イ ス の セ キ ュ リ テ ィ 機 能 ( 解 答 )
+switchport port-security mac-address sticky コ マ ン ド で は 、 動 的 に 学
+習 し た MAC ア ド レ ス を ス テ ィ ッ キ ー セ キ ュ ア MAC ア ド レ ス に 変 換 す る こ と
+で 、 running-config に 保 存 し ま す (B)O startup-config や VLAN デ ー タ ベ ー ス に
+は 保 存 さ れ ま せ ん (A 、 0 。
+な お 、 copy runmng-config startup-config コ マ ン ド を 実 行 し て コ ン フ ィ ギ ュ レ ー
+シ ョ ン を N Ⅶ AM へ 保 存 す る と 、 ス イ ッ チ の 再 起 動 後 も 情 報 は 失 わ れ ま せ ん 。
+静 的 に MAC ア ド レ ス を 保 存 す る に は switchport port-security mac-address
+<mac-add 「 e55 > コ マ ン ド が 必 要 な た め 、 選 択 肢 D 、 E は 不 正 解 で す 。
+① ボ ー ト セ キ ュ リ テ ィ が 有 効 な ボ ー ト ( セ キ ュ ア ホ ー ト )
+② セ キ ュ ア MA ( ア ド レ ス の 最 大 数
+③ 現 在 の 登 録 済 み セ キ ュ ア MAC ア ド レ ス 数
+④ 這 反 カ ウ ン タ
+⑤ 違 反 モ ー ド
+【 shOW port-security interface コ マ ン ド の 出 力 例 】
+SW1#shOW port-security interface fastethernet 0 / 3 匡 ー 物 詳 細 情 報 を 確 認
+Port Security
+Enabled ← ①
+Port Status
+Secure-up 物 ②
+Vi01ation Mode
+Shutdown ← ③
+Aging Time
+0
+Aging Type
+AbSO lute
+SecureStatic Address Aging
+Disabled
+Maximum MAC Addresses
+1 ← ④
+TOt 己 1 MAC Addresses
+1 ← ⑤
+Configured ト 愴 C Addresses
+0 ← ⑥
+Sticky MAC Addresses
+1 ← ⑦
+Last Source Address:Vlan
+0021. 9b1b. 549d : 1
+Security Violation COunt
+0 ← ⑧
+SWI#
+① ボ ー ト セ キ ュ リ テ ィ は 有 効 で あ る 。 無 効 な と き は 「 disabled 」
+② ボ ー ト は 正 常 に ア ッ プ し て い る
+③ 違 反 モ ー ド
+④ セ キ ュ ア MAC ア ド レ ス の 最 大 数
+⑤ 現 在 の 登 録 済 み セ キ ュ ア MAC ア ド レ ス 数
+⑥ ス タ テ ィ ッ ク に 登 録 さ れ た M ア ド レ ス 数
+⑦ ス テ ィ ッ キ ー ラ ー ニ ン ク に よ っ て 学 習 さ れ た MA ( ア ド レ ス 数
+⑧ 違 反 カ ウ ン タ 。 0 は 、 ま だ 違 反 フ レ - ム を 受 信 し て い な い こ と を 表 す
+show port-securityaddress コ マ ン ド は 、 セ キ ュ ア MAC ア ド レ ス を 表 示 し ま す 。
+・ ホ ー ト セ キ ュ リ テ ィ の 有 効 化
+( config- if ) #switchport port-security
+試 験 対 策
+・ ス テ ィ ッ キ - ラ - ニ ン グ の 設 定
+( config- if )#switchport port-
+security mac
+-address sticky
+25.
+D 、 E
+P645
+ボ ー ト セ キ ュ リ テ ィ の 設 定 を 確 認 で き る コ マ ン ド は 、 次 の と お り で す 。
+・ ShOW port-security
+・ show port-security interface (<interface- id>l
+・ ShOw port-security address
+・ show running-config
+show port-security コ マ ン ド は 、 セ キ ュ ア ポ ー ト の 状 態 を 表 示 し ま す 。
+コ
+マ ン ド の 後 ろ に interfa ( e を 付 加 す る と 、 よ り 詳 細 な 情 報 を 表 示 し ま す 。
+(D)
+66 /
+666

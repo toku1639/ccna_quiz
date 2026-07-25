@@ -1,0 +1,87 @@
+﻿ロ
+次 の 出 力 は RI の ル ー テ ィ ン グ テ ー プ ル を 表 示 し て い ま す 。 RI が
+10.10.100.200 宛 の バ ケ ッ ト を 受 信 し た 場 合 、 使 用 す る ル ー ト の メ ト
+リ ッ ク は 次 の と れ で す か 。
+ロ
+図 の ネ ッ ト ワ ー ク に お い て 、 RI と R2 で は OSPF か 動 作 し て い ま す 。 こ の
+と き 、 RI で 受 信 し た 10.10.100.64 / 26 宛 の バ ケ ッ ト は 、 ど の よ う に 処 理
+さ れ ま す か 。 RI の ル ー テ ィ ン グ テ ー ブ ル の 出 力 を 参 照 し 、 正 し い も の
+を 選 択 し て く だ さ い 。
+R1#sh0w ip route
+く output omitted>
+Gateway Of last resort is nct set
+Gi1 / 0
+Gi1 / 0
+Gi1/1
+1 し 1 し 10064 / 26
+10.0 』 . 0 / 8 is variably subnetted, 9 subnets, 4 nasks
+10.0 』 / 24 is directly connected. GigabitEthernet1/0
+10.
+10. 工 1 / 32 is directly connected. GigabitEthernet1/0
+10.
+10.12.0 / 24 is directly connected, GigabitEthernet2/0
+10.
+10.10.12.1 / 32 is directly connected, GigabitEthernet2/0
+10.1 圓 野 [ 90 / 318443 引 via 10.10.120. 乙 圓 : 38 : 11 , GigabitEthernet3/0
+1
+10.10.1 圓 .128 / 26 に / 引 via 1 工 1 120.2
+10.1 圓 . 192 / 27 は 10 / 156 引 via 10.1 工 12.2 = 圓 : 圓 : 14 , GigabitEthernet2/0
+10.
+10.10.120 』 / 24 is directly connected, GigabitEthernet3/O
+10.10 ・ 120.1 / 32 is directly connected, GigabitEthernet3/0
+R1#show ip route
+く Output omitted>
+Gateway Of last resort is not set
+第 9 章
+10 』 』 』 / 8 is variably subnetted, 8 subnets, 3 masks
+. 1 圧 0.0 / 24 is directly con ロ t 記 . GigabitEthernet1/2
+10
+1 圧 0.1 / 32 is directly connected. GigabitEthernet1/2
+10.
+. 1 圧 12 』 / 24 is directly connected, GigabitEthernet1/0
+10
+. 1 圧 12.1 / 32 is directly connected, GigabitEthernet1/0
+10
+. 64 / 26 [ 110 / 2 ] ⅵ 己 10.1 圧 120. ん 圓 : 02 : 0 GigabitEthernet1/1
+10.1 圧 1 圓
+[ 110 / 2 ] ⅵ & 10.1 圧 12.2 , 圓 : 02 : 眄 . GigabitEthernet1/0
+10.1 圧 1 圓 .128 / 26 / 引 via 10 コ 0.1202
+0 / 24 is directly connected, GigabitEthernet1/ 1
+10.1 圧 120.
+1 / 32 is directly connected. GigabitEthernet1/ 1
+10.1 圧 120.
+A.
+イ ン タ ー フ ェ イ ス Gi1 / 2 か ら の み 送 信 す る
+圧
+イ ン タ ー フ ェ イ ス 6i1 / 0 か ら の み 送 信 す る
+C.
+イ ン タ ー フ ェ イ ス Gi1 / 1 か ら の み 送 信 す る
+D.
+イ ン タ ー フ ェ イ ス 6i1 / 1 と Gi1 / 0 で 負 荷 分 散 し て 送 信 す る
+E.
+ス タ テ ィ ッ ク ル ー ト を 使 用 し て 送 信 す る
+OSPF ( 間 題 )
+D.
+3184439
+E.
+1563
+・ P390
+ロ 26
+OSPF ネ ッ ト ワ ー ク タ イ プ を 確 認 す る こ と が で き る コ マ ン ド は 次 の ど れ
+で す か 。
+A.
+show
+ip ospf interface
+ospf network
+ShOW
+B.
+show ip ospf interface type
+C.
+show ip ospf neighbor
+D.
+show ip ospf
+E.
+P390
+・ P390
+361
+360
