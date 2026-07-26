@@ -43,6 +43,12 @@
       "selectCount": 4,
       "explanation": "正解: C、A、B、D\n\n同一サブネット上でクライアントが設定情報を取得するときのメッセージ順は次のとおりです。\n① DHCP DISCOVER（クライアント→ブロードキャスト）：利用可能なDHCPサーバを探す（C）\n② DHCP OFFER（サーバ）：候補設定を通知（A）\n③ DHCP REQUEST（クライアント→ブロードキャスト）：その設定を正式に要求（B）\n④ DHCP ACK（サーバ）：設定を正式提供（D）\nしたがって ①C ②A ③B ④D です。",
       "type": "mapping",
+      "mappingLabels": [
+        "①",
+        "②",
+        "③",
+        "④"
+      ],
       "imageNote": null,
       "image": "images/figures/ch12_q02.png",
       "explanationImage": "images/figures/ch12_q02_ans.png"

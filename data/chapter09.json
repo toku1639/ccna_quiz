@@ -93,7 +93,14 @@
       "explanation": "正解: 0、A,B,F,G,H,I、A,B,C,D,E、C,D,E、J\n\n工リア0②A、B、F、G、H、一③A、B、C、D、E④C、D、E@Jリンクステート(OSPF)の特徴を押さえておきましょう。\nティスタンスペクター(田P)やE石RPと比較してどのように異なるか",
       "type": "mapping",
       "imageNote": null,
-      "image": "images/figures/ch09_q04.png"
+      "image": "images/figures/ch09_q04.png",
+      "mappingLabels": [
+        "① バックボーンエリアはどれか",
+        "② 内部ルータはどれか",
+        "③ ABRはどれか",
+        "④ ASBRはどれか",
+        "⑤ 外部AS側のルータはどれか"
+      ]
     },
     {
       "id": 5,

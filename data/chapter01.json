@@ -264,6 +264,12 @@
         "G"
       ],
       "type": "mapping",
+      "mappingLabels": [
+        "①",
+        "②",
+        "③",
+        "④"
+      ],
       "selectCount": 4,
       "explanation": "正解: D、C、F、G\n\nDIX仕様のイーサネットフレームは、①宛先MACアドレス（6バイト）②送信元MACアドレス（6バイト）③タイプ（2バイト）データ（46〜1500バイト）④FCS（4バイト）の順です。したがって ①D ②C ③F ④G です。タイプは上位プロトコル識別子（IPv4=0x0800、ARP=0x0806、IPv6=0x86DDなど）、FCSはCRCによる誤り検出に使います。",
       "imageNote": null,

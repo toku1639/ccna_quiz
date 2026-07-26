@@ -458,6 +458,40 @@ main {
   overflow-wrap: anywhere;
 }
 
+.mapping-list {
+  margin: -0.35rem 0 0.95rem;
+  padding: 0.75rem 0.85rem 0.75rem 2rem;
+  background: var(--bg);
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  list-style: none;
+}
+
+.mapping-list li {
+  position: relative;
+  margin: 0 0 0.55rem;
+  padding-left: 0.15rem;
+  font-size: 0.9rem;
+  font-weight: 500;
+  line-height: 1.55;
+  color: var(--ink);
+}
+
+.mapping-list li:last-child {
+  margin-bottom: 0;
+}
+
+.mapping-list li::before {
+  content: attr(data-num);
+  position: absolute;
+  left: -1.55rem;
+  top: 0;
+  font-family: var(--display);
+  font-size: 0.85rem;
+  font-weight: 600;
+  color: var(--accent);
+}
+
 .q-note {
   margin: 0 0 0.9rem;
   padding: 0.7rem 0.8rem;
@@ -580,6 +614,39 @@ main {
   font-size: 0.8rem;
   color: var(--warn);
   line-height: 1.5;
+}
+
+.fill-fields {
+  display: grid;
+  gap: 0.65rem;
+  margin: 0 0 0.85rem;
+}
+
+.fill-row {
+  display: grid;
+  gap: 0.3rem;
+}
+
+.fill-row label {
+  font-size: 0.82rem;
+  font-weight: 600;
+  color: var(--ink-2);
+}
+
+.fill-row input {
+  width: 100%;
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  padding: 0.65rem 0.75rem;
+  font: inherit;
+  font-size: 0.95rem;
+  background: #fff;
+  color: var(--ink);
+}
+
+.fill-row input:focus {
+  outline: 2px solid color-mix(in srgb, var(--accent) 35%, transparent);
+  border-color: var(--accent);
 }
 
 .result-panel {

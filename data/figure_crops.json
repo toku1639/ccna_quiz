@@ -817,19 +817,6 @@
     "page": "083",
     "source": "book_images/083.png"
   },
-  "4-32-ans": {
-    "box": [
-      1390,
-      745,
-      1985,
-      1100
-    ],
-    "file": "images/figures/ch04_q32_ans.png",
-    "image": "images/figures/ch04_q32_ans.png",
-    "note": "Router-on-a-stick with Fa0/0.2/.3 + trunk encapsulation notes",
-    "page": "099",
-    "source": "book_images/099.png"
-  },
   "4-35": {
     "box": [
       1415,
@@ -1292,5 +1279,759 @@
     "note": "RT1-RT2 Area1 cost/MTU mismatch topology",
     "page": "180",
     "source": "book_images/180.png"
+  },
+  "2-1-ans": {
+    "box": [
+      1420,
+      320,
+      2360,
+      575
+    ],
+    "file": "images/figures/ch02_q01_ans.png",
+    "image": "images/figures/ch02_q01_ans.png",
+    "note": "OSI vs TCP/IP protocol stack comparison table from answer page",
+    "page": "027",
+    "source": "book_images/027.png"
+  },
+  "2-5-ans": {
+    "box": [
+      1380,
+      220,
+      2450,
+      580
+    ],
+    "file": "images/figures/ch02_q05_ans.png",
+    "image": "images/figures/ch02_q05_ans.png",
+    "note": "IPv4 header format diagram from answer page",
+    "page": "028",
+    "source": "book_images/028.png"
+  },
+  "2-10-ans": {
+    "box": [
+      1380,
+      60,
+      2450,
+      280
+    ],
+    "file": "images/figures/ch02_q10_ans.png",
+    "image": "images/figures/ch02_q10_ans.png",
+    "note": "UDP datagram header format (4 fields) from answer page",
+    "page": "030",
+    "source": "book_images/030.png"
+  },
+  "2-11-ans": {
+    "box": [
+      1380,
+      500,
+      2450,
+      900
+    ],
+    "file": "images/figures/ch02_q11_ans.png",
+    "image": "images/figures/ch02_q11_ans.png",
+    "note": "ARP request broadcast diagram from answer page",
+    "page": "030",
+    "source": "book_images/030.png"
+  },
+  "2-18-ans": {
+    "box": [
+      80,
+      40,
+      1180,
+      250
+    ],
+    "file": "images/figures/ch02_q18_ans.png",
+    "image": "images/figures/ch02_q18_ans.png",
+    "note": "FTP control port 21 and data port 20 diagram from answer page",
+    "page": "033",
+    "source": "book_images/033.png"
+  },
+  "2-21-ans": {
+    "box": [
+      1380,
+      280,
+      2450,
+      680
+    ],
+    "file": "images/figures/ch02_q21_ans.png",
+    "image": "images/figures/ch02_q21_ans.png",
+    "note": "DNS server name resolution with zone file from answer page",
+    "page": "033",
+    "source": "book_images/033.png"
+  },
+  "2-23-ans": {
+    "box": [
+      80,
+      200,
+      1180,
+      560
+    ],
+    "file": "images/figures/ch02_q23_ans.png",
+    "image": "images/figures/ch02_q23_ans.png",
+    "note": "Telnet cleartext connection sequence to Cisco router from answer page",
+    "page": "034",
+    "source": "book_images/034.png"
+  },
+  "2-25-ans": {
+    "box": [
+      1380,
+      180,
+      2450,
+      500
+    ],
+    "file": "images/figures/ch02_q25_ans.png",
+    "image": "images/figures/ch02_q25_ans.png",
+    "note": "DHCP message table DISCOVER/OFFER/REQUEST/ACK from answer page",
+    "page": "034",
+    "source": "book_images/034.png"
+  },
+  "2-27-ans": {
+    "box": [
+      1380,
+      180,
+      2450,
+      500
+    ],
+    "file": "images/figures/ch02_q27_ans.png",
+    "image": "images/figures/ch02_q27_ans.png",
+    "note": "DHCP scope distribution IP and default gateway from answer page",
+    "page": "035",
+    "source": "book_images/035.png"
+  },
+  "2-28-ans": {
+    "box": [
+      80,
+      40,
+      1180,
+      520
+    ],
+    "file": "images/figures/ch02_q28_ans.png",
+    "image": "images/figures/ch02_q28_ans.png",
+    "note": "L2/L3 header addresses on Router2→Router1 hop from answer page",
+    "page": "036",
+    "source": "book_images/036.png"
+  },
+  "2-30-ans": {
+    "box": [
+      80,
+      300,
+      1180,
+      980
+    ],
+    "file": "images/figures/ch02_q30_ans.png",
+    "image": "images/figures/ch02_q30_ans.png",
+    "note": "Well-known port numbers reference table from answer page",
+    "page": "037",
+    "source": "book_images/037.png"
+  },
+  "2-32-ans": {
+    "box": [
+      1380,
+      300,
+      2450,
+      500
+    ],
+    "file": "images/figures/ch02_q32_ans.png",
+    "image": "images/figures/ch02_q32_ans.png",
+    "note": "Class A-D first-octet binary/decimal range table from answer page",
+    "page": "038",
+    "source": "book_images/038.png"
+  },
+  "2-33-ans": {
+    "box": [
+      80,
+      220,
+      1180,
+      600
+    ],
+    "file": "images/figures/ch02_q33_ans.png",
+    "image": "images/figures/ch02_q33_ans.png",
+    "note": "Private vs global addressing diagram and RFC1918 ranges from answer page",
+    "page": "039",
+    "source": "book_images/039.png"
+  },
+  "2-39-ans": {
+    "box": [
+      80,
+      550,
+      1180,
+      980
+    ],
+    "file": "images/figures/ch02_q39_ans.png",
+    "image": "images/figures/ch02_q39_ans.png",
+    "note": "Class C subnetting borrow-bits diagram and host count table from answer page",
+    "page": "041",
+    "source": "book_images/041.png"
+  },
+  "2-40-ans": {
+    "box": [
+      1380,
+      320,
+      2450,
+      600
+    ],
+    "file": "images/figures/ch02_q40_ans.png",
+    "image": "images/figures/ch02_q40_ans.png",
+    "note": "255.255.192.0 to /18 prefix length binary conversion from answer page",
+    "page": "041",
+    "source": "book_images/041.png"
+  },
+  "2-44-ans": {
+    "box": [
+      80,
+      150,
+      1180,
+      450
+    ],
+    "file": "images/figures/ch02_q44_ans.png",
+    "image": "images/figures/ch02_q44_ans.png",
+    "note": "192.168.23.61/28 network address binary calc from answer page",
+    "page": "043",
+    "source": "book_images/043.png"
+  },
+  "2-47-ans": {
+    "box": [
+      80,
+      150,
+      1180,
+      400
+    ],
+    "file": "images/figures/ch02_q47_ans.png",
+    "image": "images/figures/ch02_q47_ans.png",
+    "note": "196.75.40.46/30 broadcast address binary calc from answer page",
+    "page": "044",
+    "source": "book_images/044.png"
+  },
+  "2-49-ans": {
+    "box": [
+      1380,
+      450,
+      2450,
+      920
+    ],
+    "file": "images/figures/ch02_q49_ans.png",
+    "image": "images/figures/ch02_q49_ans.png",
+    "note": "Valid host vs network/broadcast binary check for /28 from answer page",
+    "page": "044",
+    "source": "book_images/044.png"
+  },
+  "2-52-ans": {
+    "box": [
+      1380,
+      300,
+      2450,
+      680
+    ],
+    "file": "images/figures/ch02_q52_ans.png",
+    "image": "images/figures/ch02_q52_ans.png",
+    "note": "192.168.15.143/28 broadcast Bad mask binary calc from answer page",
+    "page": "046",
+    "source": "book_images/046.png"
+  },
+  "2-55-ans": {
+    "box": [
+      80,
+      150,
+      1180,
+      780
+    ],
+    "file": "images/figures/ch02_q55_ans.png",
+    "image": "images/figures/ch02_q55_ans.png",
+    "note": "L2/L3 headers at Router2 Gi0/0 for HostA→HostB from answer page",
+    "page": "048",
+    "source": "book_images/048.png"
+  },
+  "2-56-ans": {
+    "box": [
+      1380,
+      80,
+      2450,
+      780
+    ],
+    "file": "images/figures/ch02_q56_ans.png",
+    "image": "images/figures/ch02_q56_ans.png",
+    "note": "L2/L3 headers on Router2 Gi0/1→Router3 Gi0/0 hop from answer page",
+    "page": "048",
+    "source": "book_images/048.png"
+  },
+  "2-57-ans": {
+    "box": [
+      80,
+      220,
+      1180,
+      580
+    ],
+    "file": "images/figures/ch02_q57_ans.png",
+    "image": "images/figures/ch02_q57_ans.png",
+    "note": "Serial P2P /30 VLSM efficient mask diagram from answer page",
+    "page": "049",
+    "source": "book_images/049.png"
+  },
+  "2-28": {
+    "box": [
+      1350,
+      140,
+      2450,
+      520
+    ],
+    "file": "images/figures/ch02_q28.png",
+    "image": "images/figures/ch02_q28.png",
+    "note": "HostA-SW1-R1-SW3-R2-SW2-HostB topology with L2/L3 header blanks from question page",
+    "page": "021",
+    "source": "book_images/021.png"
+  },
+  "2-55": {
+    "box": [
+      1400,
+      140,
+      2430,
+      360
+    ],
+    "file": "images/figures/ch02_q55.png",
+    "image": "images/figures/ch02_q55.png",
+    "note": "HostA-R1-R2-R3-HostB topology for IP header question from question page",
+    "page": "026",
+    "source": "book_images/026.png"
+  },
+  "2-56": {
+    "box": [
+      100,
+      160,
+      1180,
+      400
+    ],
+    "file": "images/figures/ch02_q56.png",
+    "image": "images/figures/ch02_q56.png",
+    "note": "Same multi-router topology for MAC header at Router3 Gi0/0 from question page",
+    "page": "027",
+    "source": "book_images/027.png"
+  },
+  "3-1-ans": {
+    "box": [
+      560,
+      300,
+      1210,
+      580
+    ],
+    "file": "images/figures/ch03_q01_ans.png",
+    "image": "images/figures/ch03_q01_ans.png",
+    "note": "Console connection diagram (DB-9 / rollover / RJ-45) from answer page",
+    "page": "060",
+    "source": "book_images/060.png"
+  },
+  "3-3-ans": {
+    "box": [
+      1320,
+      520,
+      2050,
+      1050
+    ],
+    "file": "images/figures/ch03_q03_ans.png",
+    "image": "images/figures/ch03_q03_ans.png",
+    "note": "IOS CLI modes table (prompt vs role) from answer page",
+    "page": "060",
+    "source": "book_images/060.png"
+  },
+  "3-5-ans": {
+    "box": [
+      560,
+      450,
+      1210,
+      720
+    ],
+    "file": "images/figures/ch03_q05_ans.png",
+    "image": "images/figures/ch03_q05_ans.png",
+    "note": "Common IOS CLI error messages table from answer page",
+    "page": "061",
+    "source": "book_images/061.png"
+  },
+  "3-9-ans": {
+    "box": [
+      1360,
+      60,
+      2050,
+      480
+    ],
+    "file": "images/figures/ch03_q09_ans.png",
+    "image": "images/figures/ch03_q09_ans.png",
+    "note": "ping source option topology and IP header comparison from answer page",
+    "page": "062",
+    "source": "book_images/062.png"
+  },
+  "3-10-ans": {
+    "box": [
+      560,
+      520,
+      1210,
+      820
+    ],
+    "file": "images/figures/ch03_q10_ans.png",
+    "image": "images/figures/ch03_q10_ans.png",
+    "note": "Extended ping example topology with source IP change from answer page",
+    "page": "063",
+    "source": "book_images/063.png"
+  },
+  "3-17-ans": {
+    "box": [
+      560,
+      180,
+      1210,
+      580
+    ],
+    "file": "images/figures/ch03_q17_ans.png",
+    "image": "images/figures/ch03_q17_ans.png",
+    "note": "show running-config with management IP and default-gateway annotations",
+    "page": "066",
+    "source": "book_images/066.png"
+  },
+  "3-18-ans": {
+    "box": [
+      1360,
+      480,
+      2050,
+      920
+    ],
+    "file": "images/figures/ch03_q18_ans.png",
+    "image": "images/figures/ch03_q18_ans.png",
+    "note": "show interfaces counters highlighting input errors and CRC",
+    "page": "066",
+    "source": "book_images/066.png"
+  },
+  "3-23-ans": {
+    "box": [
+      560,
+      700,
+      1210,
+      860
+    ],
+    "file": "images/figures/ch03_q23_ans.png",
+    "image": "images/figures/ch03_q23_ans.png",
+    "note": "mac-address-table aging-time 1800 CLI example from answer page",
+    "page": "068",
+    "source": "book_images/068.png"
+  },
+  "3-27-ans": {
+    "box": [
+      560,
+      200,
+      1210,
+      480
+    ],
+    "file": "images/figures/ch03_q27_ans.png",
+    "image": "images/figures/ch03_q27_ans.png",
+    "note": "Factory-default FastEthernet running-config (shutdown/duplex auto)",
+    "page": "069",
+    "source": "book_images/069.png"
+  },
+  "3-29-ans": {
+    "box": [
+      1360,
+      200,
+      2050,
+      620
+    ],
+    "file": "images/figures/ch03_q29_ans.png",
+    "image": "images/figures/ch03_q29_ans.png",
+    "note": "ip address dhcp example and show ip interface brief Method=DHCP",
+    "page": "069",
+    "source": "book_images/069.png"
+  },
+  "3-30-ans": {
+    "box": [
+      560,
+      60,
+      1210,
+      780
+    ],
+    "file": "images/figures/ch03_q30_ans.png",
+    "image": "images/figures/ch03_q30_ans.png",
+    "note": "Four serial interface status combinations with causes from answer page",
+    "page": "070",
+    "source": "book_images/070.png"
+  },
+  "3-35-ans": {
+    "box": [
+      560,
+      50,
+      2050,
+      580
+    ],
+    "file": "images/figures/ch03_q35_ans.png",
+    "image": "images/figures/ch03_q35_ans.png",
+    "note": "Layer-2 and Layer-3 forwarding comparison diagrams from answer page",
+    "page": "072",
+    "source": "book_images/072.png"
+  },
+  "3-39-ans": {
+    "box": [
+      1360,
+      40,
+      2050,
+      280
+    ],
+    "file": "images/figures/ch03_q39_ans.png",
+    "image": "images/figures/ch03_q39_ans.png",
+    "note": "Duplex mismatch RT1 full vs SW1 half diagram from answer page",
+    "page": "073",
+    "source": "book_images/073.png"
+  },
+  "3-41-ans": {
+    "box": [
+      560,
+      300,
+      1210,
+      1000
+    ],
+    "file": "images/figures/ch03_q41_ans.png",
+    "image": "images/figures/ch03_q41_ans.png",
+    "note": "DNS lookup enabled vs no ip domain-lookup CLI comparison",
+    "page": "074",
+    "source": "book_images/074.png"
+  },
+  "3-43-ans": {
+    "box": [
+      1360,
+      520,
+      2050,
+      1100
+    ],
+    "file": "images/figures/ch03_q43_ans.png",
+    "image": "images/figures/ch03_q43_ans.png",
+    "note": "Linux ip route / ip addr show with ①-⑤ annotations from answer page",
+    "page": "074",
+    "source": "book_images/074.png"
+  },
+  "3-44-ans": {
+    "box": [
+      560,
+      200,
+      1210,
+      1000
+    ],
+    "file": "images/figures/ch03_q44_ans.png",
+    "image": "images/figures/ch03_q44_ans.png",
+    "note": "Windows route print with ①-⑤ annotations from answer page",
+    "page": "075",
+    "source": "book_images/075.png"
+  },
+  "4-4-ans": {
+    "box": [
+      560,
+      280,
+      1210,
+      560
+    ],
+    "file": "images/figures/ch04_q04_ans.png",
+    "image": "images/figures/ch04_q04_ans.png",
+    "note": "VLAN ID range table from answer page",
+    "page": "089",
+    "source": "book_images/089.png"
+  },
+  "4-9-ans": {
+    "box": [
+      560,
+      780,
+      1210,
+      1050
+    ],
+    "file": "images/figures/ch04_q09_ans.png",
+    "image": "images/figures/ch04_q09_ans.png",
+    "note": "ARP request blocked across VLAN10/20 diagram",
+    "page": "090",
+    "source": "book_images/090.png"
+  },
+  "4-10-ans": {
+    "box": [
+      1320,
+      300,
+      2050,
+      680
+    ],
+    "file": "images/figures/ch04_q10_ans.png",
+    "image": "images/figures/ch04_q10_ans.png",
+    "note": "show vlan output example with Ports annotation",
+    "page": "090",
+    "source": "book_images/090.png"
+  },
+  "4-11-ans": {
+    "box": [
+      1320,
+      280,
+      2050,
+      980
+    ],
+    "file": "images/figures/ch04_q11_ans.png",
+    "image": "images/figures/ch04_q11_ans.png",
+    "note": "Access-link vs trunk-link switch interconnection diagrams",
+    "page": "091",
+    "source": "book_images/091.png"
+  },
+  "4-15-ans": {
+    "box": [
+      560,
+      220,
+      1210,
+      620
+    ],
+    "file": "images/figures/ch04_q15_ans.png",
+    "image": "images/figures/ch04_q15_ans.png",
+    "note": "IEEE 802.1Q vs ISL comparison table",
+    "page": "093",
+    "source": "book_images/093.png"
+  },
+  "4-18-ans": {
+    "box": [
+      1320,
+      380,
+      2050,
+      820
+    ],
+    "file": "images/figures/ch04_q18_ans.png",
+    "image": "images/figures/ch04_q18_ans.png",
+    "note": "DTP port mode combination link-state table",
+    "page": "094",
+    "source": "book_images/094.png"
+  },
+  "4-26-ans": {
+    "box": [
+      560,
+      220,
+      1210,
+      480
+    ],
+    "file": "images/figures/ch04_q26_ans.png",
+    "image": "images/figures/ch04_q26_ans.png",
+    "note": "show running-config trunk/native vlan annotations",
+    "page": "097",
+    "source": "book_images/097.png"
+  },
+  "4-28-ans": {
+    "box": [
+      560,
+      200,
+      1210,
+      620
+    ],
+    "file": "images/figures/ch04_q28_ans.png",
+    "image": "images/figures/ch04_q28_ans.png",
+    "note": "SW1/SW2 switchport outputs highlighting native VLAN mismatch",
+    "page": "098",
+    "source": "book_images/098.png"
+  },
+  "4-30-ans": {
+    "box": [
+      560,
+      200,
+      1210,
+      480
+    ],
+    "file": "images/figures/ch04_q30_ans.png",
+    "image": "images/figures/ch04_q30_ans.png",
+    "note": "Native VLAN 10 vs 100 untagged frame mis-handling diagram",
+    "page": "099",
+    "source": "book_images/099.png"
+  },
+  "4-32-ans": {
+    "box": [
+      1390,
+      745,
+      1985,
+      1100
+    ],
+    "file": "images/figures/ch04_q32_ans.png",
+    "image": "images/figures/ch04_q32_ans.png",
+    "note": "Router-on-a-stick with Fa0/0.2/.3 + trunk encapsulation notes",
+    "page": "099",
+    "source": "book_images/099.png"
+  },
+  "4-33-ans": {
+    "box": [
+      560,
+      40,
+      1210,
+      580
+    ],
+    "file": "images/figures/ch04_q33_ans.png",
+    "image": "images/figures/ch04_q33_ans.png",
+    "note": "Router-on-a-stick configuration example with subinterfaces",
+    "page": "101",
+    "source": "book_images/101.png"
+  },
+  "4-37-ans": {
+    "box": [
+      560,
+      200,
+      1210,
+      700
+    ],
+    "file": "images/figures/ch04_q37_ans.png",
+    "image": "images/figures/ch04_q37_ans.png",
+    "note": "L3 switch SVI inter-VLAN routing internal diagram",
+    "page": "102",
+    "source": "book_images/102.png"
+  },
+  "4-38-ans": {
+    "box": [
+      1320,
+      250,
+      2050,
+      780
+    ],
+    "file": "images/figures/ch04_q38_ans.png",
+    "image": "images/figures/ch04_q38_ans.png",
+    "note": "VTP domain sync vs domain-name mismatch topology",
+    "page": "102",
+    "source": "book_images/102.png"
+  },
+  "4-39-ans": {
+    "box": [
+      560,
+      120,
+      1210,
+      420
+    ],
+    "file": "images/figures/ch04_q39_ans.png",
+    "image": "images/figures/ch04_q39_ans.png",
+    "note": "VTP operating modes comparison table (server/client/transparent)",
+    "page": "103",
+    "source": "book_images/103.png"
+  },
+  "4-41-ans": {
+    "box": [
+      1320,
+      280,
+      2050,
+      900
+    ],
+    "file": "images/figures/ch04_q41_ans.png",
+    "image": "images/figures/ch04_q41_ans.png",
+    "note": "Annotated show vtp status output (Transparent mode)",
+    "page": "103",
+    "source": "book_images/103.png"
+  },
+  "4-42-ans": {
+    "box": [
+      560,
+      200,
+      1210,
+      560
+    ],
+    "file": "images/figures/ch04_q42_ans.png",
+    "image": "images/figures/ch04_q42_ans.png",
+    "note": "Voice VLAN: tagged voice + untagged data on access port",
+    "page": "104",
+    "source": "book_images/104.png"
+  },
+  "4-44-ans": {
+    "box": [
+      560,
+      400,
+      1210,
+      820
+    ],
+    "file": "images/figures/ch04_q44_ans.png",
+    "image": "images/figures/ch04_q44_ans.png",
+    "note": "Voice VLAN50 tagged voice with untagged PC data on Fa0/2",
+    "page": "105",
+    "source": "book_images/105.png"
   }
 }

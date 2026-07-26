@@ -28,12 +28,13 @@
         "F"
       ],
       "selectCount": 4,
-      "explanation": "正解: A、B、D、F\n\nA、B、D、F・PI10新規ルータを設定するための管理アクセス(管理接続)を行うには、ルータにコンソール接続をする必要があります。\nコンソール接続は、ル-タのコンソールポートとpcのシリアルポートを専用のロールオーバーケープルで直接接続します。\n【コンソール接続】ターミナルソフト・「Wouldyouliketoentertheiniüalconfigu「ationdialog?[yes/nol:」はセットアップモ-ドを開始するかを確認している",
-      "imageNote": null
+      "explanation": "正解: A、B、D、F\n\n新規ルータを設定するための管理アクセス（管理接続）を行うには、ルータにコンソール接続をする必要があります。コンソール接続は、ルータのコンソールポートとPCのシリアルポートを専用のロールオーバーケーブルで直接接続します。このとき、管理者のPCにはターミナルソフト（通信ソフト）を準備する必要があります。ターミナルソフトを介してルータへシリアル通信でコマンドを送り、設定や管理を行います。\n以上から、PC（A）、コンソールポート（B）、ターミナルソフト（D）、ロールオーバーケーブル（F）が正解です。\nVTY（仮想端末）（C）は、TelnetやSSHでリモートから管理アクセスを行うための仮想ポートです。VTYへアクセスするにはルータ側にあらかじめ設定が必要で、工場出荷時の新規ルータではTelnet／SSHによるリモート接続はできません。",
+      "imageNote": null,
+      "explanationImage": "images/figures/ch03_q01_ans.png"
     },
     {
       "id": 2,
-      "question": "ルータを起動したとき、System Configuration Dialogが表示された。この出力の説明として正しいのは次のどれですか。（3つ選択）",
+      "question": "ルータを起動したとき、次のような出力が表示されました。この出力の説明として正しいのは次のどれですか。（3つ選択）",
       "choices": {
         "A": "yesを選択すると対話形式の初期設定プログラムが実行される",
         "B": "yesを選択するとGUI設定を行うことができる",
@@ -48,12 +49,12 @@
         "F"
       ],
       "selectCount": 3,
-      "explanation": "正解:A、E、FNVRAMにstartup-configがない初期状態で表示。\nyesで対話セットアップ、noでCLI。\n常に表示されるわけではなく、IOS未発見が原因ではない。",
-      "imageNote": "Would you like to enter the initial configuration dialog? [yes/no]:"
+      "explanation": "正解: A、E、F\n\nルータの起動時にコンフィギュレーションファイルが存在しない場合、「Would you like to enter the initial configuration dialog? [yes/no]:」というメッセージが表示され、セットアップモードを開始するか確認します。ルータを初期状態で起動すると、NVRAMにstartup-configが格納されていないため、同様のメッセージで起動します（E）。\nyesを選択すると対話形式の初期設定プログラムが実行されます（A）。noを選択するとCLI（Command Line Interface）で設定を行うことができます（F）。\nyesでGUI設定ができるわけではなく（B）、IOS未発見が原因でもありません（C）。また、起動時に必ず表示されるわけではなく、startup-configがある場合はこの確認は出ません（D）。",
+      "imageNote": "--- System Configuration Dialog ---\nWould you like to enter the initial configuration dialog? [yes/no]:"
     },
     {
       "id": 3,
-      "question": "IOSのモードに関する説明①～④に該当するプロンプトを選択してください。①IPアドレスを設定できる ②ホスト名を設定できる ③限られた情報表示やping ④全設定表示・消去・デバッグ",
+      "question": "IOSのモードに関する説明①～④に該当するプロンプトを選択してください。",
       "choices": {
         "A": "Router(config)#",
         "B": "Router>",
@@ -67,10 +68,17 @@
         "B",
         "E"
       ],
-      "type": "ordered",
+      "type": "mapping",
       "selectCount": 4,
-      "explanation": "正解: D、A、B、E\n\n①D②A③B④E・PI10シリアルポート(D主9)コンソールポート()J45)このとき、管理者のPCにはタ-ミナルソフト(通信ソフト)を準備する必要があります。\nターミナルソフトを介してルータへシリアル通信でコマンドを送り、設定や管理を行います。\n以上から、pc(A)、コンソールポート(B)、ターミナルソフト(D)、ロールオーバーケープル(F)が正解です。\nVTY(仮想端末)(0は、Telnetや55Hでリモートから管理アクセスを行うための仮想ボートです。\nVTYヘアクセスするには、ルータ側にあらかじめ設定が必要です。\n新規ルータ(工場出荷時)の場合は、netやSSHによるリモート接続はできません。\nCiscoIOSの代表的なCLIモードは、次のとおりです。\nいOSのc凵モ-ド】ユ—tfEXECモードプロンプト説明限られた一部の情報を表示したり、pingやtelnを実行する程度に操作が限定されている(③=B)すべての設定情報を見ることができ、設定の消去やコビー、テパッグ機能を有効にすることも可能。\nコンフィギュレーシコン(設定)モードに遷移することかできる(④=E)グローバルコンフィホスト名の指定など、テパイス全体(config)#ギュレーションモードにかかわるグローバルな設定を行うことができる(②=A)インターフェイスコインターフェイスに対してIPアドレ(config-if)#ンフィギュレーションスやニ中モードなどの設定を行ったり、管理的に無効化/有効化することができる(①=D)ラインコンフィギュコンソールやVTYボートに対して設(conflg-line)#定を行う(0レーションモードル-タコンフィギュOSPFやE石RPなどのル-ティングプ(config-router)#レーションモードロトコルに対して設定を行う特ttEXECモード・新規ルータ(およびスイッチ)の設定には、コンソール接続が必要・コンソールポートとシリアルポート間はロールオーバーケープルで",
-      "imageNote": null
+      "explanation": "正解: D、A、B、E\n\nCisco IOSの代表的なCLIモードは次のとおりです。\n①IPアドレスを設定できる……インターフェイスコンフィギュレーションモード Router(config-if)#（D）\n②ホスト名を設定できる……グローバルコンフィギュレーションモード Router(config)#（A）\n③限られた情報表示やping……ユーザEXECモード Router>（B）\n④全設定の表示・消去・デバッグ……特権EXECモード Router#（E）\nラインコンフィギュレーションモード Router(config-line)#（C）はコンソールやVTYの設定用です。",
+      "imageNote": null,
+      "mappingLabels": [
+        "IPアドレスを設定することができる",
+        "ホスト名を設定することができる",
+        "限られた一部の情報表示やpingを実行することができる",
+        "すべての設定や状態を表示したり、設定情報の消去をしたり、デバッグ機能を有効にすることができる"
+      ],
+      "explanationImage": "images/figures/ch03_q03_ans.png"
     },
     {
       "id": 4,
@@ -86,7 +94,7 @@
         "B"
       ],
       "selectCount": 1,
-      "explanation": "正解: B\n\n設問の条件に合う選択肢を整理します。\n【正解の要点】\n・(B) 続きの1画面が表示される\n【ほかの選択肢】\n・(A) 続きの1行が表示される → 設問の条件・用語定義と一致しないため不正解。\n・(C) 出力表示が中止される → 設問の条件・用語定義と一致しないため不正解。\n・(D) カーソルが右に移動する → 設問の条件・用語定義と一致しないため不正解。\n・(E) 何も変わらない → 設問の条件・用語定義と一致しないため不正解。",
+      "explanation": "正解: B\n\n出力結果の末尾（画面左下）に「--More--」が表示された場合、表示に続きがあることを示します。「--More--」表示時のキー操作は次のとおりです。\n・スペースキー……続きを1画面ずつ表示する（B）\n・Enterキー……続きを1行ずつ表示する（A）\n・その他のキー……出力表示を中止する（C）",
       "imageNote": null
     },
     {
@@ -103,8 +111,9 @@
         "D"
       ],
       "selectCount": 1,
-      "explanation": "正解: D\n\n設問の条件に合う選択肢を整理します。\n【正解の要点】\n・(D) 入力したコマンドが不完全だった\n【ほかの選択肢】\n・(A) コマンドが適切に実行された → 設問の条件・用語定義と一致しないため不正解。\n・(B) 入力文字数が不十分でコマンドを識別できなかった → 設問の条件・用語定義と一致しないため不正解。\n・(C) コマンドの構文が誤っていた → 設問の条件・用語定義と一致しないため不正解。\n・(E) このようなコマンドは存在しない → 設問の条件・用語定義と一致しないため不正解。",
-      "imageNote": null
+      "explanation": "正解: D\n\nCisco IOSでは、誤ったコマンド入力時に原因特定に役立つエラーメッセージが表示されます。一般的なものは次のとおりです。\n・% Incomplete command.……入力したコマンドが不完全（後ろに引数が足りない）（D）\n・% Ambiguous command: 'xx'……入力文字数が不十分でコマンドを識別できなかった（B）\n・% Unknown command or computer name, or unable to find computer address.……コマンドが存在しない／名前解決失敗（E）\n・% Invalid input detected at '^' marker.……「^」が指す位置の構文が誤っている（C）",
+      "imageNote": null,
+      "explanationImage": "images/figures/ch03_q05_ans.png"
     },
     {
       "id": 6,
@@ -120,7 +129,7 @@
         "D"
       ],
       "selectCount": 1,
-      "explanation": "正解:D再起動時はNVRAMのstartup-configがRAMに読み込まれる。\nrunning-configは現在の稼働設定。",
+      "explanation": "正解: D\n\nルータは起動時にNVRAM内のstartup-configをRAMへロードし、running-configとして実行します。したがって再起動後に使われる設定を確認するコマンドは show startup-config です（D）。\nshow running-config（A）は稼働中の設定、show flash:（B）はフラッシュ内のファイル一覧です。show setup-config／show backup-config（C、E）は不正なコマンドです。",
       "imageNote": null
     },
     {
@@ -141,7 +150,7 @@
       ],
       "type": "ordered",
       "selectCount": 3,
-      "explanation": "正解: B、D、A\n\n①B(またはD)②D(またはB)③AP112蛉PI11出力結果の末尾(画面左下)に「--M。\n「e司が表示された場合、表示に続きがあることを示しています。\n「--Mo←-」が表示された場合のキー操作は、次のとおりです。\n・スペ-スキ-・匠司キー・その他のキ-朝はystスイッチを初期化するには5い仙p-(onfigのほかに、フラッシュメモリ内のⅵan.datファイル(VLAN関連情報)も削除する必要があります。\n手順は次のとおりです。\n①startup-configの削除・#erasestartup-config(B)②vlandatの削除・・#deletevlan.dat(D)③スイッチの再起動・#reload(A)手順①と②の順番は前後しても構いません。",
+      "explanation": "正解: B、D、A\n\nCatalystスイッチを初期化するには、startup-configに加え、フラッシュメモリ内のvlan.dat（VLAN関連情報）も削除する必要があります。手順は次のとおりです。\n①startup-configの削除……# erase startup-config（B）\n②vlan.datの削除……# delete vlan.dat（D）\n③スイッチの再起動……# reload（A）\n①と②の順番は前後しても構いません。",
       "imageNote": null
     },
     {
@@ -158,7 +167,7 @@
         "C"
       ],
       "selectCount": 1,
-      "explanation": "正解:CL2スイッチから別ネットワークへpingする際、初回はデフォルトGWのMACをARPで解決するため1パケット失敗しうる。",
+      "explanation": "正解: C\n\nICMPエコー要求はレイヤ2でカプセル化されるため、宛先MACがARPテーブルにない場合はARP解決を待ってパケットがバッファされ、最初の数パケットがタイムアウトして成功率が100%未満になり得ます。取得したMACはしばらくキャッシュされるため、直後の再実行では100%になります。\n図ではスイッチとTFTPサーバが同一ネットワーク（ブロードキャストドメイン）にないため、デフォルトゲートウェイのMACをARPで解決する必要があり、Cが正解です。\nL2スイッチにルーティングテーブルはない（B）。ストアアンドフォワードだけでタイムアウトするとは限らず（D）、MACテーブル検索だけでは自装置のpingがタイムアウトしません（A）。ブロードキャストストームなら再実行でも100%にはなりません（E）。",
       "imageNote": "SW→R1→R2→R3→TFTP 10.1.1.1、1回目80%・2回目100%",
       "image": "images/figures/ch03_q08.png"
     },
@@ -176,8 +185,9 @@
         "C"
       ],
       "selectCount": 1,
-      "explanation": "正解: C\n\ndd63.e0f4DYNABIICTotalMacAddressesforthiscriterion:81つのスイッチホートに対して、複数のMACアドレスを登録することができます(F)O出力例では、ボートaO/1に2つのMACアドレスを登録しています。\n登録できる最大サイズは、スイッチの機種によって異なります。\n最大サイズを超えた場合は、既存のエントリがエージアウトされてテ-ブルに空きができるまで、新しいアドレス宛のフレ-ムはすべてフラッディングされます出力例のP。\n「ts列に「CPし」と表示されているエントリがあります。\nこれらはCDPやSTPなどで使用されるマルチキャストMACアドレスです。\nこれらの宛先フレームを受信すると、そのフレームはスイッチ内部の(PUへ転送されます。\nFFFF.FFFF.FFFFはプロードキャストアドレスであり、MACアドレステープルに登録されることはありません(E)O",
-      "imageNote": null
+      "explanation": "正解: C\n\nping <IP-address> の後ろに付けられる主なオプションは次のとおりです。\n・data……パディングデータのパターン（デフォルト0xABCD）\n・df-bit……Don't Fragmentビットをオン（デフォルトオフ）\n・repeat……送信回数（デフォルト5）\n・size……データサイズ（デフォルト100バイト）\n・source……送信元IPアドレスまたは名前を指定（C）。未指定時は出力インターフェイスのIPが送信元になる\n・timeout……応答待ち時間（デフォルト2秒）\n・validate……応答データの検証（デフォルトno）\npingはICMP（レイヤ3）を使うため、標準pingでは宛先／送信元ポート番号や出力インターフェイス、プロトコルの指定はできません（A、B、D、E）。プロトコル指定などは拡張pingの領域です。",
+      "imageNote": null,
+      "explanationImage": "images/figures/ch03_q09_ans.png"
     },
     {
       "id": 10,
@@ -195,8 +205,9 @@
         "D"
       ],
       "selectCount": 3,
-      "explanation": "正解: B、C、D\n\n.I.O/2410.1.1を1/24172.16.2.0/24172.16.2.1/24172.16.2.2/24pingくIP-addr5>コマンドで指定できるオプションコマンドは次のとおりです。\n【pingのオプションコマンド】Router*ping10.1.1.1?亘司dataspecifydatapatterndf-bitenabledonotfragmentbitinIPheaderspecifyrepeatcountrepeatspecifydatagramsizes1zespecifysourceaddressSOurcetimeoutspecifytimeoutintervalvalidatevalidatereplydataくcr>",
-      "imageNote": null
+      "explanation": "正解: B、C、D\n\n拡張pingでは、送信元IPをルータ上の任意アドレスに変えたり、パケット数・サイズ・タイムアウトなどを変更したりでき、より高度な疎通確認ができます。実行するには特権EXECモードで ping とだけ入力してEnterします（宛先IPを付けない）。\n拡張pingで指定できる主な項目は、プロトコル（レイヤ3）、ターゲットIPアドレス（B）、リピートカウント＝パケット数（C）、データグラムサイズ（D）、タイムアウト、送信元アドレス（インターフェイス名指定可）などです。\nTCP／UDPなどのトランスポート層プロトコル指定（A）や二重モード指定（E）はできません。",
+      "imageNote": null,
+      "explanationImage": "images/figures/ch03_q10_ans.png"
     },
     {
       "id": 11,
@@ -211,7 +222,7 @@
         "B"
       ],
       "selectCount": 1,
-      "explanation": "正解:B設問の条件に合う選択肢を整理します。\n【正解の要点】・(B)R1→R3→R4【ほかの選択肢】・(A)R1→R2→R4→設問の条件・用語定義と一致しないため不正解。\n・(C)R1→R2で破棄→設問の条件・用語定義と一致しないため不正解。\n・(D)R1→R3で破棄→設問の条件・用語定義と一致しないため不正解。",
+      "explanation": "正解: B\n\ntracerouteを使うと、パケットが宛先に到着するまでのルート（通過するルータ）を確認できます。Cisco IOSではUDPデータグラムを使い、IPヘッダのTTLを1ずつ増やしながら経路を調べます。途中ルータはTTLが0になるとICMP時間超過を返し、最終宛先はICMPポート到達不能でトレース終了を通知します。\n出力から、R1→TFTPサーバへのトレースは1行目「10.1.3.2」（R3）→2行目「10.1.5.2」（R4）を経由しているため、使用ルートは R1 → R3 → R4 です（B）。途中破棄なら2行目以降に * * * が出ます。",
       "imageNote": "ダイヤモンド型4台ルータ＋TFTP 10.1.6.2",
       "image": "images/figures/ch03_q11.png"
     },
@@ -229,7 +240,7 @@
         "E"
       ],
       "selectCount": 1,
-      "explanation": "正解: E\n\n蛉PI14通常、スイッチ(またはル-タ)の設定で最初に行うことは、識別情報となる名前を付けることです。\nスイッチに名前を付けることで、管理者はネットワ-ク内でスイッチを一意に識別することができ、管理が容易になります。\n機器の名前はホスト名として設定し、常にフロンプトの先頭に表示されます。\nこれにより、たとえはnetを使用して遠隔操作をする管理者は、自分がどのスイッチに対して作業をしているかを確認できます。\nスイッチのホスト名は、デフォルトでは「Switch」になっています。\nホスト名をはかの名前に変更するには、グローバルコンフィギュレーシンモードChostnameコマンドを使用します(E)O選択肢A、B、Dは不正なコマンド、選択肢Cは名前とにアドレスのマッピンク情報を登録しておき、05で名前解決を行うためのコマンドです。",
+      "explanation": "正解: E\n\n通常、スイッチ（またはルータ）の設定で最初に行うのは識別情報となる名前付けです。ホスト名はプロンプト先頭に表示され、Telnetなどで遠隔操作する際にどの機器か判別しやすくなります。デフォルトのホスト名は「Switch」です。\n変更にはグローバルコンフィギュレーションモードで hostname <name> を使います（E）。A、B、Dは不正なコマンド、Cの ip host は名前とIPのマッピング登録（名前解決用）です。",
       "imageNote": null
     },
     {
@@ -246,12 +257,12 @@
         "E"
       ],
       "selectCount": 1,
-      "explanation": "正解:E・P114蛉PI13t「a(erouteコマンドを使用すると、パケットが宛先に到着するまでのルート(通過するルータ)を確認することができます。\nCscoIOSでは、tracerouteにUDPデータグラムを利用してIPヘッダ内のTTL値を1ずつ増加させながら、指定したアドレスまでのルートを確認します。\n宛先途中のルータは、幵L値が0になるとてMP時間趨過メッセ-ジを送信し、最終の宛先ではにMPボ-ト到達不能メッセージを送信してトレースが終了したことを通知します。\ntraceroutezマンドを実行したデバイスは、受け取った(MP時間趨過メッセージの送信元アドレスを記録し、その結果によってパケットが宛先に到達するまでに使用したルートを確認します。\n出力結果から、RIで実行したTFTPサーバへのトレースは、トレース結果の1行目から「10。\n1主2」(R3)→2行目「10亠52」(R4)を経由してTFTPサ-バへ送信されたことがわかります(B)。\nなお、パケットが途中のR3で破棄される場合、トレースの2行目以降にはタイムアウトを示すに☆勹が表示されます。\nスイッチにIPアドレスを設定すると、スイッチをリモート筐理できるようになります(E)。\nたとえば、離れた場所からnetやSSHでスイッチへ管理アクセスしたり、SNMPを使用してスイッチに関する情報の収集や監視を行ったりすることができます。\nスイッチによるフレームの転送はMACアドレスを基に行われるため、同じLAN(ブロードキャストドメイン)に接続されたホスト間のフレームを転送して相互通信できるようにするために、IPアドレスは必要ありません(B)。\nデフォルトゲートウェイを提供できるのはルーティングデバイス(ルータやレイヤ3スイッチ)です(A)。\nまた、スイッチロPアドレスを割り当てることとARPやVLANは、直接関係ありませんに、D)。",
+      "explanation": "正解: E\n\nスイッチにIPアドレスを設定すると、離れた場所からTelnet／SSHで管理アクセスしたり、SNMPで監視したりといったリモート管理が可能になります（E）。\nフレーム転送はMACアドレスに基づくため、同一LAN上のホスト間通信のためにスイッチへIPは不要です（B）。デフォルトゲートウェイをホストへ提供するのはルータ等のルーティングデバイスです（A）。ARP応答やVLAN機能の実装とも直接関係ありません（C、D）。",
       "imageNote": null
     },
     {
       "id": 14,
-      "question": "Catalyst 2960スイッチにIPアドレスを設定する場所は次のどれですか。",
+      "question": "Catalyst 2960スイッチに対してIPアドレスを設定します。スイッチのどこにIPアドレスを設定しますか。",
       "choices": {
         "A": "イーサネットインターフェイス",
         "B": "コンソールポート",
@@ -263,12 +274,12 @@
         "D"
       ],
       "selectCount": 1,
-      "explanation": "正解: D\n\nP114catalyst2960シリ-ズを含むレイヤ2スイッチが持つイーサネットインターフェイスはスイッチボートであり、レイヤ3のPアドレスを割り当てることはできません(A)O代わりに、スイッチ内部に用意された仮想的な管理インターフェイスにIPアドレスを割り当てます(D)O朝taツstスイッチにはデフォルトでVLANIの管理インターフェイスが用意されています。\nコンソール(B)、VTY(c)、AUX(E)はスイッチに対して管理アクセス(番理接続)を行うためのホートであり、IPアドレスを設定することはできません。\n・スイッチでは、仮想的に用意された管理インターフェイスロPアドレスを設定する",
+      "explanation": "正解: D\n\nCatalyst 2960などのレイヤ2スイッチが持つイーサネットインターフェイスはスイッチポートであり、レイヤ3のIPアドレスは割り当てできません（A）。代わりに、スイッチ内部の仮想的な管理インターフェイス（デフォルトはVLAN 1）にIPを割り当てます（D）。\nコンソール（B）、VTY（C）、AUX（E）は管理アクセス用の回線で、ここにIPを設定することはできません。",
       "imageNote": null
     },
     {
       "id": 15,
-      "question": "新規Catalystスイッチに異なるネットワークからTelnet接続するために必要な設定は次のどれですか。（3つ選択）",
+      "question": "新規導入したCatalystスイッチに対して、ネットワーク管理者は異なるネットワークからTelnet接続する必要があります。スイッチに必要な設定は次のどれですか。（3つ選択）",
       "choices": {
         "A": "コンソールパスワードの設定",
         "B": "ポートセキュリティの設定",
@@ -284,7 +295,7 @@
         "F"
       ],
       "selectCount": 3,
-      "explanation": "正解: D、E、F\n\nD、E、FP115蛉PI14ホストAとSW2の間にルータが接続されているため、異なるネットワーク間の通信になります。\nリモートネットワークとの通信にはコPアドレスとテフォルトゲートウェイの設定が必要になります。\nCat引ystスイッチにはテフォルトでVLANIの筐理インターフェイスが存在し、無効になっています。\nVLANの管理インタ-フェイスロPアドレスを割り当てて使用するには、次のコマンドで設定します。\nー構管理インターフェイスの設定(config)#interfacevlanくvlan-id>(config-(f)#ipaddressくip-address>くsubnet-mask>(config-if)#noshutdown物デフォルトゲートウェイの設定(config)#ipdefault-gatewayくip-address>テフォルトケートウェイのIPアドレス・ip-addressデフォルトゲ-トウェイは、所属するネットワ-ク上のル-タインタ-フェイスです。\nつまり、5W2のテフォルトケ-トウェイはル-タのFa1インタ-フェイス(192.1682254)になります。\n以上から、選択肢Eが正しい設定です。\nなお、Aはデフォルトケートウェイと設定モードが間違っています。\nBはテフォルトゲートウェイのコマンドが間違っています。\n(とDは設定モードが間違っています。\n・スイッチのPアドレスは理インターフェイスで設定デフォルトケートウェイはグローバルコンフィギュレーションモー",
+      "explanation": "正解: D、E、F\n\n異なるネットワークから新規CatalystスイッチへTelnet接続するには、管理用IPアドレス（F）、リモート到達のためのデフォルトゲートウェイ（D）、およびVTYパスワードなどTelnet受け入れ設定（E）が必要です。\nコンソールパスワード（A）やポートセキュリティ（B）、MACアドレス設定（G）は必須ではありません。VLANインターフェイスはデフォルトでVLAN 1が存在するため、新規作成（C）は必須ではありません。",
       "imageNote": null
     },
     {
@@ -301,7 +312,7 @@
         "E"
       ],
       "selectCount": 1,
-      "explanation": "正解:E異ネットワーク通信には管理VLANのIPと同一LAN上ルータIF(192.168.2.254)をdefault-gatewayに設定。",
+      "explanation": "正解: E\n\nホストAからSW2への通信はルータを挟む異ネットワーク間通信です。レイヤ2スイッチでは物理ポートにIPを付けず、管理VLAN（通常VLAN 1）にIPを割り当て、所属LAN上のルータIFをデフォルトゲートウェイにします。SW2側LANのルータIFは192.168.2.254なので、vlan 1にIP、グローバルで ip default-gateway 192.168.2.254、あわせて no shutdown が必要です（E）。",
       "imageNote": "HostA-SW1-R(Fa0 192.168.1.254/Fa1 192.168.2.254)-SW2"
     },
     {
@@ -318,8 +329,9 @@
         "A"
       ],
       "selectCount": 1,
-      "explanation": "正解: A\n\nPI16朝t引ystスイッチに設定したデフォルトゲートウェイはshOWrunning-(onfigコマンドで確認できます(A)。\n【showrunning-configコマンドの出力例】SW2#showrunning-config@é〕Buildingconfiguration.Currentconfiguration:763bytesFCS(FrameCheckSequence)には、CRC値と呼ばれる値が格納されています。\n(R(値は、宛先アドレス、送信元アドレス、タイプ、データの各フィールドから算出した値です。\nスイッチはフレームを受信すると自身でもCRC値を計算し、受信したCRC値と-致しない場合はエラーが発生したと判断してフレームを破棄します。\nこれをCRC工ラ-といいます。\n(RC工ラ-の原因としては、Nてやケーブルの不良などの物理的な問題のほかに全二重/半二重の不一致(テュフレックスの不一致)などが挙げられます。\nエラーをいくつ検出したかは、スイッチのインターフェイスの統計情報の以下のカウンタで確認することができます。\n・input0「5カウンタ(D)•runts、giants、CRC、frame、0V0「「un、ignoにdなどのエラーの合計値が表示されるCRCカウンタ(E)てRC値が一致しない場合にカウントされる【インターフェイスの統計情報の出力例】Switch#showinterfaces匡亟」FastEthernet0/1is叩,lineprotocolisup(connected)HardwareisLance,addressis000d.f32e.2閥1(bia000d.f32e.2701)BN1圓圓0iしDLY1000usec,reliability255/255,txload1/255,rxload1/255EncapsulationARPA,lOOPbacknotsetKeepaliveset(10sec)Full-duplex.100/sくOUtUtornitted>Received956broadcasts,0runts.0giants.0throttles0inuterrors,0CRC.0frame,0overrun,0ignored,0abort會input町「0カウンタと(カウンタ0watchdog,0multicast,0pauseinput0inputpacketswithdribbleconditiondetectedくoutut01nitted>その他の選択肢の内容は次のとおりです。\n・BW(A)Bandwidth(帯域幅)の値が表示される。\n単位はkbps・DLY⑧•Delay(遅延)の値が表示される。\n単位はマイクロ秒・runts(C)•・・最小サイズ未満のフレーム(ィーサネットの場合は64バイト未満)を受信すると、スイッチは正常なフレームでないと判断し破棄する。\nruntsには破棄したフレーム数が表示される",
-      "imageNote": null
+      "explanation": "正解: A\n\nCatalystスイッチに設定したデフォルトゲートウェイは show running-config で確認できます（A）。選択肢B、C、Eではデフォルトゲートウェイは表示されず、Dは不正なコマンドです。",
+      "imageNote": null,
+      "explanationImage": "images/figures/ch03_q17_ans.png"
     },
     {
       "id": 18,
@@ -336,8 +348,9 @@
         "E"
       ],
       "selectCount": 2,
-      "explanation": "正解:D、E設問の条件に合う選択肢を整理します。\n【正解の要点】・(D)inputerrors・(E)CRC【ほかの選択肢】・(A)BW→設問の条件・用語定義と一致しないため不正解。\n・(B)DLY→設問の条件・用語定義と一致しないため不正解。\n・(C)runts→設問の条件・用語定義と一致しないため不正解。",
-      "imageNote": null
+      "explanation": "正解: D、E\n\nFCS（Frame Check Sequence）にはCRC値が格納され、受信側が再計算して不一致ならエラーと判断してフレームを破棄します（CRCエラー）。原因はNIC／ケーブル不良のほか、全二重／半二重の不一致などです。\n検出数はインターフェイス統計の input errors（各種エラー合計）（D）と CRC（CRC不一致）（E）で確認できます。BW／DLYは帯域・遅延、runtsは最小サイズ未満フレームのカウンタです。",
+      "imageNote": null,
+      "explanationImage": "images/figures/ch03_q18_ans.png"
     },
     {
       "id": 19,
@@ -359,7 +372,7 @@
         "E"
       ],
       "selectCount": 4,
-      "explanation": "正解: A、B、C、E\n\nA、B、C、E蛉PI16showinterfacesstatusコマンドは、スイッチボートの要約情報をリスト表示します。\n3列目の「status」は、ボートの状態を示しています。\n・・ケ-ブルが接続されてリンクアッフの状態・connected・・ケープしが接続されていない(または接続先の電源がオフ)・notconnect•・・shutdownコマンドで管理的に無効・disabled以上から、選択肢DとFの説明は間違っていることがわかります。\n4列目の「Vlan」は、アクセスポートの場合はそのボートに対応付けられているVLANを表示し、トランクホ-トとして動作している場合は「trunk」と表示されます。\nしたがって、選択肢AとBは正しい記述です。\n5列目の「D叩に」は、ニ重モ-ドを示しています。\n。\n・d叩厄xf訓コマントで全二重に設定••duplexhalfコマンドで半二重に設定・halfオートネゴシェーション機能が有効(テフォルト)・autO•・オ-トネゴシェ-ションの結果、全一重になっている・a諏川・オ-トネゴシェ-ションの結果、半二重になっている・a-half6列目「Speed」は、速度を示しています。\n・・speed100コマンドで100MbP5に設定・100・・speed10コマンドで10Mbpsに設定・10・・オートネゴシェーシン機能が有効(デフォルト)・ヨutO・・・オートネゴシェーシンの結果、100MbP5になっている・+100二重モードと速度はデフォルトで「auto」になっています。\nF/1の「a-fuIlJと「ナ100」はネゴシェーションの結果を示しているため、選択肢Eは正しい記述です。\n全二重通信ではコリジョンは発生しません。\nFa0/2は全二中で動作しているため、選択肢(は正しい記述です。\nスイッチボートにハプを接続すると半二重になります。\nFa0/4は全二重として動作しているため選択肢Gは間違っています。",
+      "explanation": "正解: A、B、C、E\n\nshow interfaces status はスイッチポートの要約を一覧表示します。\n・Status……connected／notconnect／disabled など。Fa0/5はconnectedなので「ケーブル未接続」（D）は誤り。Fa0/6はnotconnectで、shutdownならdisabledになるため（F）も誤り\n・Vlan……アクセスならVLAN番号、トランクならtrunk。Fa0/1はアクセス（A）、Fa0/2はトランク（B）\n・Duplex／Speed……a-full／a-100はオートネゴ結果の全二重／100Mbps（E）。全二重ではコリジョンは発生しないためFa0/2の（C）も正しい\nハブ接続なら半二重になりやすいが、Fa0/4は全二重なので（G）は誤り。",
       "imageNote": "SW1#show interfaces status 表形式",
       "image": "images/figures/ch03_q19.png"
     },
@@ -382,7 +395,7 @@
         "G"
       ],
       "selectCount": 4,
-      "explanation": "正解: A、B、F、G\n\n・PI17MACアドレステーブルに学習されるアドレスには、次の2種類のタイプがあります。\n145144﻿第全二重の設定・MACアドレステーブルには、VLAN番号、MACアドレス、学習タイプ、ポート番号が含まれる",
+      "explanation": "正解: A、B、F、G\n\nMACアドレステーブルにはVLAN番号、MACアドレス、学習タイプ、ポート番号が格納されます（B）。学習タイプはダイナミックとスタティックがあり、ダイナミックは再起動で消去されます（A）。確認は show mac-address-table（または show mac address-table）で、show address-table（C）ではありません。デフォルトエージングタイムは300秒で50秒ではありません（D）。ブロードキャストFFFF.FFFF.FFFFはテーブルに登録されません（E）。1ポートに複数MACを登録でき（F）、最大サイズ超過時は空きができるまで新宛先フレームはフラッディングされます（G）。",
       "imageNote": null
     },
     {
@@ -398,7 +411,7 @@
         "C"
       ],
       "selectCount": 1,
-      "explanation": "正解: C\n\nPI1800107b9832a(のMAC(アドレスは、MACアドレステーブルに登録されていません。\nこの宛先MACアドレスのフレームを受信した場合、スイッチは受信したポートを除くすべてのポートからフレームを転送(フラッディング)します)。\n旧電話",
+      "explanation": "正解: C\n\n0010.7b98.32ac はMACアドレステーブルに未登録です。未知のユニキャスト宛フレームを受信したスイッチは、受信ポートを除くすべてのポートへフラッディングします（C）。破棄（A）、デフォルトゲートウェイ転送（B）、ARPリクエスト送信（D）ではありません。",
       "imageNote": "show mac-address-table、該当MACなし"
     },
     {
@@ -415,7 +428,7 @@
         "D"
       ],
       "selectCount": 1,
-      "explanation": "正解: D\n\n・PI18電力も供給UTPケ-プしにより電力も供給することで、IP電話などの機器に電源ケ-ブルを接続する必要がなくなり、配線の煩わしさが軽減されます。\nP。\nEの技術は、IEEE8023afおよびにEE802.3atで標準化されています(E)。\nc阯。\n製品では、P。\nE接続が可能なボートに対して、供給する電力の上限値(しきい値)を設けることができます。\n障害などにより受電テパイスがしきい値を超えた電力を要求してきた場合、該当ポートをシャットタウン処理し、ポートの状態を「e「r-dlsabled」にできます。\n「err-disabled」とはポートを無効にした状態のことで、電力供給やデータ転送などが停止しますに、D)OMACアドレステープルに学習されたアドレスは、そのアドレスへの参照が一定時間発生しないと削除されます。\nこの時間を工-ジングタイムといいます。\n工ージンクタイムのテフォルトは3秒(5分)です(D)O",
+      "explanation": "正解: D\n\n学習されたMACは一定時間参照がないと削除されます。この時間をエージングタイムといい、デフォルトは300秒（5分）です（D）。",
       "imageNote": null
     },
     {
@@ -432,8 +445,9 @@
         "C"
       ],
       "selectCount": 1,
-      "explanation": "正解: C\n\n・PI19工ージングタイムを変更するには、mac-address-tableaging-timeコマンドを使用します)。\n以下は、エージンクタイムを1,800秒にする場合の使用例です。\n【エージングタイムの変更例】switch#configureterminalswitch(config)#mac-address-tableaging-time1800匡国",
-      "imageNote": null
+      "explanation": "正解: C\n\nエージングタイムの変更には mac-address-table aging-time コマンドを使います（C）。例: (config)# mac-address-table aging-time 1800",
+      "imageNote": null,
+      "explanationImage": "images/figures/ch03_q23_ans.png"
     },
     {
       "id": 24,
@@ -449,7 +463,7 @@
         "E"
       ],
       "selectCount": 1,
-      "explanation": "正解: E\n\nPI19接続される機器同士で速度と通信モ-ド(二重モ-ド)が合っていないと、正しく通信することができません。\nオートネゴシェーションは、接続している2つのポート同士が対応している通信規格や通信モードの違いを自動的に判定し、最適な設定で通信を行うための機能です。\nスイッチボートは、テフォルトでオートネコシェーションが有効になっています。\n固定で全ニ重に設定するには、次のコマンドを使用します。\n14/146﻿29.",
+      "explanation": "正解: E\n\n接続機器同士で速度・二重モードが合っていないと正しく通信できません。スイッチポートはデフォルトでオートネゴシエーション有効です。固定で全二重にするには (config-if)# duplex full を使います（E）。",
       "imageNote": null
     },
     {
@@ -467,7 +481,7 @@
         "D"
       ],
       "selectCount": 2,
-      "explanation": "正解: B、D\n\n蛉P119PoE(poweroverEthernet)は、UTPケ-フル上で電力を供給するための技術です(A、B)。\n【p。\nEの使用例】",
+      "explanation": "正解: B、D\n\nPoE（Power over Ethernet）はUTPケーブル上で電力を供給する技術です（B）。IEEE 802.3af／802.3atなどで標準化されており、Cisco独自技術ではありません（Eは誤り）。受電デバイスが設定しきい値を超える電力を要求すると、ポートをシャットダウンして err-disabled にできます（D）。しきい値より少ない消費で落とすわけではありません（C）。PPPとは無関係です（A）。",
       "imageNote": null
     },
     {
@@ -484,7 +498,7 @@
         "C"
       ],
       "selectCount": 1,
-      "explanation": "正解: C\n\nP12005(0ルータに電源を投入すると、最初にPOST(Power-On5醂Test:電源投入時自己診断テスト)によるハードウェアのテストが行われ、問題がなけれOSのロードを開始します(0。\nNVRAMは不揮発性ランダムアクセスメモリで、ル-タのコンフィギュレションファイルの格納に利用されます(D)Oル-タの起動時にstapイ。\nnfigが存在しない場合、セットアッフモードでの設定を開始するか確認のメッセージを表示します(B)OSTP(SpanningTreeP「0t0((l)はフレームのループを回避してスイッチによる冗長ネットワークを維持するためのレイヤ2プロトコルです(A)cPoE(PoweroverEthernet)は、LANケープルを利用して電力を供給する技術です(E)。",
+      "explanation": "正解: C\n\nCiscoルータに電源を投入すると、最初にPOST（Power-On Self Test）でハードウェアを自己診断し、問題がなければIOSのロードを開始します（C）。NVRAMはコンフィグ格納用メモリ（D）、SETUPはstartup-configがない場合の初期設定対話（B）、STPはループ回避のL2プロトコル（A）、PoEはLANケーブル給電（E）です。",
       "imageNote": null
     },
     {
@@ -501,24 +515,25 @@
         "B"
       ],
       "selectCount": 1,
-      "explanation": "正解: B\n\nP121P120ルータのインターフェイスは、DHCPクライアントに設定することが可能です。\nインターネットに接続するルータのインターフェイスに対して、DHCPクライアントの設定を割り当てると、ISPからグローバルⅣアドレスが配市されるようになります。\nルータのインタ-フェイスをDHCPクライアントにするには、ipaddressdh(pコマンドを使用します。\n【ipaddressdh(pの使用例】Router(config)#interfacefastethernet0/0巨三Router(config-if)#ipaddressdhcpト。\n新・この例の場合、showiplnte虚(0b「にfの出力は次のようになります。\n【shOWipinterfaceb「iefの出力例】Router#sh0w地interface↓ⅱef匡lnterfaceIP-AddressOK?MethodStatusFastEthernet0/010コ.l.11YESDHCPDH(pサーバから會會MethodはDHCP割り当てられたⅢアドレスSerialC/0YESadministrativelydOwndOwnunassignedunset0“0ルータのイーサネットインターフェイスは、工場出荷時で以下のような設定になっています。\n【showrunning-configの出力(工場出荷時)】くoutputomitted>interfaceFaStEthernet0/0noipaddressshutdownduplexautOspeedautO",
-      "imageNote": null
+      "explanation": "正解: B\n\nCiscoルータのイーサネットインターフェイスは、工場出荷時に次のような設定です。IPアドレスは未設定（no ip address）（Cは誤り）、インターフェイスは shutdown（B）、speed／duplex は auto（A、D、Eは固定値ではない）です。したがって設定されているコマンドとして正しいのは shutdown です（B）。",
+      "imageNote": null,
+      "explanationImage": "images/figures/ch03_q27_ans.png"
     },
     {
       "id": 28,
-      "question": "ルータFa0にIPアドレス192.168.1.62/27を割り当てるコマンドは次のどれですか。",
+      "question": "ルータのFa0インターフェイスにIPアドレス192.168.1.62/27を割り当てるためのコマンドは次のどれですか。",
       "choices": {
-        "A": "ip address 192.168.1.62 255.255.255.240",
-        "B": "ip address 192.168.1.62 mask 255.255.255.240",
-        "C": "address 192.168.1.62 255.255.255.224",
-        "D": "ip address 192.168.1.62/27",
-        "E": "ip address 192.168.1.62 255.255.255.224"
+        "A": "(config)#interface fastethernet 0\n(config-if)#ip address 192.168.1.62 255.255.255.240",
+        "B": "(config)#interface fastethernet 0\n(config-if)#ip address 192.168.1.62 mask 255.255.255.240",
+        "C": "(config)#interface fastethernet0\n(config-if)#address 192.168.1.62 255.255.255.224",
+        "D": "(config)#interface fastethernet 0\n(config-if)#ip address 192.168.1.62/27",
+        "E": "(config)#interface fastethernet0\n(config-if)#ip address 192.168.1.62 255.255.255.224"
       },
       "answer": [
         "E"
       ],
       "selectCount": 1,
-      "explanation": "正解: E\n\n・P120ルータのインタ-フェイスに対す箚Pアドレスの設定には、次のコマンドを使用します。\nー構インターフェイスの設定モードへ移行(config)#interfaceくinterface-id>物Ⅲアドレスの設定(config-if)#ipaddressくip-address>くsubnet-mask>選択肢はすべて適切にFa0インターフェイスコンフィギュレーションモードへ移行しています(インターフェイス名とポート番号の間のスペースは省略が可能)。\n選択肢B、c、DはIPアドレス設定の構文が間違っています。\nフレフィックス長「/2刀に該当するサブネットマスクは255フ55255224です(A、E)。\nなお、インターフェイスを無効化している場合は、noshutdownコマンドで有効化する必要があります。",
+      "explanation": "正解: E\n\nインターフェイスへのIP設定は (config-if)# ip address <ip> <subnet-mask> です。／27のマスクは255.255.255.224なので、Eが正しい構文とマスクの組み合わせです。Aはマスクが／28相当（.240）で誤り、Bは mask キーワードが不正、Cは address だけでは不正、DのCIDR表記（／27）はこのコマンドでは使えません。",
       "imageNote": null
     },
     {
@@ -535,12 +550,13 @@
         "C"
       ],
       "selectCount": 1,
-      "explanation": "正解: C\n\n設問の条件に合う選択肢を整理します。\n【正解の要点】\n・(C) ip address dhcp\n【ほかの選択肢】\n・(A) ip address 0.0.0.0 255.255.255.255 → 設問の条件・用語定義と一致しないため不正解。\n・(B) ip address 0.0.0.0 0.0.0.0 → 設問の条件・用語定義と一致しないため不正解。\n・(D) ip dhcp-client → 設問の条件・用語定義と一致しないため不正解。\n・(E) ip default-gateway → 設問の条件・用語定義と一致しないため不正解。",
-      "imageNote": null
+      "explanation": "正解: C\n\nルータインターフェイスをDHCPクライアントにするには (config-if)# ip address dhcp を使います（C）。ISPなどからグローバルアドレスを自動取得する用途で使います。",
+      "imageNote": null,
+      "explanationImage": "images/figures/ch03_q29_ans.png"
     },
     {
       "id": 30,
-      "question": "シリアルインターフェイス状態①～④それぞれに当てはまる説明をすべて選択。①up/up ②up/down ③admin down/down ④down/down",
+      "question": "シリアルインターフェイスの状態①～④それぞれに当てはまる説明をすべて選択してください。",
       "choices": {
         "A": "pingが成功する",
         "B": "ローカルでインターフェイスを無効にしている",
@@ -562,8 +578,9 @@
       ],
       "type": "grouped",
       "selectCount": 7,
-      "explanation": "正解: D、E、F、H、B、C、G\n\n①D②E、F、H③B④C、GP121showinterfacesコマンドやshowipinterfacebⅱefコマンドでは、インターフェイスの状態を確認することができます。\nshowinte「facesコマンドでは、カンマ(.)を挟んで左側にインターフェイスの物理層レベルの状態が表示されます。\nこれがシリアルインターフェイスの場合、対向の機器からキャリア検知信号を受信しているかどうかを示します。\n一方、カンマの右側はテータリンク層レベルの状態を表しています。\nここでは、キ-プアライプが受信されているかどうかを示しています。\n【インターフェイスの状態の例】R1#showinterfacesseria10/0匠Seria10/0isup.lineprotocolis叩これら2つの情報の組み合わせには、次の4種類があります。\nやアドレスの設定(config-if)#ipaddressくip-address>くsubnet-mask>",
-      "imageNote": "①～④の状態文字列は問題文参照"
+      "explanation": "正解: D、E、F、H、B、C、G\n\nshow interfaces では「物理層状態, line protocol is データリンク層状態」の形で表示されます。シリアルでは左側がキャリア検知、右側がキープアライブ等のデータリンク状態を示します。\n①up/up……物理・データリンクとも正常。レイヤ2通信が可能（D）。ping成功（A）はL3の話なので該当しない\n②up/down……物理は正常だがデータリンクに問題。カプセル化不一致（E）、クロック未設定（F）、キープアライブなし（H）など\n③administratively down/down……ローカルでshutdownされている（B）\n④down/down……物理層異常。ケーブル不良・未接続（G）、対向側shutdown（C）、対向電源オフなど",
+      "imageNote": "①up/up ②up/down ③administratively down/down ④down/down",
+      "explanationImage": "images/figures/ch03_q30_ans.png"
     },
     {
       "id": 31,
@@ -579,7 +596,7 @@
         "D"
       ],
       "selectCount": 1,
-      "explanation": "正解: D\n\nインターフェイスのスデータス(状態)が「administrativelydown.linep「0t0にsdown」の場合、shutdownコマンドによって管理的に無効に構成されています(D)(解答30を参照)。\n選択肢Bやcのときは「叩ⅡineprotocoISd。\nwn」になります。\nEのときは「d。\nwn.linep「0t00dlsdown」になります。\nシリアルインターフェイスのカフセル化タイフはデフォルトでHDLCになっています(A)。",
+      "explanation": "正解: D\n\n「administratively down, line protocol is down」は shutdown により管理的に無効化されている状態です（D）。カプセル化不一致やキープアライブ未受信は通常 up/down、対向電源オフやケーブル断は down/down になります。シリアルのカプセル化デフォルトはHDLCです。",
       "imageNote": null
     },
     {
@@ -597,7 +614,7 @@
         "D"
       ],
       "selectCount": 2,
-      "explanation": "正解: A、D\n\nA、DP122インターフェイスに設定した丨pアドレスとサプネットマスクを確認するには、showrunning-configコマント(A)や、howp「0t0(0コマンド(D)を使用します。\n【showrunning-configコマンドの出力例】RT1#shOWrunning-config[$éé]Buildingconfiguration.Currentconfiguration:1331bytes!Lastconfigurationchangeat08:34:41UTCMonSep82014version15.1くoutputomitted>interfaceFastEthernet0192.168.1.62255.255.255.224判PアドレスとサプネットマスクspeedautOfull-duplexinterfaceFastEthernet1noipaddressshutdownduplexautOspeedautOインターフェイスの4つの状態をしつかり理解しておきましよう。",
+      "explanation": "正解: A、D\n\nインターフェイスに設定したIPとサブネットマスクを確認できるのは show running-config（A）と show protocols（D）です。show ip interface brief はIPと状態は出ますがマスクは出ません。show startup-configは保存済み設定、show fastethernet 0 は不正です。",
       "imageNote": null
     },
     {
@@ -619,7 +636,7 @@
         "D"
       ],
       "selectCount": 4,
-      "explanation": "正解: A、B、C、D\n\nルータのインターフェイスの状態を確認できるのは、次のコマンドです。\n・showinterfaces(A)・shOWipinterface(()・showipinterfacebrief(D)・showprotocols(B)",
+      "explanation": "正解: A、B、C、D\n\nルータインターフェイスの状態確認に使えるのは show interfaces（A）、show protocols（B）、show ip interface（C）、show ip interface brief（D）です。show running-configは設定確認用、show ip protocolsはルーティングプロトコル用、show interfaces briefは不正です。",
       "imageNote": null
     },
     {
@@ -637,12 +654,12 @@
         "E"
       ],
       "selectCount": 2,
-      "explanation": "正解: B、E\n\nB、EP123朝t引Y5t2960(レイヤ2スイッチ)のボートおよびルータのインターフェイスには、次のような特徴の違いがあります。\n【朝taツ5t2960のポート】・物理ボートにはIPアドレスを割り当てることはできない(D)・Telnet/SSHなどの筐理目的で、スイッチ全体に筐理用のPアドレスを割り当てることができる(E)・物理ポートのテフォルトはn。\nshutd。\nwnである(A、B)【ルータのインタ-フェイス】・インターフェイスごとロPアドレスを割り当てることができる(E)・インターフェイスのテフォルトはshutdownである(A、B、C)153152﻿【レイヤ3転送(ルータ)】宛先IPアドレス送信元IPアドレス",
+      "explanation": "正解: B、E\n\nCatalyst 2960（L2）の物理ポートはデフォルトで no shutdown、IPはポートごとではなくスイッチ全体（管理IF）に1つ割り当てます。ルータの物理IFはデフォルトで shutdown、IFごとにIPを割り当てます。したがって B と E が正しいです。",
       "imageNote": null
     },
     {
       "id": 35,
-      "question": "Catalyst2960スイッチ①とルータ②の特徴として正しいものを3つずつ選択。",
+      "question": "Catalyst 2960スイッチ①とルータ②の特徴として正しいものを、それぞれ3つ選択してください。",
       "choices": {
         "A": "レイヤ3転送",
         "B": "レイヤ2転送",
@@ -661,8 +678,9 @@
       ],
       "type": "dual_group",
       "selectCount": 6,
-      "explanation": "正解: B、D、E、A、C、F\n\n①B、D、E②A、C、F蛉P123スイッチとルータのキな違いは、テータの転送方式です。\nスイッチでは、受信フレームのイーサネットヘッタ(レイヤ2ヘッダ)の宛先MACアドレスをチェックし、該当ボートに転送します。\n転送先を決定するためのバラメータがレイヤ2ヘッダのアドレスなので、この転送をレイヤ2転送といいます(①=B)Oレイヤ2スイッチの物理ポートは、すべてレイヤ2転送を行うボートです。\nこのレイヤ2転送を行う際に参照するテ-ブルがMACアドレステ-プしです(①(E)Oレイヤ2転送を行うポートをレイヤ2ポートまたはスイッチボートといい、デフォルトはnoshutdownです(①=D)O【レイヤ2転送(スイッチ)】宛先MACアドレス送信元MACアドレス",
-      "imageNote": null
+      "explanation": "正解: B、D、E、A、C、F\n\nスイッチとルータの主な違いは転送方式です。\n①Catalyst 2960スイッチ……宛先MACに基づくレイヤ2転送（B）、デフォルト no shutdown（D）、転送時にMACアドレステーブルを参照（E）\n②ルータ……宛先IPに基づくレイヤ3転送（A）、デフォルト shutdown（C）、転送時にルーティングテーブルを参照（F）",
+      "imageNote": "①スイッチ向けの特徴を3つ、②ルータ向けの特徴を3つ選択（合計6つ）",
+      "explanationImage": "images/figures/ch03_q35_ans.png"
     },
     {
       "id": 36,
@@ -682,7 +700,7 @@
         "E"
       ],
       "selectCount": 2,
-      "explanation": "正解: C、E\n\nC、E蛉P124設問の図はRT2のSO/0/0インターフェイスでRTIと接続していることを示しています。\n出力はshowipinterfacebriefコマンドのものです(A、B、0。\nこのコマンドはインターフェイスの要約情報を表示します。\nSeⅱa℃/0/0インタ-フェイスのstatus列を確認すると「adrnnistrativelydown」と表示され、管理的に無効化されていることがわかります。\nこの問題を解決するために、ますはn。\nshutdownコマンドを実行してRT2のSO/0/0インターフェイスを有効化する必要があります(E、F、G、H)Oなお、shutdownは管理的に無効化するためのコマンドです(D)。\nレイヤ2ポーL2ヘッダL3ヘッダロMACアドレステーカレMACアドレスaa01:bb02℃C03faO/1aa01:bb04℃C05faO/2ルータでは、受信バケットのIPヘッダ(レイヤ3ヘッタ)の宛先IPアドレスをチェックし、該当インターフェイスに転送します。\n転送先を決定するためのバラメータがレイヤ3ヘッタのアドレスなので、この転送をレイヤ3転送といいます(②=A)Oルータの物理インターフェイスは、すべてレイヤ3転送を行うインターフェイスです。\nこのレイヤ3転送を行う際に参照するテープルがルーティンクテーブルです(②(F)Oルータの物理インタ-フェイスのデフォルトはshutdownです(②=0。\n宛先MACアドレスで次の転送先を決定そのとき参照するのがMACアドレステーカレ",
+      "explanation": "正解: C、E\n\n図の出力は show ip interface brief です（C）。Serial0/0/0 の Status が administratively down なので、管理的に無効です。解決には Serial0/0/0 で no shutdown を実行します（E）。shutdownは無効化、カプセル化変更やIP変更、ケーブル交換はこの出力だけでは第一選択ではありません。",
       "imageNote": "RT2 S0/0/0 administratively down",
       "image": "images/figures/ch03_q36.png"
     },
@@ -703,7 +721,7 @@
         "C"
       ],
       "selectCount": 3,
-      "explanation": "正解: A、B、C\n\n次のコマンドは、0“0ルータでネットワークの接続トラブルを確認する際に使用されます。\n・ping(A)甲の到達可能性を確認する・showinterfaces(B)・インターフェイスのPアドレスや状態を確認する・showiproute(0・-ルーティングテ-プしを確認するshowterminal(D)は、タ-ミナルコンフィギュレ-ションとヒストリバッフアサイスを表示します。\nネットワーク接続トラブルの確認はできません。\nt「acert(E)とipconfig(F)は、WindowsPCのコマンドフロンフトで使用されるコマンドであり不正解です。\n155154﻿FaO/1F20",
+      "explanation": "正解: A、B、C\n\nCiscoルータで接続トラブル確認に使えるのは ping（到達性）（A）、show interfaces（IFのIPや状態）（B）、show ip route（ルーティングテーブル）（C）です。show terminalは端末設定表示、tracert／ipconfigはWindowsコマンドです。",
       "imageNote": null
     },
     {
@@ -722,7 +740,7 @@
         "B"
       ],
       "selectCount": 2,
-      "explanation": "正解: A、B\n\n蛉P125デュプレックス不一致!全二重で動作半二重で動作※テュプレックス不一致でも、リンクはアップしているため通信は可能SWIがデータを送信している最中でも、RTIは全二重で動作しているためデタの送受信が可能です。\nただし、半二重側ではデータの送信中に受信を検出した場合、CSMA′CDによってコリジョンが発生したと認識し、ジャム信号を送信します。\nRTIのFインターフェイスでジャム信号を受信した場合工RC(巡回冗長検査)でエラーが検出されます。\n20行目の「5CRC」は、ジャム信号の受信によってCRCエラーカウンタか増加したと考えられます(F)。\n11行目の[Lastclearingof\"show・猷0「fa(0\"countersnever」は、RTIのFa0インターフェイスはカウンタを一度もクリアしていないことを示しています(D)。\nなお、インターフェイスのカウンタ(統計情報)は、特権モードからclearcounters<interface-id>コマンドを実行することによって0にリセットできます。\nその場合、「Lastclearingof\"showinterfacé'counters00:02:29」のように、最後にクリアしてからの経週時間が表示されます。\nshowipinterfaceb「iefコマンドの出力では、RTIのSe朝℃/0/0インターフェイスはⅱnep「otのみdownしています。\nこれは、データリンク層が正常に動作していない状態を示しています。\nシリアルインターフェイスでⅱnep「otがdownする原因には、次のようなことが考えられます。\n・ケ-ブルが外れかけている(またはケープし不良)・カプセル化タイプ(enc叩sulationコマンド)が-致していない・DCE(CSU/DSUなど)からのクロック信号を受信していない・DCE側でclock「ateコマンドが不足している(バックツーバック接続の場合)・認証に失敗している(pppの場合)以上から、選択肢AとBが正解です。\nshowiplnterfacebriefでは、各インターフェイスがデータリンク層レベルでの通信が可能かどうかを判断できます。\nインターフェイスに設定しているサブネットマスクは表示されません(F)。\n図中にRTIとRT2間のネットワ-クドレスは192.168.12.4/30とあるため、RTIのSO/0/0インターフェイスに割り当てた192.168.12.5は有効なPアドレスです(C)。\nSO/0/0インターフェイスに接続しているケ-ブルが壊れている場合、status(物理層)はd。\nwnします(D)。\nまた、管理上ダウンしている場合、Statusはadministrativelydownになります(E)。",
+      "explanation": "正解: A、B\n\nshow ip interface brief でRT1のS0/0/0が line protocol down（Statusはup）なら、データリンク層に問題があります。シリアルで line protocol down になる典型原因は、カプセル化不一致、DCEからのクロック未受信／clock rate不足、キープアライブ／認証失敗、ケーブル接触不良などです。したがって A と B が妥当です。\nIPがサブネット外やマスク誤りなら別の症状、ケーブル完全断なら物理Statusもdown、管理ダウンなら administratively down になります。",
       "imageNote": "RT1 S0/0/0 up/down、192.168.12.5/30"
     },
     {
@@ -745,9 +763,10 @@
         "F"
       ],
       "selectCount": 4,
-      "explanation": "正解: B、C、D、F\n\n出力はshowinterfacesコマンドを使用して、RTIのFastEthernet0(Fa)。\nインターフェイスの詳細情報を表示したものです。\n5行目の「EncapsulationARPA」は、データリンク層のカプセル化タイプはARPA(Ethe「netⅡ)であることを示しています。\nARPAは、イーサネットインターフェイスのデフォルトの設定です(H)e8行目の「Full-duplex」は、RTIのFa0インターフェイスが全二重で動作していることを示しています。\n出力の最後にあるログメッセージは、SWIのFa0/1は半二重で動作しているためデュフレックスの不一致が発生していることを示しています(B、E)Oこれは、RTIのF記インターフェイスを全二重/100MbP5に設定したことによって、対向の5W1はネゴシェーションに失敗して半二重になったことが原因だと考えられます(A、(、G)O15/156﻿42.",
+      "explanation": "正解: B、C、D、F\n\n出力はRT1のFa0に対する show interfaces です。Full-duplex とあるためRT1 Fa0は全二重（C）。ログでは対向SW1 Fa0/1が半二重と報告されデュプレックス不一致です（B）。半二重側は送信中の受信をコリジョンとみなしジャムを送り、全二重側ではCRCエラーが増えます（F）。Last clearing ... never からカウンタ未クリア（D）。RT1が半二重（A）やSW1が全二重（E）、10Mbps（G）は出力と矛盾。Encapsulation ARPA（H）は正しいが、設問の正解セット外です。",
       "imageNote": "RT1 Fa0—SW1 Fa0/1、5 CRC、CDP-4-DUPLEX_MISMATCH",
-      "image": "images/figures/ch03_q39.png"
+      "image": "images/figures/ch03_q39.png",
+      "explanationImage": "images/figures/ch03_q39_ans.png"
     },
     {
       "id": 40,
@@ -763,7 +782,7 @@
         "A"
       ],
       "selectCount": 1,
-      "explanation": "正解: A\n\n蛉P127loggingsyn(hronousコマンドを設定しておくと、コマンド入力の途中で何らかのメッセージが割り込むように表示されたとき、入力していたコマンドが改行された新しい行に再表示されます。\nこれにより、コマンドの続きがスムーズに入力でき、メッセージの内容も読みやすくなります。\nloggingsynchronousコマンドは、コンソールホートやVTY(仮想端末)ポートのラインコンフィギュレーシンモードで設定します(A)Onologging(0n5引e(B)を設定すると、コンソールに対するログ出力が無効化されます。\nprivilegelevel15(C)を設定すると、ログインするといきなり特t&EXECモードから始まり、ユ—ÜEXECモードから特権EXE(モードへ移行する手間が省けます。\nlogging(0n50に7(D)は、コンソール上に出力するログメッセ-ジのレベルを7以上に設定します。\nレベル7は最も重大度が低いDebuggng(テパッグ)になります。\n選択肢Eは不正なコマンドです。",
+      "explanation": "正解: A\n\nlogging synchronous を設定すると、入力途中にログが割り込んでも入力中のコマンドが新しい行に再表示され、続き入力とログの可読性が上がります。コンソールやVTYのラインコンフィギュレーションモードで設定します（A）。\nno logging console（B）はコンソールログ無効、privilege level 15（C）はログイン直後を特権EXECに、logging console 7（D）はコンソールログ重大度の指定です。Eは不正コマンドです。",
       "imageNote": null
     },
     {
@@ -780,8 +799,9 @@
         "B"
       ],
       "selectCount": 1,
-      "explanation": "正解: B\n\n・P128各インターフェイスに接続先や使用目的などがわかるような説明文を記述しておくと、筐理やトラブしシューティンクの際に役立ちます。\nインターフェイス説明文は、次のコマンドで設定します。\n物インターフェイス説明文の設定(config-if)#descriptionくstring>-・説明文を入力・strlng以上から、選択肢Cが正解です。\n設定した説明文は、show「unning-configやshowinte「f25コマンドで表示されます。\nBは設定するモードが違っています。\nその他の選択肢は不正なコマンドです。\nP127ルータの初期設定では、DNSによる名前解決が有効になっています。\n名前解決が有効の場合、コマンド以外の文字列をホスト名と解釈し、プロードキャストでDNSサーバに問い合わせを行います。\nタイプミスをしてコマンドとして認識できない場合は、ホスト名として解釈するため、IPアドレスに名前解決しようと試みます(B)O名前解決を行っている間はプロンプト操作ができない状態になるため、名前解決は無効にするのが-般的です。\n無効にするにはnoipdomain-lookupコマンドを使用します。\n【名前解決か有効の場合】Router#aaa@@l←文字列を入力Translating第a主…domainserver(2525525引25引に55255255255)lr己ns信t新9\"己dギ…domainserverに55255255255)orunabletOfind(01P」taddressIJnknown(01m30dcomputerに2′RO」te朝←プロンプトか表示されるまでに時間がかかる",
-      "imageNote": null
+      "explanation": "正解: B\n\nルータ初期設定ではDNS名前解決が有効です。コマンドとして認識できない文字列はホスト名と解釈され、ブロードキャストでDNS問い合わせ＝IPアドレスへの解決を試みます（B）。解決中はプロンプト操作ができなくなるため、一般に no ip domain-lookup で無効化します。タイプミス時に自動修正や類似コマンド実行はしません。",
+      "imageNote": null,
+      "explanationImage": "images/figures/ch03_q41_ans.png"
     },
     {
       "id": 42,
@@ -797,7 +817,7 @@
         "C"
       ],
       "selectCount": 1,
-      "explanation": "正解: C\n\n設問の条件に合う選択肢を整理します。\n【正解の要点】\n・(C) (config-if)#description connected to BranchA\n【ほかの選択肢】\n・(A) (config)#interface banner # connected to BranchA # → 設問の条件・用語定義と一致しないため不正解。\n・(B) (config)#description connected to BranchA → 設問の条件・用語定義と一致しないため不正解。\n・(D) (config)#connected to BranchA → 設問の条件・用語定義と一致しないため不正解。\n・(E) (config-if)#banner connected to BranchA → 設問の条件・用語定義と一致しないため不正解。",
+      "explanation": "正解: C\n\nインターフェイス説明文は (config-if)# description <string> で設定します（C）。show running-config や show interfaces で確認できます。グローバルモードでの description や banner は用途が異なります。",
       "imageNote": null
     },
     {
@@ -819,9 +839,10 @@
       ],
       "type": "fill",
       "selectCount": 5,
-      "explanation": "正解: 192.168.100.1、192.168.100.111、255.255.255.0、09:00:26:38:8f:84、09:00:26\n\n①192.168.100.1②192.168.100.111③255.255.255.0④09:00:26:38:8f:84⑤09:00:26P128Linuxでは、次のコマンドを使用することで、ネットワ-ク関連のバラメ-タを確認できます。\n・iproute・ipaddshOWテフォルトゲ-トウェイやスタティックル-トなどシステムのルーティングテープルを表小する・・NICに割り当てられたIPアドレスやMA(アドレスなどを確認するiprouteおよびipaddshowコマンドの出力例は次のとおりです。\n【iproute/ipaddshowコマンドの出力例】コ#ゆroute匡ーdefaultvia192.16&1圓.1devens9protostatic會テフォルトケートウェイのIPアドレス(①)192.168.1圓.0/24devensgprotokernelscopelinksrc192.168.1圓.111【名前解決が無効の場合】ROLter(config)Nnoipdonain-lookupi@i€l←名前解決を無効Router(config)\\exitlEIRouteråaaaEr\"'←タイプミスRouter\\aaae€lTranslatingaaaTranslatingaaa\"%Unknown00m囀記orcomputername,orunabletOfindcomputeraddressRouter\\1#ipaddrshoweth0巨三eth0:mtu15圓qdiscpfifo_faststateUPqlen1圓0link/ether09:圓:26:38:8f:84brdff.ff.ff:ff:ff:fftMACアドレス(④、⑤)・net192.158.1圓.111/24brd192.158.1圓.255scope0bdynamiceth0例Pアドレス、サプネットマスク(②、③)valid_lft3023SeCpreferred_lft3023secinet6fe80::a00:27ff:fe38:8f84/64scopelinkv己1id_lftforeverpreferredlftforever問い合わせしないので、即時にプロンプト操作が可能なお、タイフミスをしても、その他の選択肢のような動作はしません。\n159158﻿",
+      "explanation": "正解: 192.168.100.1、192.168.100.111、255.255.255.0、09:00:26:38:8f:84、09:00:26\n\nLinuxでは ip route でルーティングテーブル、ip addr show でNICのIP／MACなどを確認できます。\n①デフォルトゲートウェイ……default via のアドレス → 192.168.100.1\n②ホストIP……inet のアドレス → 192.168.100.111\n③サブネットマスク……／24 → 255.255.255.0\n④MAC……link/ether の値 → 09:00:26:38:8f:84\n⑤ベンダーコード（OUI）……MAC前半3オクテット → 09:00:26",
       "imageNote": "ip route / ip addr show eth0",
-      "image": "images/figures/ch03_q43.png"
+      "image": "images/figures/ch03_q43.png",
+      "explanationImage": "images/figures/ch03_q43_ans.png"
     },
     {
       "id": 44,
@@ -842,9 +863,10 @@
       ],
       "type": "fill",
       "selectCount": 5,
-      "explanation": "正解: 192.168.0.1、192.168.0.3、255.255.255.0、319d230d6583、319d23\n\n①192.168.0.1②192.168.0.3③255.255.255.0④319d230d6583⑤319d23・P129WIPdowsでは、routep「intコマントを使用することで、システムのローカルルーティンクテーブルを表示できます。\nrouteprintコマンドの出力例は次のとおりです。\n..319d230d5583....洋CIeGBEド亜1Controllerインターフェイスー藁C:VIJsersVAdninistrator>routeprint@El【routeprintコマンドの出力例】會Mアドレス(④、⑤).SoftwareLO叩backlnterface1IPv4丿トトテープルアクテイプルート:ネットワーク宛先127』』12第工12?.255.255.255192.168.0.0192.168.03ネットマスク工0』』255』』.0255.255.255255255.255.255.255馮5フ55.255.0會サプネットマスク(③)191』.1ゲートウェイインターフェイス192コ58.0.3會デフォルトゲートウェイ(①)メトリック25281281331331331281331281331281VLANとVLAN間ルーティングーVLANの設定と検証・vNの概要■VLAN間ルーティングのトラブルシュ■トランクのトラブルシュ・VLANHルーティングーティングーティング255.255.255.255例pアドレス(②)リンク上リンク上リンク上リンク上リンク上リンク上リンク上リンク上リンク上リンク上127』.127.0.127.0』192.168.192.168』192.168.127』.192.168』127.0.0192.168』19乙168.0.255224』』.0224』』0255.255.255255255.255.255255宣定丿トト:160255.255.255.255240』』』240』』0255.255255255255.255.255255",
+      "explanation": "正解: 192.168.0.1、192.168.0.3、255.255.255.0、319d230d6583、319d23\n\nWindowsでは route print でローカルルーティングテーブルを表示できます。\n①デフォルトゲートウェイ……宛先0.0.0.0のゲートウェイ → 192.168.0.1\n②ホストIP……自ホスト経路（マスク255.255.255.255）などから → 192.168.0.3\n③サブネットマスク……接続ネットワークのネットマスク → 255.255.255.0\n④MAC……インターフェイス一覧の物理アドレス → 319d230d6583\n⑤ベンダーコード（OUI）……MAC前半3オクテット → 319d23",
       "imageNote": "route print",
-      "image": "images/figures/ch03_q44.png"
+      "image": "images/figures/ch03_q44.png",
+      "explanationImage": "images/figures/ch03_q44_ans.png"
     }
   ]
 }

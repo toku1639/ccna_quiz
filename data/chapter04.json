@@ -29,7 +29,7 @@
         "F"
       ],
       "selectCount": 3,
-      "explanation": "正解: A、C、F\n\nくLANとくLAN間ルーティング(解答)VLAN(VirtualLAN)は、スイッチでネットワークを分割する機能です。\nVLANを使用すると、スイッチドネットワークにブロードキャストドメインを形成することができます)。\nVLANでは物理的な接続に依存せすに仮想的なグループを形成することができるため、部署ことにネットワークサービスへのアクセスを提供することができます(A)。\n筐理者はVLANの設定を変更するだけで、ネットワーク上のホストの追加、移動、削除を簡単に行うことができます(F)。\nVLANはブロードキャストドメインの数を増やし、ブロードキャストドメインのサイスを小さくすることができます(D)。\nスイッチは元々、ポートことにコリジョンドメインを分割できます。\nVLANはサプネットを形成しますが、VLANによってIPアドレスが節約されるわけではありません(B)。\nまた、VLANによってパケットフィルタリンクを行うわけではありません(E)。\nVLANにはどのようなメリットがあるかを覚えておきましょう。"
+      "explanation": "正解: A、C、F\n\nVLAN（Virtual LAN）は、スイッチでネットワークを分割する機能です。VLANを使用すると、スイッチドネットワークにブロードキャストドメインを形成できます（C）。\nVLANでは物理的な接続に依存せずに仮想的なグループを形成できるため、部署ごとにネットワークへのアクセスを許可できます（A）。管理者はVLANの設定を変更するだけで、ネットワーク上のホストの追加・移動・削除を簡単に行えます（F）。\nVLANはブロードキャストドメインの数を増やしサイズを小さくできますが、選択肢Dの内容（コリジョンドメインを減らしながらブロードキャストドメインを大きくする）は誤りです。VLANでIPアドレスが節約されるわけではなく（B）、パケットフィルタリングを行うわけでもありません（E）。"
     },
     {
       "id": 2,
@@ -49,11 +49,11 @@
         "E"
       ],
       "selectCount": 3,
-      "explanation": "正解: A、D、E\n\nA、D、EP162VLANを利用するメリットは、次のとおりです。\n・プロードキャストドメインの分割VLANを作成することによってプロ-ドキャストドメインは分割され、ブロ-ドキャストドメインのサイズを小さくできます。\nこれによって、プロドキャストストームを抑制できます(D、F)O・論理的なセクメント(クループ)を構成V[AN単位で論理的にネットワークを分割し、部署ことにグループ化されたユーサは同じネットワークインフラを共有するため、帯域幅をよっ効果的に活用できます(A、B)。\n186﻿・追加したVLAN情報は、VLANデータべース(vlandatファイル)に格納される"
+      "explanation": "正解: A、D、E\n\nVLANを利用する主なメリットは次のとおりです。\n・ブロードキャストドメインの分割……VLAN作成によりブロードキャストドメインが分割されサイズが小さくなり、ブロードキャストストームを抑制できます（D）。選択肢Fは数を減らしてサイズを大きくする記述なので誤りです。\n・論理的なセグメントの構成……VLAN単位で論理分割し、部署ごとにグループ化されたユーザが同じネットワークインフラを共有するため、帯域幅をより効果的に活用できます（A）。「多数の物理ネットワークが共有する」とするBは誤りです。\n・セキュリティの強化……重要なデータトラフィックとその他のトラフィックを分離し、高度なネットワークセキュリティを確保できます（E）。\n・柔軟なネットワーク設計……物理接続に依存せずユーザ追加や分離ができます。ただし選択肢Gは「物理的な接続変更が容易になる」としており趣旨がずれます。またVLANでトラブルシューティングが容易になるとはいえません（C）。"
     },
     {
       "id": 3,
-      "question": "vlan 2作成中（config-vlanでname Sales設定後、モード未退出）の説明として正しいものを選択してください。（2つ選択）",
+      "question": "次の出力を参照し、説明が正しいものを選択してください。（2つ選択）",
       "choices": {
         "A": "VLAN2がSalesという名前で作成された",
         "B": "VLAN2はVLANデータベースに追加された",
@@ -66,7 +66,8 @@
         "D"
       ],
       "selectCount": 2,
-      "explanation": "正解: C、D\n\nC、D蛉P163VLANを作成するには、クローバルコンフィギュレーションモードでⅵanくⅵan-id>コマンドを使用します。\nこのコマンドを実行すると、VLANコンフィギュレーションモードに移行します。\nくⅵanid>には、カンマ(,)やハイフン(-)を使って同時に複数のVLANを作成することも可能です。\nオプションでnameコマンドを使用して、VLANに識別しやすい名前を設定できます。\nnameコマンドを省略すると、VLANIP(VLAN番号)を基にしたVLAN名になります(D)O設定したVLANをVLANデータベースに追加し設定情報の保存を完了するのは、VLANコンフィギュレーションモードから別のモードへ移行したタイミングです。\n設問では、まだ別のモードへ移行していないためVLAN2の作成は完了しておらす(A、()、doコマンド※を使用してshowⅵanを実行しても、VLAN2の情報は表示されません(B、E)O※doコマンドコンフィキュレーションモードから特権EXECモードのコマンド(showなど)を実行することができる機能物vいNの作成(config)#vlanくvlan-id>(config-vlan)#nameくvlan-name>(この設定は省路が可能)(config-vlan)#exit(このタイミンクで作成が完了する)・VLANはプロードキャストドメインを分割できる・プロードキャストドメイン数は増加し、サイスは小さくなる"
+      "explanation": "正解: C、D\n\nVLANを作成するには、グローバルコンフィギュレーションモードで vlan <vlan-id> を実行し、VLANコンフィギュレーションモードへ移行します。<vlan-id> にはカンマやハイフンで複数指定も可能です。\nオプションの name で識別しやすい名前を付けられます。省略するとVLAN番号に基づく名前になります（D）。\nVLANデータベースへの追加と保存が完了するのは、VLANコンフィギュレーションモードから別モードへ移行したタイミングです。設問ではまだモードを退出していないため、VLAN2の作成は完了していません（C）。したがって do show vlan を実行してもVLAN2は表示されません（A、B、Eは不可）。\n構文例:\n(config)#vlan <vlan-id>\n(config-vlan)#name <vlan-name>（省略可）\n(config-vlan)#exit（このタイミングで作成完了）",
+      "imageNote": "Switch>enable\nSwitch#configure terminal\nSwitch(config)#vlan 2\nSwitch(config-vlan)#name Sales\nSwitch(config-vlan)#"
     },
     {
       "id": 4,
@@ -82,7 +83,8 @@
         "B"
       ],
       "selectCount": 1,
-      "explanation": "正解: B\n\n(2=4.096)設問のフレームは、IEEE802.IQのフォ-マットを表しています)。\nIEEE802.IQは、イーサネットフレームの送信元MACアドレスフィ-ルドとタイフフィ-ルドの間に4バイトのタグ(VLAN識別情報)を挿入します。\nタグに含まれるⅥD(VLANlDentlfie「)は12ビットです(A)。\nネイティブVLANのフレームはトランクリンク上でタグ付けされません(D)。\nF(Sフィールドにはフレームエラーを検出するためのCRC値がセットされます。\nCRCは、フレームヘッダおよびデータの各フィールドを基に計算された値です。\nIEEE802」Qではタグを含めた状態でCRC値を再計算しています"
+      "explanation": "正解: B\n\nVLAN IDは0〜4095ですが、イーサネットで使用できるのは1〜1001および1006〜4094です。\n・0、4095……予約（システム内部）\n・1……標準（デフォルトVLAN）\n・2〜1001……標準（イーサネット用）\n・1002〜1005……標準（FDDI／トークンリング用デフォルトVLAN）\n・1006〜4094……拡張（イーサネット用拡張VLAN）\nデフォルトVLANは削除・名前変更できません。拡張VLANを使うにはVTPをトランスペアレントにする必要があります。したがってデフォルト設定のCatalystスイッチで追加・変更・削除できるのはVLAN 2〜1001です（B）。",
+      "explanationImage": "images/figures/ch04_q04_ans.png"
     },
     {
       "id": 5,
@@ -99,7 +101,7 @@
         "D"
       ],
       "selectCount": 2,
-      "explanation": "正解: C、D\n\nスイッチのポートは、次のように分類されます。\nアクセスポート1つのVLANトラフィックのみ転送する・トランクポート複数のVLANトラフィックを転送するアクセスポートは1つのVLANのみ関連付けて、そのVLANトラフィックのみ転送します(A、D、E)Oアクセスポートには、通常、エンドユーサのコンピュータやサーバを接続します(B、()。"
+      "explanation": "正解: C、D\n\nスイッチポートは次のように分類されます。\n・アクセスポート……1つのVLANトラフィックのみ転送する\n・トランクポート……複数のVLANトラフィックを転送する\nアクセスポートは1つのVLANのみ関連付けられ、そのVLANトラフィックのみ転送します（D）。通常はエンドユーザのPCやサーバを接続します（C）。\nデフォルトですべてのVLANフレームが許可されるわけではなく（A）、ルータ接続専用の定義でもありません（B）。複数VLANの関連付けはトランク側の話です（E）。"
     },
     {
       "id": 6,
@@ -115,11 +117,11 @@
         "B"
       ],
       "selectCount": 1,
-      "explanation": "正解:B設問の条件に合う選択肢を整理します。\n【正解の要点】・(B)1【ほかの選択肢】・(A)0→設問の条件・用語定義と一致しないため不正解。\n・(C)999→設問の条件・用語定義と一致しないため不正解。\n・(D)1024→設問の条件・用語定義と一致しないため不正解。\n・(E)32768→設問の条件・用語定義と一致しないため不正解。"
+      "explanation": "正解: B\n\nアクセスポートには1つのVLANを関連付けられます。工場出荷時（デフォルト）ではVLAN 1が割り当てられています（B）。\nVLAN 0はシステム内部用でスイッチポートに割り当てられません（A）。32768は有効なVLAN IDではありません（E）。"
     },
     {
       "id": 7,
-      "question": "初期化されたCatalystスイッチで interface fa0/1 および switchport access vlan 10 を設定した結果はどれですか。",
+      "question": "初期化されたCatalystスイッチで次のコマンドを実行すると、どうなりますか。",
       "choices": {
         "A": "コマンドは受理され、VLAN10がvlan.datに追加される",
         "B": "スイッチポートをアクセスポートに設定していないため、コマンドは拒否される",
@@ -131,7 +133,8 @@
         "A"
       ],
       "selectCount": 1,
-      "explanation": "正解: A\n\nFa0/8,Gi0/1Fa0/3activeにlveVいNと関連付けられているボートactiveact/uns叩act/unsupVLANNamedefaultVLAN000510VLANOOIO20VLÅN00201002fddi-default10IPtoken-ring-default<OutputOL1itted>VLANIOSWIFaO/1ロホスト日ホストA190﻿【showinterfacesswitchportコマンドの出力例】SW1#showinterfacesfastethernet0/3switchport(€ééi)Name.Fa0/3Switchport:EnabledAdministrativeMOde:dynamicdesirableOperationalMOde:staticaccessAdministrativeTrunkingEncapsulation:dOt1qOperationalTrunkingEncapsulation.nativeNegotiationOfTrunking:OnAccessMOdeVLAN:5(VLAN0005)←関連付けられているVLANとvいN名TrunkingNativeMOdeVLAN:1(default)くoutputomitted>P166トランクボートは、1本の物理リンク上で複数のvしANトラフィックを伝送するための技術です(6)。\n同じVLANが複数のスイッチにまたがって構成されるケースで使用することで、スイッチ間の接続リンク数を減らすことができるため、通常は複数の同じVLANを持っスイッチ間を接続するリンクはトランクポ-トで接続します(F)gたとえば次の図のように、2台のスイッチ間で2つのVLANユ-ザトラフィックを転送する必要がある場合、アクセスポートではスイッチ間を接続するリンク数はVLANと同じ数だけ必要になりますが、トランクボートではたった1本の接続だけで済みます。\n【スイッチ間をアクセスリンクで接続した場合】VLANIアクセスリンク"
+      "explanation": "正解: A\n\nアクセスポートのVLAN変更には (config-if)#switchport access vlan <vlan-id> を使います。\n未作成のVLAN IDを指定すると「% Access VLAN does not exist. Creating vlan <VLAN ID>」と表示され、指定VLANが自動作成されてフラッシュの vlan.dat に追加されます（A）。\n明示的にアクセスモードへしていなくても本コマンドは設定でき、指定VLANのアクセスポートとして動作します（Bは不可）。vlan.dat未作成の警告は出ません（E）。コマンド拒否やLEDオレンジ化も起きません（C、D）。",
+      "imageNote": "Switch(config)#interface fastethernet 0/1\nSwitch(config-if)#switchport access vlan 10"
     },
     {
       "id": 8,
@@ -151,11 +154,11 @@
         "G"
       ],
       "selectCount": 3,
-      "explanation": "正解: B、F、G\n\nB、F、G蛉P164VLAN2を作成してFa0/1インターフェイスに割り当てるには、次のコマンドを使用します。\nSwitch(config)#vlan2Switch(config-vlan)#exitSwitch(config)#interfacefastehternet0/1Switch(config-if)*switchportaccessvl聞2interfacevlan2コマンドでは、VLAN2用の管理インターフェイス(5Ⅵ)を作成します(A)Oswitchportm。\nde託(e55コマンドは明示的にアクセスポートに設定するために使用します(E)O選択肢cとDは不正なコマンドです。\n・P164"
+      "explanation": "正解: B、F、G\n\nVLAN2を作成してFa0/1へ割り当てるには次が必要です。\n・Switch(config)#vlan 2（G）\n・Switch(config)#interface fastethernet 0/1（B）\n・Switch(config-if)#switchport access vlan 2（F）\ninterface vlan 2 は管理用SVIの作成です（A）。switchport mode access は明示的アクセス設定で、必須ではありません（E）。CとDは不正なコマンドです。"
     },
     {
       "id": 9,
-      "question": "Fa0/1=VLAN10、Fa0/2=VLAN20のアクセスポートで同一サブネットのホストA/Bが通信できない原因はどれですか。",
+      "question": "次の設定がされているスイッチにホストAとホストBを接続しましたが、ホストAとホストBは通信することができません。通信できない原因として正しいものは次のどれですか。",
       "choices": {
         "A": "Fa0/1とFa0/2でDTPが動作していない",
         "B": "allowed vlanの設定がされていない",
@@ -167,7 +170,9 @@
         "E"
       ],
       "selectCount": 1,
-      "explanation": "正解: E\n\n設問の条件に合う選択肢を整理します。\n【正解の要点】\n・(E) ARP要求が届かない\n【ほかの選択肢】\n・(A) Fa0/1とFa0/2でDTPが動作していない → 設問の条件・用語定義と一致しないため不正解。\n・(B) allowed vlanの設定がされていない → 設問の条件・用語定義と一致しないため不正解。\n・(C) DNSサーバの設定がされていない → 設問の条件・用語定義と一致しないため不正解。\n・(D) ポートがトランクになっていない → 設問の条件・用語定義と一致しないため不正解。"
+      "explanation": "正解: E\n\n同じサブネットのIPでも、VLANが異なれば通信できません。原因はARP要求が届かないことです（E）。\nホストA（VLAN10）がホストB（VLAN20）へ通信しようとすると、同一ネットワークと判断してARP要求を出します。SW1はVLAN10で受信するため、VLAN10またはトランクにだけフラッディングし、VLAN20のポートへは転送しません。ホストBはARPを受け取れず、MAC解決に失敗します。\nFa0/1・Fa0/2はアクセス固定のためDTP未動作は本題の原因ではありません（A）。アクセスポートにallowed vlanは使えません（B）。DNS未設定も無関係です（C）。ホスト接続ポートをトランクにする必要もありません（D）。",
+      "imageNote": "Fa0/1=VLAN10（ホストA 10.1.1.10/24）、Fa0/2=VLAN20（ホストB 10.1.1.11/24）、いずれも mode access / nonegotiate",
+      "explanationImage": "images/figures/ch04_q09_ans.png"
     },
     {
       "id": 10,
@@ -189,7 +194,8 @@
         "G"
       ],
       "selectCount": 4,
-      "explanation": "正解: A、D、F、G\n\nA、D、F、GP165スイッチホートに割り当てられているVLANは、次のコマンドで確認できます。\n・showvlan(6)・showinterfacesswitchport(D)・showrunning-config(A)・ShOwinterfacesstatus(F)【sh。\nwⅵanコマンドの出力例】SW1#sh0Wvn匡ー同じサブネットのpアドレスが割り当てられていても、VLANが異なれは通信することはできません。\nこれは、VLANが異なるとARP要求が届かないためです。\nたとえばホストAがホストBと通信する場合、ホストAはホストBのIPアドレスを基に通信相手が同じネットワ-クに属していると判断します。\nその後、ホストBのPアドレスをタ-ゲットIPアドレスとしてARP要求を送信します。\n出力からホストAはVLANIO、ホストBはVLAN20に設定されていることがわかります。\n5W1は、ホストAからのARP要求をVLANIOのポートで受信するので、ⅥANIOまたはトランクポートにだけフラッティンクを行います。\n5W1は、ホストAからのAPR要求をVLAN20のポートには転送しないので、ホストBは受信することができません。\nホストAは、ホストBのMACアドレスを調べることができないため、ホストBとの通信は成功しません(E)OStatusPorts0/1,0/2.0/もド訓/5actlveFa0/6,0/"
+      "explanation": "正解: A、D、F、G\n\nスイッチポートに割り当てられているVLANは、次のコマンドで確認できます。\n・show vlan（G）\n・show interfaces … switchport（D）\n・show running-config（A）\n・show interfaces status（F）\nshow startup-config では現在の割り当て状況は確認できません（B）。show vtp status（C）、show interfaces trunk（E）、show ip interface brief（H）も本設問の確認手段としては不適切です。",
+      "explanationImage": "images/figures/ch04_q10_ans.png"
     },
     {
       "id": 11,
@@ -209,7 +215,8 @@
         "G"
       ],
       "selectCount": 3,
-      "explanation": "正解:D、F、Gトランクは複数VLAN(G)、802.1Qタグ(D)、同一VLAN間はトランク接続(F)。\nSTPやポートセキュリティの説明ではない。"
+      "explanation": "正解: D、F、G\n\nトランクは1本の物理リンク上で複数VLANのトラフィックを伝送する技術です（G）。同じVLANが複数スイッチにまたがる場合、スイッチ間は一般にトランクで接続します（F）。フレームはタグ（VLAN識別情報）で区別され、IEEE 802.1Qではタグを使ってVLANを識別します（D）。\nブロードキャスト削減が主目的ではなく（B）、ループ回避はSTP（E）、ポートセキュリティはアクセスポート向け（C）です。ポイントツーポイント全二重が必須というわけでもありません（A）。",
+      "explanationImage": "images/figures/ch04_q11_ans.png"
     },
     {
       "id": 12,
@@ -226,7 +233,7 @@
         "D"
       ],
       "selectCount": 2,
-      "explanation": "正解: B、D\n\nB、D・P166トランクは1つのリンク上で複数のVLANフレームを転送することができます。\n朝囿スイッチで使用されるトランクプロトコルには次の2種類があります。\n・IEEE802」Q(D)・・E標準・シスコ独自トランクリンクの両端のポートでは、同じ種類のトランクフロトコルを使用する必要があります。\n-部の朝t町stスイッチは阯をサポートしていません。\nIEEE802ID(E)はLAN内でループ構成を回避するためのスパニングッリー規格、VTP(A)はシスコ独自のVLAN管理プロトコル、DTP(0はシスコ独自のトランクネゴシェーションプロトコルです。"
+      "explanation": "正解: B、D\n\nトランクは1つのリンク上で複数のVLANフレームを転送できます。Catalystスイッチで使うトランクプロトコルは次の2種類です。\n・IEEE 802.1Q（D）……IEEE標準\n・ISL（B）……シスコ独自\n両端で同じ種類のトランクプロトコルが必要です。一部機種はISL非対応です。\nIEEE 802.1D（E）はスパニングツリー、VTP（A）はVLAN管理、DTP（C）はトランクネゴシエーションのプロトコルです。"
     },
     {
       "id": 13,
@@ -245,7 +252,7 @@
         "E"
       ],
       "selectCount": 3,
-      "explanation": "正解: A、D、E\n\nA、D、EP166スイッチホートを明示的にトランクボートとして設定するには、インターフェイスコンフィギュレーションモードから次のコマンドを使用します。\n物トランクプロトコルの設定(config-if)#switchporttrunkencapsulation{islーdotlqーnegotiate}トランクプロトコルをSLにするトランクプロトコルをに阯80ムIQにする両端でネコシェ-ションし、トランクプロトコルを決定する(デフォルト)第トランクボートの設定(config-if)#switchportmodetrunk以上から、FaO/1をIEEE802.IQのトランクホートに設定する場合、次のコマンドを設定します。\nSwitch(config)#interfacefastethernet0/1Switch(config-if)#switchporttrunkencapsulationdotlqSwitch(config-if)#switchportnodetrunkなお、Catalyst2950や2960などはトランクプロトコルに正EE802.IQのみをサポートしています。\nこの場合、ISLは使用できないためswitchp。\n「tt「unkenc叩sulationコマンドは設定できません。"
+      "explanation": "正解: A、D、E\n\n802.1QとISLの両方をサポートするスイッチでFa0/1を802.1Qトランクにするには、次を設定します。\n・(config)#interface fastethernet 0/1（A）\n・(config-if)#switchport trunk encapsulation dot1q（E）\n・(config-if)#switchport mode trunk（D）\nCatalyst 2950／2960など802.1Qのみの機種では encapsulation コマンド自体が使えません。CとFは不正な構文です。"
     },
     {
       "id": 14,
@@ -263,7 +270,7 @@
         "E"
       ],
       "selectCount": 3,
-      "explanation": "正解: A、C、E\n\nA、C、EP167IEEE802IQはトランクリンク上でフレームにタグと呼ばれる情報を挿入し、VLANを識別します。\n最大通信速度が10Mbpsのインターフェイスを使用することができます(A)OIEEE802IQではネイティブVLANをサポ-トしています。\nネイティブVLANとは、トランクリンク上でタグを付けないVLANです(E)OネイティブVLANのVLANIDは、トランクリンクの両端で同じにする必要があります(0。\nIEEE802.IQは全二重およひ半ニ重のスイッチボートで使用できます⑧。\nトランクポートをセキュアポート(ポートセキュリティ機能が有効なボート)にすることはできません(D)O・トランクプロトコルには次の2種類がある-IEEE802」Q(IEEE標準。\n一般的には802コQが使用される)-阯(シスコ独自)"
+      "explanation": "正解: A、C、E\n\nIEEE 802.1Qはトランク上でフレームにタグを挿入してVLANを識別します。10MbpsのイーサネットIFでも使用できます（A）。ネイティブVLANをサポートし、ネイティブVLANのフレームはタグなしです（E）。ネイティブVLAN IDはトランク両端で一致させる必要があります（C）。\n全二重ポイントツーポイント必須ではありません（B）。トランクをセキュアポート（ポートセキュリティ有効）にはできません（D）。"
     },
     {
       "id": 15,
@@ -280,7 +287,8 @@
         "B"
       ],
       "selectCount": 2,
-      "explanation": "正解: A、B\n\nA、BP1674(バイト)FCSIPプライオリテCFIー0再計算※ⅥDに12ビットのVLANIPⅣLAN番号)が人る4バイト-TPID(16ヒット)・•Tagp「0t0(0ロDentifie「。\nタグ挿入のフレームであることを示すプライオリティ(3ビットト・・フレームの優先度を指定・CF(1ビットト,•CanonicalFormatlndicatoroMACアトレスの形式を示す・VID(12ビット)・•VLANIdentifiereフレームが所属するVLAN番号を示す一方、Lはシスコ独自のプロトコルであり、イ-サネットフレ-ムに26バイトのSLヘッダを付加し、さらに新しいFCS(4バイト)を付加してカプセ儿化します。\n【ISLのカプセル化後のイーサネットフレーム】26662IPLヘッダ宛先MAC送信元MAC長さ6宛先MAC4トランクプロトコルにはにEE802.IQとLの2つがあります。\nそれそれの特徴を比較すると、次の表のようになります。\n[IEEE802.IQとISLの比較】トランクプロトコルIEEE802.IQ規格止EEによって標準化シスコ独自方式タキンク方式カプセル化方式サポートネイテイプVLAN30バイトフレームの増加サイズ4バイト(ヘッダ:26、FCS4)最大フレームサイズ1.522ハイト1当48バイトFCSの処理再計算フィールド追加12ビット10ビットVLAN1,024(21=1,024)サポートするVLAN数4.096(2=4.096)設問のフレ-ムは、IEEE802.IQのフォ-マットを表しています(0。\nIEEE802.IQは、イーサネットフレ-ムの送信元MACアドレスフィ-ルドとタイフフィ-ルドの間に4バイトのタグ(VLAN識別情報)を挿入します。\nタグに含まれるⅥD(VLANlDentlfie「)は12ビットです(A)OネイティブVLANのフレームはトランクリンク上でタグ付けされません(D)OF(Sフィールドにはフレームエラーを検出するためのCRC値がセットされます。\nCRCは、フレームヘッダおよびデータの各フィールドを基に計算された値です。\nIEEE802」Qではタグを含めた状態でCRC値を再計算しています"
+      "explanation": "正解: A、B\n\n設問のフレームはIEEE 802.1Q形式です。802.1Qは送信元MACとTypeの間に4バイトタグを挿入し、タグ内のVIDは12ビットです（A）。FCS（CRC）はタグを含めた状態で再計算されます（B）。\nISL形式ではなく（C）、ネイティブVLANはタグ付けされません（D）。FCSを新規追加するのはISL側の扱いです（E）。",
+      "explanationImage": "images/figures/ch04_q15_ans.png"
     },
     {
       "id": 16,
@@ -296,7 +304,7 @@
         "B"
       ],
       "selectCount": 1,
-      "explanation": "正解: B\n\nP167CDP(CiscoDiscovery円010((l)は、隣接するCis(0テパイスを検出し、プロトコルやアドレス情報などを知ることができるシスコ独自のプロトコルです。\nネイテイプVLANは上EE802.IQのトランクにおいて、タグを付加しないで転送するVLANです(c、D)OCDPを含む制御トラフィックは、テフォルトでネイティブVLAN上に転送されます(B)OネイティブVLANはテフォルトでVLANIになっており、有効になっています(E)OすべてのVLANトラフィックをネイテイプVLAN(タグなし)で転送すると、V[ANを識別することができません(A)。\n・CDPなどの制御トラフィックは、デフォルトではネイテイプVLAN上で転送される"
+      "explanation": "正解: B\n\nネイティブVLANは802.1Qトランクでタグを付けずに転送するVLANです（C、Dは誤り）。CDPなどの制御トラフィックは、デフォルトでネイティブVLAN上に転送されます（B）。\nデフォルトのネイティブVLANはVLAN1で有効です（Eは誤り）。全VLANをタグなしネイティブで流すとVLAN識別ができなくなります（A）。"
     },
     {
       "id": 17,
@@ -313,7 +321,7 @@
         "D"
       ],
       "selectCount": 2,
-      "explanation": "正解: A、D\n\nA、D・P168DTP(DynamicTrunkingProtocol)は接続された対向機器のスイッチボ-トとネゴシェーションを行い、その設定に応じてアクセスポ-トまたはトランクボ-トに決定することができるシスコ独自のフロトコルです(D)a2種類のトランクフロトコルをサポ-トしている機種では、ネゴシェーションを行って讎E802.IQかLかも決定します。\nDTPフレームは、トランクリンク上にネイテイプVLANで送信されます(A)ODTPには4種類の動作モード(desirable/auto/on/o幵)があり、テフォルトは朝y式スイッチの機種によって異なります(E)。\n選択肢BはCDP、cはVTPの説明です。\n・DTPはシスコ独自のトランクネゴシェーションプロトコル・ネゴシェーションを行ってトランクポートかアクセスポートかを決"
+      "explanation": "正解: A、D\n\nDTP（Dynamic Trunking Protocol）は対向スイッチポートとネゴシエーションし、アクセスまたはトランクに決定するシスコ独自プロトコルです（D）。2種類のトランクプロトコル対応機種では802.1QかISLかも決定します。\nDTPフレームはトランク上でネイティブVLANとして送信されます（A）。動作モードはdesirable／auto／on／offなどで、デフォルトは機種依存です（Eは断定できない）。BはCDP、CはVTPの説明です。"
     },
     {
       "id": 18,
@@ -334,7 +342,8 @@
         "G"
       ],
       "selectCount": 4,
-      "explanation": "正解: C、D、E、G\n\n設定モードの組み合わせによってトランクとアクセスのどちらになるかを覚えましょう。\n・aut。\nとaut。\nの組み合わせはアクセスポートになるので注意DTPでネコシェーションを行って動的にアクセスポートかトランクポートにしたい場合、次のコマンドを設定します。"
+      "explanation": "正解: C、D、E、G\n\nDTPのポートモード組み合わせでトランクになるのは次です。\n・auto と trunk（C）\n・desirable と auto（D）\n・desirable と desirable（E）\n・trunk と trunk（G）\nautoとauto、access同士、accessとdesirableなどはトランクになりません（または制限付き）。特に auto と auto はアクセスになる点に注意します。",
+      "explanationImage": "images/figures/ch04_q18_ans.png"
     },
     {
       "id": 19,
@@ -351,7 +360,7 @@
         "D"
       ],
       "selectCount": 2,
-      "explanation": "正解: C、D\n\nP168スイッチボートの設定モードがdynamicdesirableまたはdynamicautoの場合、DTPを無効にすることはできません(A)Oあらかじめ“(essまたはなunkに設定しておく必要があります。\nswitchportmodeaccessコマンドを使用して明示的なアクセスホートに設定すると、DTPは自動的に無効になります(c、D)Oまた、次のコマンドを使用することでDTPを無効化することもできます。\n第DTPの無効化(config-if)#switchportnonegotiate※再びDTPを有効にするには、noswitchportnonegotiateコマンドを実行するDTPを無効にすることと、VTPドメインやSTPの設定は無関係です(B、E)。"
+      "explanation": "正解: C、D\n\nポートが dynamic desirable／dynamic auto のときDTPを無効にはできません（A）。明示的に access または trunk に設定する必要があります（C、D）。\naccessにするとDTPは自動で無効になります。また (config-if)#switchport nonegotiate でもDTPを無効化できます。VTPドメインやSTP無効化とは無関係です（B、E）。"
     },
     {
       "id": 20,
@@ -368,7 +377,7 @@
         "E"
       ],
       "selectCount": 2,
-      "explanation": "正解: A、E\n\nA、E・P168showinterfacestrunk(A)およびshowinterfacesswitchport(E)コマンドでは、次の出力が示すようにインターフェイスのトランク設定を確認することができます。\n【showinterfacestrunkコマンドの出力例】Switch#showinterfacesfastethernet0/1trunk[@@MOdeEncapsulationStatuS802.1trunking②Vlansallowedontrunk←⑥ト4094Vlansallowedandactiveinmanagementdomain←⑦1.120卩0NativevlanPortF訒/1PortF訓/1PortF訓/1Vlansinspanningtreeforwardingstateandnotpruned←⑧1コ030①Po員:トランクポートとして動作しているポート名②Mode:設定しているスイッチボートのモード(固定のtrunkの場合「on」、a((255の場③En(叩5し扉ion:トランクプロトコルのタイプ(DTPによって動的に選択された場合「午802」q」と表示される)④tめ:現在のトランク状況(非トランクの場合は「not-trunking」と表示される)⑤Nativevlan-ネイティフVLAN⑥トランクで許可されているVLAN(デフォルトではすべてのVLANを許可)⑦⑥で示されたVしANのうち、アクテイプなVLAN⑧⑦で示されたVLANのうち、STPのフォワーディング状態でVTPプルー二ング(解答40を参照)されていないVLANPortド訒/1201200﻿23."
+      "explanation": "正解: A、E\n\nインターフェイスのトランク設定確認には show interfaces trunk（A）と show interfaces switchport（E）を使います。\nshow ip interface brief（B）、show switchport（C・不正）、show interfaces vlan（D）ではトランク詳細は確認できません。"
     },
     {
       "id": 21,
@@ -388,7 +397,7 @@
         "E"
       ],
       "selectCount": 3,
-      "explanation": "正解: A、B、E\n\nトランクポートの訓。\nwedvLANから特定のVLANを削除するには、次のコマンドを使用します。\n物特定VLANの削除(config-if)#switchporttrunkallowedⅵremoveくvlan-id>蛉P169設問の出力は、showⅵanコマンドを使用したものです。\n出力の前半には左からVLAN、VLAN名、スデータス、そのVLANに所属しているアクセスポートが表示されます。\nVLAN20のpo部分に「FaO/3」があるため、Fa0/3ポートにはVLAN20が関連付けられています)。\nP。\n粥部分にトランクポートは表示されません(F)。\nFa眄は表示されていないため、トランクポートとして動作していると考えられます(B)。\n出力の後半には、VLANタイプ、FDDで使用するs川D(securityAssociationlDentIfier)、MTIJ、使用中のSTP、FDDIまたはトークンリングで使用するパラメータなどが表示されます。\nshowvlanbriefコマンドを使用すると、この後半部分は省略されます(D)。\n管理者はオプションでVLANに管理しやすい名前を設定することができます。\nVLAN作成時にn引飛コマンドを省略した場合、VLAN番号を基にした名前が設定されます。\nVLAN20の場合、デフォルトではVLAN0020という名前になります(E)。\nVLANIおよびVLAN1002~1圓5はデフォルトのVLANで、削除したり名前を変更したりすることはできません(A、G)O"
+      "explanation": "正解: A、B、E\n\n設問出力は show vlan です。Ports欄にはアクセスポートのみ表示され、トランクは出ません（Fは誤り）。Fa0/5が表示されないのでトランクとして動作していると判断できます（B）。VLAN20のPortsにFa0/3があるため、Fa0/3はVLAN20関連付けです（Cは誤り）。\n後半（タイプ等）は show vlan brief では省略されます（Dは誤り）。name省略時のデフォルト名はVLAN0020形式です（E）。VLAN1および1002〜1005は削除・名前変更できません（A）。VLAN1の削除・改名はできません（Gは誤り）。"
     },
     {
       "id": 22,
@@ -404,7 +413,7 @@
         "B"
       ],
       "selectCount": 1,
-      "explanation": "正解: B\n\n・P170トランクはデフォルトですべてのVLAN範囲(VLAN1~4094)が許可されます。\nトランクポートに不要なVLANフレームを転送させすに、必要なVLANだけを許可する機能をaowedVLANといいます。\n次のコマンドで設定します。\n物allowed\\/いNの設定(config-if)*switchporttrunkallowedvlanくⅵ聞ーid〉・・vlan-id~複数のVLANを許可する場合、カンマやハイフンを使用して指定選択肢Eのswなhpo「ttrunkallowedvlanadd<vlan-id>は、許可するVLANを追加するためのコマンド。\nそれ以外は不正なコマンドです。\n203202﻿27."
+      "explanation": "正解: B\n\nトランクはデフォルトでVLAN1〜4094を許可します。必要なVLANだけ許可するのがallowed VLANです。\n構文: (config-if)#switchport trunk allowed vlan <vlan-id>（B）\n複数はカンマ／ハイフンで指定します。add は追加用（E）、その他は不正です。"
     },
     {
       "id": 23,
@@ -420,7 +429,7 @@
         "C"
       ],
       "selectCount": 1,
-      "explanation": "正解: C\n\n設問の条件に合う選択肢を整理します。\n【正解の要点】\n・(C) (config-if)#switchport trunk allowed vlan remove 100\n【ほかの選択肢】\n・(A) (config-if)#switchport allowed vlan 100 → 設問の条件・用語定義と一致しないため不正解。\n・(B) (config-if)#switchport trunk allowed vlan add 100 → 設問の条件・用語定義と一致しないため不正解。\n・(D) (config-if)#switchport trunk no vlan 100 → 設問の条件・用語定義と一致しないため不正解。\n・(E) (config)#no vlan 100 → 設問の条件・用語定義と一致しないため不正解。"
+      "explanation": "正解: C\n\nトランクの許可VLANから特定VLANを外すには次を使います。\n(config-if)#switchport trunk allowed vlan remove 100（C）\naddは追加、no vlan 100はVLAN自体の削除、その他は不正です。"
     },
     {
       "id": 24,
@@ -436,7 +445,7 @@
         "D"
       ],
       "selectCount": 1,
-      "explanation": "正解: D\n\n蛉P170ネイティブVLANはボートことに変更することができ、デフォルトではVLANIがネイテイプVLANとして設定されています。\nネイティブVLANの変更には、次のコマンドを使用します(D)Oー構ネイティ3VLANの変更(config-(f)#switchporttrunknativevlanくvlan-id>・showvlanコマンドのP。\n部分にトランクポートは表示されない表示なしは「トランクボート」と判断できる"
+      "explanation": "正解: D\n\nネイティブVLANはポートごとに変更でき、デフォルトはVLAN1です。変更コマンドは次です。\n(config-if)#switchport trunk native vlan 99（D）\nその他は不正な構文です。"
     },
     {
       "id": 25,
@@ -453,7 +462,7 @@
         "E"
       ],
       "selectCount": 2,
-      "explanation": "正解: B、E\n\nB、EP171デフォルトではVLANIがネイティフVLANなので、VLANIのフレームにはタグを付加せす転送します。\nVLANIのフレームにタグを付加したい場合は、次の2つの方法を使用できます。\nswitchporttrunknativeⅵanでネイティÜVLANを変更(B)vlandOt1qtagnativeですべてのVLANにタグを付加(E)1つ目の方法では、VLANIにはタクが付加されますが、変更したネイテイプにはタグが付加されません。\nしたがって、タグなしフレームが存在することになります。\nすべてのvいNにタグを付加したい場合は、2つ目の方法を使用します。\nー構すべてのVLANにタグを付加(config)#vlandotlqtagnative選択肢Dのswなhportnonegotlateは、DTPを無効にするコマンドです。\nその他の選択肢は、すべて不正なコマンドです。"
+      "explanation": "正解: B、E\n\nデフォルトではVLAN1がネイティブのため、VLAN1フレームはタグなしで転送されます。VLAN1にもタグを付けたい場合の方法は次の2つです。\n・switchport trunk native vlan でネイティブを別VLANへ変更（B）\n・(config)#vlan dot1q tag native ですべてのVLANにタグ付与（E）\n前者では新しいネイティブはタグなしのまま残ります。全VLANへタグ付けしたい場合は後者を使います。nonegotiateはDTP無効化です（D）。"
     },
     {
       "id": 26,
@@ -469,7 +478,8 @@
         "B"
       ],
       "selectCount": 1,
-      "explanation": "正解: B\n\nホストAとホストDは同じVLANIに所属しています。\nブロードキャストドメイン内の通信であるため、デフォルトゲートウェイ0し一タ)は必要ありません。\nSWIとSW2の出力結果から、SWIのネイテイプVLANは「1」、5W2のネイティ"
+      "explanation": "正解: B\n\nshow running-config から Fa0/1 は switchport mode trunk でトランク動作し、native vlan 10 です。アクセスVLAN11の行があっても、最後にmode trunkがあるためトランクとして動作します。\nタグなしフレームを受信すると、ネイティブVLANであるVLAN10のフレームとして処理します（B）。",
+      "explanationImage": "images/figures/ch04_q26_ans.png"
     },
     {
       "id": 27,
@@ -485,7 +495,7 @@
         "A"
       ],
       "selectCount": 1,
-      "explanation": "正解: A\n\n設問の条件に合う選択肢を整理します。\n【正解の要点】\n・(A) ネイティブVLANが一致していない\n【ほかの選択肢】\n・(B) カプセル化タイプが一致していない → 設問の条件・用語定義と一致しないため不正解。\n・(C) トランクモードが一致していない → 設問の条件・用語定義と一致しないため不正解。\n・(D) ホストAとホストDのネットワークアドレスが異なっている → 設問の条件・用語定義と一致しないため不正解。\n・(E) トランクでVLAN2がアクティブになっていない → 設問の条件・用語定義と一致しないため不正解。"
+      "explanation": "正解: A\n\nホストAとホストDは同じVLAN1ですが通信できません。SW1とSW2のトランク出力でネイティブVLANが1と2で不一致です。タグなしフレームの扱いが両端で食い違うため通信に失敗します（A）。\nカプセル化・モード・ネットワークアドレス・VLAN2のactive有無が主因ではありません（B〜E）。"
     },
     {
       "id": 28,
@@ -501,7 +511,8 @@
         "C"
       ],
       "selectCount": 1,
-      "explanation": "正解: C\n\n→、FaO/1同じVLANに所属するホストが通信できない場合、トランクポートにおいて次の3つの項目が対向スイッチと-致しているかを確認します。\n①トランクプロトコル②ネイティブVLAN③allowedVLAN【showinterfacesswitchportコマンドの出力例】SWIh0interfacesswitchportl_ÉéÉJS隴hinterfacesswitchporté』e:0/1物:0ノ1Switchport:abdSwitchport:EnabledAd111inistrativeMode:trunkAdministrativeMode:trunkOperationalMOde:trunk叩計icnalMOde:trunkAdIninistrativeTrunkingEncapsulation:dOtlqAdministrativeTrunkingEncapsulation:dOtlqOp訂atiOコに埠9跖050疆tion:dOtlq・①OpatiO〔lrunkingEncapsulation:dOtlq物①NegotiationOflrunking:OnNegotiationOfrrunking:0nAccessMOdeVLAN:1(d社3猷t)AccessM0de1にef己u旧TrunkingNativeMOdeVLAN:100(lnactive)←②TrunkingNativeMOde:10(lnactive)←②くOutput01itted>くOutputcnitted>VoiceVLAN:noneVoiceVLAN:noneOperationelprivate-vlan:none叩e新びon訂private-vlan:noneTrunkingVLANSEnabled:10-100TrunkingVLANSEnabled:20-100←③←③PruningVLAKSEnabled:1-10PruningVLANSEnabled:ト11くoutputomitted>くoutputomitted>VLANI00VLAN100タグなし匚コ"
+      "explanation": "正解: C\n\n同一VLAN100のホスト間通信不可のとき、トランクで確認すべき主な一致項目は①トランクプロトコル②ネイティブVLAN③allowed VLANです。\n出力では両端ともdot1qトランクですが、ネイティブが100と10で不一致です。SW1はVLAN100をタグなし送信し、SW2はタグなしをVLAN10として処理するためホストBへ届きません。原因はネイティブVLAN不一致です（C）。",
+      "explanationImage": "images/figures/ch04_q28_ans.png"
     },
     {
       "id": 29,
@@ -517,7 +528,7 @@
         "C"
       ],
       "selectCount": 1,
-      "explanation": "正解: C\n\n蛉P1745W1のFa0/8ポートは、showinterfacesfastethernet0/8switchpo「tコマンドの出力4行目「operationalMode:statica((e55」から、アクセスポートとして動作していることが確認できます。\n同じコマンドの出力3行目「Administ「ativeMode:statica〔[e55」とshow「unmng-configinterfacefastethernetO/8コマンドは明示的にアクセスに設定していることを示しています。\n以上から、トランクが形成されないのは、スイツチホートをアクセスモードに設定していることが原因と考えられます(0。\ncataツstスイッチには、デフォルトで5つのVLAN(1、1圓2-1005)が存在します。\nトランクを設定するのに、VLANを新規作成する必要はありません(A)。\nレイヤ2のスイッチボ-トに対してIPアドレスを割り当てることはできません(B)Oshow「unningィonfコマンドのFa0/8インターフェイスにshutdownが含まれていないため、ポートは有効()oshutdown)になっています(D)。\n出力5行目の[AdministrativeTrunkingEncapsulation:dotlq」は、トランクフロトコ丿レのカプセル化タイプ加EEE802.IQ(dotlq)であることを示しています(E)O設問の図を見ると、ホストAとホストBは同じVLANI圓に所属しています。\n5W1のネイティブVLANはVLANI圓で、SW2のネイティブVLANはVLANIOとなっています。\nしたがって、ホストAからのフレームを、5W1はタグを付加せずに送信します。\n受信したSW2はVLANIOのフレームとして処理するので、VLANIOのボートだけに転送し、ホストBには転送しません。\nホストAとホストBが通信できないのは、ネイティブVLANの不一致が原因です(0。\n20/206﻿ネイティブ=VしANI1allowedVLAN=VLAN1—15ネイテイプ=VしANI0allowedVLAN=VLANI~2030.蛉P175設定の内容から、SWIのFaO/1のネイティブVLANは10なので、SWIはVLANIOのフレームをタクなしの状態で送信します。\nSW2のトa0/1のネイテイプVLANはVLANIOOなので、タグなしのフレームはVLANIOOとして処理し、VLANIOのボートには転送しません。\nまた、SW2はVLANIOOのフレ-ムをFa0/1から送信する際、タグを付加せす送信するので、5W1はVLANIOとして処理し、VLANIOOのポートには転送しません。\nしたがって、VLANIOとVLANIOOのトラフィックは正しく転送されません(D、E)gネイテイプVLANが対向スイッチと-致していなくても、ト"
+      "explanation": "正解: C\n\nFa0/8を802.1Qトランクにしたいのに形成されません。show interfaces … switchport と running-config から Administrative／Operational Mode が static access で、明示的にアクセス設定されています。これがトランク非形成の原因です（C）。\nデフォルトでVLAN1・1002〜1005は存在するため新規VLAN作成は不要（A）。L2ポートにIPは付けられません（B）。shutdownされておらず（D）、encapsulationもdot1qです（E）。"
     },
     {
       "id": 30,
@@ -533,7 +544,8 @@
         "E"
       ],
       "selectCount": 1,
-      "explanation": "正解: E\n\n蛉P175設定の内容から、SWIのFaO/1のネイティブVLANは10なので、SWIはVLANIOのフレームをタクなしの状態で送信します。\nSW2のトa0/1のネイテイプVLANはVLANIOOなので、タグなしのフレームはVLANIOOとして処理し、VLANIOのポートには転送しません。\nまた、SW2はVLANIOOのフレームをFa0/1から送信する際、タグを付加せす送信するので、5W1はVLANIOとして処理し、VLANIOOのポートには転送しません。\nしたがって、VLANIOとVLANIOOのトラフィックは正しく転送されません(D、E)gネイテイプVLANが対向スイッチと-致していなくても、トランクポートは形成されます(A、C)OネイテイプVLANが-致していなくても、ポートはerトdbにd状態になりません(B)。\nネイティブ=VLANI0VLANANIO匚]ロFaO/1FaO/1FaO/1~ーFaO/10FaO/11"
+      "explanation": "正解: E\n\nSW1のネイティブVLANは10、SW2は100です。SW1はVLAN10をタグなし送信し、SW2はタグなしをVLAN100として処理します。逆方向も同様に食い違うため、VLAN10とVLAN100のトラフィックは正しく転送されません（E）。\nネイティブ不一致でもトランク自体は形成されます（A、Cは誤り）。err-disabledにもなりません（B）。正しく転送されるわけでもありません（D）。",
+      "explanationImage": "images/figures/ch04_q30_ans.png"
     },
     {
       "id": 31,
@@ -550,7 +562,7 @@
         "D"
       ],
       "selectCount": 2,
-      "explanation": "正解: B、D\n\nB、D・P176まず、ホストAとホストDの間の通信を考えてみます。\nホストAとホストDはVLANIOのポートに接続しています。\n5W1のFa0/1はトランクポートに設定されており、ネイテイプVLANはVLANIOです。\n5W2のFa0/1はトランクボートに設定されており、ネイテイプVLANはVLANIIです。\n5W1はホストAからのフレームをFョ0/1から送信する際にタグを付加せす送信し、5W2はそのフレームをVLANIIのフレームとして処理するので、Fa0/10ホートには転送しません。\nしたがって、ホストAとホストDは通信することはできません(A、B)o次に、ホストBとホストCの閂の通信を考えてみます。\nホストBとホストCはVLAN20のポートに接続しています。\n5W2の0/1ホートの訃owedVLANは、VLANI~15の設定になっているため、SW2のFa0/1からVLAN20のフレ-ムは送信されません。\nしたがって、ホストCからのフレームはSW2からは送信されず、ホストBとホストcは通信することはできません(c、D)Oサフィンターフェイスを設定FaO/し2FaO/0.3F日0/0両端で同じカプセル化プロトコルを使用SO/0/0ーFaO/OーFaO/8FaO/7FaO/7Trunk両で同じカプセル化プロトコルを使用SWVLAN3VLAN3VLAN2VLAN2209208﻿②トランクプロトコルとVLAⅢDの指定サプインターフェイスのコンフィギュレーションモードでは、encapsulationコマンドを使用してトランクプロトコルとVLAⅢDを指定します。\n物トランクプロトコルとvⅢDの指定(config-subif)*encapsulationd0t1qくvlan-id>[native]トランクフロトコルにLを使用する場合、encapsulationislくvlan-id>コマンドを使用します。\nサプインターフェイスで指定したVLANがネイテイプVLANのときは、オプションのnatⅳeキーワードを付加します(ネイテイプV[ANはタグを付加しないため、物理インターフェイスを使用できます。\nこのとき、enc叩su朝もonコマンドは不要です)。\n③Ⅲアドレスの割り当てサブインターフェイスにIPアドレスとサブネットマスクを割り当てます。\n物サプインターフェイスへのアドレスの割り当て(config-subif)#ipaddressくip-address>くsubnet-mask>VLANIOとVLAN20間でルーティングを行う場合、ル-タのFa0/0インタ-フェイスに2つのサブインタ-フェイスを設定します。\nサプインターフェイスのPアドレスは、各VLANに所属するホストに対してデフォルトゲートウェイを提供します。\n設問の図に各ホストのデフォルトケートウェイが指定されています。\n以上から、選択肢Aは正"
+      "explanation": "正解: B、D\n\nホストAとホストDはVLAN10接続ですが、SW1のネイティブは10、SW2は11です。SW1はタグなし送信、SW2はVLAN11扱いするためFa0/10へ届かず通信不可です（B）。\nホストBとホストCはVLAN20ですが、SW2のallowed VLANが1〜15のためVLAN20はトランクで送れず通信不可です（D）。"
     },
     {
       "id": 32,
@@ -568,31 +580,32 @@
         "B"
       ],
       "selectCount": 2,
-      "explanation": "正解: A、B\n\n蛉P177ネイティブ=VLANI00FaO/1VLAN間で通信を行うには、ル-ティンクデバイス(ルータまたはレイヤ3スイッチ)を使用してVLANを相互に接続する必要があります。\nRTIのFa0/0インターフェイスに仮想のサブインターフェイスを設定すると、1つの物理インターフェイスだけで複数のVLANを相互接続することができます(B)。\nサプインターフェイスとは、1つの物理インターフェイスを論理的に複数に分割するための仮想のインターフェイスです。\n仮想のサブインターフェイスを使用するため、複数のLANインターフェイスは不要です(c)。\nサブインターフェイスを構成する場合でも、ルータとスイッチ間の接続には通常のストレートケーブルを使用します(D)。\nまた、トランクリンク(RTI-5W1間、5W1ー5W2間)の両端のインターフェイスでは、同じカプセル化タイプのプロトコルを設定する必要があります(A)。\n-のFaO/1タグなしはVLANIOOとして処理VLANIOのフレームタグなし",
+      "explanation": "正解: A、B\n\nVLAN間通信にはルーティングデバイス（ルータまたはL3スイッチ）が必要です。RT1のFa0/0にサブインターフェイスを置けば、1物理IFで複数VLANを相互接続できます（B）。仮想サブIFを使うため複数LAN IFは不要です（C）。ルータ〜スイッチ間は通常ストレートケーブルです（D）。\nトランク両端では同じカプセル化タイプが必要です（A）。ホストDとFは別VLANなのでRT1経由が必要（Eは誤り）。ホストBとCも別VLANなので同一デフォルトGWにはしません（Fは誤り）。",
       "image": "images/figures/ch04_q32.png",
       "explanationImage": "images/figures/ch04_q32_ans.png"
     },
     {
       "id": 33,
-      "question": "2960スイッチでホストA(VLAN10)とB(VLAN20)間通信に必要な設定を選択してください。（2つ選択）",
+      "question": "次の図とスイッチの出力を参照し、Catalyst 2960スイッチに接続されたホストAとホストB間の通信を可能にするために必要な設定を選択してください。（2つ選択）",
       "choices": {
-        "A": "ルータでFa0/0.1/0.2にdot1q 10/20とIP設定",
-        "B": "スイッチでFa0/2-3をaccessに設定",
-        "C": "ルータでOSPF設定",
-        "D": "ルータでencapsulation dot1qのみ（VLAN IDなし）",
-        "E": "スイッチFa0/1をswitchport mode trunk",
-        "F": "スイッチにSVIとdefault-gateway"
+        "A": "Router(config)#interface fastethernet 0/0\nRouter(config-if)#no shutdown\nRouter(config-if)#interface fastethernet 0/0.1\nRouter(config-subif)#encapsulation dot1q 10\nRouter(config-subif)#ip address 192.168.10.1 255.255.255.0\nRouter(config-subif)#interface fastethernet 0/0.2\nRouter(config-subif)#encapsulation dot1q 20\nRouter(config-subif)#ip address 192.168.20.1 255.255.255.0",
+        "B": "Switch(config)#interface range fastethernet 0/2 - 3\nSwitch(config-if-range)#switchport mode access",
+        "C": "Router(config)#router ospf 1\nRouter(config-router)#network 192.168.10.0\nRouter(config-router)#network 192.168.20.0",
+        "D": "Router(config)#interface fastethernet 0/0\nRouter(config-if)#no shutdown\nRouter(config-if)#interface fastethernet 0/0.10\nRouter(config-subif)#encapsulation dot1q\nRouter(config-subif)#ip address 192.168.10.1 255.255.255.0\nRouter(config-subif)#interface fastethernet 0/0.20\nRouter(config-subif)#encapsulation dot1q\nRouter(config-subif)#ip address 192.168.20.1 255.255.255.0",
+        "E": "Switch(config)#interface fastethernet 0/1\nSwitch(config-if)#switchport mode trunk",
+        "F": "Switch(config)#ip default-gateway 192.168.1.1\nSwitch(config)#interface vlan 1\nSwitch(config-if)#ip address 192.168.1.3 255.255.255.0\nSwitch(config-if)#no shutdown"
       },
       "answer": [
         "A",
         "E"
       ],
       "selectCount": 2,
-      "explanation": "正解: A、E\n\nA、E・P178くLANとくLAN間ルーティング(解答)出力から、スイッチのFa0/2にはVLANIO、Fa0/3にはVLAN20が割り当てられています。\n異なるVLANに所属するホスト間の通信を実現するには、VLAN[Üルーティングの設定が必要です。\n設問では、スイッチのFaO/1に外部ルータを接続しているため、Routeronastick:を構成できます。\nRoute「onastickは、レイヤ2スイッチのトランクボートとルータのインターフェイスを接読する構成です。\nRouteronastick構成では、次の3つの構成要素に対して設定を行います。\n・ルータ・・サプインターフェイスの設定トランクボートの設定・スイッチテフォルトゲートウェイの設定・PCRouterona5にk構成における、ル-タインタ-フェイスの設定手順は次のとおりです。\n①サプインターフェイスの作成サプインターフェイスを作成するには、interface<interface-id>コマンドのあとにドット(.)と1以降の整数を指定します。\nこのコマンドを実行すると、サプインターフェイスのコンフィギュレーションモードに移行します。\nサプインターフェイスの番号はVLANIPと揃える必要はありませんが、揃えた方が筥理しやすくなります。\n物サプインターフェイスの作成(config)#interfaceくinterface-id>.くsubinterface-number>(config-subif)211210﻿【Routeronasti(kの構成例】FaOノ0-1:192168.10.1/24FaO/02:19216820コ/2434.P180サプインターフェイスFaO/し1FaO/し2ルータの設定は、Fa0インターフェイスで次のように2つのサブインターフェイスを設定しています。\nトランクプロトコルコEEE80ムIQVLANID.2アドレス.1926821/24・トランクプロトコル:IEEE802QVLANID:3アドレス:192」68兮1/24←V[ANヨのデフォルトゲートウェイルータのサプインターフェイスに設定したIPアドレスは、指定したVLANに所属するホストのデフォルトゲ-トウェイになります。\n各ホストのアドレスから、ホストAはVLAN2、ホストBはVLAN3に所属していることがわかります。\nホストBには19ム16831のテフォルトゲートウェイを設定すべきところ、VLAN2のデフォルトケートウェイ192」6821を指定しているため、ホストAとホストB間の通信ができないと考えられます(B、0。\nサブインターフェイスの設定で、ルータの物理インターフェイスにIPアドレスを割り当てる必要はありません(E)OFaO/OトランクポートVLAN20:192-168-20℃/24"
+      "explanation": "正解: A、E\n\nshow vlan brief から Fa0/2=VLAN10、Fa0/3=VLAN20です。外部ルータがFa0/1接続のためRouter-on-a-stickを構成できます。必要な要素は①ルータのサブIF②スイッチのトランク③PCのデフォルトGWです。\nルータ側はサブIFに encapsulation dot1q <vlan-id> と各VLAN用IPを設定するAが正しく、encapsulationにVLAN IDがないDは誤りです。スイッチFa0/1を trunk にするEが必要です。Fa0/2-3は既にアクセス、OSPFやスイッチ管理IPはホスト間通信に不要です（B、C、F）。",
+      "explanationImage": "images/figures/ch04_q33_ans.png"
     },
     {
       "id": 34,
-      "question": "VLAN2/3間でRouter-on-a-stick設定後もホストA/B通信不可。ホストBのGWが192.168.2.1のとき原因はどれですか。",
+      "question": "Catalyst 2960スイッチにVLAN2とVLAN3に所属するホストが接続されており、ルータと接続しているスイッチポートはトランクに設定しています。この構成においてホスト間の通信を実現するためルータに設定をしましたが、ホストAとホストB間の通信ができません。原因と考えられるものを選択してください。",
       "choices": {
         "A": "ホストAのIPアドレスが正しくない",
         "B": "ホストAのデフォルトゲートウェイが正しくない",
@@ -602,26 +615,25 @@
         "F": "スイッチのトランクポートにカプセル化タイプを設定していない"
       },
       "answer": [
-        "B",
         "C"
       ],
-      "selectCount": 2,
-      "explanation": "正解: B、C\n\nサプインターフェイスFaO/し1FaO/し2ルータの設定は、Fa0インターフェイスで次のように2つのサブインターフェイスを設定しています。\nトランクプロトコルコEEE80ムIQVLANID.2アドレス.1926821/24・トランクプロトコル:IEEE802QVLANID:3アドレス:192」68兮1/24←V[ANヨのデフォルトゲートウェイルータのサプインターフェイスに設定したIPアドレスは、指定したVLANに所属するホストのデフォルトゲートウェイになります。\n各ホストのアドレスから、ホストAはVLAN2、ホストBはVLAN3に所属していることがわかります。\nホストBには19ム16831のデフォルトゲートウェイを設定すべきところ、VLAN2のデフォルトケートウェイ192」6821を指定しているため、ホストAとホストB間の通信ができないと考えられます(B、0。\nサブインターフェイスの設定で、ルータの物理インターフェイスにIPアドレスを割り当てる必要はありません(E)。\nFaO/OトランクポートVLAN20:192-168-20℃/24"
+      "selectCount": 1,
+      "explanation": "正解: C\n\nルータは Fa0.1（dot1Q 2 / 192.168.2.1）と Fa0.2（dot1Q 3 / 192.168.3.1）を持ち、各サブIF IPが当該VLANのデフォルトGWになります。ホストAはVLAN2、ホストBはVLAN3です。\nホストBのデフォルトGWが192.168.2.1（VLAN2用）になっており、正しくは192.168.3.1です。通信不可の原因はホストBのデフォルトGW誤りです（C）。ホストAのGWは正しいためBではありません。物理IFへのIP付与は不要です（E）。"
     },
     {
       "id": 35,
-      "question": "図のネットワークでR1にVLAN間ルーティング（Router-on-a-stick）を設定するコマンドはどれですか。",
+      "question": "図のネットワークでルータにVLAN間ルーティングを設定します。SW1とSW2の出力を参照し、R1のルータに設定するコマンドを選択してください。",
       "choices": {
-        "A": "物理IF fa0/0とfa0/1にIP",
-        "B": "fa0/0.10/0.20サブIFにencapsulation dot1q 10/20とIP",
-        "C": "fa0/0.10/0.20にIPのみ（encapなし）",
-        "D": "物理IFにencapsulation dot1q"
+        "A": "R1(config)#interface fa0/0\nR1(config-if)#ip address 10.1.10.1 255.255.255.0\nR1(config)#interface fa0/1\nR1(config-if)#ip address 10.1.20.1 255.255.255.0",
+        "B": "R1(config)#interface fa0/0.10\nR1(config-subif)#encapsulation dot1q 10\nR1(config-subif)#ip address 10.1.10.1 255.255.255.0\nR1(config)#interface fa0/0.20\nR1(config-subif)#encapsulation dot1q 20\nR1(config-subif)#ip address 10.1.20.1 255.255.255.0",
+        "C": "R1(config)#interface fa0/0.10\nR1(config-subif)#ip address 10.1.10.1 255.255.255.0\nR1(config)#interface fa0/0.20\nR1(config-subif)#ip address 10.1.20.1 255.255.255.0",
+        "D": "R1(config)#interface fa0/0\nR1(config-if)#encapsulation dot1q 10\nR1(config-if)#ip address 10.1.10.1 255.255.255.0\nR1(config)#interface fa0/1\nR1(config-if)#encapsulation dot1q 20\nR1(config-if)#ip address 10.1.20.1 255.255.255.0"
       },
       "answer": [
         "B"
       ],
       "selectCount": 1,
-      "explanation": "正解: B\n\n蛉P181・ネイテイプVLANの扱いには、次の2つの方法がある-ネイティフVいNをサフィンタ-フェイスに対応付ける(encapsulationコマンドでnativeオプションを付加する)-ネイテイプVLANを物理インターフェイスに設定する(en(叩suionコマンドは不要)5W1および5W2のトランクポートの設定から、設問のネットワークではVLANIO、VLAN20のトラフィックが発生すると想定されます。\nしたがって、RIのルータにはVLAN10とVLAN20のVLANNJルーティンクの設定が必要となります。\nRIのルータとSWIの接続リンクは1つだけとわかるので、ルータにはサプインターフェイスを使用したRoute「onastにkの設定を追加します(解答33を参照)。\nしたがって、選択肢Bのコマンドが正解です。\nA、Dは、サプインターフェイスを作成していないため不正解です。\nCは、トランクプロトコル(encapsulationコマンド)とVLANの指定が不足しています。",
+      "explanation": "正解: B\n\nSW1／SW2のトランク設定からVLAN10・20のトラフィックが想定されます。R1とSW1の接続は1本なので、サブIFを使ったRouter-on-a-stickが必要です。\nしたがって Fa0/0.10／Fa0/0.20 に encapsulation dot1q 10／20 と各IPを設定するBが正解です。物理IFに直接IPだけ付けるA、encapsulationなしのC、物理IFへencapsulationするDは不正です。",
       "image": "images/figures/ch04_q35.png"
     },
     {
@@ -638,7 +650,7 @@
         "B"
       ],
       "selectCount": 1,
-      "explanation": "正解: B\n\nP182サブインターフェイスを利用したVLAN間ルーティングはR。\nute「onastickの構成になります。\nRouteronasti(k構成とは別の方法でVLAN間ルーティングを行うには、レイヤ3スイッチを使用します(B)O213212﻿VTPを利用すると、管理者はVLAN設定を1台のスイッチ上だけで実行すれば済むため、作業を簡略化することができ、VLANの追加・削除名前変更などを繰り返してもVTPドメインのすべてのスイッチでVLAN設定の整合性を維持することができます。\nVTPのアドバタイズ(通知)はトランクホートにのみ伝搬されるため、VTPドメイン内のすべてのスイッチはトランクリンクで接続する必要があります。\n次の図の例では.VTPメッセージを受信したSW2、SW3、SW4は、VTPドメイン名が-致するためVLAN情報を同期してVLAN2が追加されます。\nSW5はVTPドメイン名が異なるので同期しません。\n5W5でもVLAN2が必要な場合は、手動で作成します。\n【VTPドメインの例】"
+      "explanation": "正解: B\n\nサブIFを使うVLAN間ルーティングはRouter-on-a-stickです。別方式としてレイヤ3スイッチを使います（B）。ブリッジ／L2スイッチ／リピータではVLAN間ルーティングできません。ルータ自体はRouter-on-a-stick側のデバイスです。"
     },
     {
       "id": 37,
@@ -654,7 +666,8 @@
         "D"
       ],
       "selectCount": 1,
-      "explanation": "正解: D\n\n蛉P182レイヤ3スイッチを使用したVLAN間ルーティングでは、スイッチボートに割り当てられているVLANをルーティングするために、VLANを内部ルータと接続する仮想的な5Ⅵ(switchVirtuallnterface)というインターフェイスを使用します。\nSVI(CIPアドレスを割り当てて有効化することで、内部ル-タは直接接続ネットワ-クをル-ティングテ-フルに登録し、VLAN間ルーティングを行います。\n【レイヤ3スイッチを使用したVLAN間ルーティング】ル-ティングテ-プル1721を1.0/24cornectedⅥ11726202400闇ecdⅥ聞2"
+      "explanation": "正解: D\n\nL3スイッチのVLAN間ルーティングでは、VLANを内部ルータへつなぐ仮想IFであるSVI（Switch Virtual Interface）を使います（D）。SVIにIPを付けて有効化すると、直接接続網がルーティングテーブルに載りVLAN間転送が可能になります。Serial／Loopback／PortChannel／Trunkそのものは本設問の答えではありません。",
+      "explanationImage": "images/figures/ch04_q37_ans.png"
     },
     {
       "id": 38,
@@ -670,7 +683,8 @@
         "C"
       ],
       "selectCount": 1,
-      "explanation": "正解: C\n\nP182VTP(VしANTrunkingP「ot(l)は、トランクリンクで接続された複数のスイツチ閂でvしAN情報を共有するシスコ独自のプロトコルです(0。\nVLANが複数のスイッチにまたがって構成される場合、各スイッチで同じVLAN情報を管理する必要があります。\n多くのVLANで構成されるスイッチドネットワ-クにおいて一貫したVLAN情報を保持することは、ネットワ-ク管理者にとって容易な作業ではありません。\n215214﻿"
+      "explanation": "正解: C\n\nVTP（VLAN Trunking Protocol）はトランクで接続された複数スイッチ間でVLAN情報を共有するシスコ独自プロトコルです（C）。\nCDPは隣接機器情報収集、DTPはトランクネゴシエーション、ISLはトランクプロトコル、STPはループ防止です。",
+      "explanationImage": "images/figures/ch04_q38_ans.png"
     },
     {
       "id": 39,
@@ -687,7 +701,8 @@
         "E"
       ],
       "selectCount": 2,
-      "explanation": "正解: C、E\n\nC、E・P184設問は、showvtpstatusコマンドの出力結果です(D)05行目の「VTPOperatingM0de:Transparent」から、このスイッチはVTPトランスペアレント(透過)モードで動作していることがわかります。\nトランスペアレントモードの特徴は次のとおりです。\n・自分だけで使用するVLANを作成、変更、削除することができる(B)・自分のVLANテータベ-スをほかのスイッチへ送信しない(G)・はかのスイッチから送信されたVTPアドバタイズメントを転送する(0・ほかのスイッチからVTPアドバタイズメントを受信しても同期しない(VLANデータベースへ保存しない)(F)・VLAN情報を同期しないため、コンフィギュレーションリビジョンは常に0のまま(A)出力の各情報の意味は、次のとおりです。\n【showvtpstatusコマンドの出力例】Switch#showvtpstatusVTPVersion:2←サポートしているVTPバージョンConfigurationRevision0←コンフィギュレーションリビジョン番号MaximumVLANSsupported10Ca1ly255←VTPでサポ-トしているv[AN数NumberOfexistingVLANS6←既存のV[AN数VTPモードVTP0peratingModeTransparent←(トランスペアレント)VTPDomainNameICND2←v秤ドメイン名VTPPruningModeDisabled←プルーーングは無効VTPV2Mode:Disabled←VTm,2は無効(現在vlを使用)VTPTrapsGeneration:Disabled←トラップ通知は無効MD5digest・0xC80x9D0X180X650xE00X320X620x0CConfigurationlastmodifiedby172.16.1.1at0ー0ー0000:00:00最後にアッフテートしたスイッチ現在はVTPバ-ジョン1で動作していることがわかります(E)6"
+      "explanation": "正解: C、E\n\nVTPにはサーバ／クライアント／トランスペアレントの3モードがあります。デフォルトはサーバです。変更は (config)#vtp mode {server|client|transparent} です。\nVLANを作成できるのはサーバとトランスペアレントです（E、C）。クライアントは作成できません。desirable／managementは不正なモード名です（B、D）。",
+      "explanationImage": "images/figures/ch04_q39_ans.png"
     },
     {
       "id": 40,
@@ -703,7 +718,7 @@
         "C"
       ],
       "selectCount": 1,
-      "explanation": "正解: C\n\n必要なVLANからのトラフィックだけをトランクリンク上に転送し、不必要なVLANトラフィックの転送を防ぐ機能をVTPプルーニングといいます)。\nVTPプルーニンクを使用すると、動的に計owedVLAN設定と同等の機能を提供し、筺理者に負担をかけすにトランクリンク上の利用可能な帯域幅を増加させます。\nただし、デフォルトVLAN(1、1002~1005)はプルーニンクの対象外です。\n設問の図では、VLAN2に所属するコンピュータは5W1と5W3にのみ存在します。\nVTPプルーニンクが有効になると、5W5はVLAN2のフレームが不要であることをVTPプルーニンクメッセージで5W4へ通知します。\nさらに、5W4はSWIへフル-ニングを通知します。\nその結果、SWIは受信したトランクポートの先ではVLAN2のフレームが不要だと認識し、ホストAから受信したブロードキャストフレームをSW4へ転送するのを防きます。\n21/216﻿【音声VLANの設定例】※CDPはデフォルトで有効化されているSwitch(config)interfacefastethernet0/1巨司Switch(config-if)#switchportmodeaccess新新switch(config-if)#switchportaccessvlan10匡亟〕Switch(config-if)#switchportvoicevlan20亘司Switch(config-if)#end(É8!€]Switch#showinterfacesfastethernet0/1switchportName:Fa0/1Switchport.EnabledAdministrativeMOde:staticaccess←固定でアクセスポートに設定OperationalMOde:staticaccess←アクセスポートとして動作AdministrativeTrunkingEncapsulation:dOtlqNegotiation0fTrunking:OffAccessMOdeVLAN:10(VLANOOI)。\n←データVLANTrunkingNativeMOdeVLAN:1(default)VoiceVLAN.20(VLAN0020)←音声V52くoutputomitted>"
+      "explanation": "正解: C\n\n必要なVLANのトラフィックだけをトランクへ流し、不要VLANを抑止する機能がVTPプルーニングです（C）。動的にallowed VLANに近い効果を持ち帯域を増やせます。ただしデフォルトVLAN（1、1002〜1005）は対象外です。\n設問図ではVLAN2の端末はSW1とSW3のみです。プルーニング有効時、SW5→SW4→SW1と不要通知が伝わり、SW1はホストAのブロードキャストをSW4へ転送しません。"
     },
     {
       "id": 41,
@@ -724,7 +739,8 @@
         "G"
       ],
       "selectCount": 4,
-      "explanation": "正解: B、C、F、G\n\nB、C、F、G・P183VTPにはサーバ、クライアント、トランスペアレント(透過)の3つの動作モードがあります。\nVTPの各モードは、次のように動作が異なります。\n【Ⅶpの動作モード】VLANの作成・変更・削除VTPアドバタイフ:の転送VL.AN設定の同期0デフォルトはサーバモ-ドで動作します。\nVTP動作モ-ドを変更するには、次のコマンドを使用します。\n物VTPモードの設定(config)#vtpnode{serverーclientーtransparent}VLANを作成できるVTPの動作モ-ドは、サ-バとトランスペアレントです(c、E)O"
+      "explanation": "正解: B、C、F、G\n\n出力は show vtp status で、VTP Operating Mode: Transparent です。トランスペアレントの特徴は次のとおりです。\n・自装置だけでVLANの作成・変更・削除ができる（B）\n・他スイッチからのVTPアドバタイズを転送する（C）\n・受信しても自VLAN DBへ保存しない（F）\n・自VLAN DBを他へ送信しない（G）\nリビジョンは常に0で、受信で増えません（Aは誤り）。show vtp ではなく show vtp status です（D）。出力からV2無効でv1動作です（Eは誤り）。",
+      "explanationImage": "images/figures/ch04_q41_ans.png"
     },
     {
       "id": 42,
@@ -740,7 +756,8 @@
         "E"
       ],
       "selectCount": 1,
-      "explanation": "正解: E\n\n蛉P184音声VLAN(voiceVLAN)とは、図のように1つのスイッチポートにC阯0甲PhoneとPCを接続した際に、音声トラフィックとデータトラフィックを論理的に異なるネットワークに分離する機能です。\n【音声vいN】"
+      "explanation": "正解: E\n\n音声VLANは、1つのスイッチポートにCisco IP PhoneとPCを接続したとき、音声とデータを論理的に分離する機能です。CatalystはCDPで音声VLAN IDをPhoneへ通知し、Phoneは音声だけに802.1Qタグを付けます。設定はスイッチ側のアクセスポートで switchport voice vlan を使い、CDP有効が必要です。\nよって「1つのアクセスポート上にIP PhoneとPCを接続する」が正しい説明です（E）。トランク必須ではなく（A）、voiceは access vlan ではなく voice vlan で設定し（B、D）、CDP無効化は不要です（C）。",
+      "explanationImage": "images/figures/ch04_q42_ans.png"
     },
     {
       "id": 43,
@@ -756,7 +773,7 @@
         "A"
       ],
       "selectCount": 1,
-      "explanation": "正解: A\n\n2つのイーサネットポートを持つ旧Phoneでは、1つのポートをスイッチに、もう1つのポートをpcに接続することができます。\n旧Phoneをpcに接読することで、スイッチのポート消費を抑えられるはか、ケーブルの配線が簡素になります。\n設問のように接続すると、PCからのデータを受信した甲Phoneは、タクを付加せずにそのままスイッチに送信します(A)。\n甲Ph。\nne自身が発生させる音声データには、voiceVLANに割り当てられたVLANのタグを付加してスイッチに送信します(c)c219218﻿⑤圍"
+      "explanation": "正解: A\n\n2ポートを持つIP Phoneは、一方をスイッチ、他方をPCへ接続できます。PCからのデータを受信したPhoneは、タグを付けずにそのままスイッチへ送ります（A）。Phone自身の音声にはVoice VLANのタグを付けて送ります（C）。ドロップやVLAN1／99タグ付与ではありません（B、D、E）。"
     },
     {
       "id": 44,
@@ -772,7 +789,8 @@
         "C"
       ],
       "selectCount": 1,
-      "explanation": "正解: C\n\n蛉P185VLAN50の設定になっているため、甲Phoneは音声トラフィックにVLANSOのチはPCからのフレームをVいNIのフレームとして処理します。\nVoiceVLANh\\ます。\nPCから送信されたフレームはタグが付加されないため(A、E)、スイツ断できます(D)。\nまたVoにeVLANは、VLAN50を設定していることがわかり定されていません。\nしたがって、トa0/2はデフォルトのVLANIに所属すると判shownning-(onの出力を見ると、特定のVLANを割り当てるコマンドは設VoiceVLANを設定した場合、どのようにタグが付加されるかを問う設問です。\nタグを付加して送信します(B、0。\n第VLAN50タグFaO/2VoiceVLAN50VALNIPCデータPhonePC$—タSTP■STPの概要■STPの基本動作■RSTPーPortFastとBPDUガ-ドーSTP・PVST十・STPトボロジの設計・STPのポート状態"
+      "explanation": "正解: C\n\nFa0/2は access で voice vlan 50、アクセスVLAN指定がないためデータ側はデフォルトVLAN1です。PCからのフレームはタグなしでVLAN1として扱われ、Phoneの音声はVLAN50タグ付きで送られます（C）。両方タグ付き／両方タグなし、PC送信不可、PCにVLAN1タグ、などは誤りです（A、B、D、E）。",
+      "explanationImage": "images/figures/ch04_q44_ans.png"
     }
   ]
 }

@@ -99,10 +99,24 @@ function setsEqual(a, b) {
   return sa === sb;
 }
 
+function normalizeFill(s) {
+  return String(s || "")
+    .trim()
+    .toLowerCase()
+    .replace(/[:：]/g, "")
+    .replace(/\s+/g, "")
+    .replace(/-/g, "");
+}
+
 function isCorrect(q, selected) {
+  if (q.type === "fill") {
+    if (selected.length !== q.answer.length) return false;
+    return q.answer.every((ans, i) => normalizeFill(selected[i]) === normalizeFill(ans));
+  }
   if (q.type === "ordered" || q.type === "mapping") {
     return arraysEqual(selected, q.answer);
   }
+  // grouped / dual_group / multi-select: order-independent
   return setsEqual(selected, q.answer);
 }
 
@@ -220,16 +234,42 @@ function renderQuestion() {
   state.answered = false;
 
   $("qChapterBadge").textContent = `第${item.chapterId}章 Q${q.id}`;
-  const hint =
-    q.type === "ordered"
-      ? "下位から順に選択"
-      : q.type === "mapping"
-        ? "①〜④の順に選択"
-        : q.selectCount > 1
-          ? `${q.selectCount}つ選択`
-          : "1つ選択";
+  const marks = "①②③④⑤⑥⑦⑧⑨⑩⑪⑫⑬⑭⑮";
+  let hint;
+  if (q.type === "ordered") {
+    hint = "下位から順に選択";
+  } else if (q.type === "mapping") {
+    const n = (q.mappingLabels && q.mappingLabels.length) || q.selectCount || q.answer.length;
+    const end = marks[n - 1] || String(n);
+    hint = `①〜${end}の順に選択`;
+  } else if (q.type === "fill") {
+    hint = "空欄に入力";
+  } else if (q.type === "dual_group") {
+    hint = "グループごとに選択";
+  } else if (q.type === "grouped") {
+    hint = "該当するものをすべて選択";
+  } else if (q.selectCount > 1) {
+    hint = `${q.selectCount}つ選択`;
+  } else {
+    hint = "1つ選択";
+  }
   $("qSelectHint").textContent = hint;
   $("qText").textContent = normalizeInline(q.question);
+
+  const mapList = $("mappingList");
+  if (q.type === "mapping" && Array.isArray(q.mappingLabels) && q.mappingLabels.length) {
+    mapList.hidden = false;
+    mapList.innerHTML = "";
+    q.mappingLabels.forEach((label, i) => {
+      const li = document.createElement("li");
+      li.dataset.num = marks[i] || `${i + 1}.`;
+      li.textContent = normalizeInline(String(label).replace(/^[①-⑮\d]+[.\s]*/, ""));
+      mapList.appendChild(li);
+    });
+  } else {
+    mapList.hidden = true;
+    mapList.innerHTML = "";
+  }
 
   const fig = $("qFigure");
   const img = $("qImage");
@@ -249,42 +289,99 @@ function renderQuestion() {
   if (!q.image && q.imageNote) {
     note.hidden = false;
     note.textContent = normalizeInline(q.imageNote);
+  } else if ((q.type === "grouped" || q.type === "dual_group") && q.imageNote) {
+    note.hidden = false;
+    note.textContent = normalizeInline(q.imageNote);
   } else {
     note.hidden = true;
   }
 
-  $("orderedHint").hidden = !(q.type === "ordered" || q.type === "mapping");
-  if (q.type === "mapping" && q.mappingLabels) {
-    $("orderedHint").textContent = `${q.mappingLabels.join("→")} の順に選択肢を選んでください`;
-  } else if (q.type === "ordered") {
-    $("orderedHint").textContent = "下位層から順に選択してください（選択順が答えになります）";
+  const fillBox = $("fillFields");
+  const choiceBox = $("choices");
+  if (q.type === "fill") {
+    choiceBox.hidden = true;
+    choiceBox.innerHTML = "";
+    fillBox.hidden = false;
+    fillBox.innerHTML = "";
+    const labels = Object.values(q.choices || {});
+    labels.forEach((label, i) => {
+      const row = document.createElement("div");
+      row.className = "fill-row";
+      const lab = document.createElement("label");
+      lab.htmlFor = `fill-${i}`;
+      lab.textContent = `${marks[i] || `${i + 1}.`} ${normalizeInline(label)}`;
+      const input = document.createElement("input");
+      input.id = `fill-${i}`;
+      input.type = "text";
+      input.autocomplete = "off";
+      input.spellcheck = false;
+      input.dataset.fillIndex = String(i);
+      input.addEventListener("input", syncFillSubmit);
+      row.append(lab, input);
+      fillBox.appendChild(row);
+    });
+    $("orderedHint").hidden = false;
+    $("orderedHint").textContent = "各空欄に値を入力してください（大文字小文字・コロン有無は無視して判定）";
+    $("btnClear").hidden = false;
+    $("btnSubmit").disabled = true;
+  } else {
+    fillBox.hidden = true;
+    fillBox.innerHTML = "";
+    choiceBox.hidden = false;
+
+    $("orderedHint").hidden = !(q.type === "ordered" || q.type === "mapping" || q.type === "grouped" || q.type === "dual_group");
+    if (q.type === "mapping" && q.mappingLabels) {
+      $("orderedHint").textContent =
+        "①から順に、各項目に対応する選択肢をタップしてください（選択順が答えになります）";
+    } else if (q.type === "ordered") {
+      $("orderedHint").textContent = "下位層から順に選択してください（選択順が答えになります）";
+    } else if (q.type === "dual_group") {
+      $("orderedHint").textContent = "①向け・②向けの特徴を、合計で指定数だけ選択してください（順不同）";
+    } else if (q.type === "grouped") {
+      $("orderedHint").textContent = "各状態に当てはまる説明をすべて選んでください（順不同）";
+    }
+
+    $("resultPanel").hidden = true;
+    $("btnSubmit").disabled = true;
+    $("btnSubmit").hidden = false;
+    $("btnClear").hidden = !(q.selectCount > 1 || q.type === "ordered" || q.type === "mapping" || q.type === "grouped" || q.type === "dual_group");
+
+    const pct = ((state.index) / state.queue.length) * 100;
+    $("quizBar").style.width = `${pct}%`;
+    $("quizCounter").textContent = `${state.index + 1} / ${state.queue.length}`;
+
+    choiceBox.innerHTML = "";
+    const keys = Object.keys(q.choices);
+    keys.forEach((k) => {
+      const btn = document.createElement("button");
+      btn.type = "button";
+      btn.className = "choice";
+      btn.dataset.key = k;
+      btn.innerHTML = `
+        <span class="choice-key">${k}</span>
+        <span>${escapeHtml(normalizeInline(q.choices[k]))}</span>
+        <span class="choice-order" data-order></span>
+      `;
+      btn.addEventListener("click", () => toggleChoice(k));
+      choiceBox.appendChild(btn);
+    });
+    return;
   }
 
   $("resultPanel").hidden = true;
-  $("btnSubmit").disabled = true;
   $("btnSubmit").hidden = false;
-  $("btnClear").hidden = !(q.selectCount > 1 || q.type === "ordered" || q.type === "mapping");
 
   const pct = ((state.index) / state.queue.length) * 100;
   $("quizBar").style.width = `${pct}%`;
   $("quizCounter").textContent = `${state.index + 1} / ${state.queue.length}`;
+}
 
-  const box = $("choices");
-  box.innerHTML = "";
-  const keys = Object.keys(q.choices);
-  keys.forEach((k) => {
-    const btn = document.createElement("button");
-    btn.type = "button";
-    btn.className = "choice";
-    btn.dataset.key = k;
-    btn.innerHTML = `
-      <span class="choice-key">${k}</span>
-      <span>${escapeHtml(normalizeInline(q.choices[k]))}</span>
-      <span class="choice-order" data-order></span>
-    `;
-    btn.addEventListener("click", () => toggleChoice(k));
-    box.appendChild(btn);
-  });
+function syncFillSubmit() {
+  const q = currentItem()?.q;
+  if (!q || q.type !== "fill" || state.answered) return;
+  const inputs = [...document.querySelectorAll("#fillFields input")];
+  const filled = inputs.every((el) => el.value.trim().length > 0);
+  $("btnSubmit").disabled = !filled;
 }
 
 function escapeHtml(s) {
@@ -358,6 +455,11 @@ function submitAnswer() {
   if (state.answered) return;
   const item = currentItem();
   const q = item.q;
+
+  if (q.type === "fill") {
+    state.selected = [...document.querySelectorAll("#fillFields input")].map((el) => el.value.trim());
+  }
+
   const correct = isCorrect(q, state.selected);
   state.answered = true;
   markResult(item.chapterId, q.id, correct);
@@ -368,17 +470,22 @@ function submitAnswer() {
     correct,
   });
 
-  document.querySelectorAll(".choice").forEach((el) => {
-    el.disabled = true;
-    const k = el.dataset.key;
-    const isAns = q.answer.includes(k);
-    const isSel = state.selected.includes(k);
-    if (q.type === "ordered" || q.type === "mapping") {
-      // highlight by position match after reveal
-    }
-    if (isAns) el.classList.add(isSel || !(q.type === "ordered" || q.type === "mapping") ? "correct" : "missed");
-    if (isSel && !isAns) el.classList.add("wrong");
-  });
+  if (q.type === "fill") {
+    document.querySelectorAll("#fillFields input").forEach((el, i) => {
+      el.disabled = true;
+      const ok = normalizeFill(el.value) === normalizeFill(q.answer[i] || "");
+      el.style.borderColor = ok ? "var(--ok, #1a7f37)" : "var(--ng, #c62828)";
+    });
+  } else {
+    document.querySelectorAll(".choice").forEach((el) => {
+      el.disabled = true;
+      const k = el.dataset.key;
+      const isAns = q.answer.includes(k);
+      const isSel = state.selected.includes(k);
+      if (isAns) el.classList.add(isSel || !(q.type === "ordered" || q.type === "mapping") ? "correct" : "missed");
+      if (isSel && !isAns) el.classList.add("wrong");
+    });
+  }
 
   // For ordered/mapping, show correct sequence on banner
   const banner = $("resultBanner");
@@ -519,6 +626,14 @@ function bindEvents() {
   $("btnNext").addEventListener("click", nextQuestion);
   $("btnClear").addEventListener("click", () => {
     if (state.answered) return;
+    const q = currentItem()?.q;
+    if (q?.type === "fill") {
+      document.querySelectorAll("#fillFields input").forEach((el) => {
+        el.value = "";
+      });
+      syncFillSubmit();
+      return;
+    }
     state.selected = [];
     updateChoiceUI();
     $("btnSubmit").disabled = true;
