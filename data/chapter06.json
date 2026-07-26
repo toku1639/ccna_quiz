@@ -22,7 +22,7 @@
         "B"
       ],
       "selectCount": 2,
-      "explanation": "正解: A、B\n\nA、BP266EtherChannel(ィーサチャネル)は、複数のイ-サネットボ-トを1つの論理チャネルにグループ化する技術であり、シリアルボートでは使用できません(c)。\nEtherchanneIはシスコが開発したボートチャネルテクノロジーですが、のちにIPEEによって8023adで規定されました(B)O一般的にはリンクアグリケーション(LinkAggregation)と呼はれ、シスコ製以外の機器でも使用されています(E)Oレイヤ3スイッチの場合、L2ホート(スイッチホート)と日ボート(ルーテッドボ-ト)の両方で使用可能です(A)。\nEtherChannelはSTPの下に動作し、チャネルクループ内の複数の物理ボートを1つのポートチャネルインターフェイスとして扱います(D)OChannelgroup1neighbors"
+      "explanation": "正解: A、B\n\nEtherChannel（イーサチャネル）は、複数のイーサネットポートを1つの論理チャネルにグループ化する技術であり、シリアルポートでは使用できません（C）。\nEtherChannelはシスコが開発したポートチャネルテクノロジーですが、のちにIEEEによって802.3adで規定されました（B）。一般的にはリンクアグリゲーション（Link Aggregation）と呼ばれ、シスコ製以外の機器でも使用されています（E）。\nレイヤ3スイッチの場合、L2ポート（スイッチポート）とL3ポート（ルーテッドポート）の両方で使用可能です（A）。\nEtherChannelはSTPの下で動作し、チャネルグループ内の複数の物理ポートを1つのポートチャネルインターフェイスとして扱います（D）。"
     },
     {
       "id": 2,
@@ -43,7 +43,7 @@
         "E"
       ],
       "selectCount": 4,
-      "explanation": "正解: A、B、C、E\n\nA、B、C、EP267P266catalystスイッチでは、次のいすれかのプロトコルを使用すると、ボートチャネル作成時に対向ボートとネゴシェートしてEtheてhann可を動的に形成・維持することができます。\nportAggregation円otoc引。\nシスコ独自のホート集約フロトコPAgPル(0・LinkAggregationConび0肄「0t0(0はIEEE802.3ad標準のリンク集LACP約制御フロトコル(D)Etherchannelには、次のメリットがあります。\n・帯域幅の増加(B)複数の物理リンクを1本の論理リンクとして扱うことで、フレ-ムが転送可能な帯域幅が増加します。\n・耐障害性の向上(E)チャネルグルーフ内の1つの物理リンクに障害が発生した場合、即時(STPの再計算なし)にクループ内の別のアクティブボートに振り分けることができるため、可用性と耐障言性か向上します。\n・ロードバランシング(A)転送するフレームはチャネルグルーフ内の個々の物理ホートに振り分けられ、ロ-ドバランシング(負荷分散)できます。\n・設定の簡素化(01つのホートチャネルインターフェイスに対して設定変更を行うと、その設定はチャネルグルーフ内のすべての物理ボートに反映されるため、理者の設定作業は簡素化できます。"
+      "explanation": "正解: A、B、C、E\n\nEtherChannelには、次のメリットがあります。\n・帯域幅の増加（B）……複数の物理リンクを1本の論理リンクとして扱うことで、フレームが転送可能な帯域幅が増加します。\n・耐障害性の向上（E）……チャネルグループ内の1つの物理リンクに障害が発生した場合、即時（STPの再計算なし）にグループ内の別のアクティブポートに振り分けることができるため、可用性と耐障害性が向上します。\n・ロードバランシング（A）……転送するフレームはチャネルグループ内の個々の物理ポートに振り分けられ、ロードバランシング（負荷分散）できます。\n・設定の簡素化（C）……1つのポートチャネルインターフェイスに対して設定変更を行うと、その設定はチャネルグループ内のすべての物理ポートに反映されるため、管理者の設定作業は簡素化できます。\nセキュリティ強化（D）、ブロードキャストストーム回避（F）、コリジョンドメイン分割（G）はEtherChannelのメリットではありません。"
     },
     {
       "id": 3,
@@ -59,7 +59,7 @@
         "D"
       ],
       "selectCount": 1,
-      "explanation": "正解:D速度・二重モード・L2種別・VLAN/ネイティブVLAN等は揃える必要がある。\ndescriptionは各物理ポートで異なってよい。"
+      "explanation": "正解: D\n\nEtherChannelを構成する場合、チャネルグループ内のすべてのポートで次の項目の設定を同じにする必要があります。\n・同じ速度（10／100／1000Mbps）（C）\n・同じ二重モード（全二重／半二重）（C）\n・アクセスポートまたはトランクポートのいずれかに揃える（A）\n・アクセスポートの場合、同じVLANを割り当てる（E）\n・トランクポートの場合、ネイティブVLANおよびAllowed VLAN（許可VLAN）を揃える（B）\n・トランクポートの場合、同じトランクプロトコル（IEEE 802.1QまたはISL）に揃える\n・DTPを使用する場合、ネゴシエート結果として同じモード（トランクまたはアクセス）に揃える\ndescriptionコマンドは、個々のインターフェイス（ポート）に対して説明文を設定します。チャネルグループ内の個々の物理ポートで異なる説明文を設定できます（D）。"
     },
     {
       "id": 4,
@@ -74,7 +74,7 @@
         "C"
       ],
       "selectCount": 1,
-      "explanation": "正解:C動的EtherChannelはPAgP(シスコ独自)またはLACP(IEEE802.3ad)。\n設問はシスコ独自のPAgP。"
+      "explanation": "正解: C\n\nCatalystスイッチでは、次のいずれかのプロトコルを使用すると、ポートチャネル作成時に対向ポートとネゴシエートしてEtherChannelを動的に形成・維持することができます。\n・PAgP……Port Aggregation Protocol。シスコ独自のポート集約プロトコル（C）\n・LACP……Link Aggregation Control Protocol。IEEE 802.3ad標準のリンク集約制御プロトコル（D）\n設問は「シスコ独自」を求めているため、正解はPAgPです（C）。LAPD（A）やPAdP（B）は該当しません。"
     },
     {
       "id": 5,
@@ -91,7 +91,7 @@
         "D"
       ],
       "selectCount": 2,
-      "explanation": "正解: B、D\n\nB、D・P267PAgpには、desirable(D)と託tO(B)のモードがあります。\npassive(A)とactive(E)はLACPのモードです。\n・PAgpモードポートをアクテイプネゴシェーションステートにする。\n・desirablePAgPJ(ケットを送信し、積極的にチャネル形成をネゴシ工ーションする。\n対向ボートがdes『ab厄またはa猷0の場合、ポートチャネルを形成する・・ボートをバッシプネコシェーションステートにする。\nPAgPバケットに応答するが、自身からはネゴシェーションを開始しない。\n対向ポートがdesi「abの場合、ポートチャネルを形成する蛉P266EtherChanneIを構成する場合、チャネルクループ内のすべてのホートで次の項目の設定を同じにする必要があります。\n・同じ速度(10/1圓/1圓0Mbps)(0・同じ二重モード(全二重/半二重)(0・アクセスポートまたはトランクボートのいずれかにえる(A)・アクセスポートの場合、同じVLANを割り当てる(E)トランクポートの場合、ネイテイプVLANおよひA恥wedVLAN(許可VLAN)を揃える(B)トランクポートの場合、同じトランクフロトコル(IEEE802QまたまSL)に揃える・DTPを使用する場合、ネゴシェート結果として同じモード(トランクまたはアクセス)に揃えるde“ⅱptionコマンドは、値々のインターフェイス(ホート)に対して説明文を設定します。\nチャネルクルーフ内の個々の物理ポートで異なる説明文を設定できます(D)。\n•auto・ード・LACPモ・actlve・ホートをアクテイプネゴシェーションステートにする。\nLACP)(ケットを送信し、積極的にチャネル形成をネゴシ工ーションする。\n対向ボートがヨctⅳeまたはpョssiveの場合、ボートチャネルを形成する・・ポートをパッシプネコシェーションステートにする。\nLACPバケットに応答するが、自身からはネゴシェーションを開始しない。\n対向ホートがaロiveの場合、ホートチャネルを形成するon(C)はネコシェートせずに固定でEtheてhanne設定するためのモードです。\n・passlve275274﻿P269ード・PAgPモード・LACPモ。\ndesirable、autO・actlve、passlveレイヤ3のEtherChanneIを形成するには、次の手順で設定します。\n①論理ポ-トの作成②論理ホ-トをレイヤ3(ル-テッドボ-ト)に変更③論理ホートロPアドレスを設定④物理ボートをレイヤ3(ル-テッドボート)に変更⑤物理ホートにチャネルグループを設定論理ボートの作成(config)#interfaceport-channelくgroup-number>(config-if)#論理ボートをレイヤ3(ルーテッドボート)に変更(config-(f)0switch"
+      "explanation": "正解: B、D\n\nPAgPには、desirable（D）とauto（B）のモードがあります。passive（A）とactive（E）はLACPのモードです。\n● PAgPモード\n・desirable……ポートをアクティブネゴシエーションステートにする。PAgPパケットを送信し、積極的にチャネル形成をネゴシエーションする。対向ポートがdesirableまたはautoの場合、ポートチャネルを形成する\n・auto……ポートをパッシブネゴシエーションステートにする。PAgPパケットに応答するが、自身からはネゴシエーションを開始しない。対向ポートがdesirableの場合、ポートチャネルを形成する\n● LACPモード\n・active……ポートをアクティブネゴシエーションステートにする。LACPパケットを送信し、積極的にチャネル形成をネゴシエーションする。対向ポートがactiveまたはpassiveの場合、ポートチャネルを形成する\n・passive……ポートをパッシブネゴシエーションステートにする。LACPパケットに応答するが、自身からはネゴシエーションを開始しない。対向ポートがactiveの場合、ポートチャネルを形成する\non（C）はネゴシエートせずに固定でEtherChannelを設定するためのモードです。"
     },
     {
       "id": 6,
@@ -107,7 +107,7 @@
         "E"
       ],
       "selectCount": 1,
-      "explanation": "正解: E\n\n設問の条件に合う選択肢を整理します。\n【正解の要点】\n・(E) (config-if-range)#channel-group <channel-group-number> mode on\n【ほかの選択肢】\n・(A) (config-if-range)#channel-group <channel-group-number> static → 設問の条件・用語定義と一致しないため不正解。\n・(B) (config-if-range)#channel-group <channel-group-number> on → 設問の条件・用語定義と一致しないため不正解。\n・(C) (config-if-range)#channel-group <channel-group-number> enable → 設問の条件・用語定義と一致しないため不正解。\n・(D) (config-if-range)#channel-group <channel-group-number> active → 設問の条件・用語定義と一致しないため不正解。"
+      "explanation": "正解: E\n\nネゴシエートせずに固定でEtherChannelを設定する場合、channel-group mode onコマンドを使用します。\n構文（スタティックなEtherChannelの設定）:\n(config-if-range)#channel-group <channel-group-number> mode on ……（E）\nスタティックにEtherChannelを設定する場合、両側の機器でchannel-group mode onコマンドを使用する必要があります。その他の選択肢は不正なコマンドです。"
     },
     {
       "id": 7,
@@ -123,8 +123,9 @@
         "C"
       ],
       "selectCount": 1,
-      "explanation": "正解:CSW1はPAgPのauto。\n対向はdesirableが必要。\nauto同士やLACPのactive/passiveは不可。\nチャネルグループ番号はローカル識別のため一致不要。",
-      "imageNote": "DSW1 Gi1/1・Gi1/2 と DSW2 Gi3/1・Gi3/2 を2本リンクで接続"
+      "imageNote": "DSW1 Gi1/1・Gi1/2 と DSW2 Gi3/1・Gi3/2 を2本リンクで接続",
+      "explanation": "正解: C\n\n動的なEtherChannelの設定では、プロトコルによって設定時のモードが異なります（解答5を参照）。\nPAgPとLACPに互換性はなく、EtherChannelの両端で同じプロトコルを使用する必要があります。チャネルグループの番号は、スイッチ上でローカルにポートチャネルを識別する番号なので、接続の対向機器と揃える必要はありません。\nDSW1ではchannel-group 2 mode autoコマンドを設定しています。これはPAgPモードであるため、対向でLACPモードのactiveやpassiveは使用できません（B、D）。\nautoモードはネゴシエーションに消極的なため、対向ではdesirableモードを使用する必要があります（C）。autoモードとautoモードではポートチャネルが形成できないため、注意が必要です（A）。on同士でもネゴシエートしませんが、本設問の対向要件としてはdesirableが正解です。",
+      "image": "images/figures/ch06_q07.png"
     },
     {
       "id": 8,
@@ -140,7 +141,8 @@
         "B"
       ],
       "selectCount": 1,
-      "explanation": "正解:BL3EtherChannelのIPは論理のポートチャネル(port-channel)インターフェイスに設定する。\n物理ポートには設定しない。"
+      "explanation": "正解: B\n\nレイヤ3のEtherChannelを形成するには、次の手順で設定します。\n①論理ポートの作成\n(config)#interface port-channel <group-number>\n②論理ポートをレイヤ3（ルーテッドポート）に変更\n(config-if)#no switchport\n③論理ポートにIPアドレスを設定\n(config-if)#ip address <ip-address> <subnet-mask>\n④物理ポートをレイヤ3（ルーテッドポート）に変更\n(config-if-range)#no switchport\n⑤物理ポートにチャネルグループを設定\n(config-if-range)#channel-group <group-number> mode { on | desirable | auto | active | passive }\nEtherChannelではグループ化された複数の物理的なポートをチャネルグループといい、チャネルグループで扱う1つの論理ポートをポートチャネル（またはポートチャネルインターフェイス）といいます。\nIPアドレスは論理ポートに設定する必要があるため、選択肢Bのポートチャネル1インターフェイスが正解です。",
+      "explanationImage": "images/figures/ch06_q08_ans.png"
     },
     {
       "id": 9,
@@ -158,7 +160,7 @@
         "E"
       ],
       "selectCount": 2,
-      "explanation": "正解: A、E\n\nA、EP271蛉P269設問の要件にはオープンスタンタードとあるので、標準プロトコルのLACPでEtherChannelを設定します。\nLACPでEtherChannelを設定するには、activeモードを指定します。\nレイヤ3スイッチの物理ポ-トは、テフォルトではレイヤ2ボ-トとして動作しているので、レイヤ3のEthehョnnelを構成するには、物理ホートをレイヤ3ホートに変更する必要があります(A、B、(、D)eまた、物理ポ-トを設定する前に、論理ボートをレイヤ3ポ-トに変更する必要があります。\n論理ボートをレイヤ3ボートに変更することで、レイヤ3スイッチの仮想ルータに論理ボートを接続できます(E、F)Oshowetherchannel釶mmaⅣコマンドは、EtherChannelの設定情報の概要を表示します。\n【showetherchannelsummaryコマンドの出力例】DSW1#showetherchannelsummary[€éié]P-inport-channelFlagsdownstand-aloneSsuspendedHーHot-standby(LACPonly)RーLayer3SーLayer2・フラグ「引の説明f-failedtOallocateaggregatorInuseuーunsuitableforbundlingWwaitingtObeaggregateddーdefaultport"
+      "explanation": "正解: A、E\n\n設問の要件にはオープンスタンダードとあるので、標準プロトコルのLACPでEtherChannelを設定します。LACPでEtherChannelを設定するには、activeモードを指定します。レイヤ3スイッチの物理ポートは、デフォルトではレイヤ2ポートとして動作しているので、レイヤ3のEtherChannelを構成するには、物理ポートをレイヤ3ポートに変更する必要があります（A、B、C、D）。\nまた、物理ポートを設定する前に、論理ポートをレイヤ3ポートに変更する必要があります。論理ポートをレイヤ3ポートに変更することで、レイヤ3スイッチの仮想ルータに論理ポートを接続できます（E、F）。\nしたがって、物理側はno switchport＋channel-group 1 mode active（A）、論理側はinterface po 1＋no switchport＋IP設定（E）が正解です。desirableはPAgPなのでオープンスタンダードではありません（D）。switchportのままではL3になりません（C、F）。Bはinterfaceのスペル誤りもあり不正です。"
     },
     {
       "id": 10,
@@ -174,14 +176,13 @@
         "A"
       ],
       "selectCount": 1,
-      "explanation": "正解: A\n\n・P270showetherchanneläマンドは、Etheてhannの設定状況を表示します。\n【showetherchannelコマンドの出力例】SW1#showetherchannel司Channel-grouplisting.GrOup:1←チャネルグループの番号Groupstate:L2物レイヤ2ボートPorts:2Maxports16←チャネルグループに繆加しているポート数Port-channels.1MaxPort-channels=16Protocol:LACP物動作しているプロトコルEtherChanneIの設定では、複数の物理ボートで速度や二重モードなどの設定を揃える必要があります。\nshowinterfacesコマンドの出力7行目を比較すると、Fa0/1は「100Mb/5」、Fa0/2は「10Mb/5」と表示されており、2つの物理ポートの速度が異なっていることが確認できます。\nそのため、Fa0/2の状態は「FastEthernetO/2isup,linep「0t0(0ⅱ5down」(2行目)と表示されるように、データリンク層レベルでタウンしています。\n以上から、選択肢Aが正解です。\n接続しているケーフルに問題がある場合、ポートは物理層レベルでダウンします(E)Oshowlnte「fesコマンドの出力7行目に「FulI-dupIex」と表示され、ニ重モードの設定はFa0/1とFa0/2で一致しています(B)Oチャネルグルーフ番号は、対向の機器と一致させる必要はありません(c)。\nポートチャネルインターフェイスにIPアドレスを割り当てるのは、レイヤ3Ethe「Channの場合です。\n今回は「Groupstate=L2」からわかるようにレイヤ2EtherChanneIt8ので、IPアドレスを割り当てる必要はありません(D)O-1NumberOfchannel—groupsNumberofaggregators:GroupPort-channe1ProtocolPortsGi1/1(P)Gi1/2(P)P01(SU)LACP5フラグはレイヤ2ホ-トとして動作しているプロトコル動作していることを意味するDSWIの出力は、論理ポートはレイヤ2ボートとして動作していることを示しています。\nしたがって、noswなhpo代コマントは設定されていないと判断できます(A、E)Oまた、「P「0t0[0凵は「LACP」となっているので、モードはactiveまたはpassⅳeが設定されていると判断できます(c、D)。\nレイヤ2ポートとして動作し、なおかっプロトコルにいCPを使用するコマンドは、選択肢Bになります。\n279278﻿",
-      "image": "images/figures/ch06_q10.png",
-      "imageNote": null,
-      "explanationImage": "images/figures/ch06_q10_ans.png"
+      "explanation": "正解: A\n\nshow etherchannelコマンドは、EtherChannelの設定状況を表示します。\nEtherChannelの設定では、複数の物理ポートで速度や二重モードなどの設定を揃える必要があります。show interfacesコマンドの出力を比較すると、Fa0/1は「100Mb/s」、Fa0/2は「10Mb/s」と表示されており、2つの物理ポートの速度が異なっていることが確認できます。そのため、Fa0/2の状態は「FastEthernet0/2 is up, line protocol is down」と表示されるように、データリンク層レベルでダウンしています。以上から、選択肢Aが正解です。\n接続しているケーブルに問題がある場合、ポートは物理層レベルでダウンします（E）。\nshow interfacesの出力に「Full-duplex」と表示され、二重モードの設定はFa0/1とFa0/2で一致しています（B）。\nチャネルグループ番号は、対向の機器と一致させる必要はありません（C）。\nポートチャネルインターフェイスにIPアドレスを割り当てるのは、レイヤ3EtherChannelの場合です。今回は「Group state = L2」からわかるようにレイヤ2EtherChannelなので、IPアドレスを割り当てる必要はありません（D）。",
+      "explanationImage": "images/figures/ch06_q10_ans.png",
+      "image": "images/figures/ch06_q10.png"
     },
     {
       "id": 11,
-      "question": "2台のディストリビューションスイッチ間でEtherChannelを設定しました。DSW1の出力が次のような状態の場合、DSW2にはどのようなコマンドが設定されていると推測できますか。正しいものを選択してください。\n\nDSW1#show etherchannel summary\n…\nGroup  Port-channel  Protocol  Ports\n1      Po1(SU)       LACP      Gi1/1(P) Gi1/2(P)\n（S=Layer2、U=in use、P=in port-channel）",
+      "question": "2台のディストリビューションスイッチ間でEtherChannelを設定しました。DSW1の出力が次のような状態の場合、DSW2にはどのようなコマンドが設定されていると推察できますか。正しいものを選択してください。\n\nDSW1#show etherchannel summary\n…\nGroup  Port-channel  Protocol  Ports\n1      Po1(SU)       LACP      Gi1/1(P) Gi1/2(P)\n（S=Layer2、U=in use、P=in port-channel）",
       "choices": {
         "A": "DSW2(config)#interface range gigabitethernet 3/1 - 2\nDSW2(config-if-range)#no switchport\nDSW2(config-if-range)#channel-group 1 mode active",
         "B": "DSW2(config)#interface range gigabitethernet 3/1 - 2\nDSW2(config-if-range)#channel-group 1 mode active",
@@ -193,8 +194,10 @@
         "B"
       ],
       "selectCount": 1,
-      "explanation": "正解:BPo1(SU)はL2EtherChannelでLACP使用。\nnoswitchportは未設定(A/E除外)。\ndesirable/autoはPAgP(C/D除外)。\nL2でLACPactive/passiveの設定はB。",
-      "imageNote": "DSW1 Gi1/1・Gi1/2 と DSW2 Gi3/1・Gi3/2 を2本リンクで接続"
+      "imageNote": "DSW1 Gi1/1・Gi1/2 と DSW2 Gi3/1・Gi3/2 を2本リンクで接続",
+      "explanation": "正解: B\n\nshow etherchannel summaryコマンドは、EtherChannelの設定情報の概要を表示します。\nDSW1の出力は、論理ポートはレイヤ2ポートとして動作していることを示しています（Po1(SU)のSフラグ）。したがって、no switchportコマンドは設定されていないと判断できます（A、E）。\nまた、「Protocol」は「LACP」となっているので、モードはactiveまたはpassiveが設定されていると判断できます（C、DはPAgPのdesirable／autoのため除外）。レイヤ2ポートとして動作し、なおかつプロトコルにLACPを使用するコマンドは、選択肢Bになります。",
+      "explanationImage": "images/figures/ch06_q11_ans.png",
+      "image": "images/figures/ch06_q11.png"
     },
     {
       "id": 12,
@@ -210,10 +213,9 @@
         "A"
       ],
       "selectCount": 1,
-      "explanation": "正解: A\n\nP272showlacpneighborコマンドは、対向スイッチのしACPの状態を表示します。\n【showlacpneighborコマンドの出力例】Switch#showlacpneighbor司日叫s.S-DeviceisrequestingSlowLACPDUsF-DeviceisrequestingFastLACPDUs-DeviceActivePartnerinfornation.Channel9r0叩1neighborsDeviceiSinPassivemodeフラグ「P」の説明Port1/0/9LACPportFlagsPrioritySP32768DevIDaabb.ccdd.3612aabb.ccdd.363417SOper0X1PortNumber0xBPortState0x3D1/0/11SP32768対向スイッチのモード第プ圍レイヤ3冗長化■HSRP・VRRP出力の一番下の行の「Fにgs」列には、対向スイッチのモードが表示されます。\n「P」はpassⅳeモードを意味するため、対向スイッチのモードはpassiveCあることがわかります(A)Oshowlacpneighbo「コマンドは対向スイッチのモードを表示-P・~・•Passive-A••・・・・Active",
-      "image": "images/figures/ch06_q12.png",
-      "imageNote": null,
-      "explanationImage": "images/figures/ch06_q12_ans.png"
+      "explanation": "正解: A\n\nshow lacp neighborコマンドは、対向スイッチのLACPの状態を表示します。\n出力の一番下の行の「Flags」列には、対向スイッチのモードが表示されます。「P」はpassiveモードを意味するため、対向スイッチのモードはpassiveであることがわかります（A）。\nFlagsの「A」はActive、「P」はPassiveです。desirable／autoはPAgP、onは静的設定であり、本出力からは読み取れません。",
+      "explanationImage": "images/figures/ch06_q12_ans.png",
+      "image": "images/figures/ch06_q12.png"
     }
   ]
 }

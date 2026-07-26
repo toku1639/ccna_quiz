@@ -129,473 +129,6 @@
     "page": "010",
     "source": "book_images/010.png"
   },
-  "10-11": {
-    "box": [
-      650,
-      155,
-      1210,
-      290
-    ],
-    "file": "images/figures/ch10_q11.png",
-    "image": "images/figures/ch10_q11.png",
-    "note": "R2-R1-cloud topology 172.16.30/20/10.0/24",
-    "page": "201",
-    "source": "book_images/201.png"
-  },
-  "10-14": {
-    "box": [
-      640,
-      185,
-      1200,
-      355
-    ],
-    "file": "images/figures/ch10_q14.png",
-    "image": "images/figures/ch10_q14.png",
-    "note": "192.168.100.64/28 + .80/28 clouds -> R1 Fa0/0,Fa0/1 -> S0/0 Internet",
-    "page": "202",
-    "source": "book_images/202.png"
-  },
-  "10-16": {
-    "box": [
-      1415,
-      145,
-      1990,
-      365
-    ],
-    "file": "images/figures/ch10_q16.png",
-    "image": "images/figures/ch10_q16.png",
-    "note": "172.31.5.0/27 switch with servers .5/.10, router Fa0/Fa1",
-    "page": "202",
-    "source": "book_images/202.png"
-  },
-  "10-17": {
-    "box": [
-      535,
-      200,
-      1205,
-      695
-    ],
-    "file": "images/figures/ch10_q17.png",
-    "image": "images/figures/ch10_q17.png",
-    "note": "R1/R2 topology 192.168.20/10.0/26 + R2 ACL100 config",
-    "page": "203",
-    "source": "book_images/203.png"
-  },
-  "10-18": {
-    "box": [
-      1420,
-      35,
-      1995,
-      335
-    ],
-    "file": "images/figures/ch10_q18.png",
-    "image": "images/figures/ch10_q18.png",
-    "note": "R1 + PC1 172.16.1.100 topology and show ip int brief",
-    "page": "203",
-    "source": "book_images/203.png"
-  },
-  "10-21": {
-    "box": [
-      1410,
-      155,
-      1990,
-      330
-    ],
-    "file": "images/figures/ch10_q21.png",
-    "image": "images/figures/ch10_q21.png",
-    "note": "show access-lists Extended IP access list TEST",
-    "page": "204",
-    "source": "book_images/204.png"
-  },
-  "12-11-ans": {
-    "box": [
-      1340,
-      95,
-      1995,
-      725
-    ],
-    "file": "images/figures/ch12_q11_ans.png",
-    "image": "images/figures/ch12_q11_ans.png",
-    "note": "【スタティックNATの設定例】 diagram + NAT table + CLI (A/B/C)",
-    "page": "243",
-    "source": "book_images/243.png"
-  },
-  "12-15": {
-    "box": [
-      1365,
-      120,
-      1980,
-      235
-    ],
-    "file": "images/figures/ch12_q15.png",
-    "image": "images/figures/ch12_q15.png",
-    "note": "show ip nat translations static entry (question CLI)",
-    "page": "233",
-    "source": "book_images/233.png"
-  },
-  "12-15-ans": {
-    "box": [
-      1350,
-      200,
-      1975,
-      405
-    ],
-    "file": "images/figures/ch12_q15_ans.png",
-    "image": "images/figures/ch12_q15_ans.png",
-    "note": "annotated show ip nat translations (内部グローバル/内部ローカル)",
-    "page": "244",
-    "source": "book_images/244.png"
-  },
-  "12-19": {
-    "box": [
-      1340,
-      410,
-      1980,
-      525
-    ],
-    "file": "images/figures/ch12_q19.png",
-    "image": "images/figures/ch12_q19.png",
-    "note": "show ip nat translations after PAT (172.18.100.1)",
-    "page": "234",
-    "source": "book_images/234.png"
-  },
-  "12-19-ans": {
-    "box": [
-      450,
-      240,
-      1185,
-      785
-    ],
-    "file": "images/figures/ch12_q19_ans.png",
-    "image": "images/figures/ch12_q19_ans.png",
-    "note": "【PAT変換後の送信元IPアドレス】 NAT flow diagram",
-    "page": "246",
-    "source": "book_images/246.png"
-  },
-  "12-2": {
-    "box": [
-      545,
-      355,
-      1065,
-      590
-    ],
-    "image": "images/figures/ch12_q02.png",
-    "note": "DHCP client/server blank message exchange 1-4",
-    "page": "231",
-    "source": "book_images/231.png"
-  },
-  "12-2-ans": {
-    "box": [
-      1340,
-      145,
-      1995,
-      900
-    ],
-    "file": "images/figures/ch12_q02_ans.png",
-    "image": "images/figures/ch12_q02_ans.png",
-    "note": "DHCP message table + 【DHCPの動作】 sequence diagram",
-    "page": "239",
-    "source": "book_images/239.png"
-  },
-  "12-20": {
-    "box": [
-      1340,
-      780,
-      1980,
-      905
-    ],
-    "file": "images/figures/ch12_q20.png",
-    "image": "images/figures/ch12_q20.png",
-    "note": "show ip nat translations after PAT (192.18.111.1)",
-    "page": "234",
-    "source": "book_images/234.png"
-  },
-  "12-20-ans": {
-    "box": [
-      1395,
-      245,
-      1985,
-      805
-    ],
-    "file": "images/figures/ch12_q20_ans.png",
-    "image": "images/figures/ch12_q20_ans.png",
-    "note": "【PAT変換後の宛先IPアドレス】 NAT flow diagram",
-    "page": "246",
-    "source": "book_images/246.png"
-  },
-  "12-27": {
-    "box": [
-      560,
-      300,
-      1185,
-      565
-    ],
-    "file": "images/figures/ch12_q27.png",
-    "image": "images/figures/ch12_q27.png",
-    "note": "R1-R2 PPP topology + both running configs",
-    "page": "236",
-    "source": "book_images/236.png"
-  },
-  "12-38": {
-    "box": [
-      635,
-      185,
-      1195,
-      400
-    ],
-    "file": "images/figures/ch12_q38.png",
-    "image": "images/figures/ch12_q38.png",
-    "note": "GRE tunnel topology RT1/RT2 + OSPF config",
-    "page": "238",
-    "source": "book_images/238.png"
-  },
-  "12-38-ans": {
-    "box": [
-      440,
-      55,
-      1180,
-      335
-    ],
-    "file": "images/figures/ch12_q38_ans.png",
-    "image": "images/figures/ch12_q38_ans.png",
-    "note": "【GREトンネルの概要】 encapsulation diagram",
-    "page": "253",
-    "source": "book_images/253.png"
-  },
-  "14-3": {
-    "box": [
-      620,
-      800,
-      1205,
-      1065
-    ],
-    "file": "images/figures/ch14_q03.png",
-    "image": "images/figures/ch14_q03.png",
-    "note": "RT1-SW1-RT2-RT3-SW5 + HUB1/SW2/SW3/SW4 CDP topology",
-    "page": "271",
-    "source": "book_images/271.png"
-  },
-  "14-3-ans": {
-    "box": [
-      540,
-      35,
-      1185,
-      1010
-    ],
-    "file": "images/figures/ch14_q03_ans.png",
-    "image": "images/figures/ch14_q03_ans.png",
-    "note": "【show cdp neighbors detailコマンドの出力例】 annotated CDP output",
-    "page": "280",
-    "source": "book_images/280.png"
-  },
-  "14-4": {
-    "box": [
-      1340,
-      110,
-      1985,
-      310
-    ],
-    "file": "images/figures/ch14_q04.png",
-    "image": "images/figures/ch14_q04.png",
-    "note": "show cdp neighbors output with command redacted",
-    "page": "271",
-    "source": "book_images/271.png"
-  },
-  "14-41": {
-    "box": [
-      620,
-      480,
-      1150,
-      705
-    ],
-    "file": "images/figures/ch14_q41.png",
-    "image": "images/figures/ch14_q41.png",
-    "note": "RT1 Fa0 with NetFlow collector 192.168.1.100 UDP/9996",
-    "page": "277",
-    "source": "book_images/277.png"
-  },
-  "14-41-ans": {
-    "box": [
-      1340,
-      170,
-      1995,
-      1120
-    ],
-    "file": "images/figures/ch14_q41_ans.png",
-    "image": "images/figures/ch14_q41_ans.png",
-    "note": "【show ip cache flowコマンドの出力例】 annotated NetFlow table",
-    "page": "291",
-    "source": "book_images/291.png"
-  },
-  "14-5": {
-    "box": [
-      1365,
-      545,
-      1985,
-      860
-    ],
-    "file": "images/figures/ch14_q05.png",
-    "image": "images/figures/ch14_q05.png",
-    "note": "Switch1-Router1-Router2-Switch2 topology + show cdp neighbors blanks ①-④",
-    "page": "271",
-    "source": "book_images/271.png"
-  },
-  "14-7": {
-    "box": [
-      540,
-      465,
-      1175,
-      760
-    ],
-    "file": "images/figures/ch14_q07.png",
-    "image": "images/figures/ch14_q07.png",
-    "note": "Central-Branch topology + Central#show cdp entry *",
-    "page": "272",
-    "source": "book_images/272.png"
-  },
-  "15-1-ans": {
-    "box": [
-      630,
-      515,
-      1205,
-      805
-    ],
-    "file": "images/figures/ch15_q01_ans.png",
-    "image": "images/figures/ch15_q01_ans.png",
-    "note": "【サーバ仮想化の導入効果】 before/after management cost diagram",
-    "page": "299",
-    "source": "book_images/299.png"
-  },
-  "15-10-ans": {
-    "box": [
-      525,
-      400,
-      1135,
-      840
-    ],
-    "file": "images/figures/ch15_q10_ans.png",
-    "image": "images/figures/ch15_q10_ans.png",
-    "note": "【SDNアーキテクチャコンポーネント】 NBI/SBI layers",
-    "page": "302",
-    "source": "book_images/302.png"
-  },
-  "15-12-ans": {
-    "box": [
-      520,
-      455,
-      1135,
-      770
-    ],
-    "file": "images/figures/ch15_q12_ans.png",
-    "image": "images/figures/ch15_q12_ans.png",
-    "note": "【SDNの導入効果】 traditional vs controller management",
-    "page": "303",
-    "source": "book_images/303.png"
-  },
-  "15-16-ans": {
-    "box": [
-      545,
-      545,
-      1185,
-      835
-    ],
-    "file": "images/figures/ch15_q16_ans.png",
-    "image": "images/figures/ch15_q16_ans.png",
-    "note": "【スパイン／リーフ構成】 ACI spine/leaf + scale note",
-    "page": "304",
-    "source": "book_images/304.png"
-  },
-  "15-2-ans": {
-    "box": [
-      555,
-      35,
-      1060,
-      390
-    ],
-    "file": "images/figures/ch15_q02_ans.png",
-    "image": "images/figures/ch15_q02_ans.png",
-    "note": "【仮想スイッチの仕組み】 VM/vNIC/vSwitch/physical NIC",
-    "page": "300",
-    "source": "book_images/300.png"
-  },
-  "15-22-ans": {
-    "box": [
-      1335,
-      355,
-      1995,
-      1005
-    ],
-    "file": "images/figures/ch15_q22_ans.png",
-    "image": "images/figures/ch15_q22_ans.png",
-    "note": "【レイヤ2マーキング (CoS値)】 802.1Q tag + field defs",
-    "page": "306",
-    "source": "book_images/306.png"
-  },
-  "15-24-ans": {
-    "box": [
-      1340,
-      35,
-      1990,
-      700
-    ],
-    "file": "images/figures/ch15_q24_ans.png",
-    "image": "images/figures/ch15_q24_ans.png",
-    "note": "【テールドロップ】 + 【WRED】 congestion diagrams",
-    "page": "308",
-    "source": "book_images/308.png"
-  },
-  "15-27-ans": {
-    "box": [
-      1375,
-      630,
-      1965,
-      860
-    ],
-    "file": "images/figures/ch15_q27_ans.png",
-    "image": "images/figures/ch15_q27_ans.png",
-    "note": "【設定の自動化（Ansibleの場合）】 Playbook apply diagram",
-    "page": "309",
-    "source": "book_images/309.png"
-  },
-  "15-28-ans": {
-    "box": [
-      525,
-      485,
-      1205,
-      905
-    ],
-    "file": "images/figures/ch15_q28_ans.png",
-    "image": "images/figures/ch15_q28_ans.png",
-    "note": "【JSONの記述例】 + 【XMLの記述例】 annotated samples",
-    "page": "310",
-    "source": "book_images/310.png"
-  },
-  "15-30-ans": {
-    "box": [
-      1365,
-      575,
-      1985,
-      810
-    ],
-    "file": "images/figures/ch15_q30_ans.png",
-    "image": "images/figures/ch15_q30_ans.png",
-    "note": "【REST APIの概要】 HTTP request/response + JSON/XML",
-    "page": "310",
-    "source": "book_images/310.png"
-  },
-  "15-31-ans": {
-    "box": [
-      540,
-      560,
-      1100,
-      800
-    ],
-    "file": "images/figures/ch15_q31_ans.png",
-    "image": "images/figures/ch15_q31_ans.png",
-    "note": "【CRUDとHTTPメソッド】 Create/Read/Update/Delete table",
-    "page": "311",
-    "source": "book_images/311.png"
-  },
   "2-14": {
     "box": [
       605,
@@ -829,456 +362,6 @@
     "note": "R1-SW1-SW2 topology + SW trunk CLI from question page (sidebar trimmed)",
     "page": "085",
     "source": "book_images/085.png"
-  },
-  "5-10": {
-    "box": [
-      1415,
-      700,
-      1995,
-      1010
-    ],
-    "file": "images/figures/ch05_q10.png",
-    "image": "images/figures/ch05_q10.png",
-    "note": "4-switch topology + Bridge ID table from question page",
-    "page": "107",
-    "source": "book_images/107.png"
-  },
-  "5-10-ans": {
-    "box": [
-      1365,
-      210,
-      1995,
-      700
-    ],
-    "file": "images/figures/ch05_q10_ans.png",
-    "image": "images/figures/ch05_q10_ans.png",
-    "note": "Port roles DP/RP/NDP labeled topology from answer page",
-    "page": "117",
-    "source": "book_images/117.png"
-  },
-  "5-9": {
-    "box": [
-      1410,
-      155,
-      2000,
-      405
-    ],
-    "file": "images/figures/ch05_q09.png",
-    "image": "images/figures/ch05_q09.png",
-    "note": "SW1-3 triangle topology (blank) from question page",
-    "page": "107",
-    "source": "book_images/107.png"
-  },
-  "5-9-ans": {
-    "box": [
-      545,
-      490,
-      1175,
-      875
-    ],
-    "file": "images/figures/ch05_q09_ans.png",
-    "image": "images/figures/ch05_q09_ans.png",
-    "note": "Designated-port selection with RP/DP labels from answer page",
-    "page": "116",
-    "source": "book_images/116.png"
-  },
-  "6-10": {
-    "box": [
-      590,
-      175,
-      1185,
-      895
-    ],
-    "file": "images/figures/ch06_q10.png",
-    "image": "images/figures/ch06_q10.png",
-    "note": "show etherchannel + show interfaces fa0/1-2 from question page",
-    "page": "130",
-    "source": "book_images/130.png"
-  },
-  "6-10-ans": {
-    "box": [
-      545,
-      390,
-      1180,
-      700
-    ],
-    "file": "images/figures/ch06_q10_ans.png",
-    "image": "images/figures/ch06_q10_ans.png",
-    "note": "Annotated show etherchannel output from answer page",
-    "page": "134",
-    "source": "book_images/134.png"
-  },
-  "6-12": {
-    "box": [
-      555,
-      135,
-      1185,
-      450
-    ],
-    "file": "images/figures/ch06_q12.png",
-    "image": "images/figures/ch06_q12.png",
-    "note": "show lacp neighbor (blank) from question page (file 131)",
-    "page": "131",
-    "source": "book_images/131.png"
-  },
-  "6-12-ans": {
-    "box": [
-      545,
-      155,
-      1180,
-      555
-    ],
-    "file": "images/figures/ch06_q12_ans.png",
-    "image": "images/figures/ch06_q12_ans.png",
-    "note": "Annotated show lacp neighbor (P=passive) from answer page",
-    "page": "135",
-    "source": "book_images/135.png"
-  },
-  "7-13": {
-    "box": [
-      640,
-      140,
-      1185,
-      275
-    ],
-    "file": "images/figures/ch07_q13.png",
-    "image": "images/figures/ch07_q13.png",
-    "note": "show standby brief from question page",
-    "page": "138",
-    "source": "book_images/138.png"
-  },
-  "7-13-ans": {
-    "box": [
-      545,
-      600,
-      1185,
-      980
-    ],
-    "file": "images/figures/ch07_q13_ans.png",
-    "image": "images/figures/ch07_q13_ans.png",
-    "note": "show standby brief with numbered column legend from answer page",
-    "page": "143",
-    "source": "book_images/143.png"
-  },
-  "7-16": {
-    "box": [
-      635,
-      130,
-      1185,
-      505
-    ],
-    "file": "images/figures/ch07_q16.png",
-    "image": "images/figures/ch07_q16.png",
-    "note": "show standby detailed from question page",
-    "page": "139",
-    "source": "book_images/139.png"
-  },
-  "7-16-ans": {
-    "box": [
-      545,
-      620,
-      1185,
-      1120
-    ],
-    "file": "images/figures/ch07_q16_ans.png",
-    "image": "images/figures/ch07_q16_ans.png",
-    "note": "Annotated show standby output from answer page",
-    "page": "144",
-    "source": "book_images/144.png"
-  },
-  "7-20": {
-    "box": [
-      1415,
-      590,
-      1985,
-      880
-    ],
-    "file": "images/figures/ch07_q20.png",
-    "image": "images/figures/ch07_q20.png",
-    "note": "show vrrp from question page",
-    "page": "139",
-    "source": "book_images/139.png"
-  },
-  "7-20-ans": {
-    "box": [
-      1365,
-      155,
-      2000,
-      505
-    ],
-    "file": "images/figures/ch07_q20_ans.png",
-    "image": "images/figures/ch07_q20_ans.png",
-    "note": "Annotated show vrrp output from answer page",
-    "page": "145",
-    "source": "book_images/145.png"
-  },
-  "7-5": {
-    "box": [
-      1405,
-      485,
-      2000,
-      680
-    ],
-    "file": "images/figures/ch07_q05.png",
-    "image": "images/figures/ch07_q05.png",
-    "note": "HSRP dual-router topology from question page",
-    "page": "136",
-    "source": "book_images/136.png"
-  },
-  "8-24": {
-    "box": [
-      1340,
-      95,
-      2000,
-      650
-    ],
-    "file": "images/figures/ch08_q24.png",
-    "image": "images/figures/ch08_q24.png",
-    "note": "RT1 show ip route from question page (was wrongly cropped from p148)",
-    "page": "152",
-    "source": "book_images/152.png"
-  },
-  "8-24-ans": {
-    "box": [
-      545,
-      175,
-      1185,
-      700
-    ],
-    "file": "images/figures/ch08_q24_ans.png",
-    "image": "images/figures/ch08_q24_ans.png",
-    "note": "Annotated routing table (fields 1-12) from answer page",
-    "page": "164",
-    "source": "book_images/164.png"
-  },
-  "9-11": {
-    "box": [
-      1380,
-      515,
-      1965,
-      720
-    ],
-    "file": "images/figures/ch09_q11.png",
-    "image": "images/figures/ch09_q11.png",
-    "note": "RT1 show ip interface brief CLI",
-    "page": "171",
-    "source": "book_images/171.png"
-  },
-  "9-12": {
-    "box": [
-      610,
-      148,
-      1120,
-      405
-    ],
-    "file": "images/figures/ch09_q12.png",
-    "image": "images/figures/ch09_q12.png",
-    "note": "multi-access switch with RT1-RT5, DR/BDR labels",
-    "page": "172",
-    "source": "book_images/172.png"
-  },
-  "9-14": {
-    "box": [
-      1320,
-      105,
-      2020,
-      402
-    ],
-    "file": "images/figures/ch09_q14.png",
-    "page": "172"
-  },
-  "9-14-ans": {
-    "box": [
-      1395,
-      290,
-      1995,
-      710
-    ],
-    "file": "images/figures/ch09_q14_ans.png",
-    "image": "images/figures/ch09_q14_ans.png",
-    "note": "DR/BDR election annotated topology with multi-access legend",
-    "page": "186",
-    "source": "book_images/186.png"
-  },
-  "9-15": {
-    "box": [
-      1410,
-      630,
-      1995,
-      875
-    ],
-    "file": "images/figures/ch09_q15.png",
-    "image": "images/figures/ch09_q15.png",
-    "note": "RouterA-E multi-access segment with priority and DR/BDR",
-    "page": "172",
-    "source": "book_images/172.png"
-  },
-  "9-16": {
-    "box": [
-      640,
-      140,
-      1100,
-      360
-    ],
-    "image": "images/figures/ch09_q16.png",
-    "note": "OSPF Area 0 topology RT1/RT2/RT3 via switch",
-    "page": "173",
-    "source": "book_images/173.png"
-  },
-  "9-23": {
-    "box": [
-      1415,
-      435,
-      1965,
-      690
-    ],
-    "file": "images/figures/ch09_q23.png",
-    "image": "images/figures/ch09_q23.png",
-    "note": "show ip route OSPF cost excerpt",
-    "page": "174",
-    "source": "book_images/174.png"
-  },
-  "9-23-ans": {
-    "box": [
-      1395,
-      95,
-      1995,
-      555
-    ],
-    "file": "images/figures/ch09_q23_ans.png",
-    "image": "images/figures/ch09_q23_ans.png",
-    "note": "OSPF path cost calculation topology with totals",
-    "page": "189",
-    "source": "book_images/189.png"
-  },
-  "9-24": {
-    "box": [
-      552,
-      195,
-      1195,
-      645
-    ],
-    "image": "images/figures/ch09_q24.png",
-    "note": "R1/R2 topology + R1 show ip route (ECMP)",
-    "page": "175",
-    "source": "book_images/175.png"
-  },
-  "9-25": {
-    "box": [
-      1345,
-      168,
-      1975,
-      505
-    ],
-    "image": "images/figures/ch09_q25.png",
-    "note": "R1 show ip route output (metric)",
-    "page": "175",
-    "source": "book_images/175.png"
-  },
-  "9-29": {
-    "box": [
-      1382,
-      118,
-      1975,
-      502
-    ],
-    "image": "images/figures/ch09_q29.png",
-    "note": "show ip ospf interface output (DR/BDR)",
-    "page": "176",
-    "source": "book_images/176.png"
-  },
-  "9-32": {
-    "box": [
-      1425,
-      145,
-      2008,
-      398
-    ],
-    "file": "images/figures/ch09_q32.png",
-    "page": "177"
-  },
-  "9-34": {
-    "box": [
-      648,
-      408,
-      1192,
-      765
-    ],
-    "image": "images/figures/ch09_q34.png",
-    "note": "ISP/RT1/RT2 topology + RT1/RT2 OSPF config",
-    "page": "178",
-    "source": "book_images/178.png"
-  },
-  "9-35": {
-    "box": [
-      535,
-      190,
-      1195,
-      815
-    ],
-    "box2": [
-      1345,
-      40,
-      1985,
-      415
-    ],
-    "file": "images/figures/ch09_q35.png",
-    "image": "images/figures/ch09_q35.png",
-    "note": "topology+R1 CLI stitched above R2 CLI",
-    "page": "179",
-    "source": "book_images/179.png"
-  },
-  "9-35-ans": {
-    "box": [
-      610,
-      280,
-      1205,
-      895
-    ],
-    "file": "images/figures/ch09_q35_ans.png",
-    "image": "images/figures/ch09_q35_ans.png",
-    "note": "default-information originate with/without default route",
-    "page": "194",
-    "source": "book_images/194.png"
-  },
-  "9-38": {
-    "box": [
-      620,
-      415,
-      1190,
-      575
-    ],
-    "file": "images/figures/ch09_q38.png",
-    "image": "images/figures/ch09_q38.png",
-    "note": "Core-Ro show ip ospf neighbor table",
-    "page": "180",
-    "source": "book_images/180.png"
-  },
-  "9-4": {
-    "box": [
-      1400,
-      125,
-      1995,
-      405
-    ],
-    "file": "images/figures/ch09_q04.png",
-    "image": "images/figures/ch09_q04.png",
-    "note": "hierarchical OSPF AS areas 0-3 + external AS topology",
-    "page": "170",
-    "source": "book_images/170.png"
-  },
-  "9-41": {
-    "box": [
-      1395,
-      715,
-      1985,
-      915
-    ],
-    "file": "images/figures/ch09_q41.png",
-    "image": "images/figures/ch09_q41.png",
-    "note": "RT1-RT2 Area1 cost/MTU mismatch topology",
-    "page": "180",
-    "source": "book_images/180.png"
   },
   "2-1-ans": {
     "box": [
@@ -2033,5 +1116,2253 @@
     "note": "Voice VLAN50 tagged voice with untagged PC data on Fa0/2",
     "page": "105",
     "source": "book_images/105.png"
+  },
+  "5-8": {
+    "box": [
+      560,
+      720,
+      1180,
+      1000
+    ],
+    "file": "images/figures/ch05_q08.png",
+    "image": "images/figures/ch05_q08.png",
+    "note": "SW1-4 square topology with Gi/Fa links (SW1 root)",
+    "page": "107",
+    "source": "book_images/107.png"
+  },
+  "5-9": {
+    "box": [
+      1400,
+      118,
+      2005,
+      408
+    ],
+    "file": "images/figures/ch05_q09.png",
+    "image": "images/figures/ch05_q09.png",
+    "note": "SW1-3 triangle topology (blank) from question page",
+    "page": "107",
+    "source": "book_images/107.png"
+  },
+  "5-10": {
+    "box": [
+      1415,
+      700,
+      1995,
+      1010
+    ],
+    "file": "images/figures/ch05_q10.png",
+    "image": "images/figures/ch05_q10.png",
+    "note": "4-switch topology + Bridge ID table from question page",
+    "page": "107",
+    "source": "book_images/107.png"
+  },
+  "5-11": {
+    "box": [
+      580,
+      120,
+      1180,
+      340
+    ],
+    "file": "images/figures/ch05_q11.png",
+    "image": "images/figures/ch05_q11.png",
+    "note": "SW1-SW2 dual-link topology + Bridge ID table",
+    "page": "108",
+    "source": "book_images/108.png"
+  },
+  "5-19": {
+    "box": [
+      1340,
+      100,
+      1990,
+      555
+    ],
+    "file": "images/figures/ch05_q19.png",
+    "image": "images/figures/ch05_q19.png",
+    "note": "show spanning-tree vlan 10 CLI from question page",
+    "page": "109",
+    "source": "book_images/109.png"
+  },
+  "5-29": {
+    "box": [
+      585,
+      326,
+      1200,
+      524
+    ],
+    "file": "images/figures/ch05_q29.png",
+    "image": "images/figures/ch05_q29.png",
+    "note": "show spanning-tree CLI snippet from question page",
+    "page": "111",
+    "source": "book_images/111.png"
+  },
+  "5-32": {
+    "box": [
+      555,
+      196,
+      1215,
+      745
+    ],
+    "file": "images/figures/ch05_q32.png",
+    "image": "images/figures/ch05_q32.png",
+    "note": "SW1-SW2 dual link + show spanning-tree with Fa0/4 prio 64",
+    "page": "112",
+    "source": "book_images/112.png"
+  },
+  "5-33": {
+    "box": [
+      1418,
+      158,
+      1998,
+      472
+    ],
+    "file": "images/figures/ch05_q33.png",
+    "image": "images/figures/ch05_q33.png",
+    "note": "DSW/ASW hierarchical topology for RSTP discarding",
+    "page": "112",
+    "source": "book_images/112.png"
+  },
+  "5-3-ans": {
+    "box": [
+      1320,
+      340,
+      1980,
+      780
+    ],
+    "file": "images/figures/ch05_q03_ans.png",
+    "image": "images/figures/ch05_q03_ans.png",
+    "note": "BPDU frame format diagram + field size table",
+    "page": "113",
+    "source": "book_images/113.png"
+  },
+  "5-4-ans": {
+    "box": [
+      560,
+      300,
+      1210,
+      430
+    ],
+    "file": "images/figures/ch05_q04_ans.png",
+    "image": "images/figures/ch05_q04_ans.png",
+    "note": "Bridge ID 8-byte = priority 2B + MAC 6B diagram",
+    "page": "114",
+    "source": "book_images/114.png"
+  },
+  "5-5-ans": {
+    "box": [
+      1320,
+      80,
+      1980,
+      480
+    ],
+    "file": "images/figures/ch05_q05_ans.png",
+    "image": "images/figures/ch05_q05_ans.png",
+    "note": "STP port roles RP/DP/NDP table with mapping marks",
+    "page": "114",
+    "source": "book_images/114.png"
+  },
+  "5-8-ans": {
+    "box": [
+      1320,
+      40,
+      1980,
+      720
+    ],
+    "file": "images/figures/ch05_q08_ans.png",
+    "image": "images/figures/ch05_q08_ans.png",
+    "note": "SW4 Fa0/1 cost 23 vs Fa0/2 cost 38 path diagrams",
+    "page": "115",
+    "source": "book_images/115.png"
+  },
+  "5-9-ans": {
+    "box": [
+      545,
+      420,
+      1175,
+      820
+    ],
+    "file": "images/figures/ch05_q09_ans.png",
+    "image": "images/figures/ch05_q09_ans.png",
+    "note": "Designated-port selection with RP/DP labels from answer page",
+    "page": "116",
+    "source": "book_images/116.png"
+  },
+  "5-10-ans": {
+    "box": [
+      1330,
+      180,
+      1980,
+      620
+    ],
+    "file": "images/figures/ch05_q10_ans.png",
+    "image": "images/figures/ch05_q10_ans.png",
+    "note": "Port roles DP/RP/NDP labeled topology from answer page",
+    "page": "117",
+    "source": "book_images/117.png"
+  },
+  "5-11-ans": {
+    "box": [
+      1320,
+      40,
+      1980,
+      700
+    ],
+    "file": "images/figures/ch05_q11_ans.png",
+    "image": "images/figures/ch05_q11_ans.png",
+    "note": "Two-switch root-port selection by sender Port ID",
+    "page": "118",
+    "source": "book_images/118.png"
+  },
+  "5-12-ans": {
+    "box": [
+      560,
+      150,
+      1210,
+      820
+    ],
+    "file": "images/figures/ch05_q12_ans.png",
+    "image": "images/figures/ch05_q12_ans.png",
+    "note": "STP port state transition and state capability table",
+    "page": "119",
+    "source": "book_images/119.png"
+  },
+  "5-14-ans": {
+    "box": [
+      1320,
+      200,
+      1980,
+      700
+    ],
+    "file": "images/figures/ch05_q14_ans.png",
+    "image": "images/figures/ch05_q14_ans.png",
+    "note": "Blocking to Forwarding max 50s timer transition diagram",
+    "page": "119",
+    "source": "book_images/119.png"
+  },
+  "5-16-ans": {
+    "box": [
+      1320,
+      280,
+      1980,
+      580
+    ],
+    "file": "images/figures/ch05_q16_ans.png",
+    "image": "images/figures/ch05_q16_ans.png",
+    "note": "Cisco STP modes comparison table PVST+/RPVST+/MSTP",
+    "page": "120",
+    "source": "book_images/120.png"
+  },
+  "5-17-ans": {
+    "box": [
+      560,
+      280,
+      1210,
+      640
+    ],
+    "file": "images/figures/ch05_q17_ans.png",
+    "image": "images/figures/ch05_q17_ans.png",
+    "note": "PVST+ per-VLAN load balancing topology diagram",
+    "page": "121",
+    "source": "book_images/121.png"
+  },
+  "5-19-ans": {
+    "box": [
+      560,
+      120,
+      1210,
+      680
+    ],
+    "file": "images/figures/ch05_q19_ans.png",
+    "image": "images/figures/ch05_q19_ans.png",
+    "note": "Annotated show spanning-tree vlan 10 output",
+    "page": "122",
+    "source": "book_images/122.png"
+  },
+  "5-23-ans": {
+    "box": [
+      1320,
+      40,
+      1980,
+      320
+    ],
+    "file": "images/figures/ch05_q23_ans.png",
+    "image": "images/figures/ch05_q23_ans.png",
+    "note": "WLC trunk PortFast connection diagram",
+    "page": "123",
+    "source": "book_images/123.png"
+  },
+  "5-28-ans": {
+    "box": [
+      1320,
+      520,
+      1980,
+      880
+    ],
+    "file": "images/figures/ch05_q28_ans.png",
+    "image": "images/figures/ch05_q28_ans.png",
+    "note": "protocol ieee vs rstp show spanning-tree examples",
+    "page": "124",
+    "source": "book_images/124.png"
+  },
+  "5-29-ans": {
+    "box": [
+      560,
+      100,
+      1210,
+      480
+    ],
+    "file": "images/figures/ch05_q29_ans.png",
+    "image": "images/figures/ch05_q29_ans.png",
+    "note": "Annotated show spanning-tree (protocol rstp / Root Port)",
+    "page": "125",
+    "source": "book_images/125.png"
+  },
+  "5-30-ans": {
+    "box": [
+      1320,
+      40,
+      1980,
+      400
+    ],
+    "file": "images/figures/ch05_q30_ans.png",
+    "image": "images/figures/ch05_q30_ans.png",
+    "note": "show spanning-tree Type Edge P2p output",
+    "page": "125",
+    "source": "book_images/125.png"
+  },
+  "5-32-ans": {
+    "box": [
+      1320,
+      200,
+      1980,
+      700
+    ],
+    "file": "images/figures/ch05_q32_ans.png",
+    "image": "images/figures/ch05_q32_ans.png",
+    "note": "Root-port decision using sender port ID / cost methods",
+    "page": "126",
+    "source": "book_images/126.png"
+  },
+  "5-33-ans": {
+    "box": [
+      560,
+      280,
+      1210,
+      720
+    ],
+    "file": "images/figures/ch05_q33_ans.png",
+    "image": "images/figures/ch05_q33_ans.png",
+    "note": "RSTP port roles with Altn discarding on ASW2 Fa0/6",
+    "page": "127",
+    "source": "book_images/127.png"
+  },
+  "6-7": {
+    "box": [
+      560,
+      175,
+      1180,
+      360
+    ],
+    "file": "images/figures/ch06_q07.png",
+    "image": "images/figures/ch06_q07.png",
+    "note": "DSW1-DSW2 dual Gi links topology (+ DSW1 config box)",
+    "page": "129",
+    "source": "book_images/129.png"
+  },
+  "6-10": {
+    "box": [
+      555,
+      250,
+      1185,
+      900
+    ],
+    "file": "images/figures/ch06_q10.png",
+    "image": "images/figures/ch06_q10.png",
+    "note": "show etherchannel + show interfaces fa0/1-2 from question page",
+    "page": "130",
+    "source": "book_images/130.png"
+  },
+  "6-11": {
+    "box": [
+      1320,
+      160,
+      2000,
+      632
+    ],
+    "file": "images/figures/ch06_q11.png",
+    "image": "images/figures/ch06_q11.png",
+    "note": "DSW1-DSW2 topology + show etherchannel summary with Po1(SU)",
+    "page": "130",
+    "source": "book_images/130.png"
+  },
+  "6-12": {
+    "box": [
+      555,
+      135,
+      1185,
+      450
+    ],
+    "file": "images/figures/ch06_q12.png",
+    "image": "images/figures/ch06_q12.png",
+    "note": "show lacp neighbor CLI from question page",
+    "page": "131",
+    "source": "book_images/131.png"
+  },
+  "6-8-ans": {
+    "box": [
+      1325,
+      163,
+      1995,
+      725
+    ],
+    "file": "images/figures/ch06_q08_ans.png",
+    "image": "images/figures/ch06_q08_ans.png",
+    "note": "L3 EtherChannel setup steps + syntax boxes only",
+    "page": "133",
+    "source": "book_images/133.png"
+  },
+  "6-10-ans": {
+    "box": [
+      545,
+      430,
+      1180,
+      720
+    ],
+    "file": "images/figures/ch06_q10_ans.png",
+    "image": "images/figures/ch06_q10_ans.png",
+    "note": "Annotated show etherchannel output (Group/L2/Ports/LACP)",
+    "page": "134",
+    "source": "book_images/134.png"
+  },
+  "6-11-ans": {
+    "box": [
+      1325,
+      220,
+      2000,
+      700
+    ],
+    "file": "images/figures/ch06_q11_ans.png",
+    "image": "images/figures/ch06_q11_ans.png",
+    "note": "Annotated show etherchannel summary CLI box only",
+    "page": "134",
+    "source": "book_images/134.png"
+  },
+  "6-12-ans": {
+    "box": [
+      545,
+      155,
+      1180,
+      555
+    ],
+    "file": "images/figures/ch06_q12_ans.png",
+    "image": "images/figures/ch06_q12_ans.png",
+    "note": "Annotated show lacp neighbor (P=passive)",
+    "page": "135",
+    "source": "book_images/135.png"
+  },
+  "7-5": {
+    "box": [
+      1405,
+      485,
+      2000,
+      680
+    ],
+    "file": "images/figures/ch07_q05.png",
+    "image": "images/figures/ch07_q05.png",
+    "note": "HSRP dual-router topology from question page",
+    "page": "136",
+    "source": "book_images/136.png"
+  },
+  "7-13": {
+    "box": [
+      640,
+      140,
+      1185,
+      275
+    ],
+    "file": "images/figures/ch07_q13.png",
+    "image": "images/figures/ch07_q13.png",
+    "note": "show standby brief from question page",
+    "page": "138",
+    "source": "book_images/138.png"
+  },
+  "7-16": {
+    "box": [
+      635,
+      130,
+      1185,
+      505
+    ],
+    "file": "images/figures/ch07_q16.png",
+    "image": "images/figures/ch07_q16.png",
+    "note": "show standby detailed from question page",
+    "page": "139",
+    "source": "book_images/139.png"
+  },
+  "7-20": {
+    "box": [
+      1415,
+      590,
+      1985,
+      880
+    ],
+    "file": "images/figures/ch07_q20.png",
+    "image": "images/figures/ch07_q20.png",
+    "note": "show vrrp from question page",
+    "page": "139",
+    "source": "book_images/139.png"
+  },
+  "7-3-ans": {
+    "box": [
+      1385,
+      470,
+      1960,
+      625
+    ],
+    "file": "images/figures/ch07_q03_ans.png",
+    "image": "images/figures/ch07_q03_ans.png",
+    "note": "HSRP group diagram (active/virtual/standby) only",
+    "page": "140",
+    "source": "book_images/140.png"
+  },
+  "7-4-ans": {
+    "box": [
+      560,
+      380,
+      1180,
+      740
+    ],
+    "file": "images/figures/ch07_q04_ans.png",
+    "image": "images/figures/ch07_q04_ans.png",
+    "note": "HSRP normal operation ARP/forward diagram",
+    "page": "141",
+    "source": "book_images/141.png"
+  },
+  "7-5-ans": {
+    "box": [
+      1320,
+      40,
+      2000,
+      380
+    ],
+    "file": "images/figures/ch07_q05_ans.png",
+    "image": "images/figures/ch07_q05_ans.png",
+    "note": "HSRP failure: standby promotes to active",
+    "page": "141",
+    "source": "book_images/141.png"
+  },
+  "7-7-ans": {
+    "box": [
+      560,
+      430,
+      1180,
+      545
+    ],
+    "file": "images/figures/ch07_q07_ans.png",
+    "image": "images/figures/ch07_q07_ans.png",
+    "note": "HSRP virtual MAC = 0000.0c07.acXX diagram box only",
+    "page": "142",
+    "source": "book_images/142.jpeg"
+  },
+  "7-13-ans": {
+    "box": [
+      545,
+      600,
+      1185,
+      980
+    ],
+    "file": "images/figures/ch07_q13_ans.png",
+    "image": "images/figures/ch07_q13_ans.png",
+    "note": "show standby brief with numbered column legend",
+    "page": "143",
+    "source": "book_images/143.png"
+  },
+  "7-14-ans": {
+    "box": [
+      1325,
+      450,
+      1995,
+      860
+    ],
+    "file": "images/figures/ch07_q14_ans.png",
+    "image": "images/figures/ch07_q14_ans.png",
+    "note": "Annotated show standby CLI box only",
+    "page": "143",
+    "source": "book_images/143.png"
+  },
+  "7-16-ans": {
+    "box": [
+      545,
+      620,
+      1185,
+      1100
+    ],
+    "file": "images/figures/ch07_q16_ans.png",
+    "image": "images/figures/ch07_q16_ans.png",
+    "note": "Annotated show standby output (lines 1-14)",
+    "page": "144",
+    "source": "book_images/144.png"
+  },
+  "7-17-ans": {
+    "box": [
+      1320,
+      725,
+      1990,
+      920
+    ],
+    "file": "images/figures/ch07_q17_ans.png",
+    "image": "images/figures/ch07_q17_ans.png",
+    "note": "HSRP v1 vs v2 comparison table only",
+    "page": "144",
+    "source": "book_images/144.png"
+  },
+  "7-19-ans": {
+    "box": [
+      560,
+      740,
+      1180,
+      880
+    ],
+    "file": "images/figures/ch07_q19_ans.png",
+    "image": "images/figures/ch07_q19_ans.png",
+    "note": "VRRP virtual MAC = 0000.5e00.01XX diagram box only",
+    "page": "145",
+    "source": "book_images/145.png"
+  },
+  "7-20-ans": {
+    "box": [
+      1330,
+      150,
+      2005,
+      510
+    ],
+    "file": "images/figures/ch07_q20_ans.png",
+    "image": "images/figures/ch07_q20_ans.png",
+    "note": "Annotated show vrrp output",
+    "page": "145",
+    "source": "book_images/145.png"
+  },
+  "8-7": {
+    "box": [
+      520,
+      80,
+      1185,
+      420
+    ],
+    "file": "images/figures/ch08_q07.png",
+    "image": "images/figures/ch08_q07.png",
+    "note": "Routing table for longest match to 172.31.5.65",
+    "page": "148",
+    "source": "book_images/148.png"
+  },
+  "8-9": {
+    "box": [
+      1320,
+      80,
+      2000,
+      520
+    ],
+    "file": "images/figures/ch08_q09.png",
+    "image": "images/figures/ch08_q09.png",
+    "note": "HostA-R1-R2-Server topology with show ip route",
+    "page": "148",
+    "source": "book_images/148.png"
+  },
+  "8-10": {
+    "box": [
+      545,
+      80,
+      1185,
+      350
+    ],
+    "file": "images/figures/ch08_q10.png",
+    "image": "images/figures/ch08_q10.png",
+    "note": "Static route topology to server X",
+    "page": "149",
+    "source": "book_images/149.png"
+  },
+  "8-11": {
+    "box": [
+      545,
+      450,
+      1185,
+      780
+    ],
+    "file": "images/figures/ch08_q11.png",
+    "image": "images/figures/ch08_q11.png",
+    "note": "Static route remote IF down topology",
+    "page": "149",
+    "source": "book_images/149.png"
+  },
+  "8-19": {
+    "box": [
+      1320,
+      200,
+      2000,
+      550
+    ],
+    "file": "images/figures/ch08_q19.png",
+    "image": "images/figures/ch08_q19.png",
+    "note": "EIGRP preference static route topology",
+    "page": "150",
+    "source": "book_images/150.png"
+  },
+  "8-20": {
+    "box": [
+      545,
+      200,
+      1185,
+      700
+    ],
+    "file": "images/figures/ch08_q20.png",
+    "image": "images/figures/ch08_q20.png",
+    "note": "EIGRP/OSPF dual path topology and show ip route",
+    "page": "151",
+    "source": "book_images/151.png"
+  },
+  "8-21": {
+    "box": [
+      1320,
+      80,
+      2000,
+      550
+    ],
+    "file": "images/figures/ch08_q21.png",
+    "image": "images/figures/ch08_q21.png",
+    "note": "OSPF/EBGP topology and routing table",
+    "page": "151",
+    "source": "book_images/151.png"
+  },
+  "8-24": {
+    "box": [
+      1340,
+      95,
+      2000,
+      650
+    ],
+    "file": "images/figures/ch08_q24.png",
+    "image": "images/figures/ch08_q24.png",
+    "note": "RT1 show ip route from question page",
+    "page": "152",
+    "source": "book_images/152.png"
+  },
+  "8-26": {
+    "box": [
+      545,
+      350,
+      1185,
+      900
+    ],
+    "file": "images/figures/ch08_q26.png",
+    "image": "images/figures/ch08_q26.png",
+    "note": "show ip route with EIGRP default before static",
+    "page": "153",
+    "source": "book_images/153.png"
+  },
+  "8-30": {
+    "box": [
+      545,
+      80,
+      1185,
+      350
+    ],
+    "file": "images/figures/ch08_q30.png",
+    "image": "images/figures/ch08_q30.png",
+    "note": "Subnets to summarize toward RT2",
+    "page": "154",
+    "source": "book_images/154.png"
+  },
+  "8-32": {
+    "box": [
+      1320,
+      80,
+      2000,
+      550
+    ],
+    "file": "images/figures/ch08_q32.png",
+    "image": "images/figures/ch08_q32.png",
+    "note": "Topology and show ip route for 172.16.13.115",
+    "page": "154",
+    "source": "book_images/154.png"
+  },
+  "8-33": {
+    "box": [
+      545,
+      80,
+      1185,
+      550
+    ],
+    "file": "images/figures/ch08_q33.png",
+    "image": "images/figures/ch08_q33.png",
+    "note": "Topology and show ip route for 192.168.21.190",
+    "page": "155",
+    "source": "book_images/155.png"
+  },
+  "8-34": {
+    "box": [
+      1320,
+      80,
+      2000,
+      550
+    ],
+    "file": "images/figures/ch08_q34.png",
+    "image": "images/figures/ch08_q34.png",
+    "note": "Topology and show ip route for 192.168.21.157",
+    "page": "155",
+    "source": "book_images/155.png"
+  },
+  "8-36": {
+    "box": [
+      545,
+      200,
+      1185,
+      900
+    ],
+    "file": "images/figures/ch08_q36.png",
+    "image": "images/figures/ch08_q36.png",
+    "note": "HostA-RT1-RT2-FTP topology and configs only",
+    "page": "156",
+    "source": "book_images/156.png"
+  },
+  "8-37": {
+    "box": [
+      1320,
+      40,
+      2000,
+      850
+    ],
+    "file": "images/figures/ch08_q37.png",
+    "image": "images/figures/ch08_q37.png",
+    "note": "HostA-RT1-RT2-Server topology and running-config only",
+    "page": "156",
+    "source": "book_images/156.png"
+  },
+  "8-4-ans": {
+    "box": [
+      1320,
+      200,
+      2000,
+      520
+    ],
+    "file": "images/figures/ch08_q04_ans.png",
+    "image": "images/figures/ch08_q04_ans.png",
+    "note": "show ip route codes CLI from answer page",
+    "page": "157",
+    "source": "book_images/157.png"
+  },
+  "8-5-ans": {
+    "box": [
+      1320,
+      700,
+      2000,
+      900
+    ],
+    "file": "images/figures/ch08_q05_ans.png",
+    "image": "images/figures/ch08_q05_ans.png",
+    "note": "Next-hop via example CLI box",
+    "page": "157",
+    "source": "book_images/157.png"
+  },
+  "8-6-ans": {
+    "box": [
+      545,
+      280,
+      1185,
+      620
+    ],
+    "file": "images/figures/ch08_q06_ans.png",
+    "image": "images/figures/ch08_q06_ans.png",
+    "note": "Longest match topology diagram only",
+    "page": "158",
+    "source": "book_images/158.png"
+  },
+  "8-8-ans": {
+    "box": [
+      1320,
+      700,
+      2000,
+      1000
+    ],
+    "file": "images/figures/ch08_q08_ans.png",
+    "image": "images/figures/ch08_q08_ans.png",
+    "note": "Stub network static routing example diagram",
+    "page": "158",
+    "source": "book_images/158.png"
+  },
+  "8-9-ans": {
+    "box": [
+      545,
+      350,
+      1185,
+      750
+    ],
+    "file": "images/figures/ch08_q09_ans.png",
+    "image": "images/figures/ch08_q09_ans.png",
+    "note": "Static routing go/return path diagram",
+    "page": "159",
+    "source": "book_images/159.png"
+  },
+  "8-10-ans": {
+    "box": [
+      1320,
+      120,
+      2000,
+      450
+    ],
+    "file": "images/figures/ch08_q10_ans.png",
+    "image": "images/figures/ch08_q10_ans.png",
+    "note": "ip route command syntax box",
+    "page": "159",
+    "source": "book_images/159.png"
+  },
+  "8-15-ans": {
+    "box": [
+      545,
+      480,
+      1185,
+      1050
+    ],
+    "file": "images/figures/ch08_q15_ans.png",
+    "image": "images/figures/ch08_q15_ans.png",
+    "note": "Default AD values table only",
+    "page": "161",
+    "source": "book_images/161.png"
+  },
+  "8-16-ans": {
+    "box": [
+      1320,
+      200,
+      2000,
+      650
+    ],
+    "file": "images/figures/ch08_q16_ans.png",
+    "image": "images/figures/ch08_q16_ans.png",
+    "note": "AD comparison OSPF vs RIP diagram",
+    "page": "161",
+    "source": "book_images/161.png"
+  },
+  "8-19-ans": {
+    "box": [
+      545,
+      700,
+      1185,
+      1050
+    ],
+    "file": "images/figures/ch08_q19_ans.png",
+    "image": "images/figures/ch08_q19_ans.png",
+    "note": "Static route AD 100 command annotation",
+    "page": "162",
+    "source": "book_images/162.png"
+  },
+  "8-20-ans": {
+    "box": [
+      1320,
+      200,
+      2000,
+      550
+    ],
+    "file": "images/figures/ch08_q20_ans.png",
+    "image": "images/figures/ch08_q20_ans.png",
+    "note": "EIGRP vs OSPF AD comparison topology",
+    "page": "162",
+    "source": "book_images/162.png"
+  },
+  "8-21-ans": {
+    "box": [
+      545,
+      350,
+      1185,
+      750
+    ],
+    "file": "images/figures/ch08_q21_ans.png",
+    "image": "images/figures/ch08_q21_ans.png",
+    "note": "OSPF vs EBGP AD comparison topology",
+    "page": "163",
+    "source": "book_images/163.png"
+  },
+  "8-22-ans": {
+    "box": [
+      1320,
+      150,
+      2000,
+      450
+    ],
+    "file": "images/figures/ch08_q22_ans.png",
+    "image": "images/figures/ch08_q22_ans.png",
+    "note": "Routing protocol metric comparison table",
+    "page": "163",
+    "source": "book_images/163.png"
+  },
+  "8-23-ans": {
+    "box": [
+      1320,
+      650,
+      2000,
+      950
+    ],
+    "file": "images/figures/ch08_q23_ans.png",
+    "image": "images/figures/ch08_q23_ans.png",
+    "note": "Annotated routing table entry fields A-F",
+    "page": "163",
+    "source": "book_images/163.png"
+  },
+  "8-24-ans": {
+    "box": [
+      545,
+      175,
+      1185,
+      700
+    ],
+    "file": "images/figures/ch08_q24_ans.png",
+    "image": "images/figures/ch08_q24_ans.png",
+    "note": "Annotated routing table (fields 1-12) from answer page",
+    "page": "164",
+    "source": "book_images/164.png"
+  },
+  "8-30-ans": {
+    "box": [
+      545,
+      700,
+      1185,
+      1050
+    ],
+    "file": "images/figures/ch08_q30_ans.png",
+    "image": "images/figures/ch08_q30_ans.png",
+    "note": "Binary octets for route summarization",
+    "page": "166",
+    "source": "book_images/166.png"
+  },
+  "8-32-ans": {
+    "box": [
+      545,
+      100,
+      1185,
+      400
+    ],
+    "file": "images/figures/ch08_q32_ans.png",
+    "image": "images/figures/ch08_q32_ans.png",
+    "note": "Address range calculation for Q32",
+    "page": "167",
+    "source": "book_images/167.png"
+  },
+  "8-35-ans": {
+    "box": [
+      545,
+      80,
+      1185,
+      900
+    ],
+    "file": "images/figures/ch08_q35_ans.png",
+    "image": "images/figures/ch08_q35_ans.png",
+    "note": "Floating static command + normal-state topology/table",
+    "page": "168",
+    "source": "book_images/168.png"
+  },
+  "10-11": {
+    "box": [
+      650,
+      155,
+      1210,
+      290
+    ],
+    "file": "images/figures/ch10_q11.png",
+    "image": "images/figures/ch10_q11.png",
+    "note": "R2-R1-cloud topology 172.16.30/20/10.0/24",
+    "page": "201",
+    "source": "book_images/201.png"
+  },
+  "10-14": {
+    "box": [
+      640,
+      185,
+      1200,
+      355
+    ],
+    "file": "images/figures/ch10_q14.png",
+    "image": "images/figures/ch10_q14.png",
+    "note": "192.168.100.64/28 + .80/28 clouds -> R1 Fa0/0,Fa0/1 -> S0/0 Internet",
+    "page": "202",
+    "source": "book_images/202.png"
+  },
+  "10-16": {
+    "box": [
+      1415,
+      145,
+      1990,
+      365
+    ],
+    "file": "images/figures/ch10_q16.png",
+    "image": "images/figures/ch10_q16.png",
+    "note": "172.31.5.0/27 switch with servers .5/.10, router Fa0/Fa1",
+    "page": "202",
+    "source": "book_images/202.png"
+  },
+  "10-17": {
+    "box": [
+      535,
+      200,
+      1205,
+      695
+    ],
+    "file": "images/figures/ch10_q17.png",
+    "image": "images/figures/ch10_q17.png",
+    "note": "R1/R2 topology 192.168.20/10.0/26 + R2 ACL100 config",
+    "page": "203",
+    "source": "book_images/203.png"
+  },
+  "10-18": {
+    "box": [
+      1420,
+      35,
+      1995,
+      335
+    ],
+    "file": "images/figures/ch10_q18.png",
+    "image": "images/figures/ch10_q18.png",
+    "note": "R1 + PC1 172.16.1.100 topology and show ip int brief",
+    "page": "203",
+    "source": "book_images/203.png"
+  },
+  "10-21": {
+    "box": [
+      1410,
+      155,
+      1990,
+      330
+    ],
+    "file": "images/figures/ch10_q21.png",
+    "image": "images/figures/ch10_q21.png",
+    "note": "show access-lists Extended IP access list TEST",
+    "page": "204",
+    "source": "book_images/204.png"
+  },
+  "10-11-ans": {
+    "box": [
+      1385,
+      220,
+      1995,
+      720
+    ],
+    "file": "images/figures/ch10_q11_ans.png",
+    "image": "images/figures/ch10_q11_ans.png",
+    "note": "standard ACL apply-out annotated topology S0/0",
+    "page": "208",
+    "source": "book_images/208.png"
+  },
+  "10-20-ans": {
+    "box": [
+      560,
+      240,
+      1185,
+      500
+    ],
+    "file": "images/figures/ch10_q20_ans.png",
+    "image": "images/figures/ch10_q20_ans.png",
+    "note": "Web server inbound ACL packet source/dest diagram",
+    "page": "213",
+    "source": "book_images/213.png"
+  },
+  "10-22-ans": {
+    "box": [
+      555,
+      470,
+      1175,
+      875
+    ],
+    "file": "images/figures/ch10_q22_ans.png",
+    "image": "images/figures/ch10_q22_ans.png",
+    "note": "show access-lists command output example",
+    "page": "214",
+    "source": "book_images/214.png"
+  },
+  "9-4": {
+    "box": [
+      1400,
+      125,
+      1995,
+      405
+    ],
+    "file": "images/figures/ch09_q04.png",
+    "image": "images/figures/ch09_q04.png",
+    "note": "hierarchical OSPF AS areas 0-3 + external AS topology",
+    "page": "170",
+    "source": "book_images/170.png"
+  },
+  "9-11": {
+    "box": [
+      1380,
+      515,
+      1965,
+      720
+    ],
+    "file": "images/figures/ch09_q11.png",
+    "image": "images/figures/ch09_q11.png",
+    "note": "RT1 show ip interface brief CLI",
+    "page": "171",
+    "source": "book_images/171.png"
+  },
+  "9-12": {
+    "box": [
+      610,
+      148,
+      1120,
+      405
+    ],
+    "file": "images/figures/ch09_q12.png",
+    "image": "images/figures/ch09_q12.png",
+    "note": "multi-access switch with RT1-RT5, DR/BDR labels",
+    "page": "172",
+    "source": "book_images/172.png"
+  },
+  "9-14": {
+    "box": [
+      1385,
+      45,
+      1995,
+      365
+    ],
+    "file": "images/figures/ch09_q14.png",
+    "image": "images/figures/ch09_q14.png",
+    "note": "OSPF Area 0 topology RT1-RT6 + ISP (question diagram)",
+    "page": "172",
+    "source": "book_images/172.png"
+  },
+  "9-15": {
+    "box": [
+      1410,
+      630,
+      1995,
+      875
+    ],
+    "file": "images/figures/ch09_q15.png",
+    "image": "images/figures/ch09_q15.png",
+    "note": "RouterA-E multi-access segment with priority and DR/BDR",
+    "page": "172",
+    "source": "book_images/172.png"
+  },
+  "9-16": {
+    "box": [
+      630,
+      125,
+      1140,
+      345
+    ],
+    "file": "images/figures/ch09_q16.png",
+    "image": "images/figures/ch09_q16.png",
+    "note": "OSPF Area 0 RT1/RT2/RT3 on shared switch",
+    "page": "173",
+    "source": "book_images/173.png"
+  },
+  "9-23": {
+    "box": [
+      1415,
+      435,
+      1965,
+      690
+    ],
+    "file": "images/figures/ch09_q23.png",
+    "image": "images/figures/ch09_q23.png",
+    "note": "show ip route OSPF cost excerpt",
+    "page": "174",
+    "source": "book_images/174.png"
+  },
+  "9-24": {
+    "box": [
+      535,
+      165,
+      1195,
+      640
+    ],
+    "file": "images/figures/ch09_q24.png",
+    "image": "images/figures/ch09_q24.png",
+    "note": "R1-R2 dual-link topology + show ip route ECMP",
+    "page": "175",
+    "source": "book_images/175.png"
+  },
+  "9-25": {
+    "box": [
+      1355,
+      155,
+      1985,
+      525
+    ],
+    "file": "images/figures/ch09_q25.png",
+    "image": "images/figures/ch09_q25.png",
+    "note": "R1 show ip route with O/D routes for metric lookup",
+    "page": "175",
+    "source": "book_images/175.png"
+  },
+  "9-29": {
+    "box": [
+      1390,
+      105,
+      1985,
+      500
+    ],
+    "file": "images/figures/ch09_q29.png",
+    "image": "images/figures/ch09_q29.png",
+    "note": "partial show ip ospf interface output (DR/BDR/timers)",
+    "page": "176",
+    "source": "book_images/176.png"
+  },
+  "9-30": {
+    "box": [
+      555,
+      155,
+      1185,
+      400
+    ],
+    "file": "images/figures/ch09_q30.png",
+    "image": "images/figures/ch09_q30.png",
+    "note": "OSPF Area 0 RT1-RT4 with loopbacks (diagram only)",
+    "page": "177",
+    "source": "book_images/177.png"
+  },
+  "9-32": {
+    "box": [
+      1380,
+      120,
+      1990,
+      400
+    ],
+    "file": "images/figures/ch09_q32.png",
+    "image": "images/figures/ch09_q32.png",
+    "note": "OSPF Area 0 R1-R4 topology with subnets",
+    "page": "177",
+    "source": "book_images/177.png"
+  },
+  "9-34": {
+    "box": [
+      560,
+      400,
+      1175,
+      795
+    ],
+    "file": "images/figures/ch09_q34.png",
+    "image": "images/figures/ch09_q34.png",
+    "note": "ISP-RT1-RT2 Area10 topology + RT1/RT2 OSPF configs",
+    "page": "178",
+    "source": "book_images/178.png"
+  },
+  "9-35": {
+    "box": [
+      535,
+      190,
+      1195,
+      815
+    ],
+    "file": "images/figures/ch09_q35.png",
+    "image": "images/figures/ch09_q35.png",
+    "note": "topology+R1 CLI stitched above R2 CLI",
+    "page": "179",
+    "source": "book_images/179.png"
+  },
+  "9-38": {
+    "box": [
+      615,
+      435,
+      1195,
+      615
+    ],
+    "file": "images/figures/ch09_q38.png",
+    "image": "images/figures/ch09_q38.png",
+    "note": "Core-Ro show ip ospf neighbor table (4 neighbors)",
+    "page": "180",
+    "source": "book_images/180.png"
+  },
+  "9-41": {
+    "box": [
+      1395,
+      715,
+      1985,
+      915
+    ],
+    "file": "images/figures/ch09_q41.png",
+    "image": "images/figures/ch09_q41.png",
+    "note": "RT1-RT2 Area1 cost/MTU mismatch topology",
+    "page": "180",
+    "source": "book_images/180.png"
+  },
+  "9-14-ans": {
+    "box": [
+      1395,
+      290,
+      1995,
+      710
+    ],
+    "file": "images/figures/ch09_q14_ans.png",
+    "image": "images/figures/ch09_q14_ans.png",
+    "note": "DR/BDR election annotated topology with multi-access legend",
+    "page": "186",
+    "source": "book_images/186.png"
+  },
+  "9-35-ans": {
+    "box": [
+      610,
+      280,
+      1205,
+      895
+    ],
+    "file": "images/figures/ch09_q35_ans.png",
+    "image": "images/figures/ch09_q35_ans.png",
+    "note": "default-information originate with/without default route",
+    "page": "194",
+    "source": "book_images/194.png"
+  },
+  "9-1-ans": {
+    "box": [
+      1320,
+      640,
+      2000,
+      1020
+    ],
+    "file": "images/figures/ch09_q01_ans.png",
+    "image": "images/figures/ch09_q01_ans.png",
+    "note": "Distance-vector path selection diagram",
+    "page": "181",
+    "source": "book_images/181.png"
+  },
+  "9-5-ans": {
+    "box": [
+      545,
+      820,
+      1185,
+      1100
+    ],
+    "file": "images/figures/ch09_q05_ans.png",
+    "image": "images/figures/ch09_q05_ans.png",
+    "note": "OSPF LSA type flooding scope diagram",
+    "page": "184",
+    "source": "book_images/184.png"
+  },
+  "9-10-ans": {
+    "box": [
+      560,
+      560,
+      1170,
+      810
+    ],
+    "file": "images/figures/ch09_q10_ans.png",
+    "image": "images/figures/ch09_q10_ans.png",
+    "note": "Router-ID selection priority diagram",
+    "page": "185",
+    "source": "book_images/185.png"
+  },
+  "9-13-ans": {
+    "box": [
+      545,
+      200,
+      1185,
+      700
+    ],
+    "file": "images/figures/ch09_q13_ans.png",
+    "image": "images/figures/ch09_q13_ans.png",
+    "note": "OSPF network type comparison table",
+    "page": "186",
+    "source": "book_images/186.png"
+  },
+  "9-19-ans": {
+    "box": [
+      545,
+      120,
+      1185,
+      1050
+    ],
+    "file": "images/figures/ch09_q19_ans.png",
+    "image": "images/figures/ch09_q19_ans.png",
+    "note": "OSPF neighbor state sequence DOWN to FULL",
+    "page": "188",
+    "source": "book_images/188.png"
+  },
+  "9-22-ans": {
+    "box": [
+      1320,
+      220,
+      2000,
+      560
+    ],
+    "file": "images/figures/ch09_q22_ans.png",
+    "image": "images/figures/ch09_q22_ans.png",
+    "note": "OSPF cost calculation topology",
+    "page": "189",
+    "source": "book_images/189.png"
+  },
+  "9-29-ans": {
+    "box": [
+      545,
+      180,
+      1185,
+      1050
+    ],
+    "file": "images/figures/ch09_q29_ans.png",
+    "image": "images/figures/ch09_q29_ans.png",
+    "note": "Annotated show ip ospf interface output",
+    "page": "191",
+    "source": "book_images/191.png"
+  },
+  "9-38-ans": {
+    "box": [
+      545,
+      80,
+      1185,
+      700
+    ],
+    "file": "images/figures/ch09_q38_ans.png",
+    "image": "images/figures/ch09_q38_ans.png",
+    "note": "Annotated show ip ospf neighbor fields",
+    "page": "196",
+    "source": "book_images/196.png"
+  },
+  "11-26": {
+    "box": [
+      530,
+      260,
+      1210,
+      800
+    ],
+    "file": "images/figures/ch11_q26.png",
+    "image": "images/figures/ch11_q26.png",
+    "note": "R1/R2/R3 topology + IPv6 IF address table for static route Q26",
+    "page": "219",
+    "source": "book_images/219.png"
+  },
+  "11-27": {
+    "box": [
+      1335,
+      145,
+      2005,
+      590
+    ],
+    "file": "images/figures/ch11_q27.png",
+    "image": "images/figures/ch11_q27.png",
+    "note": "BR1/HQ/BR2 topology + IPv6 IF address table for static route Q27",
+    "page": "219",
+    "source": "book_images/219.png"
+  },
+  "11-13-ans": {
+    "box": [
+      1380,
+      80,
+      2000,
+      420
+    ],
+    "file": "images/figures/ch11_q13_ans.png",
+    "image": "images/figures/ch11_q13_ans.png",
+    "note": "EUI-64 MAC to interface ID diagram with FFFE and U/L bit",
+    "page": "224",
+    "source": "book_images/224.png"
+  },
+  "11-24-ans": {
+    "box": [
+      1345,
+      295,
+      1995,
+      875
+    ],
+    "file": "images/figures/ch11_q24_ans.png",
+    "image": "images/figures/ch11_q24_ans.png",
+    "note": "show ipv6 interface fa0/0 output example (EUI-64)",
+    "page": "227",
+    "source": "book_images/227.png"
+  },
+  "12-2": {
+    "box": [
+      525,
+      345,
+      1170,
+      615
+    ],
+    "file": "images/figures/ch12_q02.png",
+    "image": "images/figures/ch12_q02.png",
+    "note": "DHCP client/server blank message exchange ①-④",
+    "page": "231",
+    "source": "book_images/231.png"
+  },
+  "12-15": {
+    "box": [
+      1365,
+      120,
+      1980,
+      235
+    ],
+    "file": "images/figures/ch12_q15.png",
+    "image": "images/figures/ch12_q15.png",
+    "note": "show ip nat translations static entry (question CLI)",
+    "page": "233",
+    "source": "book_images/233.png"
+  },
+  "12-19": {
+    "box": [
+      1340,
+      410,
+      1980,
+      525
+    ],
+    "file": "images/figures/ch12_q19.png",
+    "image": "images/figures/ch12_q19.png",
+    "note": "show ip nat translations after PAT (172.18.100.1)",
+    "page": "234",
+    "source": "book_images/234.png"
+  },
+  "12-20": {
+    "box": [
+      1340,
+      780,
+      1980,
+      905
+    ],
+    "file": "images/figures/ch12_q20.png",
+    "image": "images/figures/ch12_q20.png",
+    "note": "show ip nat translations after PAT (192.18.111.1)",
+    "page": "234",
+    "source": "book_images/234.png"
+  },
+  "12-27": {
+    "box": [
+      560,
+      300,
+      1185,
+      565
+    ],
+    "file": "images/figures/ch12_q27.png",
+    "image": "images/figures/ch12_q27.png",
+    "note": "R1-R2 PPP topology + both running configs",
+    "page": "236",
+    "source": "book_images/236.png"
+  },
+  "12-38": {
+    "box": [
+      635,
+      185,
+      1195,
+      400
+    ],
+    "file": "images/figures/ch12_q38.png",
+    "image": "images/figures/ch12_q38.png",
+    "note": "GRE tunnel topology RT1/RT2 + OSPF config",
+    "page": "238",
+    "source": "book_images/238.png"
+  },
+  "12-2-ans": {
+    "box": [
+      1345,
+      190,
+      1990,
+      895
+    ],
+    "file": "images/figures/ch12_q02_ans.png",
+    "image": "images/figures/ch12_q02_ans.png",
+    "note": "DHCP message table + 【DHCPの動作】 sequence diagram",
+    "page": "239",
+    "source": "book_images/239.png"
+  },
+  "12-11-ans": {
+    "box": [
+      1345,
+      280,
+      1990,
+      715
+    ],
+    "file": "images/figures/ch12_q11_ans.png",
+    "image": "images/figures/ch12_q11_ans.png",
+    "note": "Static NAT diagram + NAT table + CLI (A/B/C)",
+    "page": "243",
+    "source": "book_images/243.png"
+  },
+  "12-15-ans": {
+    "box": [
+      1350,
+      230,
+      1975,
+      370
+    ],
+    "file": "images/figures/ch12_q15_ans.png",
+    "image": "images/figures/ch12_q15_ans.png",
+    "note": "annotated show ip nat translations (内部グローバル/内部ローカル)",
+    "page": "244",
+    "source": "book_images/244.png"
+  },
+  "12-19-ans": {
+    "box": [
+      450,
+      240,
+      1185,
+      785
+    ],
+    "file": "images/figures/ch12_q19_ans.png",
+    "image": "images/figures/ch12_q19_ans.png",
+    "note": "【PAT変換後の送信元IPアドレス】 NAT flow diagram",
+    "page": "246",
+    "source": "book_images/246.png"
+  },
+  "12-20-ans": {
+    "box": [
+      1395,
+      245,
+      1985,
+      805
+    ],
+    "file": "images/figures/ch12_q20_ans.png",
+    "image": "images/figures/ch12_q20_ans.png",
+    "note": "【PAT変換後の宛先IPアドレス】 NAT flow diagram",
+    "page": "246",
+    "source": "book_images/246.png"
+  },
+  "12-38-ans": {
+    "box": [
+      440,
+      55,
+      1180,
+      335
+    ],
+    "file": "images/figures/ch12_q38_ans.png",
+    "image": "images/figures/ch12_q38_ans.png",
+    "note": "【GREトンネルの概要】 encapsulation diagram",
+    "page": "253",
+    "source": "book_images/253.png"
+  },
+  "13-6-ans": {
+    "box": [
+      520,
+      195,
+      1200,
+      485
+    ],
+    "file": "images/figures/ch13_q06_ans.png",
+    "image": "images/figures/ch13_q06_ans.png",
+    "note": "【CSMA/CAによる衝突回避】 sequence diagram",
+    "page": "262",
+    "source": "book_images/262.png"
+  },
+  "13-11-ans": {
+    "box": [
+      520,
+      590,
+      1180,
+      790
+    ],
+    "file": "images/figures/ch13_q11_ans.png",
+    "image": "images/figures/ch13_q11_ans.png",
+    "note": "【IEEE 802.1X認証】 supplicant/authenticator/RADIUS",
+    "page": "264",
+    "source": "book_images/264.png"
+  },
+  "13-20-ans": {
+    "box": [
+      530,
+      820,
+      1185,
+      1060
+    ],
+    "file": "images/figures/ch13_q20_ans.png",
+    "image": "images/figures/ch13_q20_ans.png",
+    "note": "【CAPWAPトンネル】 WLC-AP encapsulation diagram",
+    "page": "268",
+    "source": "book_images/268.png"
+  },
+  "13-23-ans": {
+    "box": [
+      1345,
+      70,
+      1985,
+      470
+    ],
+    "file": "images/figures/ch13_q23_ans.png",
+    "image": "images/figures/ch13_q23_ans.png",
+    "note": "【セキュリティの設定画面（Layer2/Layer3）】 WLC GUI",
+    "page": "269",
+    "source": "book_images/269.png",
+    "box2": [
+      1345,
+      530,
+      1985,
+      780
+    ]
+  },
+  "14-3": {
+    "box": [
+      520,
+      800,
+      1205,
+      1060
+    ],
+    "file": "images/figures/ch14_q03.png",
+    "image": "images/figures/ch14_q03.png",
+    "note": "RT1-SW1-RT2-HUB1/SW2-RT3 topology for CDP detection",
+    "page": "271",
+    "source": "book_images/271.png"
+  },
+  "14-4": {
+    "box": [
+      1340,
+      95,
+      1990,
+      320
+    ],
+    "file": "images/figures/ch14_q04.png",
+    "image": "images/figures/ch14_q04.png",
+    "note": "R2# show cdp neighbors output (command redacted)",
+    "page": "271",
+    "source": "book_images/271.png"
+  },
+  "14-5": {
+    "box": [
+      1355,
+      540,
+      1990,
+      855
+    ],
+    "file": "images/figures/ch14_q05.png",
+    "image": "images/figures/ch14_q05.png",
+    "note": "Switch1-Router1-Router2-Switch2 + show cdp neighbors blanks",
+    "page": "271",
+    "source": "book_images/271.png"
+  },
+  "14-7": {
+    "box": [
+      530,
+      470,
+      1175,
+      760
+    ],
+    "file": "images/figures/ch14_q07.png",
+    "image": "images/figures/ch14_q07.png",
+    "note": "Central-Branch serial + Central#show cdp entry *",
+    "page": "272",
+    "source": "book_images/272.png"
+  },
+  "14-14": {
+    "box": [
+      545,
+      760,
+      1175,
+      940
+    ],
+    "file": "images/figures/ch14_q14.png",
+    "image": "images/figures/ch14_q14.png",
+    "note": "RT1#telnet 192.168.12.2 ... RT2> CLI",
+    "page": "273",
+    "source": "book_images/273.png"
+  },
+  "14-41": {
+    "box": [
+      580,
+      500,
+      1145,
+      710
+    ],
+    "file": "images/figures/ch14_q41.png",
+    "image": "images/figures/ch14_q41.png",
+    "note": "RT1 Fa0 with NetFlow collector 192.168.1.100 UDP/9996",
+    "page": "277",
+    "source": "book_images/277.png"
+  },
+  "14-6-ans": {
+    "box": [
+      520,
+      55,
+      1200,
+      1020
+    ],
+    "file": "images/figures/ch14_q06_ans.png",
+    "image": "images/figures/ch14_q06_ans.png",
+    "note": "【show cdp neighbors detailコマンドの出力例】 annotated",
+    "page": "280",
+    "source": "book_images/280.png"
+  },
+  "14-14-ans": {
+    "box": [
+      545,
+      280,
+      1195,
+      535
+    ],
+    "file": "images/figures/ch14_q14_ans.png",
+    "image": "images/figures/ch14_q14_ans.png",
+    "note": "Telnet suspend/resume annotated CLI (Ctrl+Shift+6 then x)",
+    "page": "282",
+    "source": "book_images/282.png"
+  },
+  "14-28-ans": {
+    "box": [
+      1360,
+      320,
+      1990,
+      880
+    ],
+    "file": "images/figures/ch14_q28_ans.png",
+    "image": "images/figures/ch14_q28_ans.png",
+    "note": "【時刻データの同期】 NTP server/peer diagrams",
+    "page": "286",
+    "source": "book_images/286.png"
+  },
+  "14-29-ans": {
+    "box": [
+      530,
+      210,
+      1185,
+      430
+    ],
+    "file": "images/figures/ch14_q29_ans.png",
+    "image": "images/figures/ch14_q29_ans.png",
+    "note": "【show ntp statusコマンドの出力例】",
+    "page": "287",
+    "source": "book_images/287.png"
+  },
+  "14-42-ans": {
+    "box": [
+      1345,
+      200,
+      2005,
+      1085
+    ],
+    "file": "images/figures/ch14_q42_ans.png",
+    "image": "images/figures/ch14_q42_ans.png",
+    "note": "【show ip cache flowコマンドの出力例】 annotated NetFlow table",
+    "page": "291",
+    "source": "book_images/291.png"
+  },
+  "14-46-ans": {
+    "box": [
+      540,
+      470,
+      1190,
+      760
+    ],
+    "file": "images/figures/ch14_q46_ans.png",
+    "image": "images/figures/ch14_q46_ans.png",
+    "note": "【show ip sla statisticsコマンドの出力例】 Latest RTT etc.",
+    "page": "293",
+    "source": "book_images/293.png"
+  },
+  "15-1-ans": {
+    "box": [
+      630,
+      515,
+      1205,
+      805
+    ],
+    "file": "images/figures/ch15_q01_ans.png",
+    "image": "images/figures/ch15_q01_ans.png",
+    "note": "【サーバ仮想化の導入効果】 before/after management cost diagram",
+    "page": "299",
+    "source": "book_images/299.png"
+  },
+  "15-2-ans": {
+    "box": [
+      555,
+      35,
+      1060,
+      390
+    ],
+    "file": "images/figures/ch15_q02_ans.png",
+    "image": "images/figures/ch15_q02_ans.png",
+    "note": "【仮想スイッチの仕組み】 VM/vNIC/vSwitch/physical NIC",
+    "page": "300",
+    "source": "book_images/300.png"
+  },
+  "15-10-ans": {
+    "box": [
+      525,
+      400,
+      1135,
+      840
+    ],
+    "file": "images/figures/ch15_q10_ans.png",
+    "image": "images/figures/ch15_q10_ans.png",
+    "note": "【SDNアーキテクチャコンポーネント】 NBI/SBI layers",
+    "page": "302",
+    "source": "book_images/302.png"
+  },
+  "15-12-ans": {
+    "box": [
+      520,
+      455,
+      1135,
+      770
+    ],
+    "file": "images/figures/ch15_q12_ans.png",
+    "image": "images/figures/ch15_q12_ans.png",
+    "note": "【SDNの導入効果】 traditional vs controller management",
+    "page": "303",
+    "source": "book_images/303.png"
+  },
+  "15-16-ans": {
+    "box": [
+      545,
+      545,
+      1185,
+      835
+    ],
+    "file": "images/figures/ch15_q16_ans.png",
+    "image": "images/figures/ch15_q16_ans.png",
+    "note": "【スパイン／リーフ構成】 ACI spine/leaf + scale note",
+    "page": "304",
+    "source": "book_images/304.png"
+  },
+  "15-22-ans": {
+    "box": [
+      1335,
+      355,
+      1995,
+      1005
+    ],
+    "file": "images/figures/ch15_q22_ans.png",
+    "image": "images/figures/ch15_q22_ans.png",
+    "note": "【レイヤ2マーキング (CoS値)】 802.1Q tag + field defs",
+    "page": "306",
+    "source": "book_images/306.png"
+  },
+  "15-24-ans": {
+    "box": [
+      1340,
+      35,
+      1990,
+      700
+    ],
+    "file": "images/figures/ch15_q24_ans.png",
+    "image": "images/figures/ch15_q24_ans.png",
+    "note": "【テールドロップ】 + 【WRED】 congestion diagrams",
+    "page": "308",
+    "source": "book_images/308.png"
+  },
+  "15-27-ans": {
+    "box": [
+      1375,
+      630,
+      1965,
+      860
+    ],
+    "file": "images/figures/ch15_q27_ans.png",
+    "image": "images/figures/ch15_q27_ans.png",
+    "note": "【設定の自動化（Ansibleの場合）】 Playbook apply diagram",
+    "page": "309",
+    "source": "book_images/309.png"
+  },
+  "15-28-ans": {
+    "box": [
+      525,
+      485,
+      1205,
+      905
+    ],
+    "file": "images/figures/ch15_q28_ans.png",
+    "image": "images/figures/ch15_q28_ans.png",
+    "note": "【JSONの記述例】 + 【XMLの記述例】 annotated samples",
+    "page": "310",
+    "source": "book_images/310.png"
+  },
+  "15-30-ans": {
+    "box": [
+      1365,
+      575,
+      1985,
+      810
+    ],
+    "file": "images/figures/ch15_q30_ans.png",
+    "image": "images/figures/ch15_q30_ans.png",
+    "note": "【REST APIの概要】 HTTP request/response + JSON/XML",
+    "page": "310",
+    "source": "book_images/310.png"
+  },
+  "15-31-ans": {
+    "box": [
+      540,
+      560,
+      1100,
+      800
+    ],
+    "file": "images/figures/ch15_q31_ans.png",
+    "image": "images/figures/ch15_q31_ans.png",
+    "note": "【CRUDとHTTPメソッド】 Create/Read/Update/Delete table",
+    "page": "311",
+    "source": "book_images/311.png"
+  },
+  "16-2": {
+    "box": [
+      520,
+      780,
+      1240,
+      1120
+    ],
+    "file": "images/figures/ch16_q02.png",
+    "image": "images/figures/ch16_q02.png",
+    "note": "Q2 show running-config stitch: L bottom + R top (line con 0 without login)",
+    "page": "312",
+    "source": "book_images/312.png",
+    "box2": [
+      1320,
+      40,
+      2020,
+      260
+    ]
+  },
+  "16-4": {
+    "box": [
+      620,
+      250,
+      1150,
+      520
+    ],
+    "file": "images/figures/ch16_q04.png",
+    "image": "images/figures/ch16_q04.png",
+    "note": "Q4 topology SW1-RT1 + Password required but none set",
+    "page": "313",
+    "source": "book_images/313.png"
+  },
+  "16-15-ans": {
+    "box": [
+      1320,
+      390,
+      2000,
+      680
+    ],
+    "file": "images/figures/ch16_q15_ans.png",
+    "image": "images/figures/ch16_q15_ans.png",
+    "note": "【ACLによるVTYアクセス制御】 all-IF vs VTY-only",
+    "page": "324",
+    "source": "book_images/324.png"
+  },
+  "16-17-ans": {
+    "box": [
+      1320,
+      220,
+      2000,
+      920
+    ],
+    "file": "images/figures/ch16_q17_ans.png",
+    "image": "images/figures/ch16_q17_ans.png",
+    "note": "【バナーメッセージの設定と確認例】 motd CLI",
+    "page": "325",
+    "source": "book_images/325.png"
+  },
+  "16-20-ans": {
+    "box": [
+      1320,
+      230,
+      2000,
+      460
+    ],
+    "file": "images/figures/ch16_q20_ans.png",
+    "image": "images/figures/ch16_q20_ans.png",
+    "note": "【ポートセキュリティ】 authorized vs rogue host",
+    "page": "326",
+    "source": "book_images/326.png"
+  },
+  "16-22-ans": {
+    "box": [
+      520,
+      250,
+      1240,
+      500
+    ],
+    "file": "images/figures/ch16_q22_ans.png",
+    "image": "images/figures/ch16_q22_ans.png",
+    "note": "【違反モードの種類と対処法】 protect/restrict/shutdown",
+    "page": "327",
+    "source": "book_images/327.png"
+  },
+  "16-23-ans": {
+    "box": [
+      1320,
+      130,
+      2000,
+      570
+    ],
+    "file": "images/figures/ch16_q23_ans.png",
+    "image": "images/figures/ch16_q23_ans.png",
+    "note": "【ポートセキュリティの設定手順】 Catalyst + steps",
+    "page": "327",
+    "source": "book_images/327.png"
+  },
+  "16-25-ans": {
+    "box": [
+      1310,
+      90,
+      2020,
+      1010
+    ],
+    "file": "images/figures/ch16_q25_ans.png",
+    "image": "images/figures/ch16_q25_ans.png",
+    "note": "show port-security / interface output examples",
+    "page": "328",
+    "source": "book_images/328.png"
+  },
+  "16-26-ans": {
+    "box": [
+      1320,
+      415,
+      2000,
+      675
+    ],
+    "file": "images/figures/ch16_q26_ans.png",
+    "image": "images/figures/ch16_q26_ans.png",
+    "note": "【多要素認証】 knowledge/possession/biometric",
+    "page": "329",
+    "source": "book_images/329.png"
+  },
+  "16-29-ans": {
+    "box": [
+      1320,
+      400,
+      2000,
+      600
+    ],
+    "file": "images/figures/ch16_q29_ans.png",
+    "image": "images/figures/ch16_q29_ans.png",
+    "note": "【RADIUSとTACACS+の違い】 comparison table",
+    "page": "330",
+    "source": "book_images/330.png"
+  },
+  "16-30-ans": {
+    "box": [
+      520,
+      60,
+      1240,
+      340
+    ],
+    "file": "images/figures/ch16_q30_ans.png",
+    "image": "images/figures/ch16_q30_ans.png",
+    "note": "【SPAN】 source/destination ports + sniffer",
+    "page": "331",
+    "source": "book_images/331.png"
+  },
+  "16-32-ans": {
+    "box": [
+      1320,
+      400,
+      2000,
+      720
+    ],
+    "file": "images/figures/ch16_q32_ans.png",
+    "image": "images/figures/ch16_q32_ans.png",
+    "note": "【Cisco StackWiseテクノロジーのスタック構成】",
+    "page": "331",
+    "source": "book_images/331.png"
+  },
+  "16-34-ans": {
+    "box": [
+      1320,
+      410,
+      2000,
+      800
+    ],
+    "file": "images/figures/ch16_q34_ans.png",
+    "image": "images/figures/ch16_q34_ans.png",
+    "note": "【DHCPスヌーピング】 trusted/untrusted + rogue offer drop",
+    "page": "332",
+    "source": "book_images/332.png"
+  },
+  "16-35-ans": {
+    "box": [
+      520,
+      740,
+      1240,
+      1095
+    ],
+    "file": "images/figures/ch16_q35_ans.png",
+    "image": "images/figures/ch16_q35_ans.png",
+    "note": "【DAI】 spoofed ARP discard on untrusted",
+    "page": "333",
+    "source": "book_images/333.png"
   }
 }

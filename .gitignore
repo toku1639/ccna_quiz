@@ -4,6 +4,9 @@ book_images/
 # 作業用の一時ファイル
 _tmp_*
 _probe_*
+_ans_*.txt
+_scan_*.txt
+_ocr_*
 images/_preview/
 images/_preview_*/
 images/_work/
@@ -11,6 +14,12 @@ scripts/_audit*
 scripts/_preview*
 scripts/_probe*
 scripts/_verify*
+scripts/_dump*
+scripts/_hdr*
+scripts/_prep*
+scripts/_ocr*
+scripts/_summarize*
+scripts/_ch9*
 
 # Python
 __pycache__/

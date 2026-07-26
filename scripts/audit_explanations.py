@@ -14,7 +14,8 @@ def score(exp: str) -> str:
         bad += 2
     if "設問の条件・用語定義と一致しないため不正解" in exp:
         bad += 2
-    if re.search(r"プリッジ|ハスコスト|日GRP|テフォルト|pr。|oute|炉は", exp):
+    # \boute\b avoids false positives on legitimate "route" / "ip route"
+    if re.search(r"プリッジ|ハスコスト|日GRP|テフォルト|pr。|\boute\b|炉は", exp):
         bad += 2
     # OCR mojibake markers
     if re.search(r"[ｰ′‥‥]|[ぁ-ん]{0,2}[A-Za-z]{8,}[ぁ-ん]{0,2}", exp) and "Ethernet" not in exp:

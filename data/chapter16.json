@@ -12,141 +12,135 @@
       "id": 1,
       "question": "ルータのコンソールポートにPCを接続してログインする際に、パスワード「cisco」の入力が必要になるよう設定したい。正しいコマンドは次のどれですか。",
       "choices": {
-        "A": "(config)#line console 1 / (config-line)#login password cisco",
-        "B": "(config)#console 0 / (config-line)#password cisco / login",
-        "C": "(config)#line console 1 / password cisco / login",
-        "D": "(config)#line console 0 / (config-line)#password cisco / (config-line)#login"
+        "A": "(config)#line console 1\n(config-line)#login password cisco",
+        "B": "(config)#console 0\n(config-line)#password cisco\n(config-line)#login",
+        "C": "(config)#line console 1\n(config-line)#password cisco\n(config-line)#login",
+        "D": "(config)#line console 0\n(config-line)#password cisco\n(config-line)#login"
       },
       "answer": [
         "D"
       ],
       "selectCount": 1,
-      "explanation": "正解: D\n\n設問の条件に合う選択肢を整理します。\n【正解の要点】\n・(D) (config)#line console 0 / (config-line)#password cisco / (config-line)#login\n【ほかの選択肢】\n・(A) (config)#line console 1 / (config-line)#login password cisco → 設問の条件・用語定義と一致しないため不正解。\n・(B) (config)#console 0 / (config-line)#password cisco / login → 設問の条件・用語定義と一致しないため不正解。\n・(C) (config)#line console 1 / password cisco / login → 設問の条件・用語定義と一致しないため不正解。",
-      "imageNote": null
+      "explanation": "正解: D\n\nコンソールパスワード（コンソールポートに対するパスワード）を設定すると、コンソールポートから管理アクセスを試みたときにパスワード入力を要求するプロンプト「Password:」が表示され、正しいパスワードが入力されるまでルータにログインできません。\nコンソールパスワードは次のコマンドで設定します。\n(config)#line console 0\n(config-line)#password <password>\n(config-line)#login\nコンソールポートは1つしかないためライン番号は常に0を指定します。loginコマンドは、ログイン時のパスワードによる認証機能を有効化するための設定です。以上から選択肢Dが正解です。AとCはライン番号が1になっています。またAとBはコマンドが間違っています。"
     },
     {
       "id": 2,
-      "question": "コンソールパスワードを設定したが再ログイン時にパスワード要求がない。show running-configでline con 0にpasswordのみでloginがない。原因は？",
+      "question": "ある管理者はルータにコンソールパスワードを設定し、いったんログアウトしました。しかし、再びコンソールポートから管理アクセスを試みてもパスワード要求はありません。次の出力を参照し、原因と考えられるものを選択してください。",
       "choices": {
-        "A": "loginコマンドが不足",
-        "B": "再起動が必要",
-        "C": "password設定が誤り",
-        "D": "特権EXECパスワード不足",
-        "E": "パスワード未暗号化"
+        "A": "loginコマンドが不足している",
+        "B": "設定したパスワードを反映するためにルータの再起動が必要",
+        "C": "passwordコマンドの設定が誤っている",
+        "D": "特権EXECモードのパスワードが不足している",
+        "E": "パスワードが暗号化されていない"
       },
       "answer": [
         "A"
       ],
       "selectCount": 1,
-      "explanation": "正解: A\n\n設問の条件に合う選択肢を整理します。\n【正解の要点】\n・(A) loginコマンドが不足\n【ほかの選択肢】\n・(B) 再起動が必要 → 設問の条件・用語定義と一致しないため不正解。\n・(C) password設定が誤り → 設問の条件・用語定義と一致しないため不正解。\n・(D) 特権EXECパスワード不足 → 設問の条件・用語定義と一致しないため不正解。\n・(E) パスワード未暗号化 → 設問の条件・用語定義と一致しないため不正解。",
-      "imageNote": "line con 0にpassword ciscoのみ"
+      "explanation": "正解: A\n\nコンソールパスワードの設定は line console 0 に対して行います（解答1を参照）。出力の「line con 0」には login コマンドの設定がありません。loginコマンドなし（no login）の場合、たとえ password コマンドを設定していても、コンソール接続の際にパスワードは要求されません（A）。password cisco コマンド自体は正しい設定です（C）。パスワードを反映するためにルータの再起動は不要です（B）。特権EXECモードパスワードが不足していてもコンソールパスワードの設定に影響はありません（D）。コンソールポートのパスワードはデフォルトでは暗号化されません（E）。",
+      "image": "images/figures/ch16_q02.png"
     },
     {
       "id": 3,
-      "question": "line vty 0 4 / password cisco / no login を設定したときの説明として正しいものを選択してください。（2つ選択）",
+      "question": "RT1に対して次のコマンドを実行しました。このときの動作の説明として正しいものを選択してください。（2つ選択）\nRT1(config)#line vty 0 4\nRT1(config-line)#password cisco\nRT1(config-line)#no login",
       "choices": {
-        "A": "同時4接続",
-        "B": "同時5接続",
-        "C": "no loginのためTelnet不可",
-        "D": "平文のためTelnet不可",
-        "E": "Telnet時パスワード不要"
+        "A": "同時に4つのリモート管理接続が可能になる",
+        "B": "同時に5つのリモート管理接続が可能になる",
+        "C": "no loginコマンドを設定しているため、RT1へのTelnet接続はできない",
+        "D": "パスワードが暗号化されていないため、RT1へのTelnet接続はできない",
+        "E": "RT1へのTelnet接続時にパスワードは要求されない"
       },
       "answer": [
         "B",
         "E"
       ],
       "selectCount": 2,
-      "explanation": "正解: B、E\n\nB、P635VTY(仮想端末)バスワードを設定すると、TCP/IPネットワーク経由でルータやスイッチにリモートからTelnet接続できます。\n0箕0ルータや朝taツstスイッチは複数のⅥY回線(VTYÄ{—ト)を持っており、0から始まる連番でライン(回線)番号が付けられています。\nVⅣパスワードは、次のコマンドで設定します。\nー構VTY(仮想端末)バスワ-ドの設定(config)#linevtyくline-number>(config-line)#passwordくpassword>(config-linelogin同時に5つのリモート管理接続を許可する場合、5個のvⅣポートに対する設定が必要です。\nlinevty04コマンドでは、合計5個(0~4)のVⅣポートを設定するためのラインコンフィキュレーシンモードに移行できます(A、B)Onologinコマンドを設定すると認証機能は無効になり(passwordcis〔0の設定は使用されない)、Teln麒接続する際にバスワード要求なしでログインすることができます(C、E)OVTYバスワードはデフォルトでは暗号化されませんが、net接続には支障ありません(D)OVTイバスワードの当殳定を覚えておきましよう。\nvⅣは仮想ポートであり、複数設定が可能",
-      "imageNote": "RT1(config-line)#no login"
+      "explanation": "正解: B、E\n\nVTY（仮想端末）パスワードを設定すると、TCP/IPネットワーク経由でルータやスイッチにリモートからTelnet接続できます。CiscoルータやCatalystスイッチは複数のVTY回線（VTYポート）を持っており、0から始まる連番でライン番号が付けられています。\n同時に5つのリモート管理接続を許可する場合、5個のVTYポートに対する設定が必要です。line vty 0 4 コマンドでは、合計5個（0〜4）のVTYポートを設定するためのラインコンフィギュレーションモードに移行できます（B）。no login コマンドを設定すると認証機能は無効になり（password cisco の設定は使用されない）、Telnet接続する際にパスワード要求なしでログインできます（E）。同時4接続（A）は誤りです。no login でもTelnet自体は可能です（C誤り）。平文だからTelnet不可というのも誤りです（D）。"
     },
     {
       "id": 4,
-      "question": "SW1からtelnet 172.16.1.254で「Password required, but none set」と表示。解決設定は？",
+      "question": "図のようなネットワークにおいて、管理者AはSW1のコンソールポートから管理アクセスしています。このとき、RT1にリモートから管理アクセスするために telnet 172.16.1.254 コマンドを実行しましたが、図に示したようなメッセージが表示されてログインできませんでした。この問題を解決するための設定は次のどれですか。",
       "choices": {
-        "A": "SW1 ip default-gateway",
-        "B": "SW1 interface vlan1 IP",
-        "C": "RT1 interface fa0 no shutdown",
-        "D": "RT1 fa0 IP再設定",
-        "E": "RT1 line vty password cisco"
+        "A": "SW1(config)#ip default-gateway 172.16.1.254",
+        "B": "SW1(config)#interface vlan 1\nSW1(config-if)#ip address 172.16.1.1 255.255.255.0\nSW1(config-if)#no shutdown",
+        "C": "RT1(config)#interface fastethernet 0\nRT1(config-if)#no shutdown",
+        "D": "RT1(config)#interface fastethernet 0\nRT1(config-if)#ip address 172.16.1.254 255.255.255.0",
+        "E": "RT1(config)#line vty 0 4\nRT1(config-line)#password cisco"
       },
       "answer": [
         "E"
       ],
       "selectCount": 1,
-      "explanation": "正解: E\n\n設問の条件に合う選択肢を整理します。\n【正解の要点】\n・(E) RT1 line vty password cisco\n【ほかの選択肢】\n・(A) SW1 ip default-gateway → 設問の条件・用語定義と一致しないため不正解。\n・(B) SW1 interface vlan1 IP → 設問の条件・用語定義と一致しないため不正解。\n・(C) RT1 interface fa0 no shutdown → 設問の条件・用語定義と一致しないため不正解。\n・(D) RT1 fa0 IP再設定 → 設問の条件・用語定義と一致しないため不正解。",
-      "imageNote": "SW1#telnet 172.16.1.254 → Password required, but none set"
+      "explanation": "正解: E\n\nCiscoルータではデフォルトで5つのVTYポート（0〜4）に login コマンドが設定されていますが、パスワードは設定されていません。そのため、Telnetサーバ側（RT1）であらかじめVTYパスワードを設定しておく必要があります。パスワード未設定のままTelnet接続すると「Password required, but none set」と表示され接続が切断されます。したがって選択肢Eが正解です。Telnet要求がRT1まで届いていることから、SW1の管理用インターフェイスは設定済みでRT1のFa0ともIP通信できています（B誤り）。デフォルトゲートウェイ設定（A）やRT1のFa0設定（C、D）は、この症状の解決にはなりません。",
+      "image": "images/figures/ch16_q04.png"
     },
     {
       "id": 5,
-      "question": "enable password cisco / enable secret ccna 設定後、特権EXECへ必要なパスワードは？",
+      "question": "あるルータに次のコマンドを実行したとき、次回から特権EXECモードに移行するために必要となるパスワードを選択してください。\nRouter(config)#enable password cisco\nRouter(config)#enable secret ccna",
       "choices": {
         "A": "cisco",
         "B": "ccna",
-        "C": "どちらか",
-        "D": "両方"
+        "C": "ciscoまたはccnaのどちらか",
+        "D": "ciscoとccnaの両方"
       },
       "answer": [
         "B"
       ],
       "selectCount": 1,
-      "explanation": "正解:B設問の条件に合う選択肢を整理します。\n【正解の要点】・(B)ccna【ほかの選択肢】・(A)cisco→設問の条件・用語定義と一致しないため不正解。\n・(C)どちらか→設問の条件・用語定義と一致しないため不正解。\n・(D)両方→設問の条件・用語定義と一致しないため不正解。",
-      "imageNote": null
+      "explanation": "正解: B\n\nユーザEXECモードから enable コマンドで特権EXECモードへ移るときに必要なパスワードを特権モードパスワードといいます。設定コマンドは次の2種類です。\n・イネーブルパスワード（暗号化なし）: (config)#enable password <password>\n・イネーブルシークレットパスワード（暗号化あり）: (config)#enable secret <password>\nenable secret で設定したパスワードは show running-config で暗号化されて表示され、enable password は平文で表示されます。両方設定されている場合は enable secret が優先されます。設問ではシークレット側が「ccna」のため、必要なパスワードは ccna（B）です。cisco（A）は使えません。"
     },
     {
       "id": 6,
-      "question": "show running-configの平文パスワードを暗号化するコマンドは？",
+      "question": "show running-configコマンドで表示されるプレーンテキストのパスワードを暗号化するコマンドは次のどれですか。",
       "choices": {
-        "A": "enable secret",
-        "B": "line consoleでservice password-encryption",
-        "C": "line consoleでpassword encryption",
-        "D": "service password-encryption",
-        "E": "plane password-encryption"
+        "A": "(config)#enable secret",
+        "B": "(config)#line console 0\n(config-line)#service password-encryption",
+        "C": "(config)#line console 0\n(config-line)#password encryption",
+        "D": "(config)#service password-encryption",
+        "E": "(config)#plane password-encryption"
       },
       "answer": [
         "D"
       ],
       "selectCount": 1,
-      "explanation": "正解: D\n\n設問の条件に合う選択肢を整理します。\n【正解の要点】\n・(D) service password-encryption\n【ほかの選択肢】\n・(A) enable secret → 設問の条件・用語定義と一致しないため不正解。\n・(B) line consoleでservice password-encryption → 設問の条件・用語定義と一致しないため不正解。\n・(C) line consoleでpassword encryption → 設問の条件・用語定義と一致しないため不正解。\n・(E) plane password-encryption → 設問の条件・用語定義と一致しないため不正解。",
-      "imageNote": null
+      "explanation": "正解: D\n\nイネーブルシークレットパスワード以外のパスワードは、デフォルトでは暗号化されません。show running-config や show startup-config を実行すると平文で表示されます。コンフィギュレーションファイルに表示される平文パスワードをすべて暗号化するには、グローバルコンフィギュレーションモードで service password-encryption コマンドを使います（D）。Bは設定モードが誤り、CとEは不正なコマンドです。Aの enable secret は特権モードパスワード自体を暗号化するだけで、その他の平文パスワード全般を暗号化するコマンドではありません。"
     },
     {
       "id": 7,
       "question": "service password-encryptionを設定したときの効果として正しいものを選択してください。",
       "choices": {
-        "A": "enable passwordのみ",
-        "B": "enable secretのみ",
-        "C": "実行後の新規パスワードのみ",
-        "D": "enable secret削除",
-        "E": "既存と今後のパスワードを暗号化"
+        "A": "enable passwordで設定したパスワードのみが暗号化される",
+        "B": "enable secretで設定したパスワードのみが暗号化される",
+        "C": "コマンド実行後に新規設定したパスワードのみが暗号化される",
+        "D": "enable secretで設定したパスワードが削除される",
+        "E": "すでに設定されているパスワードと今後設定するパスワードが暗号化される"
       },
       "answer": [
         "E"
       ],
       "selectCount": 1,
-      "explanation": "正解: E\n\n設問の条件に合う選択肢を整理します。\n【正解の要点】\n・(E) 既存と今後のパスワードを暗号化\n【ほかの選択肢】\n・(A) enable passwordのみ → 設問の条件・用語定義と一致しないため不正解。\n・(B) enable secretのみ → 設問の条件・用語定義と一致しないため不正解。\n・(C) 実行後の新規パスワードのみ → 設問の条件・用語定義と一致しないため不正解。\n・(D) enable secret削除 → 設問の条件・用語定義と一致しないため不正解。",
-      "imageNote": null
+      "explanation": "正解: E\n\nservice password-encryption コマンドは、すでに設定されている平文パスワードと、これから設定するすべてのパスワードを暗号化します（E）。enable password のほか、VTYやコンソールに設定したパスワードも対象です（A、Bは「のみ」なので誤り）。no service password-encryption を実行すると、すでに暗号化済みのパスワードはそのまま残り、新規パスワードは暗号化されません。デフォルトは no service password-encryption です。実行後の新規のみ（C）や enable secret 削除（D）ではありません。なお service password-encryption はヴィジュネル暗号、enable secret はMD5（一方向）です。"
     },
     {
       "id": 8,
       "question": "Cisco IOSスイッチでSSHを動作させる前提条件は次のどれですか。（2つ選択）",
       "choices": {
-        "A": "ip domain-name設定",
-        "B": "ip routing",
-        "C": "コンソールパスワード",
-        "D": "Telnet無効",
-        "E": "k9(crypto) IOS"
+        "A": "ip domain-nameが設定されている",
+        "B": "ip routingが有効である",
+        "C": "コンソールパスワードが設定されている",
+        "D": "Telnetが無効になっている",
+        "E": "k9（crypto）IOSイメージが動作している"
       },
       "answer": [
         "A",
         "E"
       ],
       "selectCount": 2,
-      "explanation": "正解: A、E\n\n設問の条件に合う選択肢を整理します。\n【正解の要点】\n・(A) ip domain-name設定\n・(E) k9(crypto) IOS\n【ほかの選択肢】\n・(B) ip routing → 設問の条件・用語定義と一致しないため不正解。\n・(C) コンソールパスワード → 設問の条件・用語定義と一致しないため不正解。\n・(D) Telnet無効 → 設問の条件・用語定義と一致しないため不正解。",
-      "imageNote": null
+      "explanation": "正解: A、E\n\nCisco IOSスイッチでSSHを動作させる前提条件は次のとおりです。\n・k9（crypto）IOSイメージが動作していること。SSHによる暗号化を使うにはSSH対応IOSが必要で、ファイル名に「k9」が含まれます（E）。例: C3750E-UNIVERSALK9-M\n・ホスト名とドメイン名が設定されていること。SSHの暗号鍵はホスト名とドメイン名をもとに生成され、hostname と ip domain-name で設定します（A）。\nその他の選択肢はSSHの動作要件ではありません。"
     },
     {
       "id": 9,
-      "question": "SSH用RSAキー生成に必要な設定は？",
+      "question": "SSH用のRSAキーを生成するために必要な設定は次のどれですか。",
       "choices": {
         "A": "ユーザアカウント",
         "B": "SSHバージョン",
@@ -157,213 +151,203 @@
         "C"
       ],
       "selectCount": 1,
-      "explanation": "正解:C設問の条件に合う選択肢を整理します。\n【正解の要点】・(C)ドメイン名【ほかの選択肢】・(A)ユーザアカウント→設問の条件・用語定義と一致しないため不正解。\n・(B)SSHバージョン→設問の条件・用語定義と一致しないため不正解。\n・(D)enablesecret→設問の条件・用語定義と一致しないため不正解。",
-      "imageNote": null
+      "explanation": "正解: C\n\nSSH通信では暗号鍵としてRSA（Rivest-Shamir-Adleman暗号方式）が使われます。RSA鍵はCiscoデバイスに設定されたホスト名とドメイン名をもとに生成されるため、ドメイン名の設定が必要です（C）。その他の選択肢はRSA鍵生成に必須ではありません。"
     },
     {
       "id": 10,
-      "question": "line vty 0 4 / transport input ssh の説明として正しいものを選択してください。",
+      "question": "あるルータのVTY（仮想端末）に以下のコマンドを追加設定しました。この設定の説明として正しいものを選択してください。\nRT1(config)#line vty 0 4\nRT1(config-line)#transport input ssh",
       "choices": {
-        "A": "最大4接続",
-        "B": "TelnetとSSH許可",
-        "C": "SSHのみ許可",
-        "D": "RT1発信はSSHのみ"
+        "A": "同時に最大4つのリモート管理接続が可能である",
+        "B": "VTY回線を介してリモートから管理接続するためにTelnetとSSHが許可される",
+        "C": "VTY回線を介してリモートから管理接続するためにSSHのみが許可される",
+        "D": "RT1から発信する管理接続はSSHのみが許可される"
       },
       "answer": [
         "C"
       ],
       "selectCount": 1,
-      "explanation": "正解: C\n\n・P639transportinputsshコマンドを設定すると、VTY(仮想端末)へ管理接続するときのフロトコルにSSHだけを許可します(0。\nこのとき、netを使用した管理接続はできなくなります(B)。\nnetとSSHを許可する場合は、transportinputtelnetsshのように設定します。\nデフォルトではt「anspo「tinputaⅡが設定されており、netや55Hなどすべてが許可されます。\n設間では、transportinput55hコマンドを設定した「RTI」への管理接続を55Hのみに制限しています(D)Olinev,ty04コマンドは、同時に最大5つの」モート筐理接続を可能にします(A)。",
-      "imageNote": null
+      "explanation": "正解: C\n\ntransport input ssh コマンドを設定すると、VTY（仮想端末）へ管理接続するときのプロトコルにSSHだけを許可します（C）。このときTelnetを使った管理接続はできなくなります（B誤り）。TelnetとSSHを許可する場合は transport input telnet ssh のように設定します。デフォルトでは transport input all が設定されており、TelnetやSSHなどすべてが許可されます。設問では transport input ssh を設定したRT1への管理接続をSSHのみに制限しています（D誤り）。line vty 0 4 は同時に最大5つのリモート管理接続を可能にします（A誤り）。"
     },
     {
       "id": 11,
-      "question": "RouterAに対して次のコマンドを設定したときの動作として正しいものを選択してください。（2つ選択）",
+      "question": "RouterAに対して次のコマンドを設定したときの動作として正しいものを選択してください。（2つ選択）\nRouterA(config)#enable password icnd1\nRouterA(config)#username admin1 password ccna\nRouterA(config)#line vty 0 4\nRouterA(config-line)#password cisco\nRouterA(config-line)#login local",
       "choices": {
-        "A": "RouterAに対して同時に最大5つのリモート管理接続が可能である",
+        "A": "RouterAに対して同時に最大4つのリモート管理接続が可能である",
         "B": "ユーザ名とパスワードが脆弱である",
         "C": "RouterAへのTelnet接続時にパスワードciscoは使用されない",
         "D": "特権EXECモードのパスワードは暗号化されている",
         "E": "RouterAへのTelnet接続時にユーザ名は要求されない"
       },
       "answer": [
-        "A",
+        "B",
         "C"
       ],
       "selectCount": 2,
-      "explanation": "正解: A、C\n\n設問の条件に合う選択肢を整理します。\n【正解の要点】\n・(A) RouterAに対して同時に最大5つのリモート管理接続が可能である\n・(C) RouterAへのTelnet接続時にパスワードciscoは使用されない\n【ほかの選択肢】\n・(B) ユーザ名とパスワードが脆弱である → 設問の条件・用語定義と一致しないため不正解。\n・(D) 特権EXECモードのパスワードは暗号化されている → 設問の条件・用語定義と一致しないため不正解。\n・(E) RouterAへのTelnet接続時にユーザ名は要求されない → 設問の条件・用語定義と一致しないため不正解。",
-      "imageNote": null
+      "explanation": "正解: B、C\n\nコンソールやVTYから管理アクセスする際、ユーザ名とパスワードによる認証を設定できます。ユーザアカウントをコンフィギュレーションファイルに保存し、ルータ自身が認証する方式をローカル認証といいます。\nユーザアカウント作成: (config)#username <username> password <password> または secret\nローカル認証有効化: (config-line)#login local\nusername password コマンドは running-config に平文で表示されるため脆弱です（B）。login local が有効なときはラインの password コマンド（cisco）は使用されません（C）。login local のためユーザ名は要求されます（E誤り）。特権EXECパスワードは enable password で設定されており、service password-encryption がないため暗号化されていません（D誤り）。line vty 0 4 により同時接続は最大5つ可能なので、「最大4つ」とするAは誤りです。"
     },
     {
       "id": 12,
-      "question": "SSH v2・SSHのみ・ローカル認証(test/cisco)を満たす設定は？",
+      "question": "あるルータに対してSSHでリモートアクセスする必要があります。次の要件を満たす、適切なSSHの設定を選択してください。\n・ホスト名: RT1\n・ドメイン名: example.com\n・SSHバージョン: 2\n・SSH接続のみ許可する\n・認証方式: ローカル認証（ユーザ名: test、パスワード: cisco）",
       "choices": {
-        "A": "transport input ssh欠如",
-        "B": "telnet ssh許可",
-        "C": "login localなし",
-        "D": "transport input ssh + login local 等一式"
+        "A": "Router(config)#hostname RT1\nRT1(config)#ip domain-name example.com\nRT1(config)#crypto key generate rsa\nRT1(config)#ip ssh version 2\nRT1(config)#username test password cisco\nRT1(config)#line vty 0 4\nRT1(config-line)#login local",
+        "B": "Router(config)#hostname RT1\nRT1(config)#ip domain-name example.com\nRT1(config)#crypto key generate rsa\nRT1(config)#ip ssh version 2\nRT1(config)#username test secret cisco\nRT1(config)#line vty 0 4\nRT1(config-line)#transport input telnet ssh\nRT1(config-line)#login local",
+        "C": "Router(config)#hostname RT1\nRT1(config)#ip domain-name example.com\nRT1(config)#crypto key generate rsa\nRT1(config)#ip ssh version 2\nRT1(config)#username test password cisco\nRT1(config)#line vty 0 4\nRT1(config-line)#transport input ssh\nRT1(config-line)#login",
+        "D": "Router(config)#hostname RT1\nRT1(config)#ip domain-name example.com\nRT1(config)#crypto key generate rsa\nRT1(config)#ip ssh version 2\nRT1(config)#username test password cisco\nRT1(config)#line vty 0 4\nRT1(config-line)#transport input ssh\nRT1(config-line)#login local"
       },
       "answer": [
         "D"
       ],
       "selectCount": 1,
-      "explanation": "正解:Ddomain-name/RSA/sshversion2/username/loginlocal/transportinputssh。",
-      "imageNote": null
+      "explanation": "正解: D\n\nCiscoルータをSSHサーバとして設定するには、次が必要です。ドメイン名（ip domain-name）、RSA鍵生成（crypto key generate rsa）、SSHバージョン（ip ssh version 2）、ユーザアカウント、login local、transport input ssh などです。要件を満たす正しい設定はDです。Aは transport input ssh が欠如、BはTelnetとSSHを許可、Cはローカル認証が有効になっていません。"
     },
     {
       "id": 13,
-      "question": "aaa new-model + username cisco + enable secret test1234! 設定時、特権モードパスワードは？",
+      "question": "Ciscoルータが次のように設定されているとき、特権モード（イネーブル）に移行するためのパスワードは次のどれですか。\nRouter(config)#aaa new-model\nRouter(config)#aaa authentication login default local\nRouter(config)#line vty 0 4\nRouter(config-line)#login authentication default\nRouter(config-line)#exit\nRouter(config)#username cisco password admin123\nRouter(config)#enable password ccna123\nRouter(config)#enable secret test1234!",
       "choices": {
         "A": "admin123",
         "B": "ccna123",
         "C": "test1234!",
-        "D": "不要"
+        "D": "パスワードは必要ない"
       },
       "answer": [
         "C"
       ],
       "selectCount": 1,
-      "explanation": "正解: C\n\n・P641設問の設定コマンドの1行目から6行目までは、AAA機能を有効にし、VTYにリモートログインする際の認証方法とハスワ-ドを指定しています(AAA機能については、解答27を参照)。\n設問では、特権モードに移るときのパスワードが問われています。\n特権モードに移行するためのパスワードには、イネーフルバスワードとイネーフルシークレットバスワードがあり、両方設定されている場合は、イネーフルシークレットパスワードが優先されます。\n設問ではイネープルシークレットバスワードとして「te5t1234!」が設定されているため、選択肢(が正解です。\nロ-カル認証の設定を覚えておきましよう。\nloginloc引の場合、passwordコマンドは不要",
-      "imageNote": null
+      "explanation": "正解: C\n\n設問の設定コマンドの1行目から6行目までは、AAA機能を有効にし、VTYにリモートログインする際の認証方法とパスワードを指定しています（AAAについては解答27を参照）。設問では特権モードに移るときのパスワードが問われています。特権モード用にはイネーブルパスワードとイネーブルシークレットがあり、両方設定されている場合はイネーブルシークレットが優先されます。設問ではイネーブルシークレットとして「test1234!」が設定されているため、選択肢Cが正解です。"
     },
     {
       "id": 14,
-      "question": "Telnet接続時に特権レベル15でログインできるようにするコマンドは？",
+      "question": "ルータにTelnet接続したとき、特権レベル15でログインできるようにするためのコマンドは次のどれですか。",
       "choices": {
-        "A": "privilege 15",
-        "B": "enable secret level 15",
-        "C": "enable level 15",
-        "D": "privilege level 15",
-        "E": "exec privilege 15"
+        "A": "(config)#line vty 0 4\n(config-line)#privilege 15",
+        "B": "(config)#enable secret level 15",
+        "C": "(config)#line vty 0 4\n(config-line)#enable level 15",
+        "D": "(config)#line vty 0 4\n(config-line)#privilege level 15",
+        "E": "(config)#line vty 0 4\n(config-line)#exec privilege 15"
       },
       "answer": [
         "D"
       ],
       "selectCount": 1,
-      "explanation": "正解: D\n\n・P641ACL105C0デバイスは、特権レベルを使用してログインする管理者に対して、使用可能なコマンドを制限することができるセキュリティ機能を提供します。\n特権レベルは0から15までの16段階あり、数値が大きいほど強い権限が与えられます。\nデフォルトでは、次の3つの特権レベルが存在します。\n・レベル0・・disable、enable、exit、help、goutのコマンドを含むフロンフトは「Router>」・ユ-ザレベルのコマンドを含む・レベル1フロンフトは「Router>」・レベル15・すべての管理者レベルのコマンドを含むフロンフトは「Router#」通常、ルータ(またはスイッチ)へ番理アクセスすると、最初はレベル1のユーサEXECモードから開始されます。\nユーサEXECモードでenabにコマンドを実行すると、レベル15の特権EXE〔モードに移ることができます。\nコンソー丿しやVTYのラインコンフィギュレーションモードでp「iⅵ厄gelevelコマンドを使用すると、ロクインする際の特権レベルをあらかじめ設定しておくことができます。\nル-タにTelnet接続したとき、特権レベル15でログインするには、次のコマンドを設定します。\nRouter(config)#linevty04Router(config-line)#privilegelevel15※ginコマンドが有効なときは、バスワードの設定が必要選択肢Bはレベルを指定しながらイネープルシークレットバスワードを設定するときのコマンドです。\nはかはすべて不正なコマンドです。\nSO/0/0FaO/OVTYO—4F20/1■第を圜第SO/0/0適用ACLI00SO/0/0FaO/0VTYO—40/1■■■■をSO/0/1ACLI00TelnetおよびSSHVTYにのみACLiÄ用すべてのインタ-フェイスにACL適用V科アクセス制御は、次の手順で設定します。\n①標準ACLの作成②VWに対してACLを適用VTYアクセス制御では、条件文に送信元pアドレスを指定すれば済むため、ラインコンフィギュレーションモードでa((e55-classコマンドを使用して、標準ACLを適用します(A、B、D)。\na(cess-classコマンドの最後には、inとoutのいすれかを指定します。\ninを指定した場合、ルータのvⅣ回線に対するnet/SSHセッションを制限します(c)o。\nutを指定した場合、ル-タから別の機器に対するnet/SSHセッションを限します。\n659658﻿バナーメッセージま亟〕キ-を押すことで複数行にまたがって作成することができるため、区切り文字(一般に記号が用いられます)を使ってメッセージの始まりと終わりを示します(D)O選択肢Aはラインコンフィギュレーションモードになっているため誤りです。\nB、C、Eはいすれも不正なコマンドです。\n【バナー",
-      "imageNote": null
+      "explanation": "正解: D\n\nCiscoデバイスは特権レベルを使って、ログインする管理者に対して使用可能なコマンドを制限できます。特権レベルは0から15までの16段階で、数値が大きいほど強い権限です。デフォルトではレベル0（disable/enable/exit/help/logoutなど、プロンプトRouter>）、レベル1（ユーザレベル、Router>）、レベル15（管理者レベルすべて、Router#）があります。通常はレベル1のユーザEXECから始まり、enable でレベル15へ移ります。コンソールやVTYのラインコンフィギュレーションモードで privilege level コマンドを使うと、ログイン時の特権レベルをあらかじめ設定できます。Telnet接続時に特権レベル15でログインするには line vty 0 4 で privilege level 15 を設定します（D）。選択肢Bはレベルを指定しながらイネーブルシークレットを設定するときのコマンドで、ほかは不正なコマンドです。"
     },
     {
       "id": 15,
       "question": "VTYアクセス制御の説明として正しいものは次のどれですか。（2つ選択）",
       "choices": {
-        "A": "拡張ACLでVTY Telnet制御",
-        "B": "IFモードでaccess-class",
-        "C": "VTY制御はoutbound適用",
-        "D": "ラインで標準ACLをaccess-class",
-        "E": "ルータ負荷軽減"
+        "A": "拡張アクセスリストを使用してVTY回線に対するTelnetアクセスを制御する",
+        "B": "インターフェイスコンフィギュレーションモードでaccess-classコマンドを使用する",
+        "C": "ルータ自身のVTY回線に対するアクセスを制御するには、アウトバウンドで適用する",
+        "D": "ラインコンフィギュレーションモードで標準アクセスリストを適用する",
+        "E": "この機能によってルータの負荷を軽減することができる"
       },
       "answer": [
-        "A",
-        "D"
+        "D",
+        "E"
       ],
       "selectCount": 2,
-      "explanation": "正解: A、D\n\nVTYアクセス制御は、ACLステートメントを使用してVTY(仮想端末)にアクセスできるホストを制限するセキュリティ機能のひとつです。\n拡張ACLによるパケットフィルタリングでも、TeetやSSHを制御することは可能です。\nただし、その場合にはすべての物理インターフェイスにACLを適用しなければなりません。\nTelnet/SSHクライアントはVTYに接続されるため、VTYに対してだけACLを適用することで、負荷を抑えて簡単にVTYに管理アクセスできるホストを制限することができます(E)。\n【A(LによるvⅣアクセス制御】適用ACLI00ACLI00AAA機能を有効にし、ログイン時の認証にユーザ名とバスワードを使用するように設定(A)",
-      "imageNote": null
+      "explanation": "正解: D、E\n\nVTYアクセス制御は、ACLステートメントを使ってVTYにアクセスできるホストを制限するセキュリティ機能です。拡張ACLによるパケットフィルタリングでもTelnetやSSHを制御できますが、その場合はすべての物理インターフェイスにACLを適用しなければなりません。Telnet/SSHクライアントはVTYに接続されるため、VTYに対してだけACLを適用すれば負荷を抑えて簡単に管理アクセスホストを制限できます（E）。手順は①標準ACLの作成、②VTYに対してACLを適用です。条件文に送信元IPを指定すれば足りるため、ラインコンフィギュレーションモードで access-class を使い標準ACLを適用します（D）。access-class の最後には in または out を指定します。in はルータのVTYへのTelnet/SSHを制限し、out はルータから他機器へのセッションを制限します。インターフェイスモードで access-class（B）やアウトバウンドのみ（C）は誤りです。",
+      "explanationImage": "images/figures/ch16_q15_ans.png"
     },
     {
       "id": 16,
-      "question": "show running-configでline con 0にexec-timeoutがないとき、コンソールタイムアウトは？",
+      "question": "次の出力を参照し、RT1へのコンソールポートの管理アクセスに対するタイムアウトの時間を選択してください。\nRT1#show running-config\n<output omitted>\nline con 0\n password 7 105D202A2538\n login\nline aux 0\nline vty 0 7\n password 7 096D6D2C3731\n login\n transport input all",
       "choices": {
         "A": "7分",
         "B": "10分",
         "C": "30分",
         "D": "60分",
-        "E": "なし"
+        "E": "タイムアウトしない"
       },
       "answer": [
         "B"
       ],
       "selectCount": 1,
-      "explanation": "正解:B設問の条件に合う選択肢を整理します。\n【正解の要点】・(B)10分【ほかの選択肢】・(A)7分→設問の条件・用語定義と一致しないため不正解。\n・(C)30分→設問の条件・用語定義と一致しないため不正解。\n・(D)60分→設問の条件・用語定義と一致しないため不正解。\n・(E)なし→設問の条件・用語定義と一致しないため不正解。",
-      "imageNote": null
+      "explanation": "正解: B\n\nIOSは、セッションが一定時間アイドルのままだと自動的に切断します。特権EXECのまま離席した場合の不正アクセス防止のためです。デフォルトのタイムアウトは10分です（B）。変更には exec-timeout コマンドを使います。(config-line)#exec-timeout <minutes> [<seconds>]。exec-timeout 0 でタイムアウトなしになります。デフォルト値のときは show running-config にコマンドが表示されません。設問の出力では line con 0 に exec-timeout がないため、デフォルトの10分です。"
     },
     {
       "id": 17,
-      "question": "Telnet接続時、ログインプロンプト前にメッセージを表示するコマンドは？",
+      "question": "ルータへTelnet接続をする際、ログインプロンプトの前にメッセージを表示するコマンドは次のどれですか。",
       "choices": {
-        "A": "line banner motd",
-        "B": "banner message",
-        "C": "login message",
-        "D": "banner motd",
-        "E": "exec-message"
+        "A": "(config-line)#banner motd 区切り文字 メッセージ 区切り文字",
+        "B": "(config)#banner message \"メッセージ\"",
+        "C": "(config-line)#login message メッセージ",
+        "D": "(config)#banner motd 区切り文字 メッセージ 区切り文字",
+        "E": "(config)#exec-message メッセージ"
       },
       "answer": [
         "D"
       ],
       "selectCount": 1,
-      "explanation": "正解: D\n\nP643ルータに管理接続する際にターミナル画面に表示されるテキストをバナ-メッセ-ジといいます。\nロクイン時にバナーメッセージを表示することによって、セキュリテイボリシーや一般的な利用ホリシーを簡単かつ効果的に強化することができます。\n0“0IOSでは、いくつかのバナ-をサポ-トしていますが、代表的なものにmotdバナーがあります。\nmotdとは「MessageofTheDay(本日のメッセ-ジ)」の略で、管理者間で共有する情報を伝えるときなどに利用されます。\nm。\ntdバナーの設定には次のコマンドを使用します。\n物motdバナーメッセージの設定(config)#bannermotdくdelimiter>くmessage>くdelimiter>メッセージの始まりと終わりを示す区切り文字・delimiter•メッセージ本文コ11e55ヨgePressRETURNtogetstarted.亘司←再びログインするために巨司を押すHostname:RouterALocation:T0kyoBldg.a00r12m。\ntdバナーか表示されたPassword:物コンソールバスワードを入力し、匡亟〕を押す(入力した文字は表示されない)RouterA>←正しいバスワードが入力されたため、ログインは成功661660﻿なお、バナーメッセージ作成時に使用した区切り文字は、自動的にいc」に置き換えられてコンフィギュレーションファイルに格納されます。",
-      "imageNote": null
+      "explanation": "正解: D\n\nルータに管理接続する際にターミナル画面に表示されるテキストをバナーメッセージといいます。ログイン時に表示することでセキュリティポリシーや利用ポリシーを強化できます。Cisco IOSがサポートする代表例が motd バナー（Message of The Day）です。設定は (config)#banner motd <delimiter> <message> <delimiter> です。区切り文字でメッセージの始まりと終わりを示します（D）。選択肢Aはラインコンフィギュレーションモードのため誤り、B・C・Eは不正なコマンドです。バナー作成時に使った区切り文字は、コンフィギュレーションファイルでは自動的に「^C」に置き換えられて格納されます。",
+      "explanationImage": "images/figures/ch16_q17_ans.png"
     },
     {
       "id": 18,
-      "question": "デフォルトVLANの未使用ポートを保護する設定は？（2つ選択）",
+      "question": "スイッチのデフォルトVLANの未使用ポートを保護するためには、どのような設定をすればよいですか。適切な設定を選択してください。（2つ選択）",
       "choices": {
-        "A": "CDP有効",
-        "B": "トランク化",
-        "C": "アクセスVLAN99",
-        "D": "EtherChannel",
-        "E": "shutdown"
+        "A": "CDP（Cisco Discovery Protocol）を有効にする",
+        "B": "ポートをトランクポートにする",
+        "C": "ポートをアクセスポートにして、VLAN99に所属させる",
+        "D": "ポートにEtherChannelを設定する",
+        "E": "ポートを管理的にシャットダウンする"
       },
       "answer": [
         "C",
         "E"
       ],
       "selectCount": 2,
-      "explanation": "正解: C、E\n\nC、E・P643スイッチのボートはデフォルトですべて有効に設定されています。\n未使用のボートか有効のままだと、不正な第三者からネットワークに侵入されるおそれがあるため、未使用ボ-トでは次のような設定が推奨されています。\n・ボートの無効化未使用のボートはshutd。\nwnを設定して無効にしておきます(E)O・未使用ボートを使われていないvいNに追加社内ネットワークで使われていないVLANを用意し、そのVLANに未使用ボ-トを割り当て、明示的にアクセスポ-トにします(B)O使われていないVLANにボ-トを所属させることで、ボ-トに不正なテパイスが接続したとしても社内ネットワークへ接続できないようにします。\n設問では、VLAN99が使われていないVLANという想定です(0。\n選択肢AのC女。\nDiscoveryPortocolは、隣接する0“。\nテパイスを検出するシスコ独自のプロトコルです。\nDのEtherChannelは、複数のイーサネットボートを1つの論理チャネルにクループ化する技術です。\nネットワークテパイスのセキュリティ機能(解答)正規サーバSWITCH第可していない送信元MACアドレスのフレ-ムなので破棄HUB不正なホスト・P644ポ-トセキュリティを有効にしたポ-ト(セキュアボ-ト)で許可されたMACアドレスを、セキュアMA(アドレスといいます。\nスイッチは、次のセキュアMACアドレスのタイプをサポ-トしています。\n・スタティック・・手動で登録し、MACアドレステープルと「unningイ。\nnfigに保存される・ダイナミック・フレームを受信することで動的に送信元MA(アドレスがMACアドレステープルにのみ保存され、スイッチの再起動時に消去される・フレームを受信することで動的に送信元MA〔アドレスがMACアドレステープルと「unnmg-[onfigに保存されるニングでは、動的に学習したMACアドレスをスティッキースティッキ-ラセキュアMACアドレスに変換することで、running-configに保存します(()。\n・スティッキーP643ボ-トセキュリティはスイッチでサポートするレイヤ2のセキュリティ機能です。\nボートセキュリティでは、あらかじめ許可しているMACアドレスからのフレームを転送し、それ以外のMACアドレスからのフレ-ムをプロックすることで、アクセス権限のない不正なホストがLANに接続するのを防ぎます(B)Oスティッキーラ-ニングによってセキュアMACアドレスを動的に学習し、「unnIPgィonfigに保存できる",
-      "imageNote": null
+      "explanation": "正解: C、E\n\nスイッチのポートはデフォルトですべて有効です。未使用ポートが有効のままだと不正侵入のおそれがあるため、次の設定が推奨されます。\n・ポートの無効化: 未使用ポートに shutdown を設定する（E）\n・使われていないVLANへ追加: 社内で使われていないVLANを用意し、未使用ポートをそのVLANに割り当て明示的にアクセスポートにする。設問ではVLAN99が使われていないVLANという想定です（C）\nCDP（A）は隣接Ciscoデバイス検出用、EtherChannel（D）は複数ポートの論理チャネル化で、未使用ポート保護の推奨設定ではありません。トランク化（B）も適切ではありません。"
     },
     {
       "id": 19,
-      "question": "ポートセキュリティを設定する理由は？",
+      "question": "ネットワーク管理者がスイッチにポートセキュリティを設定する理由は次のどれですか。",
       "choices": {
-        "A": "不正Telnet防止",
-        "B": "未許可ホストのLAN接続防止",
-        "C": "L2ブロードキャスト制限",
-        "D": "管理IF不正アクセス防止"
+        "A": "スイッチポートへの不正なTelnetアクセスを防ぐため",
+        "B": "アクセス権限のないホストがLANに接続されるのを防ぐため",
+        "C": "特定のスイッチポート上でレイヤ2のブロードキャスト数を制限するため",
+        "D": "スイッチの管理インターフェイスへの不正アクセスをブロックするため"
       },
       "answer": [
         "B"
       ],
       "selectCount": 1,
-      "explanation": "正解:B設問の条件に合う選択肢を整理します。\n【正解の要点】・(B)未許可ホストのLAN接続防止【ほかの選択肢】・(A)不正Telnet防止→設問の条件・用語定義と一致しないため不正解。\n・(C)L2ブロードキャスト制限→設問の条件・用語定義と一致しないため不正解。\n・(D)管理IF不正アクセス防止→設問の条件・用語定義と一致しないため不正解。",
-      "imageNote": null
+      "explanation": "正解: B\n\nポートセキュリティはスイッチでサポートするレイヤ2のセキュリティ機能です。あらかじめ許可しているMACアドレスからのフレームを転送し、それ以外のMACアドレスからのフレームをブロックすることで、アクセス権限のない不正なホストがLANに接続するのを防ぎます（B）。不正Telnet防止や管理IF不正アクセス防止、L2ブロードキャスト制限そのものが主目的ではありません。"
     },
     {
       "id": 20,
-      "question": "Fa0/1で特定サーバMACのみ許可する方法は？",
+      "question": "スイッチポートFa0/1に特定のサーバだけを接続できるように制限したい。適切な方法は次のどれですか。",
       "choices": {
-        "A": "IPのみ許可",
-        "B": "セキュアMACとしてMAC設定",
-        "C": "専用コネクタ",
-        "D": "スイッチMACとサーバIP関連付け"
+        "A": "サーバのIPアドレスのみを許可する",
+        "B": "サーバのMACアドレスをセキュアMACアドレスとして設定する",
+        "C": "専用のコネクタを使用する",
+        "D": "スイッチのMACアドレスとサーバのIPアドレスを関連付ける"
       },
       "answer": [
         "B"
       ],
       "selectCount": 1,
-      "explanation": "正解: B\n\nポートセキュリティによって、スイッチポートFaO/1にサーバのMACアドレスをセキュアMACアドレスとして登録します。\nこれによって、FaO/1のポートに接続できるのは特定のサーバたけに制限することができます(B)e【ポートセキュリティ】バナーメッセージの作成には区切り文字が必要メッセージ作成が終了したら、区切り文字を入力する",
-      "imageNote": null
+      "explanation": "正解: B\n\nポートセキュリティによって、スイッチポートFa0/1にサーバのMACアドレスをセキュアMACアドレスとして登録します。これによってFa0/1に接続できるのは特定のサーバだけに制限できます（B）。IPのみ許可や専用コネクタ、スイッチMACとサーバIPの関連付けでは、この目的を果たせません。",
+      "explanationImage": "images/figures/ch16_q20_ans.png"
     },
     {
       "id": 21,
-      "question": "ポートセキュリティで学習MACをrunning-configに動的保存する方法は？",
+      "question": "ポートセキュリティで学習したMACアドレスをrunning-configに動的に保存する方法は次のどれですか。",
       "choices": {
-        "A": "トランク化",
-        "B": "MAC aging無効",
-        "C": "sticky学習",
-        "D": "ダイナミックアクセス"
+        "A": "ポートをトランク化する",
+        "B": "MACアドレッシングのエージングを無効にする",
+        "C": "スティッキーラーニングを有効にする",
+        "D": "ダイナミックアクセスポートにする"
       },
       "answer": [
         "C"
       ],
       "selectCount": 1,
-      "explanation": "正解:C設問の条件に合う選択肢を整理します。\n【正解の要点】・(C)sticky学習【ほかの選択肢】・(A)トランク化→設問の条件・用語定義と一致しないため不正解。\n・(B)MACaging無効→設問の条件・用語定義と一致しないため不正解。\n・(D)ダイナミックアクセス→設問の条件・用語定義と一致しないため不正解。",
-      "imageNote": null
+      "explanation": "正解: C\n\nポートセキュリティを有効にしたポート（セキュアポート）で許可されたMACアドレスをセキュアMACアドレスといいます。タイプは次のとおりです。\n・スタティック: 手動登録し、MACアドレステーブルとrunning-configに保存\n・ダイナミック: フレーム受信で動的にMACアドレステーブルのみへ保存（再起動で消去）\n・スティッキー: フレーム受信で動的にMACアドレステーブルとrunning-configへ保存\nスティッキーラーニングにより、動的に学習したMACをスティッキーセキュアMACへ変換してrunning-configに保存できます（C）。"
     },
     {
       "id": 22,
-      "question": "違反時にerr-disable・SNMPトラップ・カウンタ増加する違反モードは？",
+      "question": "セキュリティ違反発生時に、ポートをerr-disable状態にし、SNMPトラップを送信し、違反カウンタを増加させる違反モードは次のどれですか。",
       "choices": {
         "A": "protect",
         "B": "ignore",
@@ -375,49 +359,48 @@
         "D"
       ],
       "selectCount": 1,
-      "explanation": "正解: D\n\n・P645P644ボートセキュリティは、許可されていない送信元MACアドレスのフレームを這反フレームとして扱います。\n許可した最大数を超えて、アドレステーブルに未登録の送信元MACアドレスを持つフレームを受信した場合、セキュリティ違反が発生したと判断します。\nセキュリティ違反が発生したときの対処として、次のような違反モードがあります。\nホートセキュリティを設定するための作業は、次のとおりです。\n【ボートセキュリティの設定手順】Catalyst29504",
-      "imageNote": null
+      "explanation": "正解: D\n\nポートセキュリティは、許可されていない送信元MACアドレスのフレームを違反フレームとして扱います。許可した最大数を超えて未登録の送信元MACを持つフレームを受信するとセキュリティ違反と判断します。違反モードは次のとおりです。\n・protect: 違反フレーム破棄のみ\n・restrict: 破棄＋SNMPトラップ/Syslog＋違反カウンタ増加\n・shutdown: 破棄＋SNMPトラップ/Syslog＋カウンタ増加＋ポートシャットダウン（err-disabled）\nデフォルトはshutdownです。違反時にerr-disable・SNMPトラップ・カウンタ増加をすべて行うのはshutdown（D）です。",
+      "explanationImage": "images/figures/ch16_q22_ans.png"
     },
     {
       "id": 23,
-      "question": "サーバポートへの不正接続を防ぐ作業は？（3つ選択）",
+      "question": "サーバが接続されているスイッチポートへの不正なホストの接続を防ぐために必要な作業は次のどれですか。（3つ選択）",
       "choices": {
-        "A": "静的MAC登録",
-        "B": "動的MAC登録",
-        "C": "最大MAC数設定",
-        "D": "port-security有効",
-        "E": "トランク",
-        "F": "アクセス"
+        "A": "許可するMACアドレスを静的に登録する",
+        "B": "許可するMACアドレスを動的に登録する",
+        "C": "許可するMACアドレスの最大数を設定する",
+        "D": "ポートセキュリティを有効にする",
+        "E": "ポートをトランクポートにする",
+        "F": "ポートをアクセスポートにする"
       },
       "answer": [
         "A",
-        "C",
-        "D"
+        "D",
+        "F"
       ],
       "selectCount": 3,
-      "explanation": "正解: A、C、D\n\n設問の条件に合う選択肢を整理します。\n【正解の要点】\n・(A) 静的MAC登録\n・(C) 最大MAC数設定\n・(D) port-security有効\n【ほかの選択肢】\n・(B) 動的MAC登録 → 設問の条件・用語定義と一致しないため不正解。\n・(E) トランク → 設問の条件・用語定義と一致しないため不正解。\n・(F) アクセス → 設問の条件・用語定義と一致しないため不正解。",
-      "imageNote": null
+      "explanation": "正解: A、D、F\n\nポートセキュリティ設定の作業は次のとおりです。①アクセスポートに設定（F）②ポートセキュリティの有効化（D）③許可するMACアドレスの最大数の設定（オプション）④許可するMACアドレスの設定（A）⑤違反時のアクションの設定（オプション）。ポートセキュリティは静的アクセスポートで有効化できるため、固定のアクセスポート設定が必要です（F）。動的登録はしばらく未使用だと消去され、その間に不正ホストのMACが登録されるおそれがあります（B誤り）。有効化時のデフォルト最大MAC数は1で、サーバ1台のみ許可なら最大数の明示設定は不要です（Cは必須ではない）。トランク（E）は設問の推奨手順ではありません。",
+      "explanationImage": "images/figures/ch16_q23_ans.png"
     },
     {
       "id": 24,
-      "question": "port-security + sticky設定時、動的学習MACの保存先は？",
+      "question": "スイッチに次のようにポートセキュリティを設定しています。動的に学習したMACアドレスの保存先として正しいものは次のどれですか。\n(config)#interface fastethernet 0/5\n(config-if)#switchport mode access\n(config-if)#switchport port-security\n(config-if)#switchport port-security mac-address sticky",
       "choices": {
         "A": "startup-config",
         "B": "running-config",
-        "C": "VLAN DB",
-        "D": "静的MACはstartup",
-        "E": "静的MACはrunning"
+        "C": "VLANデータベース",
+        "D": "静的MACアドレスはstartup-configに保存される",
+        "E": "静的MACアドレスはrunning-configに保存される"
       },
       "answer": [
         "B"
       ],
       "selectCount": 1,
-      "explanation": "正解: B\n\n・P645設問では、スイッチにボートセキュリティを次のように設定しています。\n(config)\\interfacefastethernet0/5匠司←Fa0/5のインタ-フェイス設定モ-ドへラ(config-if)#switchportmodeaccess匠←静的なアクセスホートの設定(config-if)#switchportport-security@€l←ポートセキュリティを有効化(config-if)#switchportport-securitymac-addressstic匡亟」スティッキ-ラ-ニングの有効化會Shutdown物0/3②①:8192",
-      "imageNote": null
+      "explanation": "正解: B\n\n設問では次のようにポートセキュリティを設定しています。\n(config)#interface fastethernet 0/5\n(config-if)#switchport mode access\n(config-if)#switchport port-security\n(config-if)#switchport port-security mac-address sticky\nswitchport port-security mac-address sticky は、動的に学習したMACアドレスをスティッキーセキュアMACアドレスに変換しrunning-configへ保存します（B）。startup-configやVLANデータベースには保存されません（A、C誤り）。再起動後も保持するには copy running-config startup-config が必要です。静的に手動保存するには switchport port-security mac-address <mac-address> が必要で、D・Eは誤りです。"
     },
     {
       "id": 25,
-      "question": "Fa0/3のポートセキュリティ確認コマンドは？（2つ選択）",
+      "question": "Fa0/3ポートのポートセキュリティ設定を確認できるコマンドは次のどれですか。（2つ選択）",
       "choices": {
         "A": "show switchport port-security interface fa0/3",
         "B": "show startup-config",
@@ -430,215 +413,209 @@
         "E"
       ],
       "selectCount": 2,
-      "explanation": "正解: D、E\n\nD、EP645ボートセキュリティの設定を確認できるコマンドは、次のとおりです。\n・ShOWport-security・showport-securityinterface(<interface-id>l・ShOwport-securityaddress・showrunning-configshowport-securityコマンドは、セキュアポートの状態を表示します。\nコマンドの後ろにinterfa(eを付加すると、より詳細な情報を表示します。\n(D)66/666﻿【showport-securityaddressコマンドの出力例】SWl#showport-securityaddress匡亟〕物セキュアMA(アドレスを確認SecureMacAddressTableVlanMacAddressTypePortsRemainingAge(mins)",
-      "imageNote": null
+      "explanation": "正解: D、E\n\nポートセキュリティの設定を確認できるコマンドは次のとおりです。\n・show port-security\n・show port-security interface [<interface-id>]（D）\n・show port-security address\n・show running-config（E）\nshow port-security はセキュアポートの状態を表示し、interface を付けると詳細を表示します。show running-config でも適用設定を確認できます。その他の選択肢は不正なコマンドです。",
+      "explanationImage": "images/figures/ch16_q25_ans.png"
     },
     {
       "id": 26,
-      "question": "多要素認証の説明として正しいものは？",
+      "question": "多要素認証の説明として正しいものは次のどれですか。",
       "choices": {
-        "A": "ユーザ名/パスワード後に資格情報再入力",
-        "B": "キーフォブ+メールリンク",
-        "C": "ユーザ名/パスワード+モバイル認証アプリ",
-        "D": "PIN+電話番号"
+        "A": "ユーザ名とパスワードの入力後に、資格情報を再入力する",
+        "B": "キーフォブとメールリンクを使用する",
+        "C": "ユーザ名とパスワードに加えて、モバイル認証アプリを使用する",
+        "D": "PINコードと電話番号を使用する"
       },
       "answer": [
         "C"
       ],
       "selectCount": 1,
-      "explanation": "正解: C\n\n・P646多要素認証とは、PCやサーバ、ネットワーク機器などにログインする際に、2つ以上の要素を組み合わせる認証のことです。\n複数の要素を使用することで、単-の要素の認証よりもセキュリティの強度が高まります。\n認証の要素は、大別すると次の3種類になります。\n・ユーザのみが知りうる情報のこと。\nID、バスワード、円Nコー・知識要素・ド、秘密の質間などがある・所持要素・ユーサのみが所持する物のこと。\nてカード、ワンタイムパスワード、ハードウェアトークン、デジタル署名などがある・ユーサが持つ身体的特徴のこと。\n顔、指紋、網膜、声などがあるF訓/3圓21.9b1b.549dSecureStickyTOtalAddressesinsysteln(excludingone託perport)MaxAddressesllmitinSystem(excludingonemacperport):8192SKI#",
-      "imageNote": null
+      "explanation": "正解: C\n\n多要素認証とは、PCやサーバ、ネットワーク機器などへログインする際に2つ以上の要素を組み合わせる認証です。単一要素よりセキュリティ強度が高まります。要素は次の3種類です。\n・知識要素: ユーザのみが知る情報（ID、パスワード、PIN、秘密の質問など）\n・所持要素: ユーザのみが持つ物（ICカード、ワンタイムパスワード、ハードウェアトークン、デジタル署名など）\n・生体要素: 身体的特徴（顔、指紋、網膜、声など）\n選択肢Cはユーザ名／パスワード（知識）とモバイル認証アプリ（所持）の組み合わせで多要素です。Aはいずれも知識要素、Bは所持要素のみ、DのPINと電話番号も知識要素に分類されるため多要素ではありません。",
+      "explanationImage": "images/figures/ch16_q26_ans.png"
     },
     {
       "id": 27,
       "question": "AAAの説明として正しいものはどれですか。（2つ選択）",
       "choices": {
-        "A": "認証=権限測定",
-        "B": "アカウンティング=課金/監査/監視",
-        "C": "TACACS+/RADIUS使用",
-        "D": "認可=ユーザID確認",
-        "E": "各機器で分散管理必須"
+        "A": "認証とはユーザに対する権限を測定することである",
+        "B": "アカウンティングとは課金、監査、監視することである",
+        "C": "TACACS+やRADIUSなどのセキュリティプロトコルが使用される",
+        "D": "認可とはユーザIDを確認することである",
+        "E": "各ネットワーク機器でユーザ認証情報を分散管理する必要がある"
       },
       "answer": [
         "B",
         "C"
       ],
       "selectCount": 2,
-      "explanation": "正解: B、C\n\nB、CP646・P646AAA(トリプルエー)とは、Authentication(認証)、Authorization(認可)、Accounting(アカウンティング)の頭文字をつなけたもので、これら3つのセキュリティ機能を提供する仕組みを表しています。\n・認証:ユーザの識別(D)ユーザDに対するパスワード、テジタル証明書などを確認し、正当なユーサかどうかを識別します。\n・認可:ユーザに対する権限の指定(A)認証されたユーサに対して提供するネットワークサービスを制限します。\nたとえばネットワ-クのどの範囲にアクセスできるか、端末に発行できるコマンドなどを制限します。\n・アカウンティング.課金、監査、監視すること(B)ューサがネットワークにアクセスしたり、機器にログインしたりする際に入力したコマンド、接続時間、システムイベントなどの情報はタイムスタンプを付けてログに記録します。\nAAAを実装することで、ネットワ-ク機器に設定するユ-ザ認証情報を値々の機器に設定する必要がなくなり、ユ-ザ認証データベ-スを一元管理することができます(E)O通常TACACS十(TerminalA8e55Cont「0爬「A8e55てont「olsystem十)、RADIUS(RemoteAccessDiaI-lnしse「Se「vにe)、Ke「be「05などのセキュリテイプロトコルを使用して問い合わせを行い、サーバを介してAAA機能を実現します(0。\nシスコ機器に対してAAAを実装する場合、次のコマンドを使用して最初にALV\\を有効にする必要があります。\n物AAAの有効化(config)#aaanew-modeー(B)",
-      "imageNote": null
+      "explanation": "正解: B、C\n\nAAA（トリプルエー）とは Authentication（認証）、Authorization（認可）、Accounting（アカウンティング）の頭文字をつなげたもので、これら3つのセキュリティ機能を提供する仕組みです。\n・認証: ユーザの識別。ユーザIDに対するパスワードやデジタル証明書などを確認する（Dの説明に相当し、Aの「権限測定」は誤り）\n・認可: 認証済みユーザに提供するネットワークサービスの制限（Aの説明に相当し、Dの「ユーザID確認」は認証側）\n・アカウンティング: 課金、監査、監視。コマンド入力や接続時間などをタイムスタンプ付きで記録（B）\nAAAによりユーザ認証データベースを一元管理でき、各機器への分散設定は必須ではありません（E誤り）。通常TACACS+、RADIUS、Kerberosなどのセキュリティプロトコルでサーバ経由の問い合わせを行います（C）。"
     },
     {
       "id": 28,
-      "question": "AAAを有効にするコマンドは？",
+      "question": "AAAを有効にするコマンドは次のどれですか。",
       "choices": {
-        "A": "aaa enable",
-        "B": "aaa new-model",
-        "C": "aaa enable(if)",
-        "D": "aaa new-model(if)"
+        "A": "(config)#aaa enable",
+        "B": "(config)#aaa new-model",
+        "C": "(config-if)#aaa enable",
+        "D": "(config-if)#aaa new-model"
       },
       "answer": [
         "B"
       ],
       "selectCount": 1,
-      "explanation": "正解:B設問の条件に合う選択肢を整理します。\n【正解の要点】・(B)aaanew-model【ほかの選択肢】・(A)aaaenable→設問の条件・用語定義と一致しないため不正解。\n・(C)aaaenable(if)→設問の条件・用語定義と一致しないため不正解。\n・(D)aaanew-model(if)→設問の条件・用語定義と一致しないため不正解。",
-      "imageNote": null
+      "explanation": "正解: B\n\nシスコ機器に対してAAAを実装する場合、次のコマンドを使用して最初にAAAを有効にする必要があります。\n構文（AAAの有効化）: (config)#aaa new-model\nしたがって選択肢Bが正解です。aaa enable やその他の類似コマンドは不正なコマンドであり、AAAの有効化には使えません。AAAを有効化したあとに認証・認可・アカウンティングの各設定を進めます。"
     },
     {
       "id": 29,
-      "question": "RADIUSとTACACS+の説明として正しいものは？（2つ選択）",
+      "question": "RADIUSとTACACS+の説明として正しいものはどれですか。（2つ選択）",
       "choices": {
-        "A": "TACACS+は認証認可統合",
-        "B": "TACACS+はシスコ独自",
-        "C": "TACACS+ TCP / RADIUS UDP",
-        "D": "RADIUSは記録不可",
-        "E": "RADIUSは全体暗号化"
+        "A": "TACACS+は認証と認可を統合している",
+        "B": "TACACS+はシスコ独自のプロトコルである",
+        "C": "TACACS+はTCP、RADIUSはUDPを使用する",
+        "D": "RADIUSは利用状況を記録できない",
+        "E": "RADIUSはパケット全体を暗号化する"
       },
       "answer": [
         "B",
         "C"
       ],
       "selectCount": 2,
-      "explanation": "正解: B、C\n\nB、CP647ネットワークテパイスのセキュリティ機能(解答)RADIUSとTACACS+は、AAA(認証、認可、アカウンティング)のセキュ」ティ機能を提供するセキュリテイプロトコルです。\nRA団USとTACAい+の違いは、次のとおりです。\n【RADIUSとTACACS+の違い】規格止Tト標準プロトコルUDP暗号化バスワ-ドのみ認証と認可を統合以上から、選択肢Bと(か正解です。\nRA引USも利用状況を記録するアカウンティンク機能をサポートしているため、選択肢Dは不正解です。\nTACACS十シスコ独自TCPバケット全体地A機能をすべて独立RADIUS",
-      "imageNote": null
+      "explanation": "正解: B、C\n\nRADIUSとTACACS+は、AAA（認証・認可・アカウンティング）のセキュリティ機能を提供するプロトコルです。主な違いは次のとおりです。\n・規格: RADIUSはIETF標準、TACACS+はシスコ独自（B）\n・プロトコル: RADIUSはUDP、TACACS+はTCP（C）\n・暗号化: RADIUSはパスワードのみ、TACACS+はパケット全体\n・AAA: RADIUSは認証と認可を統合、TACACS+は各機能を独立\nRADIUSもアカウンティング（利用状況の記録）をサポートするためDは誤りです。RADIUSが全体暗号化というEも誤りです。",
+      "explanationImage": "images/figures/ch16_q29_ans.png"
     },
     {
       "id": 30,
-      "question": "SPANの説明として適切なものは？",
+      "question": "SPANの説明として適切なものは次のどれですか。",
       "choices": {
-        "A": "IP機器一元監視",
-        "B": "シスコ間アクティブモニタ",
-        "C": "L2ループ回避",
-        "D": "NTP同期",
-        "E": "ポート/VLANトラフィックをモニタポートへコピー"
+        "A": "IPネットワーク上の機器を一元的に監視する",
+        "B": "シスコ機器間でアクティブなモニタリングを行う",
+        "C": "レイヤ2ループを回避する",
+        "D": "時刻情報を同期する",
+        "E": "ポートやVLANのトラフィックをモニタポートへコピーする"
       },
       "answer": [
         "E"
       ],
       "selectCount": 1,
-      "explanation": "正解: E\n\nP647SPAN(switchedpoはAnalyzer)は、ネットワークトラフィックをコピーして1つ以上の監視ボートに転送するミラーリング機能です。\ncataツstスイッチのSPAN機能は、スイッチボートやVLANで送受信されるトラフィックを宛先SPANボートへコピーして転送します(E)Oこれにより、端末間のバケットを、トボロジを変更せずに、スニファ(監視喘末)接続ボ-トへ転送して監視することができます。\nSPAN機能は、ネットワークの監視やトラブルシュ-ティングなど、さまざまな目的で使用されています。\nAAAは認証、認可、アカウンティングの組み合わせであるュ-ザを識別すること-認証",
-      "imageNote": null
+      "explanation": "正解: E\n\nSPAN（Switched Port Analyzer）は、ネットワークトラフィックをコピーして1つ以上の監視ポートに転送するミラーリング機能です。CatalystスイッチのSPANは、スイッチポートやVLANで送受信されるトラフィックを宛先SPANポートへコピーして転送します（E）。トポロジを変えずにスニファ（監視端末）接続ポートへ転送して監視できます。ネットワーク監視やトラブルシューティングに使われます。IP機器の一元監視（SNMP）、アクティブモニタ（IP SLA）、L2ループ回避（STP）、NTP同期はSPANの説明ではありません。",
+      "explanationImage": "images/figures/ch16_q30_ans.png"
     },
     {
       "id": 31,
-      "question": "スイッチスタックのメリットとして正しいものは？",
+      "question": "スイッチスタックのメリットとして正しいものは次のどれですか。",
       "choices": {
-        "A": "セキュリティ強化+ポート密度",
-        "B": "高パフォーマンスアプリ",
-        "C": "ホスト追加簡素化",
-        "D": "リソース影響なく冗長",
-        "E": "追加容易で高密度"
+        "A": "セキュリティが強化され、ポート密度が向上する",
+        "B": "高パフォーマンスなアプリケーションに適している",
+        "C": "ホストの追加が簡素化される",
+        "D": "リソースに影響を与えずに冗長化できる",
+        "E": "スイッチの追加が容易で、高いポート密度を提供できる"
       },
       "answer": [
         "E"
       ],
       "selectCount": 1,
-      "explanation": "正解: E\n\n・P647スイッチのボ-ト数が足りなくなると、ネットワーク管理者は「スイッチの追加」を最初に考えるでしよう。\nしかし、値々の機器の設定を値別に行うだけでなく冗長化のための設定も必要になるため、導入および管理に手間がかかるという問題があります。\nスイッチスタックは、複数台のスイッチを仮想的に1台として扱う技術です。\n個々のスイッチはインテリジェントに結合され、論理的に1つのスイッチングユニットを構成します。\nスタックのパフォーマンスに影を与えることなく、稼働中のスタックに対してスイッチの追加および取り外しが可能であるため、スイッチの追加を簡単に行うことができ、高いホート密度が提供されます(E)Oその他の選択肢はスイッチスタックのメリットではありません。\n・1つの論理スイッチ・1つの管理IPアドレス・マスタ-スイッチが管理・最大9台までスタック可能スタックは、メンバースイッチから選はれたマスタースイッチにより、1つのユニットとして管理されます。\nアドレスはスタックに対して1つだけ割り当てられ、1つのオブジェクトとして管理されます。\nこの単一IPアドレスによる管理は、障害検出、VLANの作成/変更、セキュリティ、Q。\n5などに適用されます。\nまた、スタック内の複数のスイッチでEtheてhannel接続を作成できます。\nこれによって、STPを回避できるため、既存のディストリビューションスイツチに対してアップリンクの使用可能な帯域幅を倍増させることができます。\n・スイッチスタックは複数台のスイッチを1台のスイッチとして扱う技術",
-      "imageNote": null
+      "explanation": "正解: E\n\nスイッチのポート数が足りなくなると追加を考えますが、機器ごとの設定や冗長化設定が必要で導入・管理に手間がかかります。スイッチスタックは、複数台のスイッチを仮想的に1台として扱う技術です。個々のスイッチはインテリジェントに結合され、論理的に1つのスイッチングユニットを構成します。スタックのパフォーマンスに影響を与えることなく稼働中のスタックへスイッチを追加・取り外しできるため、追加が容易で高いポート密度を提供します（E）。その他の選択肢はスイッチスタックのメリットとしては適切ではありません。"
     },
     {
       "id": 32,
-      "question": "StackWiseの特徴として適切なものは？（2つ選択）",
+      "question": "StackWiseの特徴として適切なものはどれですか。（2つ選択）",
       "choices": {
-        "A": "イーサネットケーブル接続",
-        "B": "ケーブル破損で通信不可",
-        "C": "追加スイッチ事前設定不要",
-        "D": "マスタ/セカンダリマスタ各1",
-        "E": "スタックケーブル接続"
+        "A": "スタックされるスイッチはイーサネットケーブルで接続する",
+        "B": "スタックケーブルが破損すると、通信を継続することができない",
+        "C": "スタックへ追加するスイッチに対して設定は不要である",
+        "D": "マスタースイッチとセカンダリマスタースイッチがそれぞれ1つ選定される",
+        "E": "スタックされるスイッチはスタックケーブルで接続する"
       },
       "answer": [
         "C",
         "E"
       ],
       "selectCount": 2,
-      "explanation": "正解: C、E\n\nC、EP648送信元SPANポートFaO/2出力送信元SPANポート入力FaO/1SWIスイッチのスタック構成をシスコでは、Sta(kWiseと呼んでいます。\nCiscoStackWiseの特徴は次のとおりです。\n・複数の物理スイッチを1つの論理スイッチュニットに追加する方法を提供・スイッチは、特殊なスタックケ-ブルで接続する(A、E)マスタースイッチが1つ選択される(D)・スタックに対して管理Pアドレスを1つだけ割り当てる・スタックへ追加するスイッチの事前設定は不要(0に“。\nsねckWiseテクノロジーのスタック構成】[コ[コFaO/8宛先SPAN*—トPC2PCIトラフィックのコピー",
-      "imageNote": null
+      "explanation": "正解: C、E\n\nスイッチのスタック構成をシスコではStackWiseと呼びます。Cisco StackWiseの特徴は次のとおりです。\n・複数の物理スイッチを1つの論理スイッチユニットに追加する方法を提供\n・スイッチは特殊なスタックケーブルで接続する（E。イーサネットケーブルではないためA誤り）\n・マスタースイッチが1つ選択される（セカンダリマスター各1というDは誤り）\n・スタックに対して管理IPアドレスを1つだけ割り当てる\n・スタックへ追加するスイッチの事前設定は不要（C）\nスタックケーブル内で破損が検出されると、トラフィックは残りのパスへ移され通信を継続できます（Bの「通信不可」は誤り）。",
+      "explanationImage": "images/figures/ch16_q32_ans.png"
     },
     {
       "id": 33,
-      "question": "DHCPメッセージを検証するL2セキュリティ機能は？",
+      "question": "DHCPメッセージを検証するレイヤ2のセキュリティ機能を選択しなさい。",
       "choices": {
         "A": "DAI",
-        "B": "DHCP binding",
-        "C": "DHCP spoofing",
-        "D": "DHCP snooping"
+        "B": "DHCPバインディング",
+        "C": "DHCPスプーフィング",
+        "D": "DHCPスヌーピング"
       },
       "answer": [
         "D"
       ],
       "selectCount": 1,
-      "explanation": "正解: D\n\nDHCPメッセージを検証するレイヤ2のセキュリティ機能は、DHCPスヌービングです(D)。\nスイッチでDH(Pスヌーピングを有効にすると、DHCPスヌーピングバインティングデータベースを構築し、信頼できないポートに関する情報を格納します(B)。\n信頼できないポートで着信したパケットの送信元MACアドレスと、データベース内のMACアドレスを比較することで、パケットの転送/破棄を決定します。\nDHCPスプーフィンクは、不正な端未がDHCPサーバやDHCPクライアントになりすます攻撃のことです)。\nDAIはネットワーク上のARPパケットを検索することでman-in-the・midd厄攻撃から保護するセキュリティ機能です(A)。\nDSWFaO/2破棄偽装DHCPOFFER正規DHCP信頼できないクライアント正NDHCPロ・DHCPスヌーピングはDHCPパケットのなりすまし対策・信頼できるポート:すべてのDHCPメッセージを受信",
-      "imageNote": null
+      "explanation": "正解: D\n\nDHCPメッセージを検証するレイヤ2のセキュリティ機能はDHCPスヌーピングです（D）。スイッチでDHCPスヌーピングを有効にすると、DHCPスヌーピングバインディングデータベースを構築し、信頼できないポートに関する情報を格納します（Bは機能名ではなくデータベース側の概念）。信頼できないポートで着信したパケットの送信元MACとデータベース内のMACを比較し、転送／破棄を決定します。DHCPスプーフィングは不正端末がDHCPサーバやクライアントになりすます攻撃です（C）。DAIはネットワーク上のARPパケットを検査してman-in-the-middle攻撃から保護する機能です（A）。"
     },
     {
       "id": 34,
-      "question": "DHCPスヌーピングの説明として正しいものは？（2つ選択）",
+      "question": "DHCPスヌーピングの説明として正しいものはどれですか。（2つ選択）",
       "choices": {
-        "A": "着信要求のみ",
-        "B": "着信要求と応答",
-        "C": "着信応答のみ",
-        "D": "非信頼ポートで要求レート制限",
-        "E": "非信頼ポートで不正サーバ防止"
+        "A": "スイッチで着信するDHCP要求のみをトラックする",
+        "B": "スイッチで着信するDHCP要求と応答をトラックする",
+        "C": "スイッチで着信するDHCP応答のみをトラックする",
+        "D": "信頼できないポートでは、DHCP要求のレートを制限し、DHCPサーバへのDoS攻撃を防ぐ",
+        "E": "信頼できないポートでは、DHCP要求を受信しないことで、不正なDHCPサーバのなりすましを防ぐ"
       },
       "answer": [
         "B",
         "D"
       ],
       "selectCount": 2,
-      "explanation": "正解: B、D\n\nB、DP648DHCPスヌーピングは、DH(Pメッセージを検出するレイヤ2のセキュリティ機能です。\nスイッチで着信するDHCP要求と応答をトラックすることで、DHCPサーバへのD。\n5攻撃やDHCPサーバのなりすましを防ぎます(A、B、0。\nDHCPスヌ-ビングが有効なスイッチでは、あらかじめサ-バル-ム側のDHCPサ-バからの応答を受け付けるポ-ト(インタ-フェイス)を「信頼できるボート(trusted)」として定義し、クライアント側のボ-トは「信頼できないボ-ト(untrusted)」として定義します。\n信頼できるポートおよび信頼できないポートでは、DHCP要求のレートを制限し、DHCPサーバへのD。\n5攻撃を防きます(D)Oまた、信頼できないボートではDH(P応答を破彙することで、不正なDHCPサーバのなりすましを防きます(E)O【DHCPスヌーピング】StackWiseDSWIマス元EtherC1n0ASWCi1台に見えるDSW2",
-      "imageNote": null
+      "explanation": "正解: B、D\n\nDHCPスヌーピングはDHCPメッセージを検出するレイヤ2のセキュリティ機能です。スイッチで着信するDHCP要求と応答をトラックすることで、DHCPサーバへのDoS攻撃やDHCPサーバのなりすましを防ぎます（B。要求のみ／応答のみのA・Cは誤り）。有効なスイッチでは、サーバルーム側など正規DHCPサーバからの応答を受け付けるポートを「信頼できるポート（trusted）」、クライアント側を「信頼できないポート（untrusted）」と定義します。信頼できないポートではDHCP要求のレートを制限し、DHCPサーバへのDoS攻撃を防ぎます（D）。また信頼できないポートではDHCP応答を破棄することで不正DHCPサーバのなりすましを防ぎます。Eの「DHCP要求を受信しないことで防ぐ」という説明は正しくありません。",
+      "explanationImage": "images/figures/ch16_q34_ans.png"
     },
     {
       "id": 35,
-      "question": "DAIの説明として正しいものは？（3つ選択）",
+      "question": "DAIの説明として正しいものはどれですか。（3つ選択）",
       "choices": {
-        "A": "MITM攻撃から保護",
-        "B": "DHCP snooping DB使用",
-        "C": "IP/MAC組合せ検証",
-        "D": "非信頼IFで偽ARP転送",
-        "E": "ARP要求レート制限",
-        "F": "不一致ARPドロップ"
+        "A": "man-in-the-middle攻撃からネットワークを保護する",
+        "B": "DHCPスヌーピングバインディングデータベースを使用する",
+        "C": "DHCPパケットから直接IPとポート番号のバインディングを利用する",
+        "D": "信頼できないインターフェイスでは偽装ARP応答を転送する",
+        "E": "クライアントポートからのARP要求のレートを制限する",
+        "F": "バインディングデータベースのエントリに一致しないARPパケットはフラッディングする"
       },
       "answer": [
+        "A",
         "B",
-        "C",
-        "F"
+        "E"
       ],
       "selectCount": 3,
-      "explanation": "正解:B、C、FA、B、E・P648・DAIはARPスフ-フィング対策・DAIは、DHCPスヌービングバインディングを使用する",
-      "imageNote": null
+      "explanation": "正解: A、B、E\n\nDAI（Dynamic ARP Inspection）はネットワーク上のARPパケットを検査するセキュリティ機能です。正当でないIPアドレスとMACアドレスの組み合わせを持つARPパケットを傍受して破棄し、man-in-the-middle攻撃からネットワークを保護します（A）。DHCPトランザクションによるIP／MACのバインディングを検証し、DHCPスヌーピングと同様に信頼できる／できないポートを定義し、DHCPスヌーピングバインディングデータベースを使用します（B）。信頼できないポートで受信したARPはデータベースと照合し、正当なARP応答だけを転送します。クライアントポートからのARP要求のレート制限も可能です（E）。DHCPパケットから直接IPとポート番号のバインディングを使う（C）、信頼できないIFで偽装ARP応答を転送する（D）、不一致ARPをフラッディングする（F）は誤りです。",
+      "explanationImage": "images/figures/ch16_q35_ans.png"
     },
     {
       "id": 36,
-      "question": "ip arp inspection vlan 10 をアクセスVLAN10ポートに設定したときの状態は？",
+      "question": "スイッチに次の設定をした場合、スイッチはどのような状態になりますか。正しいものを選択してください。\nip arp inspection vlan 10\ninterface fastethernet 0/1\n switchport mode access\n switchport access vlan 10",
       "choices": {
-        "A": "admin down",
-        "B": "DAI無効",
-        "C": "非信頼",
-        "D": "信頼",
-        "E": "shutdown"
+        "A": "ポートがほかのスイッチと接続されるまで、administratively down状態になる",
+        "B": "ARP ACLが設定されていないので、DAIは無効になる",
+        "C": "ポートは信頼できない状態になる",
+        "D": "ポートは信頼できる状態になる",
+        "E": "ポートはshutdown状態になる"
       },
       "answer": [
         "C"
       ],
       "selectCount": 1,
-      "explanation": "正解: C\n\n蛉P649設間ではスイッチにD川を設定しています。\nDAの設定に必要なコマンドは次のとおりです。\nー構DAの有効化(config)*iparpinspectionvlanくvlan-id>。\n0を有効にするVLANを指定。\nそのVLANに所属するポー・vlan-idトはテフォルトで「信頼できないボート」になる物信頼できるポートを指定(config-(f)#iparpinspectiontrust特定のボートを信頼できるポ-トにしたい場合は、明示的に「iparpinspectiontrt」st」コマンドを実行する必要があります。\nまた、DAIの設定ではDHCPスヌーピングを事前に設定する必要があります。\n設間では、1行目でⅥANIOに対してDAIを有効にし、4行目でFastEthernet0/1ポートをⅥANIOに所属させています。\nFastEthernet0/1は、明示的に信頼できるポートに設定されていないため、デフォルトで信頼できないポートとして動作します((、D)。\nadministrativelydown状態(A)、shutdown状態(E)にはなりません。\nARPACLは、非DHCP環境で使用することができます。\nARPACLCIPアドレスとMACアドレスの対応を指定し、ARPACLをDAIに割り当てることで、ARPACLで許可したIPアドレスとMACアドレスに一数したARP応答を転送します。\nARPACLが設定されていなくても、DAIを有効にすることは可能です(B)c",
-      "imageNote": null
+      "explanation": "正解: C\n\nDAIの有効化は (config)#ip arp inspection vlan <vlan-id> です。指定VLANに所属するポートはデフォルトで「信頼できないポート」になります。信頼できるポートにするには (config-if)#ip arp inspection trust を明示的に実行する必要があります。DAIでは事前にDHCPスヌーピングの設定が必要です。設問では1行目でVLAN10に対してDAIを有効にし、FastEthernet0/1をVLAN10に所属させていますが、明示的に信頼できるポートへ設定していないため、デフォルトで信頼できないポートとして動作します（C）。administratively down（A）やshutdown（E）にはなりません。ARP ACL未設定でもDAIは有効にできるためBは誤りです。信頼できる状態（D）でもありません。"
     },
     {
       "id": 37,
-      "question": "ip arp inspection vlan 10-20、Fa0/1 VLAN10で受信ARPの処理は？",
+      "question": "スイッチに次の設定をしました。FastEthernet 0/1ポートでパケットを受信した場合、スイッチが行う処理として正しいものを選択してください。\nip arp inspection vlan 10-20\ninterface fastethernet 0/1\n switchport mode access\n switchport access vlan 10",
       "choices": {
-        "A": "不正IP/MACのARP破棄",
-        "B": "全ARP破棄",
-        "C": "DHCPのみ転送",
-        "D": "非信頼で全破棄"
+        "A": "MACアドレスとIPアドレスの組み合わせが正しくないARPパケットを破棄する",
+        "B": "すべてのARPパケットを破棄する",
+        "C": "DHCPパケットのみを転送する",
+        "D": "パケットを受信したポートが信頼できないポートなので、すべてのパケットを破棄する"
       },
       "answer": [
         "A"
       ],
       "selectCount": 1,
-      "explanation": "正解:A記号・数字ージ678P649ません((、D)。\nDHCP]tケットのみを転送したり、すべてのパケットが破棄されることはありDH(Pスヌービンクバインディンクデータベースを参照します。\nケットを破棄します(A、B)Oこのとき、正しいかどうかを判断するためにアドレスの組み合わせが正しいかどうかを検査し、正しくない場合はARPバ信頼できないポ-トでは、受信したARPパケットに含まれ箚IPアドレスとMACポートとして動作します。\n的に信頼できるポートに設定されていないため、デフォルトで信頼できない目でFastEthernet0/1をVLAN10に所属させています。\nFastEthernet0/1は、明示設問では、設定の1行目で、VLANIOからVLAN20に対してDAIを有効にし、4行索弓加進数炻進数20D0ツヨ-2~生0.0当フ2生0-0-62WAY状態をを2進数。\n3ウェイハンドシェイクま。\n4トンネル,aaarevv-modelコマンド(055・cl5コマンド己d05引i式コマンドAdjacencyテ-プルこdmini引「謝ⅳ目ydO、1AIertsallowedVOAN••APマネ-ジャインターフェイス・ARPスプ-フィンクARPリクエスト・ARPリプライASBRAS集約LSA・AS〔ⅱAS外部LSAauthNoPr•vこ凵物pnリ-autO。\n。\nAutonomOuSBackboneFastbandwldthコマンド・・bヨⅢに「「notdコマンドBDRBPDし・---42巳429.~455--宿86・・・460-モ70・659500534・・・275・う32・-市19--150・・ワ02-モ29~425618・71--6771ヨ3-う78当47~378丐05ーっ75ー宿99モ60・・ワ37。\n517.68.499.71.BPDuフィルタBPDuフレームフォ-マットCAPWAP-CCMPCEルータd朝朝可0m1謝01originateコマンドDebuggingDdインター丿0しDCED3DパケットCSIJ。\nCSMA/CDSMA/CAはyp[0k町9ぎ当引eaコマンドCRUDCにヨトCRC値。\nーCPIJACL・・copyれlnmngェ0gtftp:コマンドCOⅲ、0A\\<JidanceCLIclearip0、メprocessコマンドci0イapwヨpイon0Ⅱぎ05〔025-0DNA朝nに-00ACICHAP認こ1chneト0「0凵pコマンドch聞nel・oupmo亜聞コマンド・Dト(Pリ6DHCPREQUESTDHCPOFFERDHCP05こOVERDHCPACKDHCPDestinationunreachableメッセdesrable覧ripをonコマンド。\n。\nd物ィ0玉0「コマンド・・・257--2ヨ7567・・・619・・・623・・つ76・629・617・・・394・",
-      "imageNote": null
+      "explanation": "正解: A\n\n設問では設定の1行目でVLAN10からVLAN20に対してDAIを有効にし、4行目でFastEthernet0/1をVLAN10に所属させています。FastEthernet0/1は明示的に信頼できるポートに設定されていないため、デフォルトで信頼できないポートとして動作します。信頼できないポートでは、受信したARPパケットに含まれるIPアドレスとMACアドレスの組み合わせが正しいかを検査し、正しくない場合はARPパケットを破棄します（A）。判断にはDHCPスヌーピングバインディングデータベースを参照します。DHCPパケットのみを転送したり、すべてのパケットを破棄したりすることはありません（C、D）。すべてのARPを無条件破棄するわけでもありません（B）。"
     }
   ]
 }

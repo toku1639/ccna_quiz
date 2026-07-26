@@ -23,7 +23,7 @@
         "B"
       ],
       "selectCount": 2,
-      "explanation": "正解: A、B\n\nDHCPはクライアントにTCP/IP通信に必要な設定情報を自動割り当てするプロトコルです。割り当て可能な情報にはIPアドレス、サブネットマスク、リース期間、デフォルトゲートウェイ、ドメイン名、DNS／NTPサーバアドレスなどがあります。クライアントからの要求やリース更新に対し、あらかじめ定義したDHCPアドレスプールからIPを割り当てます（A、B）。ネットワーク性能監視（C）やデバイス管理そのもの（D）が目的ではありません。"
+      "explanation": "正解: A、B\n\nDHCPを使用すると、TCP/IP通信に必要なIPアドレスなどの設定情報を自動的にクライアントに割り当てることができます。DHCPで割り当て可能な設定情報には、IPアドレス、サブネットマスク、リース（貸し出し）の有効期限、デフォルトゲートウェイのIPアドレス、ドメイン名、DNSサーバのIPアドレス、NTPサーバのIPアドレスなどがあります。\nDHCPサーバは、クライアントからアドレス割り当てやリース期限を更新する要求メッセージを受け取ると、事前に定義されたDHCPアドレスプール内のアドレス範囲からIPアドレスを割り当てます（A、B）。ネットワークパフォーマンスの監視はDHCPの用途ではありません（C）。また、IPアドレス設定を容易にしますがデバイス管理そのものではないためDは不正解です。"
     },
     {
       "id": 2,
@@ -41,7 +41,6 @@
         "D"
       ],
       "selectCount": 4,
-      "explanation": "正解: C、A、B、D\n\n同一サブネット上でクライアントが設定情報を取得するときのメッセージ順は次のとおりです。\n① DHCP DISCOVER（クライアント→ブロードキャスト）：利用可能なDHCPサーバを探す（C）\n② DHCP OFFER（サーバ）：候補設定を通知（A）\n③ DHCP REQUEST（クライアント→ブロードキャスト）：その設定を正式に要求（B）\n④ DHCP ACK（サーバ）：設定を正式提供（D）\nしたがって ①C ②A ③B ④D です。",
       "type": "mapping",
       "mappingLabels": [
         "①",
@@ -49,9 +48,9 @@
         "③",
         "④"
       ],
-      "imageNote": null,
-      "image": "images/figures/ch12_q02.png",
-      "explanationImage": "images/figures/ch12_q02_ans.png"
+      "explanation": "正解: ①C、②A、③B、④D\n\nDHCPサーバとDHCPクライアントが同一サブネット上に接続されている場合、クライアントがサーバの設定情報を取得するときにやり取りされるメッセージは次の4つです。\n①DHCP DISCOVER（クライアント→ブロードキャスト）：使用可能なDHCPサーバを探す（C）\n②DHCP OFFER（サーバ）：DISCOVERに応答し、設定情報の候補を通知する（A）\n③DHCP REQUEST（クライアント→ブロードキャスト）：設定情報を正式に取得するために要求する（B）\n④DHCP ACK（サーバ）：設定情報をクライアントに提供する（D）\nしたがって①C、②A、③B、④Dです。DISCOVERとREQUESTはブロードキャストで送信されます。",
+      "explanationImage": "images/figures/ch12_q02_ans.png",
+      "image": "images/figures/ch12_q02.png"
     },
     {
       "id": 3,
@@ -67,7 +66,7 @@
         "A"
       ],
       "selectCount": 1,
-      "explanation": "正解: A\n\nCisco IOSをDHCPサーバとして使う場合、アドレスプール内でクライアントへ渡すデフォルトゲートウェイは (dhcp-config)# default-router <ip> で指定します。dns-server や domain-name、lease、ネットワーク／マスクは別コマンドで設定し、除外アドレスは特権／グローバルの ip dhcp excluded-address で指定します。"
+      "explanation": "正解: A\n\nISPからダイナミックIPアドレスを取得する場合、インターネット接続用インターフェイスはDHCPクライアントとして動作するように設定します。Ciscoルータでは (config-if)#ip address dhcp を設定すると、そのインターフェイスがDHCPによってIPアドレスを取得できるようになります（A）。その他の選択肢は不正なコマンドです。"
     },
     {
       "id": 4,
@@ -83,7 +82,7 @@
         "C"
       ],
       "selectCount": 1,
-      "explanation": "正解: C\n\nクライアントとDHCPサーバが異なるサブネットにある場合、ルータで (config-if)# ip helper-address <server> を設定すると、DHCPメッセージ（ブロードキャスト）を指定サーバへユニキャスト中継できます。"
+      "explanation": "正解: C\n\nCisco IOSはDHCPサーバとしての機能を備えており、ルータやCatalystスイッチをDHCPサーバとして動作させられます。設定の要点は次のとおりです。\n・(config)#ip dhcp pool <pool-name> でプール作成\n・(dhcp-config)#network でネットワーク指定\n・(dhcp-config)#default-router <ip-address> でデフォルトゲートウェイ指定\n・(config)#ip dhcp excluded-address で除外アドレス指定\nクライアントへ通知するデフォルトゲートウェイは、DHCPコンフィギュレーションモードの default-router で指定します（C）。その他は不正なコマンドです。"
     },
     {
       "id": 5,
@@ -98,7 +97,7 @@
         "A"
       ],
       "selectCount": 1,
-      "explanation": "正解: A\n\nルータ自身がISPなど上位からDHCPクライアントとしてアドレスを得るには、対象インターフェイスで (config-if)# ip address dhcp を設定します。これによりリンクアップ後にDISCOVER等を送り、動的にIPを取得します。"
+      "explanation": "正解: A\n\nクライアントから送信されるDHCP DISCOVERはブロードキャストのため、ルータ（またはL3スイッチ）は既定では他サブネット上のDHCPサーバへ転送できません。ip helper-address はDHCPメッセージを指定したDHCPサーバへ中継するときに使い、クライアント側（ブロードキャストを受信する）インターフェイスに設定します（A）。この機能はDHCPリレーエージェントと呼ばれます。ヘルパーメッセージを送信するような機能はありません（D）。IP競合検出（B）やDNS設定（C）も本コマンドの説明ではありません。"
     },
     {
       "id": 6,
@@ -115,7 +114,7 @@
         "E"
       ],
       "selectCount": 2,
-      "explanation": "正解: B、E\n\nNAT（Network Address Translation）はIPアドレスを相互に変換する技術で、一般にプライベートアドレスとグローバルアドレスの変換に使われます。内部ホストの送信元をグローバルへ書き換えインターネットへ出します。アドレス節約と内部アドレス隠蔽が可能です（B、E）。変換方式は静的・動的など複数あります。"
+      "explanation": "正解: B、E\n\nNAT（Network Address Translation）はIPアドレスを相互に変換する技術で、プライベートアドレスとグローバルアドレスの相互変換に一般的に使われます。内部ホストにプライベートを割り当て、インターネットへ出る際に送信元をグローバルへ書き換え、応答では宛先を元のプライベートへ戻します。複数ユーザでグローバルアドレスを使い回せるためIPアドレスを節約できます（B）。また内部に割り当てたIPを外部から隠蔽でき、セキュリティ向上にも寄与します（E）。\n変換方式にはスタティックとダイナミックがあります（Cは「ダイナミックのみ」とする点で誤り）。ブロードキャストドメインの分割はルータ／L3スイッチの役割でNATの機能ではありません（D）。Aはグローバルとプライベートの変換方向が逆です。"
     },
     {
       "id": 7,
@@ -132,7 +131,7 @@
         "B"
       ],
       "selectCount": 2,
-      "explanation": "正解: A、B\n\nNATの利点として、重複するプライベート空間を持つネットワーク統合時の再アドレッシング回避、および内部で使うIPを外部から隠蔽することによるセキュリティ向上があります（A、B）。NAT自体が暗号化を提供するわけではありません。"
+      "explanation": "正解: A、B\n\nNATは一般にプライベートをグローバルへ変換する技術です。ポート番号も同時に変換する拡張により、複数プライベートから1つのグローバルへ変換できIPv4枯渇対策になります。内部で使うIPを外部から隠蔽できるためセキュリティ保護にもつながります（B）。\n重複ネットワーク（同じプライベート空間を使う2社の合併など）では、NATを使うとホストIPを変更せずに相互通信できます（A）。\nルーティングの高速化（C）は利点ではありません。内部ローカルとプライベートの変換というDの表現も不適切です。内部と外部の中間にDMZを作り安全に接続するのはファイアウォールの仕組みで、NATとは関係ありません（E）。"
     },
     {
       "id": 8,
@@ -148,7 +147,7 @@
         "B"
       ],
       "selectCount": 1,
-      "explanation": "正解: B\n\nスタティックNATは管理者がローカルとグローバルを1対1で手動対応付ける方式です。変換エントリがNATテーブルに常駐するため、外部からの接続開始も可能です（A、B）。内部のWeb／FTPサーバ公開などに使われます。inside／outsideのインターフェイス定義は必要です。"
+      "explanation": "正解: B\n\nIPv4のグローバルアドレス枯渇を軽減するために作成されたプライベートアドレス空間は、RFC1918で次のように予約されています（B）。\n・クラスA相当：10.0.0.0〜10.255.255.255\n・クラスB相当：172.16.0.0〜172.31.255.255\n・クラスC相当：192.168.0.0〜192.168.255.255\nRFC1878、RFC1774、RFC1930、RFC1035は本設問の正解ではありません。"
     },
     {
       "id": 9,
@@ -163,7 +162,7 @@
         "D"
       ],
       "selectCount": 1,
-      "explanation": "正解: D\n\nRFC1918で定義されるプライベートIPv4アドレス範囲は次のとおりです。10.0.0.0/8（10.0.0.0〜10.255.255.255）、172.16.0.0/12（172.16.0.0〜172.31.255.255）、192.168.0.0/16（192.168.0.0〜192.168.255.255）。これらはインターネット上で一意にルーティングされない前提のアドレスです。"
+      "explanation": "正解: D\n\nシスコのNAT用語では、内部グローバルアドレスは外部ネットワーク上のホストから見た内部ホストのIPアドレスです（D）。通常はISPから割り当てられたグローバルアドレスです。\nAは外部グローバル、Bは内部ローカル、Cは外部ローカルの説明に相当します。"
     },
     {
       "id": 10,
@@ -179,7 +178,7 @@
         "B"
       ],
       "selectCount": 2,
-      "explanation": "正解: A、B\n\nスタティックNATは1対1の固定マッピングで、エントリが永続的なため外部から内部ホストへの開始も可能です（A、B）。サーバ公開に適します。アクセスリストは必須ではなく、inside／outside定義は必要です。"
+      "explanation": "正解: A、B\n\nスタティックNATは、管理者があらかじめ手動でローカルとグローバルを1対1で対応付ける変換方式です。登録されたアドレスは常に同じアドレスに変換されます。変換規則が永続的にNATテーブルに登録されるため（A）、外部ネットワークから内部への接続開始が可能です（B）。WebやFTPサーバ公開などに使われます。\nアクセスリストで複数接続を構成する必要はなく（C）、inside／outsideのインターフェイス定義はスタティックNATでも必要です（Dは誤り）。"
     },
     {
       "id": 11,
@@ -200,7 +199,7 @@
         "C"
       ],
       "selectCount": 3,
-      "explanation": "正解: A、B、C\n\n内部サーバ10.1.1.1を外部2.2.2.2へ公開する例では、ip nat inside source static 10.1.1.1 2.2.2.2 と、内部IFへ ip nat inside、外部IFへ ip nat outside が必要です（A、B、C）。",
+      "explanation": "正解: A、B、C\n\nスタティックNATでは1対1の変換エントリが作成され、特定アドレスが指定アドレスへ常に変換されます。設定すると変換エントリが即座にNATテーブルへ登録され、内部・外部のどちらからでも接続を開始できます。\nWebサーバのプライベート10.1.1.1を常にグローバル2.2.2.2へ変換するには、ip nat inside source static 10.1.1.1 2.2.2.2（C）と、内部IFへ ip nat inside（B）、外部IFへ ip nat outside（A）が必要です。ローカル／グローバルを逆にしたGや不正コマンドは誤りです。",
       "explanationImage": "images/figures/ch12_q11_ans.png"
     },
     {
@@ -217,7 +216,7 @@
         "B"
       ],
       "selectCount": 1,
-      "explanation": "正解: B\n\nダイナミックNATでは、あらかじめNATプールに内部グローバルを登録し、通信開始時に未使用アドレスを選んで内部ローカルを動的に変換します（B）。同時接続数はプール内アドレス数に制限されます。個々は1対1でも全体としては多対多と呼ばれます。"
+      "explanation": "正解: B\n\nダイナミックNATは、内部グローバルアドレスをあらかじめNATプールに登録し、通信開始時にプール内の未使用アドレスで内部ローカルを動的に変換する方式です（B）。プールに登録されたアドレス数が、同時にインターネットを利用できるユーザ数になります。NATは1対1変換のため、登録された内部グローバル数＝同時アクセス可能ユーザ数です。どのアドレスに変換されるかは事前確定でないため「多対多」ともいわれます。重複プライベート空間の相互接続などにも使われます。"
     },
     {
       "id": 13,
@@ -233,7 +232,7 @@
         "A"
       ],
       "selectCount": 1,
-      "explanation": "正解: A\n\n内部ホスト数がグローバルアドレス数より多いと、一部ホストがインターネットへ出られない問題が起きます。NAPTはIPに加えポート番号も変換し、1つのグローバルアドレスを複数ホストで共有します（A）。RFCではNAPT、シスコではPAT（Port Address Translation）とも呼ばれます。"
+      "explanation": "正解: A\n\n内部ホスト数がグローバルアドレス数より多いと、一部ホストがインターネットへ出られない問題が起きます。NAPT（Network Address Port Translation）はNATの拡張で、1つのグローバルアドレスを複数ホストで共有します。IPにポート番号を対応付けた変換エントリをNATテーブルへ登録し、ポート変換で各ホストのエントリを識別します（A）。RFC2663ではNAPT、シスコではPAT（Port Address Translation）と呼ばれます。NAPTをシスコ独自でNATと同じとするB、ポート共有の主客を逆にしたC、MAC変換とするEなどは誤りです。"
     },
     {
       "id": 14,
@@ -248,7 +247,7 @@
         "C"
       ],
       "selectCount": 1,
-      "explanation": "正解: C\n\nNAT設定に overload キーワードを付けるとPATが有効になり、1つの内部グローバルアドレスを複数の内部ローカルで共有できます（C）。"
+      "explanation": "正解: C\n\nNAT設定に overload キーワードを付けるとPATが有効になり、1つの内部グローバルアドレスを複数の内部ローカルアドレスで共有できます（C）。ポート番号も変換することで同時アクセスが可能になります。帯域不足やプール枯渇、別プールへの振り分けを意味する選択肢ではありません。"
     },
     {
       "id": 15,
@@ -264,10 +263,9 @@
         "B"
       ],
       "selectCount": 1,
-      "explanation": "正解: B\n\nshow ip nat translations はNATテーブルを表示します。スタティックNATでは変換エントリが永続登録され、ダイナミックでは対象パケット受信時に動的追加されます。出力1行が1エントリで、Inside local が内部ローカル、Inside global が内部グローバルです。例では 192.168.73.129 ↔ 198.18.167.110 の対応となり、正しい静的マップは B です。",
-      "image": "images/figures/ch12_q15.png",
-      "imageNote": null,
-      "explanationImage": "images/figures/ch12_q15_ans.png"
+      "explanation": "正解: B\n\nshow ip nat translations はNATテーブルを表示します。スタティックNATでは変換エントリが永続登録され、ダイナミックでは対象パケット受信時に動的追加されます。出力の1行が1エントリで、Inside local が内部ローカル、Inside global が内部グローバルです。例では内部ローカル192.168.79.129、内部グローバル198.18.167.110のため、ip nat inside source static 192.168.79.129 198.18.167.110（B）が正解です。Aはローカルとグローバルが逆です。",
+      "explanationImage": "images/figures/ch12_q15_ans.png",
+      "image": "images/figures/ch12_q15.png"
     },
     {
       "id": 16,
@@ -291,7 +289,7 @@
         "I"
       ],
       "selectCount": 5,
-      "explanation": "正解: C、E、F、H、I\n\nダイナミックNATには、(1) ACLで変換対象内部ローカルをpermit指定（C）、(2) ip nat pool でプール作成（H）、(3) ip nat inside source list <acl> pool <name>（F）、(4) 各IFへ ip nat inside／outside（I、E）が必要です。overload付きはPATになるためダイナミックNAT単体の正解セットからは外れます。"
+      "explanation": "正解: C、E、F、H、I\n\nダイナミックNATに必要な設定は次のとおりです。\n・ACLで変換対象の内部ローカルをpermit指定（C）\n・ip nat pool でプール作成（H）\n・ip nat inside source list <acl> pool <pool-name>（F）\n・各IFへ ip nat inside（I）／ip nat outside（E）\nAの overload 付きはPATになるため、ダイナミックNAT単体の正解セットからは外れます。その他は不正なコマンドです。"
     },
     {
       "id": 17,
@@ -307,7 +305,7 @@
         "E"
       ],
       "selectCount": 1,
-      "explanation": "正解: E\n\n多数の内部ホストを1つの外部IFアドレスで共有するPATでは、permitのACL、ip nat inside source list … interface serial 0 overload、および inside／outside の設定が必要です。"
+      "explanation": "正解: E\n\nPATはトランスポート層のポート番号を識別子に使い、複数内部ホストが1つのグローバルIPでインターネットへ出られます。設定はアドレスプールを使う方法と、外部インターフェイスのIPを使う方法があります。本設問はSerial0の外部IFアドレスを使うPATです。\n必要なのは、permitのACL、ip nat inside source list 1 interface serial 0 overload、および inside／outside の設定です（E）。overload欠如（A）、denyのACL（B）、list欠落や inside 未設定（C、D）は要件を満たしません。"
     },
     {
       "id": 18,
@@ -323,7 +321,7 @@
         "E"
       ],
       "selectCount": 1,
-      "explanation": "正解: E\n\n多数の内部ローカルアドレスを、ルータの1つの外部インターフェイスアドレスへ対応付けるには ip nat inside source に overload を付けてPATを有効にします。ポート番号も変換することで、同一グローバルIPを複数ホストで同時利用できます。"
+      "explanation": "正解: E\n\nNAT設定に overload オプションを付けると、ポート番号を含めたアドレス変換（PAT／NAPT）が可能になります。ポートも変換することで、複数の内部ローカルアドレスを1つの内部グローバルアドレスへ対応付けできます（E）。static／list／pool／inside は本設問が求めるオプションではありません。overloadあり＝PAT、なし＝ダイナミックNATと覚えると整理しやすいです。"
     },
     {
       "id": 19,
@@ -339,10 +337,9 @@
         "A"
       ],
       "selectCount": 1,
-      "explanation": "正解: A\n\nshow ip nat translations の Inside global 列が、外部へ出るパケットの送信元アドレスです。例では 172.18.100.1 が該当します（A）。",
-      "image": "images/figures/ch12_q19.png",
-      "imageNote": null,
-      "explanationImage": "images/figures/ch12_q19_ans.png"
+      "explanation": "正解: A\n\nNATテーブルの Inside global 列には内部グローバルアドレスが表示され、これが変換後のアドレスです。したがって外部ネットワークへ送信するパケットの送信元IPは172.18.100.1です（A）。10.4.4.4／10.4.4.5は内部ローカル、172.18.110.1や165.18.115.1は宛先側のアドレスです。",
+      "explanationImage": "images/figures/ch12_q19_ans.png",
+      "image": "images/figures/ch12_q19.png"
     },
     {
       "id": 20,
@@ -358,10 +355,9 @@
         "A"
       ],
       "selectCount": 1,
-      "explanation": "正解: A\n\n外部から内部へ入るパケットの宛先は、NATテーブル上の Inside global アドレスです。例では 192.18.111.1 などが該当します。",
-      "image": "images/figures/ch12_q20.png",
-      "imageNote": null,
-      "explanationImage": "images/figures/ch12_q20_ans.png"
+      "explanation": "正解: A\n\nNATテーブルの Inside global 列の内部グローバルが、外部へ出たあとのアドレスです。外部から内部への返信パケットでは、このアドレスが宛先になります。例では192.18.111.1です（A）。10.1.1.10／10.1.1.11は内部ローカル、200.18.110.1や211.10.200.1は外部側の送信元です。",
+      "explanationImage": "images/figures/ch12_q20_ans.png",
+      "image": "images/figures/ch12_q20.png"
     },
     {
       "id": 21,
@@ -377,7 +373,7 @@
         "A"
       ],
       "selectCount": 1,
-      "explanation": "正解: A\n\nNATの動作確認では、変換エントリ一覧に show ip nat translations、ヒット数やプール使用状況などの統計に show ip nat statistics を使います。クリアは clear ip nat translation などで行います。"
+      "explanation": "正解: A\n\nshow ip nat statistics はNATの統計情報を表示します（A）。アドレス変換の成功／失敗回数のほか、inside／outsideインターフェイス、NATプール、ダイナミックNATの設定情報なども確認できます。show ip nat translations は変換エントリ一覧用で、統計確認の本設問ではAが正解です。"
     },
     {
       "id": 22,
@@ -395,7 +391,7 @@
         "C"
       ],
       "selectCount": 3,
-      "explanation": "正解: A、B、C\n\nWANは通信事業者が提供する広域ネットワークサービスを利用し、地理的に離れたLAN同士をルータ等の専用機器で接続するネットワークです。LANより遅延や帯域の制約が大きく、データリンク技術もPPPやHDLCなどが用いられます。"
+      "explanation": "正解: A、B、C\n\nWAN（Wide Area Network）は地理的に離れたLAN同士を相互接続する広域ネットワークです（B）。電気通信事業者（サービスプロバイダ／キャリア）が設置した機器や回線を利用して接続します（C）。企業はWANサービスに契約し、利用技術に応じてDSLモデムやケーブルモデムなど加入者側の専用通信機器が必要になります（A）。\n一般に通信速度はLANの方が高速です（D誤り）。LANは月額通信料が不要なのが一般的で、Eも誤りです。"
     },
     {
       "id": 23,
@@ -404,7 +400,7 @@
         "A": "PAP",
         "B": "HDLC",
         "C": "フレームリレー",
-        "D": "ISD",
+        "D": "ISDN",
         "E": "T1",
         "F": "PPP",
         "G": "ATM",
@@ -417,11 +413,11 @@
         "G"
       ],
       "selectCount": 4,
-      "explanation": "正解: B、C、F、G\n\nWANのデータリンク層で使われる代表技術には、HDLC、PPP、フレームリレー、ATMなどがあります。シリアル回線ではカプセル化の選択が相互接続性に影響します。"
+      "explanation": "正解: B、C、F、G\n\nWANで使われるデータリンク層カプセル化プロトコルには次があります。\n・HDLC（B）：同期シリアル回線上のカプセル化。ISO標準だがベンダ独自拡張あり\n・PPP（F）：同期／非同期のポイントツーポイント。RFC1661。認証・圧縮・マルチリンク等\n・フレームリレー（C）：X.25からエラー訂正／再送を除き高速化したプロトコル\n・ATM（G）：53バイトのセルで伝送し、音声・映像などリアルタイム向け\nPAP（A）はPPPの認証、ISDN（D）はデジタル通信網、T1（E）は専用回線、IPsec（H）はセキュリティ技術で、データリンク層カプセル化としては挙げません。"
     },
     {
       "id": 24,
-      "question": "WANで使用されるデバイスの説明①～③に当てはまるものをすべて選択してください。",
+      "question": "WANで使用されるデバイスの説明①～③に当てはまるものをすべて選択してください。\n①通信回線とDTEを相互接続し、信号の同期や通信速度の制御などを行う回線終端装置\n②データを送受信するユーザ側のデータ端末装置\n③通信事業者と加入者宅を結ぶ通信回線",
       "choices": {
         "A": "DTE",
         "B": "DCE",
@@ -439,24 +435,31 @@
         "D"
       ],
       "selectCount": 6,
-      "explanation": "正解: B、C、E、A、F、D\n\n加入者側の対応として、①回線終端はCSU/DSU（B）、②データ端末はDTE（A）＝ルータ（F）、③加入者回線はローカルループ（D）の関係を押さえておきましょう。",
       "type": "ordered",
-      "imageNote": null
+      "mappingLabels": [
+        "①",
+        "①",
+        "①",
+        "②",
+        "②",
+        "③"
+      ],
+      "explanation": "正解: ①B、C、E ②A、F ③D\n\nWANアクセスで使う基本デバイスの対応は次のとおりです。\n①通信回線とDTEを相互接続し信号同期や速度制御を行う回線終端装置……DCE（B）、モデム（C）、CSU/DSU（E）\n②データを送受信するユーザ側のデータ端末装置……DTE（A）、ルータ（F）\n③通信事業者と加入者宅を結ぶ通信回線……ローカルループ（D）\nCSU/DSUは現在一体型が多く、DCEに分類されます。ローカルループは分界点から事業者機器までの回線で、PSTN／ISDN以外ではアクセス回線とも呼びます。"
     },
     {
       "id": 25,
-      "question": "本社ルータのシリアルインターフェイス設定として正しいものを選択してください。（非CiscoルータとPPP接続）",
+      "question": "本社ネットワークの管理者は、離れた拠点と通信を行うためにポイントツーポイントのシリアルリンクを設定する必要があります。リモートルータにはシスコ製ではないルータを使用しています。本社ルータのシリアルインターフェイスの設定として正しいものを選択してください。",
       "choices": {
-        "A": "(config-if)#ip address 172.16.1.1 255.255.255.252\n(config-if)#no shutdown",
-        "B": "(config-if)#ip address 172.16.1.1 255.255.255.252\n(config-if)#encapsulation ietf\n(config-if)#no shutdown",
-        "C": "(config-if)#ip address 172.16.1.1 255.255.255.252\n(config-if)#encapsulation ppp\n(config-if)#no shutdown",
-        "D": "(config-if)#ip address 172.16.1.1 255.255.255.252\n(config-if)#encapsulation frame-relay\n(config-if)#authentication chap\n(config-if)#no shutdown"
+        "A": "(config)#interface serial 0/0\n(config-if)#ip address 172.16.1.1 255.255.255.252\n(config-if)#no shutdown",
+        "B": "(config)#interface serial 0/0\n(config-if)#ip address 172.16.1.1 255.255.255.252\n(config-if)#encapsulation ietf\n(config-if)#no shutdown",
+        "C": "(config)#interface serial 0/0\n(config-if)#ip address 172.16.1.1 255.255.255.252\n(config-if)#encapsulation ppp\n(config-if)#no shutdown",
+        "D": "(config)#interface serial 0/0\n(config-if)#ip address 172.16.1.1 255.255.255.252\n(config-if)#encapsulation frame-relay\n(config-if)#authentication chap\n(config-if)#no shutdown"
       },
       "answer": [
         "C"
       ],
       "selectCount": 1,
-      "explanation": "正解: C\n\nシリアル接続で対向が非シスコ機器の場合、シスコ独自拡張を含むHDLCではなく encapsulation ppp を設定するのが一般的です。PPPはマルチベンダ接続に適します。"
+      "explanation": "正解: C\n\nシリアルのポイントツーポイントではデータリンク層にHDLCまたはPPPを使います。CiscoのHDLCは独自拡張のため、対向が非Ciscoルータの場合はPPPが必要です。カプセル化をPPPにするには (config-if)#encapsulation ppp を使います（C）。\nAはencapsulation pppが不足。encapsulation ietfは不正（B）。フレームリレーは本設問のポイントツーポイント用途ではなく、そのときCHAP認証も使えません（D）。"
     },
     {
       "id": 26,
@@ -473,7 +476,7 @@
         "D"
       ],
       "selectCount": 2,
-      "explanation": "正解: C、D\n\nPPPの認証方式として代表的なのが PAP と CHAP です。PAPはパスワードを送り、CHAPはチャレンジ／レスポンスでより安全に認証します。"
+      "explanation": "正解: C、D\n\nPPPの認証プロトコルはPAP（Password Authentication Protocol）（C）とCHAP（Challenge Handshake Authentication Protocol）（D）です。PAPはパスワードを平文で送るため盗聴時になりすましのリスクがあります。CHAPは認証情報のやり取りを暗号化するためPAPより安全で、現在は一般的です。\nSNMPは機器監視、SLIPはPPP以前の遠隔接続、RADIUSはユーザ認証用であり、PPP認証プロトコルではありません。"
     },
     {
       "id": 27,
@@ -488,9 +491,8 @@
         "B"
       ],
       "selectCount": 1,
-      "explanation": "正解: B\n\nCHAP設定では username に「相手ルータのホスト名」と共有パスワードを指定します。自ホスト名を指定してしまうと認証に失敗するため不正です。",
-      "image": "images/figures/ch12_q27.png",
-      "imageNote": null
+      "explanation": "正解: B\n\n2台のルータ間でPPP CHAP相互認証を行うには、ホスト名設定、encapsulation ppp、ppp authentication chap、username（相手ホスト名と共通パスワード）が必要です。\n図の構成では、R1とR2がusernameで誤って自身のホスト名を指定しています（B）。usernameでは相手のホスト名を指定し、お互いに共通パスワードを設定します。Serial0/0のIPは同一サブネット192.168.25.32/30のホストとして正しく（Aは誤り指摘ではない）、双方でencapsulation pppが一致しているためカプセル化不一致でもありません（D）。",
+      "image": "images/figures/ch12_q27.png"
     },
     {
       "id": 28,
@@ -508,7 +510,7 @@
         "E"
       ],
       "selectCount": 3,
-      "explanation": "正解: B、D、E\n\nVPNの主な利点は、専用線に比べたコスト削減、暗号化などによるセキュリティ向上、拠点追加に強いスケーラビリティです。インターネットVPNで拠点間やリモートアクセスを実現します。"
+      "explanation": "正解: B、D、E\n\nVPN（Virtual Private Network）はインターネットなど公衆網を介して離れた拠点を仮想的に接続する技術です。主な利点は次の3つです。\n・コスト削減（D）：専用線より安価なブロードバンドで拠点間を実現\n・セキュリティ（B）：高度な暗号化と認証でデータを保護\n・スケーラビリティ／拡張性（E）：公衆網経由のため大規模インフラ追加なしに拠点・ユーザを追加しやすい\n可用性（A）や冗長性（C）はVPN固有の利点としては挙げられません。"
     },
     {
       "id": 29,
@@ -524,7 +526,7 @@
         "E"
       ],
       "selectCount": 1,
-      "explanation": "正解: E\n\nサイト間VPNでユーザデータを保護する代表技術は IPsec です。ゲートウェイ間でトンネルを張り、インターネット上でも機密性・完全性を確保します。"
+      "explanation": "正解: E\n\nIPsec（IP security／Security Architecture for the Internet Protocol）はオープン規格のフレームワークで、インターネットを介したエンドツーエンド通信の安全性を保証します（E）。PPTPやL2TPはPPPフレームをIPでカプセル化するレイヤ2トンネリング、GREは任意パケットへGREヘッダを付けるトンネリング、PPPoEはイーサネット上でPPPを使う接続方式であり、本設問のオープンなセキュリティフレームワークとしてはIPsecが該当します。"
     },
     {
       "id": 30,
@@ -541,7 +543,7 @@
         "D"
       ],
       "selectCount": 2,
-      "explanation": "正解: A、D\n\nサイト間VPNは組織のゲートウェイ間をIPsecなどで接続し、インターネットVPNで拠点間をつなぎます。各拠点の内部ホストはVPNを意識せず通信できる構成が一般的です。"
+      "explanation": "正解: A、D\n\nインターネットVPNにはサイト間VPNとリモートアクセスVPNがあります。サイト間VPNは、インターネット経由で離れた拠点のVPNゲートウェイ（ルータ等）同士をIPsecでトンネル接続し（A）、拠点間を相互接続します（D）。ユーザPCへのVPN Clientインストールは不要です（Cはリモートアクセス側の説明）。ゲートウェイにはルータやファイアウォール、セキュリティアプライアンスも使え、ルータ不可とするEは誤りです。利用したいときだけ接続するBはリモートアクセスVPNの特徴です。"
     },
     {
       "id": 31,
@@ -557,7 +559,7 @@
         "D"
       ],
       "selectCount": 1,
-      "explanation": "正解: D\n\nエンドツーエンドの保護を提供するオープンなセキュリティフレームワークとして IPsec があります。AH／ESPなどのプロトコル群で認証や暗号を提供します。"
+      "explanation": "正解: D\n\nサイト間VPNでは暗号化や認証をVPNゲートウェイで行います。拠点から送られたデータはゲートウェイで暗号化されてインターネットへ転送され、対向拠点のゲートウェイで復号されます。ユーザデータ保護に使うのはIPsecです（D）。\nMD5は整合性用ハッシュ、802.1Xはクライアント認証、PPPoEはISP接続、PKIは証明書基盤であり、本設問のサイト間VPNデータ保護プロトコルとしてはIPsecが正解です。"
     },
     {
       "id": 32,
@@ -577,7 +579,7 @@
         "G"
       ],
       "selectCount": 3,
-      "explanation": "正解: B、E、G\n\nDMVPNはシスコ独自のVPN技術で、ハブ＆スポークを基本とし mGRE や NHRP などを組み合わせます。スポーク間の動的トンネルも構成しやすく、大規模拠点接続に向きます。"
+      "explanation": "正解: B、E、G\n\nDMVPN（Dynamic Multipoint VPN）は複数拠点を効率的にIPsec VPN接続するシスコ独自ソリューションで、マルチベンダでは使えません（B）。トポロジはハブ＆スポークにする必要があります（E）。フルメッシュとするAは誤りです。ハブルータ負荷を抑えフルメッシュに近い性能を得られますが、スポークルータ負荷軽減とするCは設問の正解組み合わせには含めません。\nNHRP（Next Hop Resolution Protocol）でトンネルの宛先アドレスを解決します。GREが宛先を解決するDや、NHRPが送信元を解決するFは誤りです。tunnel mode gre multipoint でマルチポイントGRE（mGRE）にする必要があります（G）。"
     },
     {
       "id": 33,
@@ -594,7 +596,7 @@
         "C"
       ],
       "selectCount": 2,
-      "explanation": "正解: A、C\n\nMPLSはパケットにラベルを付けてスイッチングし、高速転送を実現する技術です。通信事業者のIP-VPNなどで広く利用されます。"
+      "explanation": "正解: A、C\n\nMPLS（Multiprotocol Label Switching）はIPパケットにラベル（固定長識別子）を付け、ラベルを参照して高速転送するために開発された技術です（A）。主にIP-VPNサービスで利用されます（C）。MPLS VPNはMPLS技術でIP-VPNを実現するWANサービスです。\n用語は CE（顧客側）、PE（顧客にMPLSバックボーン接続を提供）、P（ラベルのみで転送するコア）です。顧客接続を提供するのはPEでありCEとするDは誤り。MPLSタグで識別・レイヤ2フレームをMPLSヘッダでカプセル化というB・Eの表現も本設問の正解ではありません。"
     },
     {
       "id": 34,
@@ -610,7 +612,7 @@
         "C"
       ],
       "selectCount": 1,
-      "explanation": "正解: C\n\nIPsecはネットワーク層（IP）で動作するセキュリティフレームワークです。上位アプリに透過的に、認証ヘッダ（AH）や暗号ペイロード（ESP）などで保護を提供します。"
+      "explanation": "正解: C\n\nIPsecはIPパケットの保護や認証を行うネットワーク層のセキュリティ技術です（C）。IPパケットを暗号化して送受信し、TCP／UDPなど上位を使うアプリケーションはIPsecの存在を意識する必要がありません。トランスポート／セッション／データリンク／アプリケーション層ではありません。"
     },
     {
       "id": 35,
@@ -630,7 +632,7 @@
         "E"
       ],
       "selectCount": 4,
-      "explanation": "正解: A、B、C、E\n\nIPsecは機密性、完全性（整合性）、送信元認証、リプレイ攻撃防止などのセキュリティサービスを提供します。"
+      "explanation": "正解: A、B、C、E\n\nIPsecは次のセキュリティ機能を提供します。\n・リプレイ攻撃防止（A）……複製パケットの大量送信などから受信側を防御\n・データ機密性（B）……暗号化で盗聴から守る\n・データ整合性（C）……改ざんされていないことを保証\n・送信元認証（E）……信頼できる正規ユーザからのデータであることを保証\n認証局によるデジタル証明書発行（D）はIPsec自体の機能ではありません。ポートセキュリティ（F）はL2スイッチのMACベース機能です。"
     },
     {
       "id": 36,
@@ -650,7 +652,7 @@
         "F"
       ],
       "selectCount": 4,
-      "explanation": "正解: A、B、E、F\n\nトンネルIFが up/down になる典型原因は、トンネルソースIFダウン、宛先へのルート欠如、宛先ルートがトンネル自身経由（再帰ルーティング）などです。"
+      "explanation": "正解: A、B、E、F\n\nGRE（Generic Routing Encapsulation）はシスコが開発したトンネルプロトコルです（F）。暗号化機能は持たないため（A）、機密性が必要な場合はGRE over IPsecを使います（B）。IPsecは主にユニキャスト向けで、OSPF／RIPなどのマルチキャスト／ブロードキャストをそのまま運びにくい一方、GREでカプセル化すればトンネル上でルーティングプロトコルを使えます（E）。\n設定にループバックが必須とするDは誤りです（実装はトンネルインターフェイス）。「インターネット経由でIPパケットを転送するプロトコル」とするCは、多様なプロトコルをIPトンネルへ載せるGREの説明として本設問の正解セットには含まれません。"
     },
     {
       "id": 37,
@@ -666,7 +668,7 @@
         "A"
       ],
       "selectCount": 1,
-      "explanation": "正解: A\n\nポイントツーポイントGREでは、トンネルインターフェイスを作成し、その上でtunnel source／destination とトンネルIPを設定して仮想のポイントツーポイント接続を作ります。"
+      "explanation": "正解: A\n\nGREトンネルは、トンネルインターフェイスを使って2つのVPNゲートウェイ（ルータ）間に仮想のポイントツーポイント接続を構成します（A）。SVI、ループバック、ポイントツーポイントサブインターフェイス、GREインターフェイスという名称の必須IFではありません。"
     },
     {
       "id": 38,
@@ -682,10 +684,9 @@
         "E"
       ],
       "selectCount": 1,
-      "explanation": "正解: E\n\nGRE設定の基本はトンネルIFの作成と、そのIFへのIPアドレス設定、tunnel source／destination の指定です。",
-      "image": "images/figures/ch12_q38.png",
-      "imageNote": null,
-      "explanationImage": "images/figures/ch12_q38_ans.png"
+      "explanation": "正解: E\n\nGREトンネルの設定手順は次のとおりです。\n①トンネルインターフェイスの作成\n②トンネルIFへのIPアドレス設定\n③GREの送信元／宛先IPの指定\n④トンネルモード設定（デフォルトがGREのため省略可）\ntunnel source／destination で指定するアドレスは転送用（外側）IPヘッダに使われ、トンネルIF自身のIPとは別です。RT2では source 2.2.2.2、destination 1.1.1.1 とするEが正解です。トンネルIFアドレスをsourceにしたり、source／destinationを取り違えたり、multipointや不正な組み合わせは要件に合いません。",
+      "explanationImage": "images/figures/ch12_q38_ans.png",
+      "image": "images/figures/ch12_q38.png"
     },
     {
       "id": 39,
@@ -704,7 +705,7 @@
         "F"
       ],
       "selectCount": 3,
-      "explanation": "正解: B、E、F\n\n対向ルータでは、自側のインターネット側アドレスを tunnel source、相手側を tunnel destination に指定します。例では RT2 が source 2.2.2.2、destination 1.1.1.1 となります。"
+      "explanation": "正解: B、E、F\n\nGREトンネルIFが up/down になる主な理由は次のとおりです。\n・tunnel source で指定したインターフェイスがダウンしている、またはIP未設定（B）\n・tunnel destination へのルートがルーティングテーブルにない（F）\n・宛先へのルートがトンネル自身経由（再帰ルーティング）でフラップする（E）\n・source／destination未設定や誤設定などのコンフィグエラー\nトンネルIF自身のIPが間違っていてもIF状態は up/up になり得ます（Dは本設問の理由に含めない）。ISPによるブロック（A）やACLによる遮断（C）では、宛先へ到達可能ならIFは up/up のまま通信だけ失敗します。"
     }
   ]
 }
